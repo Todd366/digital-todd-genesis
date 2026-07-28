@@ -1,0 +1,29 @@
+{
+  "project": "Digital Todd Genesis",
+  "version": "0.1.0",
+  "stage": "genesis",
+  "status": "foundation",
+  "purpose": "Build the historical, memory, learning, identity, provenance, and evolutionary substrate for a future Digital Todd system.",
+  "founder": "Thobo Atlang Mosanako",
+  "codename": "Todd366",
+  "primary_environment": "Termux",
+  "version_control": "Git",
+  "remote_repository": "GitHub",
+  "learning_system": "ELOS",
+  "ecosystem": "BSTM",
+  "future_intelligence_layer": "Sovereign AI",
+  "design_principles": [
+    "Preserve provenance",
+    "Separate facts from interpretations",
+    "Preserve uncertainty",
+    "Track belief evolution",
+    "Track decision lineage",
+    "Record contradictions",
+    "Record corrections",
+    "Preserve historical context",
+    "Distinguish absence from rejection",
+    "Remain model agnostic",
+    "Prefer reality over assumption",
+    "Allow future generations to challenge historical conclusions"
+  ]
+}

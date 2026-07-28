@@ -1,0 +1,159 @@
+"""
+Digital Todd Cognitive Workspace
+
+Represents the temporary internal workspace
+of one cognitive cycle.
+
+The workspace contains:
+
+attention
+current input
+active entities
+concepts
+memories
+evidence
+hypotheses
+internal questions
+uncertainty
+reflection
+"""
+
+from dataclasses import dataclass, field
+from typing import Any, Dict, List
+
+
+@dataclass
+class CognitiveWorkspace:
+
+    cycle_id: str
+
+    input_text: str
+
+    attention: str = ""
+
+    entities: List[Dict[str, Any]] = field(
+        default_factory=list
+    )
+
+    concepts: List[str] = field(
+        default_factory=list
+    )
+
+    memories: List[Dict[str, Any]] = field(
+        default_factory=list
+    )
+
+    evidence: List[Dict[str, Any]] = field(
+        default_factory=list
+    )
+
+    hypotheses: List[str] = field(
+        default_factory=list
+    )
+
+    internal_questions: List[str] = field(
+        default_factory=list
+    )
+
+    confidence: float = 0.0
+
+    uncertainty: float = 1.0
+
+    contradictions: List[Dict[str, Any]] = field(
+        default_factory=list
+    )
+
+    reflection: Dict[str, Any] = field(
+        default_factory=dict
+    )
+
+    def add_evidence(
+        self,
+        source,
+        content,
+        confidence
+    ):
+
+        self.evidence.append({
+
+            "source":
+                source,
+
+            "content":
+                content,
+
+            "confidence":
+                confidence
+        })
+
+    def add_question(
+        self,
+        question
+    ):
+
+        if question not in (
+            self.internal_questions
+        ):
+
+            self.internal_questions.append(
+                question
+            )
+
+    def add_hypothesis(
+        self,
+        hypothesis
+    ):
+
+        if hypothesis not in (
+            self.hypotheses
+        ):
+
+            self.hypotheses.append(
+                hypothesis
+            )
+
+    def snapshot(self):
+
+        return {
+
+            "cycle_id":
+                self.cycle_id,
+
+            "input":
+                self.input_text,
+
+            "attention":
+                self.attention,
+
+            "entities":
+                self.entities,
+
+            "concepts":
+                self.concepts,
+
+            "memories":
+                len(
+                    self.memories
+                ),
+
+            "evidence":
+                self.evidence,
+
+            "hypotheses":
+                self.hypotheses,
+
+            "internal_questions":
+                self.internal_questions,
+
+            "confidence":
+                self.confidence,
+
+            "uncertainty":
+                self.uncertainty,
+
+            "contradictions":
+                self.contradictions,
+
+            "reflection":
+                self.reflection
+        }

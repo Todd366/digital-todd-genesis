@@ -1,0 +1,39 @@
+{
+  "relationships": [
+    {
+      "subject": "Todd",
+      "relation": "identity",
+      "object": "Todd",
+      "confidence": 0.85,
+      "source": "user_input",
+      "timestamp": "2026-07-28T19:27:35.017193+00:00"
+    },
+    {
+      "subject": "Todd",
+      "relation": "building",
+      "object": "Digital Todd Genesis",
+      "confidence": 0.85,
+      "source": "user_input",
+      "timestamp": "2026-07-28T19:27:35.017839+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "Todd",
+      "predicate": "is",
+      "value": "the creator of Digital Todd Genesis",
+      "confidence": 0.95,
+      "source": "explicit_user_statement",
+      "timestamp": "2026-07-28T19:27:35.018457+00:00"
+    },
+    {
+      "subject": "Todd",
+      "predicate": "is",
+      "value": "the creator of Digital Todd Genesis",
+      "confidence": 0.95,
+      "source": "explicit_user_statement",
+      "timestamp": "2026-07-28T19:31:04.489838+00:00"
+    }
+  ],
+  "contradictions": []
+}

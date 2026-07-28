@@ -1,0 +1,43 @@
+
+===== POTENTIAL DOMAIN OVERLAPS =====
+
+--- CONTRADICTION ---
+core/cognition/contradiction_engine.py
+core/contradiction/contradiction_engine.py
+core/epistemic/contradiction.py
+
+--- KNOWLEDGE ---
+core/identity/genesis_identity.py
+core/identity/identity.py
+core/identity/identity_integrity.py
+core/knowledge/entities/entity_registry.py
+core/knowledge/graph/knowledge_graph.py
+core/knowledge_graph/graph.py
+
+--- MEMORY ---
+core/cognitive_trace/trace.py
+core/epistemic/memory.py
+core/goals/goal_memory.py
+core/memory/persistent_memory.py
+
+--- IDENTITY / SELF ---
+core/identity/genesis_identity.py
+core/identity/identity.py
+core/identity/identity_integrity.py
+core/lineage/instance_lineage.py
+core/lineage/lineage_validator.py
+core/self_model/persistent_self_model.py
+
+--- STATE ---
+core/cognitive_os/state_machine.py
+core/cognitive_state/state.py
+core/epistemic/state.py
+core/genesis_state/genesis_state.py
+core/state/state_snapshot.py
+core/world/world_state.py
+
+--- LEARNING ---
+core/cognitive_os/adaptive_orchestrator.py
+core/epistemic/learning.py
+core/epistemic/learning.py.bak
+core/learning/adaptive_learning.py

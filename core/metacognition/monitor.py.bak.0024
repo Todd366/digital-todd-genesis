@@ -1,0 +1,282 @@
+"""
+Digital Todd Metacognitive Monitor
+
+BUILD 002.4.1
+
+Monitors:
+
+- confidence
+- uncertainty
+- evidence
+- hypotheses
+- contradictions
+- unresolved questions
+- learning state
+
+The monitor accepts either:
+
+1. A CognitiveWorkspace object
+2. A serialized workspace dictionary
+
+This allows the metacognitive layer to operate safely
+across live cognitive cycles and persisted snapshots.
+"""
+
+from typing import Any, Dict
+
+
+class MetacognitiveMonitor:
+
+    def __init__(self):
+
+        self.last_evaluation = {}
+
+    def _get(
+        self,
+        workspace,
+        key,
+        default=None
+    ):
+
+        if isinstance(
+            workspace,
+            dict
+        ):
+
+            return workspace.get(
+                key,
+                default
+            )
+
+        return getattr(
+            workspace,
+            key,
+            default
+        )
+
+    def evaluate(
+        self,
+        workspace,
+        learning_statistics=None
+    ):
+
+        evidence = self._get(
+            workspace,
+            "evidence",
+            []
+        )
+
+        confidence = self._get(
+            workspace,
+            "confidence",
+            0.0
+        )
+
+        uncertainty = self._get(
+            workspace,
+            "uncertainty",
+            1.0
+        )
+
+        hypotheses = self._get(
+            workspace,
+            "hypotheses",
+            []
+        )
+
+        contradictions = self._get(
+            workspace,
+            "contradictions",
+            []
+        )
+
+        internal_questions = self._get(
+            workspace,
+            "internal_questions",
+            []
+        )
+
+        evidence_count = len(
+            evidence
+        )
+
+        strong_evidence = 0
+
+        for item in evidence:
+
+            if not isinstance(
+                item,
+                dict
+            ):
+
+                continue
+
+            item_confidence = item.get(
+                "confidence",
+                0.0
+            )
+
+            if (
+                item_confidence
+                >= 0.7
+            ):
+
+                strong_evidence += 1
+
+        evidence_quality = (
+
+            strong_evidence
+            / evidence_count
+
+            if evidence_count
+            else 0.0
+
+        )
+
+        has_contradictions = bool(
+            contradictions
+        )
+
+        needs_inquiry = (
+
+            uncertainty >= 0.4
+
+            or not evidence_count
+
+            or bool(
+                internal_questions
+            )
+
+            or has_contradictions
+
+        )
+
+        if confidence >= 0.8:
+
+            epistemic_state = (
+                "high_confidence"
+            )
+
+        elif confidence >= 0.6:
+
+            epistemic_state = (
+                "moderate_confidence"
+            )
+
+        elif confidence >= 0.4:
+
+            epistemic_state = (
+                "low_confidence"
+            )
+
+        else:
+
+            epistemic_state = (
+                "insufficient_evidence"
+            )
+
+        evaluation = {
+
+            "confidence":
+                confidence,
+
+            "uncertainty":
+                uncertainty,
+
+            "evidence_count":
+                evidence_count,
+
+            "strong_evidence":
+                strong_evidence,
+
+            "evidence_quality":
+                round(
+                    evidence_quality,
+                    3
+                ),
+
+            "hypothesis_count":
+                len(
+                    hypotheses
+                ),
+
+            "contradiction_count":
+                len(
+                    contradictions
+                ),
+
+            "internal_question_count":
+                len(
+                    internal_questions
+                ),
+
+            "epistemic_state":
+                epistemic_state,
+
+            "needs_inquiry":
+                needs_inquiry,
+
+            "needs_correction":
+                has_contradictions,
+
+            "learning_statistics":
+                learning_statistics
+                or {}
+        }
+
+        self.last_evaluation = (
+            evaluation
+        )
+
+        return evaluation
+
+    def detect_uncertainty(
+        self,
+        workspace
+    ):
+
+        confidence = self._get(
+            workspace,
+            "confidence",
+            0.0
+        )
+
+        uncertainty = self._get(
+            workspace,
+            "uncertainty",
+            1.0
+        )
+
+        questions = self._get(
+            workspace,
+            "internal_questions",
+            []
+        )
+
+        return {
+
+            "uncertain":
+                uncertainty >= 0.4,
+
+            "confidence":
+                confidence,
+
+            "uncertainty":
+                uncertainty,
+
+            "questions":
+                questions,
+
+            "question_count":
+                len(
+                    questions
+                )
+        }
+
+    def statistics(self):
+
+        return {
+
+            "last_evaluation":
+                self.last_evaluation
+        }

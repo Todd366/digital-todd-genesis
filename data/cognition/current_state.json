@@ -1,0 +1,195 @@
+{
+  "state": "idle",
+  "attention": null,
+  "active_goal": null,
+  "working_memory": [
+    {
+      "cycle_id": "8f8a4ae7-113e-42b6-a2bb-c04081d93944",
+      "input": "My name is Todd and I am building Digital Todd Genesis.",
+      "attention": "My name is Todd and I am building Digital Todd Genesis.",
+      "entities": [
+        {
+          "id": "35828502-9eeb-4a70-8d8c-d0d3ff166ae4",
+          "name": "Todd",
+          "normalized_name": "todd",
+          "type": "PERSON",
+          "description": null,
+          "confidence": 0.95,
+          "source": "explicit_user_statement",
+          "observations": 2,
+          "first_seen": "2026-07-28T19:27:35.013284+00:00",
+          "last_seen": "2026-07-28T19:31:04.487113+00:00"
+        },
+        {
+          "id": "b3372f92-757a-4d22-bfed-24e186cc82d1",
+          "name": "Digital Todd",
+          "normalized_name": "digital todd",
+          "type": "SYSTEM",
+          "description": "A cognitive system under development.",
+          "confidence": 0.95,
+          "source": "user_project_context",
+          "observations": 2,
+          "first_seen": "2026-07-28T19:27:35.014844+00:00",
+          "last_seen": "2026-07-28T19:31:04.488055+00:00"
+        },
+        {
+          "id": "a1424298-ca67-4437-8fc9-dff51324d1c1",
+          "name": "Digital Todd Genesis",
+          "normalized_name": "digital todd genesis",
+          "type": "PROJECT",
+          "description": "The project for building Digital Todd.",
+          "confidence": 0.95,
+          "source": "user_project_context",
+          "observations": 2,
+          "first_seen": "2026-07-28T19:27:35.015732+00:00",
+          "last_seen": "2026-07-28T19:31:04.488640+00:00"
+        }
+      ],
+      "concepts": [
+        "name",
+        "todd",
+        "building",
+        "digital",
+        "genesis"
+      ],
+      "memories": 4,
+      "evidence": [
+        {
+          "source": "episodic_memory",
+          "content": "My name is Todd and I am building Digital Todd Genesis.",
+          "confidence": 0.5
+        },
+        {
+          "source": "episodic_memory",
+          "content": "My name is Todd and I am building Digital Todd Genesis.",
+          "confidence": 0.5
+        },
+        {
+          "source": "episodic_memory",
+          "content": "I want Digital Todd to become a cognitive system that can learn.",
+          "confidence": 0.588
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What do you know about Digital Todd?",
+          "confidence": 0.57
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "identity",
+            "object": "Todd",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017193+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "building",
+            "object": "Digital Todd Genesis",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017839+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "is",
+            "value": "the creator of Digital Todd Genesis",
+            "confidence": 0.95,
+            "source": "explicit_user_statement",
+            "timestamp": "2026-07-28T19:27:35.018457+00:00"
+          },
+          "confidence": 0.95
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "building",
+            "object": "Digital Todd Genesis",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017839+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "identity",
+            "object": "Todd",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017193+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "building",
+            "object": "Digital Todd Genesis",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017839+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "is",
+            "value": "the creator of Digital Todd Genesis",
+            "confidence": 0.95,
+            "source": "explicit_user_statement",
+            "timestamp": "2026-07-28T19:27:35.018457+00:00"
+          },
+          "confidence": 0.95
+        }
+      ],
+      "hypotheses": [
+        "Todd is relevant to the current query.",
+        "Digital Todd is relevant to the current query.",
+        "Digital Todd Genesis is relevant to the current query."
+      ],
+      "internal_questions": [],
+      "confidence": 0.95,
+      "uncertainty": 0.05,
+      "contradictions": [],
+      "reflection": {
+        "self_observation": "I am processing a goal_or_creation.",
+        "evidence_available": 11,
+        "confidence": 0.95,
+        "uncertainty": 0.05,
+        "known": true,
+        "needs_more_information": false,
+        "internal_questions": [],
+        "hypotheses": [
+          "Todd is relevant to the current query.",
+          "Digital Todd is relevant to the current query.",
+          "Digital Todd Genesis is relevant to the current query."
+        ]
+      }
+    }
+  ],
+  "uncertainties": [
+    0.05
+  ],
+  "hypotheses": [
+    "Todd is relevant to the current query.",
+    "Digital Todd is relevant to the current query.",
+    "Digital Todd Genesis is relevant to the current query."
+  ]
+}

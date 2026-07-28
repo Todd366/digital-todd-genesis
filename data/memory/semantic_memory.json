@@ -1,0 +1,130 @@
+{
+  "concepts": {
+    "name": {
+      "name": "name",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:01:52.831621+00:00",
+      "last_seen": "2026-07-28T19:01:52.831659+00:00"
+    },
+    "todd": {
+      "name": "todd",
+      "type": "observed",
+      "observations": 3,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:01:52.832274+00:00",
+      "last_seen": "2026-07-28T19:02:47.060427+00:00"
+    },
+    "building": {
+      "name": "building",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:01:52.832911+00:00",
+      "last_seen": "2026-07-28T19:01:52.832938+00:00"
+    },
+    "digital": {
+      "name": "digital",
+      "type": "observed",
+      "observations": 3,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:01:52.833544+00:00",
+      "last_seen": "2026-07-28T19:02:47.058752+00:00"
+    },
+    "genesis": {
+      "name": "genesis",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:01:52.834272+00:00",
+      "last_seen": "2026-07-28T19:01:52.834314+00:00"
+    },
+    "want": {
+      "name": "want",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:02:05.953083+00:00",
+      "last_seen": "2026-07-28T19:02:05.953164+00:00"
+    },
+    "become": {
+      "name": "become",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:02:05.962770+00:00",
+      "last_seen": "2026-07-28T19:02:05.962863+00:00"
+    },
+    "cognitive": {
+      "name": "cognitive",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:02:05.965686+00:00",
+      "last_seen": "2026-07-28T19:02:05.965777+00:00"
+    },
+    "system": {
+      "name": "system",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:02:05.969368+00:00",
+      "last_seen": "2026-07-28T19:02:05.969459+00:00"
+    },
+    "learn": {
+      "name": "learn",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:02:05.976424+00:00",
+      "last_seen": "2026-07-28T19:02:05.976564+00:00"
+    },
+    "know": {
+      "name": "know",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:02:47.054589+00:00",
+      "last_seen": "2026-07-28T19:02:47.054650+00:00"
+    },
+    "about": {
+      "name": "about",
+      "type": "observed",
+      "observations": 1,
+      "confidence": 0.5,
+      "source": "user_input",
+      "first_seen": "2026-07-28T19:02:47.056925+00:00",
+      "last_seen": "2026-07-28T19:02:47.056983+00:00"
+    }
+  },
+  "relationships": [
+    {
+      "subject": "name",
+      "relation": "associated_with",
+      "object": "todd",
+      "confidence": 0.5,
+      "source": "user_input",
+      "timestamp": "2026-07-28T19:01:52.835087+00:00"
+    },
+    {
+      "subject": "want",
+      "relation": "associated_with",
+      "object": "digital",
+      "confidence": 0.5,
+      "source": "user_input",
+      "timestamp": "2026-07-28T19:02:05.979996+00:00"
+    }
+  ]
+}

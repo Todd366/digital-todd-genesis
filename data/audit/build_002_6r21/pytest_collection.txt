@@ -1,0 +1,79 @@
+
+===== PYTEST COLLECTION =====
+tests/test_adaptive_learning.py::TestAdaptiveLearning::test_correction_persists
+tests/test_adaptive_learning.py::TestAdaptiveLearning::test_learning_cycle_persists
+tests/test_adaptive_learning.py::TestAdaptiveLearning::test_metacognition_detects_uncertainty
+tests/test_adaptive_learning.py::TestAdaptiveLearning::test_prediction_evaluation
+tests/test_adaptive_learning.py::TestAdaptiveLearning::test_unresolved_question
+tests/test_adaptive_learning_compatibility.py::TestAdaptiveLearningCompatibility::test_backward_compatibility_fields_exist
+tests/test_adaptive_learning_compatibility.py::TestAdaptiveLearningCompatibility::test_conflicted_state_requires_learning
+tests/test_adaptive_learning_compatibility.py::TestAdaptiveLearningCompatibility::test_high_uncertainty_requires_learning
+tests/test_adaptive_learning_compatibility.py::TestAdaptiveLearningCompatibility::test_stable_high_confidence_does_not_require_learning
+tests/test_cognitive_kernel.py::test_kernel_initializes
+tests/test_cognitive_kernel.py::test_kernel_processes_input
+tests/test_cognitive_kernel.py::test_kernel_creates_memory
+tests/test_cognitive_kernel.py::test_kernel_emits_events
+tests/test_cognitive_kernel_unittest.py::TestCognitiveKernel::test_kernel_creates_memory
+tests/test_cognitive_kernel_unittest.py::TestCognitiveKernel::test_kernel_emits_events
+tests/test_cognitive_kernel_unittest.py::TestCognitiveKernel::test_kernel_initializes
+tests/test_cognitive_kernel_unittest.py::TestCognitiveKernel::test_kernel_processes_input
+tests/test_grounded_reasoning.py::TestGroundedReasoning::test_claim_classification
+tests/test_grounded_reasoning.py::TestGroundedReasoning::test_contradiction_detection
+tests/test_grounded_reasoning.py::TestGroundedReasoning::test_explicit_user_evidence_is_strong
+tests/test_grounded_reasoning.py::TestGroundedReasoning::test_goal_persists
+tests/test_metacognitive_integration.py::TestMetacognitiveIntegration::test_high_uncertainty_cognitive_state
+tests/test_metacognitive_integration.py::TestMetacognitiveIntegration::test_monitor_accepts_workspace_dict
+tests/test_metacognitive_integration.py::TestMetacognitiveIntegration::test_monitor_accepts_workspace_object
+tests/test_metacognitive_integration.py::TestMetacognitiveIntegration::test_uncertainty_detection
+tests/test_persistent_continuity.py::TestPersistentMemory::test_concept_persists
+tests/test_persistent_continuity.py::TestPersistentMemory::test_episode_persists
+tests/test_semantic_workspace.py::TestSemanticWorkspace::test_entity_persistence
+tests/test_semantic_workspace.py::TestSemanticWorkspace::test_graph_relationship
+tests/test_semantic_workspace.py::TestSemanticWorkspace::test_workspace_evidence
+
+==================================== ERRORS ====================================
+____________ ERROR collecting tests/test_epistemic_learning_loop.py ____________
+tests/test_epistemic_learning_loop.py:290: in <module>
+    assert abs(learning.confidence_delta() - 0.4) < 1e-9
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'LearningEvent' object has no attribute 'confidence_delta'
+------------------------------- Captured stdout --------------------------------
+
+============================================================
+BUILD 002.5 — EPISTEMIC LEARNING LOOP TESTS
+============================================================
+
+===== 1. KNOWLEDGE GAP DETECTION =====
+[PASS] UNKNOWN state
+[PASS] UNCERTAIN state
+[PASS] CONFLICTED state
+[PASS] OUTDATED state
+[PASS] INCOMPLETE state
+[PASS] UNVALIDATED state
+[PASS] PERFORMANCE_GAP state
+[PASS] SUFFICIENT state
+
+===== 2. INQUIRY GENERATION =====
+[PASS] Inquiry generation
+
+===== 3. INFORMATION VALUE =====
+[PASS] Information value
+
+===== 4. INQUIRY PRIORITISATION =====
+[PASS] Inquiry prioritisation
+
+===== 5. RESEARCH TASK =====
+[PASS] Research task lifecycle
+
+===== 6. EVIDENCE VALIDATION =====
+[PASS] Evidence validation
+
+===== 7. CONTRADICTION DETECTION =====
+[PASS] Contradiction detection
+[PASS] Non-conflicted evidence
+
+===== 8. LEARNING UPDATE =====
+=========================== short test summary info ============================
+ERROR tests/test_epistemic_learning_loop.py - AttributeError: 'LearningEvent'...
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+30 tests collected, 1 error in 2.24s

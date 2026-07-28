@@ -1,0 +1,24 @@
+{
+  "identity": "Digital Todd",
+  "version": "0.7",
+  "state": "idle",
+  "active_goal": null,
+  "confidence": 0.95,
+  "uncertainty": 0.05,
+  "total_cycles": 5,
+  "capabilities": [
+    "perception",
+    "memory",
+    "reasoning",
+    "reflection",
+    "learning",
+    "self_monitoring",
+    "uncertainty_detection"
+  ],
+  "known_limitations": [
+    "no_foundation_model",
+    "limited_semantic_reasoning",
+    "limited_world_knowledge"
+  ],
+  "last_updated": "2026-07-28T19:31:04.491251+00:00"
+}

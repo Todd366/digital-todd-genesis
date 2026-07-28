@@ -1,0 +1,44 @@
+"""
+Learning update primitives.
+
+Learning is represented as an explicit transition from
+an earlier epistemic state to a new state.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from typing import Any
+import uuid
+
+
+@dataclass
+class LearningEvent:
+    subject: str
+    previous_confidence: float
+    new_confidence: float
+    evidence_count: int
+    verified: bool = False
+    learning_id: str = field(
+        default_factory=lambda: str(uuid.uuid4())
+    )
+
+    def confidence_delta(self) -> float:
+        return (
+            self.new_confidence
+            - self.previous_confidence
+        )
+
+    def mark_verified(self) -> None:
+        self.verified = True
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "learning_id": self.learning_id,
+            "subject": self.subject,
+            "previous_confidence": self.previous_confidence,
+            "new_confidence": self.new_confidence,
+            "confidence_delta": self.confidence_delta(),
+            "evidence_count": self.evidence_count,
+            "verified": self.verified,
+        }

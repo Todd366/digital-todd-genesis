@@ -1,0 +1,79 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from datetime import datetime, timezone
+from uuid import uuid4
+
+
+def utc_now():
+
+    return datetime.now(
+        timezone.utc
+    ).isoformat()
+
+
+class CuriosityEngine:
+
+    def __init__(
+        self,
+        storage_path="data/questions/questions.jsonl"
+    ):
+
+        self.storage_path = Path(
+            storage_path
+        )
+
+        self.storage_path.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+
+    def generate(
+        self,
+        subject,
+        question,
+        reason,
+        priority="medium"
+    ):
+
+        record = {
+
+            "id":
+                str(uuid4()),
+
+            "subject":
+                subject,
+
+            "question":
+                question,
+
+            "reason":
+                reason,
+
+            "priority":
+                priority,
+
+            "status":
+                "open",
+
+            "created_at":
+                utc_now()
+
+        }
+
+        with self.storage_path.open(
+            "a",
+            encoding="utf-8"
+        ) as f:
+
+            f.write(
+                json.dumps(
+                    record,
+                    ensure_ascii=False
+                )
+                + "\n"
+            )
+
+        return record

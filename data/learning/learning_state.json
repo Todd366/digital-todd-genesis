@@ -1,0 +1,80 @@
+{
+  "learning_cycles": 2,
+  "successful_predictions": 0,
+  "failed_predictions": 0,
+  "concept_updates": 10,
+  "question_updates": 1,
+  "correction_events": 0,
+  "learning_history": [
+    {
+      "cycle_id": "2f6dc8c2-bd39-46a8-b2ff-dc6923b3f1b3",
+      "timestamp": "2026-07-28T19:27:35.022026+00:00",
+      "concepts": [
+        "name",
+        "todd",
+        "building",
+        "digital",
+        "genesis"
+      ],
+      "confidence": 0.5,
+      "uncertainty": 0.5
+    },
+    {
+      "cycle_id": "8f8a4ae7-113e-42b6-a2bb-c04081d93944",
+      "timestamp": "2026-07-28T19:31:04.493311+00:00",
+      "concepts": [
+        "name",
+        "todd",
+        "building",
+        "digital",
+        "genesis"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    }
+  ],
+  "unresolved_questions": {
+    "which parts of my interpretation are uncertain?": {
+      "question": "Which parts of my interpretation are uncertain?",
+      "first_seen": "2026-07-28T19:27:35.026925+00:00",
+      "last_seen": "2026-07-28T19:27:35.026968+00:00",
+      "occurrences": 1,
+      "resolved": false,
+      "resolution": null,
+      "last_cycle_id": "2f6dc8c2-bd39-46a8-b2ff-dc6923b3f1b3"
+    }
+  },
+  "prediction_history": {},
+  "concept_learning": {
+    "name": {
+      "observations": 2,
+      "confidence": 0.725,
+      "first_seen": "2026-07-28T19:27:35.022067+00:00",
+      "last_seen": "2026-07-28T19:31:04.493356+00:00"
+    },
+    "todd": {
+      "observations": 2,
+      "confidence": 0.725,
+      "first_seen": "2026-07-28T19:27:35.022783+00:00",
+      "last_seen": "2026-07-28T19:31:04.494157+00:00"
+    },
+    "building": {
+      "observations": 2,
+      "confidence": 0.725,
+      "first_seen": "2026-07-28T19:27:35.023576+00:00",
+      "last_seen": "2026-07-28T19:31:04.494850+00:00"
+    },
+    "digital": {
+      "observations": 2,
+      "confidence": 0.725,
+      "first_seen": "2026-07-28T19:27:35.024594+00:00",
+      "last_seen": "2026-07-28T19:31:04.495579+00:00"
+    },
+    "genesis": {
+      "observations": 2,
+      "confidence": 0.725,
+      "first_seen": "2026-07-28T19:27:35.025416+00:00",
+      "last_seen": "2026-07-28T19:31:04.496266+00:00"
+    }
+  }
+}

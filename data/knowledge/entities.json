@@ -1,0 +1,38 @@
+{
+  "todd": {
+    "id": "35828502-9eeb-4a70-8d8c-d0d3ff166ae4",
+    "name": "Todd",
+    "normalized_name": "todd",
+    "type": "PERSON",
+    "description": null,
+    "confidence": 0.95,
+    "source": "explicit_user_statement",
+    "observations": 2,
+    "first_seen": "2026-07-28T19:27:35.013284+00:00",
+    "last_seen": "2026-07-28T19:31:04.487113+00:00"
+  },
+  "digital todd": {
+    "id": "b3372f92-757a-4d22-bfed-24e186cc82d1",
+    "name": "Digital Todd",
+    "normalized_name": "digital todd",
+    "type": "SYSTEM",
+    "description": "A cognitive system under development.",
+    "confidence": 0.95,
+    "source": "user_project_context",
+    "observations": 2,
+    "first_seen": "2026-07-28T19:27:35.014844+00:00",
+    "last_seen": "2026-07-28T19:31:04.488055+00:00"
+  },
+  "digital todd genesis": {
+    "id": "a1424298-ca67-4437-8fc9-dff51324d1c1",
+    "name": "Digital Todd Genesis",
+    "normalized_name": "digital todd genesis",
+    "type": "PROJECT",
+    "description": "The project for building Digital Todd.",
+    "confidence": 0.95,
+    "source": "user_project_context",
+    "observations": 2,
+    "first_seen": "2026-07-28T19:27:35.015732+00:00",
+    "last_seen": "2026-07-28T19:31:04.488640+00:00"
+  }
+}

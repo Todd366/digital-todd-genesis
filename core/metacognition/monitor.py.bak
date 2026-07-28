@@ -1,0 +1,118 @@
+"""
+Digital Todd Metacognitive Monitor v1.0
+
+Monitors the system's own cognitive behaviour.
+
+Tracks:
+
+- confidence calibration
+- uncertainty
+- unresolved questions
+- evidence density
+- learning progress
+- correction frequency
+"""
+
+from typing import Any, Dict
+
+
+class MetacognitiveMonitor:
+
+    def evaluate(
+        self,
+        workspace,
+        learning_stats
+    ):
+
+        evidence_count = len(
+            workspace.evidence
+        )
+
+        confidence = (
+            workspace.confidence
+        )
+
+        uncertainty = (
+            workspace.uncertainty
+        )
+
+        if evidence_count == 0:
+
+            evidence_quality = (
+                "none"
+            )
+
+        elif confidence >= 0.8:
+
+            evidence_quality = (
+                "strong"
+            )
+
+        elif confidence >= 0.6:
+
+            evidence_quality = (
+                "moderate"
+            )
+
+        else:
+
+            evidence_quality = (
+                "weak"
+            )
+
+        if uncertainty >= 0.7:
+
+            cognitive_state = (
+                "high_uncertainty"
+            )
+
+        elif uncertainty >= 0.4:
+
+            cognitive_state = (
+                "moderate_uncertainty"
+            )
+
+        else:
+
+            cognitive_state = (
+                "low_uncertainty"
+            )
+
+        return {
+
+            "cognitive_state":
+                cognitive_state,
+
+            "evidence_quality":
+                evidence_quality,
+
+            "confidence":
+                confidence,
+
+            "uncertainty":
+                uncertainty,
+
+            "evidence_count":
+                evidence_count,
+
+            "learning_cycles":
+                learning_stats[
+                    "learning_cycles"
+                ],
+
+            "unresolved_questions":
+                learning_stats[
+                    "unresolved_questions"
+                ],
+
+            "prediction_accuracy":
+                learning_stats[
+                    "prediction_accuracy"
+                ],
+
+            "requires_learning":
+                (
+                    confidence < 0.6
+                    or evidence_count == 0
+                )
+        }
