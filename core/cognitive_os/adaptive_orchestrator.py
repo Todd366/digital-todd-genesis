@@ -53,6 +53,12 @@ from core.metacognition.monitor import (
     MetacognitiveMonitor
 )
 
+from core.cognitive_ledger.ledger import CognitiveLedger
+from core.cognitive_ledger.entries import CognitiveEntry
+
+from core.cognitive_ledger.ledger import CognitiveLedger
+from core.cognitive_ledger.entries import CognitiveEntry
+
 
 class AdaptiveGroundedOrchestrator(
     SemanticCognitiveOrchestrator
@@ -73,6 +79,22 @@ class AdaptiveGroundedOrchestrator(
         self.metacognition = (
             MetacognitiveMonitor()
         )
+
+        self.ledger = (
+            CognitiveLedger(
+                storage_path="data/cognitive_ledger/runtime_ledger.jsonl"
+            )
+        )
+
+        self.last_entry_id = None
+
+        self.ledger = (
+            CognitiveLedger(
+                storage_path="data/cognitive_ledger/runtime_ledger.jsonl"
+            )
+        )
+
+        self.last_entry_id = None
 
     def timestamp(self):
 
@@ -224,7 +246,7 @@ class AdaptiveGroundedOrchestrator(
                         "workspace"
                     ],
 
-                learning_stats=
+                learning_statistics=
                     self.learning.statistics()
             )
         )
@@ -240,6 +262,26 @@ class AdaptiveGroundedOrchestrator(
         trace[
             "metacognition"
         ] = monitoring
+
+        entry = CognitiveEntry(
+            entry_type="cognitive_cycle",
+            content=trace["response"],
+            subject=trace["input"],
+            confidence=trace["workspace"]["confidence"],
+            evidence=[str(e) for e in trace["workspace"]["evidence"]],
+            previous_entry_id=self.last_entry_id,
+            metadata={
+                "cycle_id": trace["cycle_id"],
+                "self_corrections": len(corrections),
+                "unresolved_questions": len(
+                    trace["workspace"]["internal_questions"]
+                ),
+            },
+        )
+
+        self.ledger.append(entry)
+
+        self.last_entry_id = entry.entry_id
 
         self.memory.save_trace(
             trace

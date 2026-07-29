@@ -3,9 +3,9 @@
   "version": "0.7",
   "state": "idle",
   "active_goal": null,
-  "confidence": 0.95,
-  "uncertainty": 0.05,
-  "total_cycles": 5,
+  "confidence": 0.25,
+  "uncertainty": 0.75,
+  "total_cycles": 9,
   "capabilities": [
     "perception",
     "memory",
@@ -20,5 +20,5 @@
     "limited_semantic_reasoning",
     "limited_world_knowledge"
   ],
-  "last_updated": "2026-07-28T19:31:04.491251+00:00"
+  "last_updated": "2026-07-29T06:12:43.689872+00:00"
 }

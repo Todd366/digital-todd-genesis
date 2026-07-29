@@ -11,3 +11,4 @@ data/processed/*
 *.sqlite
 *.db
 .DS_Store
+*.bak

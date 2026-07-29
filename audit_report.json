@@ -1,0 +1,2121 @@
+{
+  "git": {
+    "commit": "0608bade1da0a26350855dc0bcc49a4266cb61b1",
+    "commit_short": "0608bad",
+    "branch": "main",
+    "commit_timestamp": "2026-07-29T01:09:52+02:00",
+    "audit_run_at": "2026-07-28T23:16:40.021184+00:00"
+  },
+  "root": "/data/data/com.termux/files/home/digital-todd-genesis",
+  "summary": {
+    "total_py_files": 213,
+    "syntax_errors": 0,
+    "reachable_from_entry_point": 12,
+    "orphaned_non_test_modules": 34,
+    "test_files": 16,
+    "data_files_total": 33,
+    "data_files_tracked": 33,
+    "data_files_ignored": 0
+  },
+  "entry_point": {
+    "file": "run_digital_todd.py",
+    "module": "run_digital_todd"
+  },
+  "reachable_modules": [
+    "core.cognitive_os.adaptive_orchestrator",
+    "core.cognitive_os.semantic_orchestrator",
+    "core.cognitive_os.workspace.cognitive_workspace",
+    "core.cognitive_state.manager",
+    "core.knowledge.entities.entity_registry",
+    "core.knowledge.graph.knowledge_graph",
+    "core.learning.adaptive_learning",
+    "core.memory.persistent_memory",
+    "core.metacognition.monitor",
+    "core.self_correction.correction_engine",
+    "core.self_model.persistent_self_model",
+    "run_digital_todd"
+  ],
+  "orphaned_modules": [
+    "audit_baseline.py",
+    "core/absence/absence_engine.py",
+    "core/capabilities/registry.py",
+    "core/cognitive_ledger/audit.py",
+    "core/cognitive_ledger/entries.py",
+    "core/cognitive_ledger/ledger.py",
+    "core/cognitive_ledger/relationships.py",
+    "core/cognitive_ledger/versions.py",
+    "core/cognitive_os/cycle.py",
+    "core/cognitive_os/event_bus.py",
+    "core/cognitive_os/events.py",
+    "core/cognitive_os/grounded_orchestrator.py",
+    "core/cognitive_os/health.py",
+    "core/cognitive_os/orchestrator.py",
+    "core/cognitive_os/state_machine.py",
+    "core/cognitive_os/status.py",
+    "core/cognitive_state/state.py",
+    "core/cognitive_state/store.py",
+    "core/cognitive_trace/trace.py",
+    "core/epistemic/init.py",
+    "core/epistemic/memory.py",
+    "core/identity/init.py",
+    "core/init.py",
+    "core/metacognition/init.py",
+    "core/provenance/init.py",
+    "core/reality/error_engine.py",
+    "core/reality_boundary/model.py",
+    "core/self_model/model.py",
+    "core/state/init.py",
+    "core/world/init.py",
+    "interfaces/cli/autonomous_cycle.py",
+    "interfaces/cli/digital_todd.py",
+    "interfaces/cli/research_mode.py",
+    "runtime/digital_todd_runtime.py"
+  ],
+  "syntax_errors": {},
+  "orchestrator_analysis": {
+    "core/cognitive_os/orchestrator.py": {
+      "exists": true,
+      "lines": 669,
+      "reachable_from_entry_point": false,
+      "imported_by_local_modules": [],
+      "imports_from_other_orchestrators": []
+    },
+    "core/cognitive_os/adaptive_orchestrator.py": {
+      "exists": true,
+      "lines": 268,
+      "reachable_from_entry_point": true,
+      "imported_by_local_modules": [
+        "run_digital_todd"
+      ],
+      "imports_from_other_orchestrators": [
+        "core.cognitive_os.semantic_orchestrator"
+      ]
+    },
+    "core/cognitive_os/grounded_orchestrator.py": {
+      "exists": true,
+      "lines": 1491,
+      "reachable_from_entry_point": false,
+      "imported_by_local_modules": [],
+      "imports_from_other_orchestrators": []
+    },
+    "core/cognitive_os/semantic_orchestrator.py": {
+      "exists": true,
+      "lines": 1119,
+      "reachable_from_entry_point": true,
+      "imported_by_local_modules": [
+        "core.cognitive_os.adaptive_orchestrator"
+      ],
+      "imports_from_other_orchestrators": []
+    }
+  },
+  "test_targets": {
+    "tests/__init__.py": [],
+    "tests/build_002_6/test_persistent_foundation.py": [
+      "core.identity.identity",
+      "core.provenance.record",
+      "core.state.state_snapshot",
+      "core.state.transition",
+      "core.world.world_state"
+    ],
+    "tests/test_adaptive_learning.py": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.learning.adaptive_learning",
+      "core.metacognition.monitor",
+      "core.self_correction.correction_engine"
+    ],
+    "tests/test_adaptive_learning_compatibility.py": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.metacognition.monitor"
+    ],
+    "tests/test_build_002_6r19.py": [
+      "core.genesis_state.genesis_state",
+      "core.genesis_state.persistence",
+      "core.genesis_state.transition",
+      "core.identity.genesis_identity"
+    ],
+    "tests/test_build_002_6r19_pytest.py": [
+      "core.genesis_state.genesis_state",
+      "core.genesis_state.persistence",
+      "core.identity.genesis_identity"
+    ],
+    "tests/test_build_002_6r20.py": [
+      "core.genesis_state.genesis_state",
+      "core.genesis_state.persistence",
+      "core.genesis_state.transition",
+      "core.identity.genesis_identity",
+      "core.lineage.genesis_beacon",
+      "core.lineage.instance_lineage",
+      "core.lineage.lineage_validator"
+    ],
+    "tests/test_build_002_6r20_pytest.py": [
+      "core.genesis_state.genesis_state",
+      "core.genesis_state.persistence",
+      "core.genesis_state.transition",
+      "core.identity.genesis_identity",
+      "core.lineage.genesis_beacon",
+      "core.lineage.instance_lineage",
+      "core.lineage.lineage_validator"
+    ],
+    "tests/test_cognitive_kernel.py": [
+      "core.cognitive_os.kernel"
+    ],
+    "tests/test_cognitive_kernel_unittest.py": [
+      "core.cognitive_os.kernel"
+    ],
+    "tests/test_epistemic_learning_loop.py": [
+      "core.epistemic.contradiction",
+      "core.epistemic.evidence",
+      "core.epistemic.gap_detector",
+      "core.epistemic.information_value",
+      "core.epistemic.inquiry",
+      "core.epistemic.learning",
+      "core.epistemic.loop",
+      "core.epistemic.prioritisation",
+      "core.epistemic.research",
+      "core.epistemic.state",
+      "core.epistemic.verification"
+    ],
+    "tests/test_grounded_reasoning.py": [
+      "core.contradiction.contradiction_engine",
+      "core.evidence.evidence_engine",
+      "core.goals.goal_memory",
+      "core.reasoning.grounded_reasoning"
+    ],
+    "tests/test_metacognitive_integration.py": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.metacognition.monitor"
+    ],
+    "tests/test_persistent_continuity.py": [
+      "core.memory.persistent_memory"
+    ],
+    "tests/test_scientific_core.py": [
+      "core.mathematics.information",
+      "core.mathematics.probability",
+      "core.mathematics.statistics",
+      "core.science.experiment",
+      "core.science.hypothesis",
+      "core.science.measurement"
+    ],
+    "tests/test_semantic_workspace.py": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.knowledge.entities.entity_registry",
+      "core.knowledge.graph.knowledge_graph"
+    ]
+  },
+  "modules_touched_by_tests": [
+    "core.cognitive_os.kernel",
+    "core.cognitive_os.workspace.cognitive_workspace",
+    "core.contradiction.contradiction_engine",
+    "core.epistemic.contradiction",
+    "core.epistemic.evidence",
+    "core.epistemic.gap_detector",
+    "core.epistemic.information_value",
+    "core.epistemic.inquiry",
+    "core.epistemic.learning",
+    "core.epistemic.loop",
+    "core.epistemic.prioritisation",
+    "core.epistemic.research",
+    "core.epistemic.state",
+    "core.epistemic.verification",
+    "core.evidence.evidence_engine",
+    "core.genesis_state.genesis_state",
+    "core.genesis_state.persistence",
+    "core.genesis_state.transition",
+    "core.goals.goal_memory",
+    "core.identity.genesis_identity",
+    "core.identity.identity",
+    "core.knowledge.entities.entity_registry",
+    "core.knowledge.graph.knowledge_graph",
+    "core.learning.adaptive_learning",
+    "core.lineage.genesis_beacon",
+    "core.lineage.instance_lineage",
+    "core.lineage.lineage_validator",
+    "core.mathematics.information",
+    "core.mathematics.probability",
+    "core.mathematics.statistics",
+    "core.memory.persistent_memory",
+    "core.metacognition.monitor",
+    "core.provenance.record",
+    "core.reasoning.grounded_reasoning",
+    "core.science.experiment",
+    "core.science.hypothesis",
+    "core.science.measurement",
+    "core.self_correction.correction_engine",
+    "core.state.state_snapshot",
+    "core.state.transition",
+    "core.world.world_state"
+  ],
+  "file_records": {
+    "audit_baseline.py": {
+      "module": "audit_baseline",
+      "tracked_by_git": false,
+      "git_ignored": false,
+      "size_lines": 286,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/__init__.py": {
+      "module": "core",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/absence/__init__.py": {
+      "module": "core.absence",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/absence/absence_engine.py": {
+      "module": "core.absence.absence_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 75,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/adaptation/__init__.py": {
+      "module": "core.adaptation",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/capabilities/__init__.py": {
+      "module": "core.capabilities",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/capabilities/registry.py": {
+      "module": "core.capabilities.registry",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 47,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognition/__init__.py": {
+      "module": "core.cognition",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognition/contradiction_engine.py": {
+      "module": "core.cognition.contradiction_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 99,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognition/curiosity_engine.py": {
+      "module": "core.cognition.curiosity_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 79,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognition/hypothesis_engine.py": {
+      "module": "core.cognition.hypothesis_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 161,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognition/uncertainty_engine.py": {
+      "module": "core.cognition.uncertainty_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 99,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_ledger/__init__.py": {
+      "module": "core.cognitive_ledger",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 11,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_ledger/audit.py": {
+      "module": "core.cognitive_ledger.audit",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 30,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_ledger/entries.py": {
+      "module": "core.cognitive_ledger.entries",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 50,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_ledger/ledger.py": {
+      "module": "core.cognitive_ledger.ledger",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 55,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_ledger/relationships.py": {
+      "module": "core.cognitive_ledger.relationships",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 21,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_ledger/versions.py": {
+      "module": "core.cognitive_ledger.versions",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 36,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/__init__.py": {
+      "module": "core.cognitive_os",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 10,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/adaptive_orchestrator.py": {
+      "module": "core.cognitive_os.adaptive_orchestrator",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 268,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/attention/__init__.py": {
+      "module": "core.cognitive_os.attention",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/cycle.py": {
+      "module": "core.cognitive_os.cycle",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 57,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/event_bus.py": {
+      "module": "core.cognitive_os.event_bus",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 40,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/events.py": {
+      "module": "core.cognitive_os.events",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 35,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/grounded_orchestrator.py": {
+      "module": "core.cognitive_os.grounded_orchestrator",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 1491,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/health.py": {
+      "module": "core.cognitive_os.health",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 22,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/kernel.py": {
+      "module": "core.cognitive_os.kernel",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 367,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/metacognition/__init__.py": {
+      "module": "core.cognitive_os.metacognition",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/orchestrator.py": {
+      "module": "core.cognitive_os.orchestrator",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 669,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/perception/__init__.py": {
+      "module": "core.cognitive_os.perception",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/planning/__init__.py": {
+      "module": "core.cognitive_os.planning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/reasoning/__init__.py": {
+      "module": "core.cognitive_os.reasoning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/reflection/__init__.py": {
+      "module": "core.cognitive_os.reflection",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/self_model/__init__.py": {
+      "module": "core.cognitive_os.self_model",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/semantic_orchestrator.py": {
+      "module": "core.cognitive_os.semantic_orchestrator",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 1119,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/state_machine.py": {
+      "module": "core.cognitive_os.state_machine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 46,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/status.py": {
+      "module": "core.cognitive_os.status",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 28,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/working_memory/__init__.py": {
+      "module": "core.cognitive_os.working_memory",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/workspace/__init__.py": {
+      "module": "core.cognitive_os.workspace",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_os/workspace/cognitive_workspace.py": {
+      "module": "core.cognitive_os.workspace.cognitive_workspace",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 159,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_state/__init__.py": {
+      "module": "core.cognitive_state",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 7,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_state/manager.py": {
+      "module": "core.cognitive_state.manager",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 93,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_state/state.py": {
+      "module": "core.cognitive_state.state",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 89,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_state/store.py": {
+      "module": "core.cognitive_state.store",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 103,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_trace/__init__.py": {
+      "module": "core.cognitive_trace",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/cognitive_trace/trace.py": {
+      "module": "core.cognitive_trace.trace",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 44,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/concepts/__init__.py": {
+      "module": "core.concepts",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/consciousness/__init__.py": {
+      "module": "core.consciousness",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/consciousness/awareness/__init__.py": {
+      "module": "core.consciousness.awareness",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/consciousness/metacognition/__init__.py": {
+      "module": "core.consciousness.metacognition",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/constitution/__init__.py": {
+      "module": "core.constitution",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/contradiction/__init__.py": {
+      "module": "core.contradiction",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/contradiction/contradiction_engine.py": {
+      "module": "core.contradiction.contradiction_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 229,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/contradictions/__init__.py": {
+      "module": "core.contradictions",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/decisions/__init__.py": {
+      "module": "core.decisions",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/ecosystem_model/__init__.py": {
+      "module": "core.ecosystem_model",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/__init__.py": {
+      "module": "core.epistemic",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 34,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/contradiction.py": {
+      "module": "core.epistemic.contradiction",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 46,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/evidence.py": {
+      "module": "core.epistemic.evidence",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 63,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/gap_detector.py": {
+      "module": "core.epistemic.gap_detector",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 111,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/information_value.py": {
+      "module": "core.epistemic.information_value",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 51,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/init.py": {
+      "module": "core.epistemic.init",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/inquiry.py": {
+      "module": "core.epistemic.inquiry",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 93,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/learning.py": {
+      "module": "core.epistemic.learning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 666,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/loop.py": {
+      "module": "core.epistemic.loop",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 171,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/memory.py": {
+      "module": "core.epistemic.memory",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 127,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/prioritisation.py": {
+      "module": "core.epistemic.prioritisation",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 40,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/research.py": {
+      "module": "core.epistemic.research",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 42,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/state.py": {
+      "module": "core.epistemic.state",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 67,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/epistemic/verification.py": {
+      "module": "core.epistemic.verification",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 66,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/evidence/__init__.py": {
+      "module": "core.evidence",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/evidence/evidence_engine.py": {
+      "module": "core.evidence.evidence_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 227,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/evolution/__init__.py": {
+      "module": "core.evolution",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/future_simulation/__init__.py": {
+      "module": "core.future_simulation",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/genesis_state/__init__.py": {
+      "module": "core.genesis_state",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 26,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/genesis_state/genesis_state.py": {
+      "module": "core.genesis_state.genesis_state",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 274,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/genesis_state/persistence.py": {
+      "module": "core.genesis_state.persistence",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 135,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/genesis_state/transition.py": {
+      "module": "core.genesis_state.transition",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 75,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/goals/__init__.py": {
+      "module": "core.goals",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/goals/goal_memory.py": {
+      "module": "core.goals.goal_memory",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 357,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/identity/__init__.py": {
+      "module": "core.identity",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/identity/genesis_identity.py": {
+      "module": "core.identity.genesis_identity",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 134,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/identity/identity.py": {
+      "module": "core.identity.identity",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 70,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/identity/identity_integrity.py": {
+      "module": "core.identity.identity_integrity",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 69,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/identity/init.py": {
+      "module": "core.identity.init",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 5,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/init.py": {
+      "module": "core.init",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge/__init__.py": {
+      "module": "core.knowledge",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge/entities/__init__.py": {
+      "module": "core.knowledge.entities",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge/entities/entity_registry.py": {
+      "module": "core.knowledge.entities.entity_registry",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 299,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge/facts/__init__.py": {
+      "module": "core.knowledge.facts",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge/graph/__init__.py": {
+      "module": "core.knowledge.graph",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge/graph/knowledge_graph.py": {
+      "module": "core.knowledge.graph.knowledge_graph",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 404,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge/provenance/__init__.py": {
+      "module": "core.knowledge.provenance",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge/world_model/__init__.py": {
+      "module": "core.knowledge.world_model",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge_graph/__init__.py": {
+      "module": "core.knowledge_graph",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/knowledge_graph/graph.py": {
+      "module": "core.knowledge_graph.graph",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 141,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/language/__init__.py": {
+      "module": "core.language",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/learning/__init__.py": {
+      "module": "core.learning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/learning/adaptation/__init__.py": {
+      "module": "core.learning.adaptation",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/learning/adaptive_learning.py": {
+      "module": "core.learning.adaptive_learning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 550,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/learning/error/__init__.py": {
+      "module": "core.learning.error",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/learning/pattern/__init__.py": {
+      "module": "core.learning.pattern",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/lineage/__init__.py": {
+      "module": "core.lineage",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 11,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/lineage/genesis_beacon.py": {
+      "module": "core.lineage.genesis_beacon",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 88,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/lineage/instance_lineage.py": {
+      "module": "core.lineage.instance_lineage",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 90,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/lineage/lineage_validator.py": {
+      "module": "core.lineage.lineage_validator",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 87,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/mathematics/__init__.py": {
+      "module": "core.mathematics",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 5,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/mathematics/information.py": {
+      "module": "core.mathematics.information",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 55,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/mathematics/probability.py": {
+      "module": "core.mathematics.probability",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 50,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/mathematics/statistics.py": {
+      "module": "core.mathematics.statistics",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 68,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/memory/__init__.py": {
+      "module": "core.memory",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/memory/episodic/__init__.py": {
+      "module": "core.memory.episodic",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/memory/persistent_memory.py": {
+      "module": "core.memory.persistent_memory",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 424,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/memory/procedural/__init__.py": {
+      "module": "core.memory.procedural",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/memory/semantic/__init__.py": {
+      "module": "core.memory.semantic",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/memory/working/__init__.py": {
+      "module": "core.memory.working",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/metacognition/__init__.py": {
+      "module": "core.metacognition",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/metacognition/init.py": {
+      "module": "core.metacognition.init",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/metacognition/monitor.py": {
+      "module": "core.metacognition.monitor",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 422,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/misinterpretations/__init__.py": {
+      "module": "core.misinterpretations",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/ontology/__init__.py": {
+      "module": "core.ontology",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/provenance/__init__.py": {
+      "module": "core.provenance",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/provenance/init.py": {
+      "module": "core.provenance.init",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 5,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/provenance/record.py": {
+      "module": "core.provenance.record",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 51,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reality/__init__.py": {
+      "module": "core.reality",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reality/actions/__init__.py": {
+      "module": "core.reality.actions",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reality/error_engine.py": {
+      "module": "core.reality.error_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 100,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reality/observation/__init__.py": {
+      "module": "core.reality.observation",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reality/prediction_engine.py": {
+      "module": "core.reality.prediction_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 99,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reality_boundary/__init__.py": {
+      "module": "core.reality_boundary",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reality_boundary/model.py": {
+      "module": "core.reality_boundary.model",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 31,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reasoning/__init__.py": {
+      "module": "core.reasoning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/reasoning/grounded_reasoning.py": {
+      "module": "core.reasoning.grounded_reasoning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 298,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/science/__init__.py": {
+      "module": "core.science",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 5,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/science/experiment.py": {
+      "module": "core.science.experiment",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 103,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/science/hypothesis.py": {
+      "module": "core.science.hypothesis",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 48,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/science/measurement.py": {
+      "module": "core.science.measurement",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 42,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/self_correction/__init__.py": {
+      "module": "core.self_correction",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/self_correction/correction_engine.py": {
+      "module": "core.self_correction.correction_engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 140,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/self_model/__init__.py": {
+      "module": "core.self_model",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/self_model/model.py": {
+      "module": "core.self_model.model",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 41,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/self_model/persistent_self_model.py": {
+      "module": "core.self_model.persistent_self_model",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 142,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/state/__init__.py": {
+      "module": "core.state",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/state/init.py": {
+      "module": "core.state.init",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 5,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/state/state_snapshot.py": {
+      "module": "core.state.state_snapshot",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 97,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/state/transition.py": {
+      "module": "core.state.transition",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 43,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/succession/__init__.py": {
+      "module": "core.succession",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/timeline/__init__.py": {
+      "module": "core.timeline",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/uncertainty/__init__.py": {
+      "module": "core.uncertainty",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/world/__init__.py": {
+      "module": "core.world",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/world/init.py": {
+      "module": "core.world.init",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 5,
+      "is_test": false,
+      "is_backup": false
+    },
+    "core/world/world_state.py": {
+      "module": "core.world.world_state",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 89,
+      "is_test": false,
+      "is_backup": false
+    },
+    "ingestion/__init__.py": {
+      "module": "ingestion",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "ingestion/code/__init__.py": {
+      "module": "ingestion.code",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "ingestion/conversations/__init__.py": {
+      "module": "ingestion.conversations",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "ingestion/files/__init__.py": {
+      "module": "ingestion.files",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "ingestion/github/__init__.py": {
+      "module": "ingestion.github",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "interfaces/__init__.py": {
+      "module": "interfaces",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "interfaces/api/__init__.py": {
+      "module": "interfaces.api",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "interfaces/cli/__init__.py": {
+      "module": "interfaces.cli",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "interfaces/cli/autonomous_cycle.py": {
+      "module": "interfaces.cli.autonomous_cycle",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 10,
+      "is_test": false,
+      "is_backup": false
+    },
+    "interfaces/cli/digital_todd.py": {
+      "module": "interfaces.cli.digital_todd",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 105,
+      "is_test": false,
+      "is_backup": false
+    },
+    "interfaces/cli/research_mode.py": {
+      "module": "interfaces.cli.research_mode",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 157,
+      "is_test": false,
+      "is_backup": false
+    },
+    "interfaces/future/__init__.py": {
+      "module": "interfaces.future",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/__init__.py": {
+      "module": "learning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/belief_evolution/__init__.py": {
+      "module": "learning.belief_evolution",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/concept_evolution/__init__.py": {
+      "module": "learning.concept_evolution",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/contradiction_detection/__init__.py": {
+      "module": "learning.contradiction_detection",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/decision_learning/__init__.py": {
+      "module": "learning.decision_learning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/misinterpretation_learning/__init__.py": {
+      "module": "learning.misinterpretation_learning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/pattern_detection/__init__.py": {
+      "module": "learning.pattern_detection",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/reality_calibration/__init__.py": {
+      "module": "learning.reality_calibration",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "learning/temporal_learning/__init__.py": {
+      "module": "learning.temporal_learning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "processing/__init__.py": {
+      "module": "processing",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "processing/classifiers/__init__.py": {
+      "module": "processing.classifiers",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "processing/deduplication/__init__.py": {
+      "module": "processing.deduplication",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "processing/extractors/__init__.py": {
+      "module": "processing.extractors",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "processing/normalizers/__init__.py": {
+      "module": "processing.normalizers",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "processing/parsers/__init__.py": {
+      "module": "processing.parsers",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "processing/validation/__init__.py": {
+      "module": "processing.validation",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "run_digital_todd.py": {
+      "module": "run_digital_todd",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 361,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/__init__.py": {
+      "module": "runtime",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/autonomous_cycle/__init__.py": {
+      "module": "runtime.autonomous_cycle",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/autonomous_cycle/cycle.py": {
+      "module": "runtime.autonomous_cycle.cycle",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 332,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/conversation/__init__.py": {
+      "module": "runtime.conversation",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/conversation/engine.py": {
+      "module": "runtime.conversation.engine",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 360,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/dashboard/__init__.py": {
+      "module": "runtime.dashboard",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/digital_todd_runtime.py": {
+      "module": "runtime.digital_todd_runtime",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 220,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/dream/__init__.py": {
+      "module": "runtime.dream",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/portal/__init__.py": {
+      "module": "runtime.portal",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/portal/data_portal.py": {
+      "module": "runtime.portal.data_portal",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 177,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/reflection/__init__.py": {
+      "module": "runtime.reflection",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/research/__init__.py": {
+      "module": "runtime.research",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/research/research_loop.py": {
+      "module": "runtime.research.research_loop",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 487,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/self_dialogue/__init__.py": {
+      "module": "runtime.self_dialogue",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/self_dialogue/debate.py": {
+      "module": "runtime.self_dialogue.debate",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 212,
+      "is_test": false,
+      "is_backup": false
+    },
+    "runtime/training/__init__.py": {
+      "module": "runtime.training",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": false,
+      "is_backup": false
+    },
+    "tests/__init__.py": {
+      "module": "tests",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 0,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/build_002_6/test_persistent_foundation.py": {
+      "module": "tests.build_002_6.test_persistent_foundation",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 212,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_adaptive_learning.py": {
+      "module": "tests.test_adaptive_learning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 234,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_adaptive_learning_compatibility.py": {
+      "module": "tests.test_adaptive_learning_compatibility",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 227,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_build_002_6r19.py": {
+      "module": "tests.test_build_002_6r19",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 567,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_build_002_6r19_pytest.py": {
+      "module": "tests.test_build_002_6r19_pytest",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 131,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_build_002_6r20.py": {
+      "module": "tests.test_build_002_6r20",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 780,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_build_002_6r20_pytest.py": {
+      "module": "tests.test_build_002_6r20_pytest",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 533,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_cognitive_kernel.py": {
+      "module": "tests.test_cognitive_kernel",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 61,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_cognitive_kernel_unittest.py": {
+      "module": "tests.test_cognitive_kernel_unittest",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 90,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_epistemic_learning_loop.py": {
+      "module": "tests.test_epistemic_learning_loop",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 550,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_grounded_reasoning.py": {
+      "module": "tests.test_grounded_reasoning",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 211,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_metacognitive_integration.py": {
+      "module": "tests.test_metacognitive_integration",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 250,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_persistent_continuity.py": {
+      "module": "tests.test_persistent_continuity",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 87,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_scientific_core.py": {
+      "module": "tests.test_scientific_core",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 179,
+      "is_test": true,
+      "is_backup": false
+    },
+    "tests/test_semantic_workspace.py": {
+      "module": "tests.test_semantic_workspace",
+      "tracked_by_git": true,
+      "git_ignored": false,
+      "size_lines": 142,
+      "is_test": true,
+      "is_backup": false
+    }
+  },
+  "data_files": [
+    {
+      "path": "data/memory/episodic_memory.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/memory/semantic_memory.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/memory/cognitive_traces.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/hypotheses/hypotheses.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/uncertainties/uncertainties.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/knowledge_graph/graph.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/cognitive_ledger/test_ledger.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/cognitive_ledger/runtime_ledger.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/cognitive_state/test_states.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/identity/genesis_identity.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/knowledge/entities.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/knowledge/knowledge_graph.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/learning_cycles/cycle_20260728_181651_226017.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/learning_cycles/research_20260728_182404_179527.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/portal/ingestion_manifest.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/predictions/predictions.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/questions/questions.jsonl",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/self/self_model.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/cognition/current_state.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/learning/learning_state.json",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/integration_audit.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/import_graph.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/runtime_entrypoints.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/persistence_targets.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/canonical_concepts.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/test_inventory.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/structural_packages.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/domain_overlaps.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/reachability.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/syntax_validation.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/pytest_collection.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/full_test_suite.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    },
+    {
+      "path": "data/audit/build_002_6r21/data_store_inventory.txt",
+      "tracked_by_git": true,
+      "git_ignored": false
+    }
+  ]
+}
