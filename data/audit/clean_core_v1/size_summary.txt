@@ -1,0 +1,14 @@
+Total files:
+661
+Python files:
+250
+Tracked files:
+257
+Tracked Python files:
+206
+Ignored files:
+111
+Backup files:
+111
+Test files:
+16

@@ -1,0 +1,5 @@
+./.pytest_cache/README.md
+./README.md
+./audit_report.md
+./docs/constitution/digital_todd_constitution_v0.1.md
+./docs/schemas/memory_ontology_v0.1.md
