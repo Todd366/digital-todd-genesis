@@ -1,9 +1,9 @@
 {
-  "learning_cycles": 6,
+  "learning_cycles": 7,
   "successful_predictions": 0,
   "failed_predictions": 0,
-  "concept_updates": 16,
-  "question_updates": 7,
+  "concept_updates": 17,
+  "question_updates": 8,
   "correction_events": 0,
   "learning_history": [
     {
@@ -69,17 +69,26 @@
       ],
       "confidence": 0.25,
       "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "226be137-e3e6-43b2-8db8-985fc306dc1d",
+      "timestamp": "2026-07-29T06:33:11.053883+00:00",
+      "concepts": [
+        "hello"
+      ],
+      "confidence": 0.5,
+      "uncertainty": 0.5
     }
   ],
   "unresolved_questions": {
     "which parts of my interpretation are uncertain?": {
       "question": "Which parts of my interpretation are uncertain?",
       "first_seen": "2026-07-28T19:27:35.026925+00:00",
-      "last_seen": "2026-07-29T06:12:43.696166+00:00",
-      "occurrences": 5,
+      "last_seen": "2026-07-29T06:33:11.057312+00:00",
+      "occurrences": 6,
       "resolved": false,
       "resolution": null,
-      "last_cycle_id": "7f4246b1-9b37-443f-b94f-798bbf03f17b"
+      "last_cycle_id": "226be137-e3e6-43b2-8db8-985fc306dc1d"
     },
     "what additional information is required to answer this?": {
       "question": "What additional information is required to answer this?",
@@ -124,10 +133,10 @@
       "last_seen": "2026-07-28T19:31:04.496266+00:00"
     },
     "hello": {
-      "observations": 3,
-      "confidence": 0.3667,
+      "observations": 4,
+      "confidence": 0.4,
       "first_seen": "2026-07-29T06:02:37.989331+00:00",
-      "last_seen": "2026-07-29T06:09:41.484948+00:00"
+      "last_seen": "2026-07-29T06:33:11.053934+00:00"
     },
     "testing": {
       "observations": 1,

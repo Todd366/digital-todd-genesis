@@ -4,34 +4,46 @@
   "active_goal": null,
   "working_memory": [
     {
-      "cycle_id": "7f4246b1-9b37-443f-b94f-798bbf03f17b",
-      "input": "testing one entry only",
-      "attention": "testing one entry only",
+      "cycle_id": "226be137-e3e6-43b2-8db8-985fc306dc1d",
+      "input": "hello",
+      "attention": "hello",
       "entities": [],
       "concepts": [
-        "testing",
-        "entry",
-        "only"
+        "hello"
       ],
-      "memories": 0,
-      "evidence": [],
+      "memories": 3,
+      "evidence": [
+        {
+          "source": "episodic_memory",
+          "content": "hello",
+          "confidence": 0.25
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hello",
+          "confidence": 0.4
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hello",
+          "confidence": 0.45
+        }
+      ],
       "hypotheses": [],
       "internal_questions": [
-        "What additional information is required to answer this?",
         "Which parts of my interpretation are uncertain?"
       ],
-      "confidence": 0.25,
-      "uncertainty": 0.75,
+      "confidence": 0.5,
+      "uncertainty": 0.5,
       "contradictions": [],
       "reflection": {
         "self_observation": "I am processing a statement.",
-        "evidence_available": 0,
-        "confidence": 0.25,
-        "uncertainty": 0.75,
+        "evidence_available": 3,
+        "confidence": 0.5,
+        "uncertainty": 0.5,
         "known": false,
         "needs_more_information": true,
         "internal_questions": [
-          "What additional information is required to answer this?",
           "Which parts of my interpretation are uncertain?"
         ],
         "hypotheses": []
@@ -39,7 +51,7 @@
     }
   ],
   "uncertainties": [
-    0.75
+    0.5
   ],
   "hypotheses": []
 }
