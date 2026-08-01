@@ -17,3 +17,6 @@ audit_tmp/
 *.backup.*
 *.broadcast_backup
 *.bak2
+*.backup.*
+*.broadcast_backup
+*.bak2
