@@ -1,0 +1,127 @@
+[
+  {
+    "timestamp": "2026-07-29T19:24:38.652911+00:00",
+    "user": "What's happening with gold?",
+    "assistant": "Digital Todd market update for GC=F.\n\nCurrent reference price: 4160.5.\n\nHere's what I'm seeing:\n\nGlobal bias: 0.34.\nConfidence: 58.9%.\nTimeframe agreement: 0.57.\nEvidence density: 0.53.\n\nBullish timeframes: ['H1', 'H4', 'M15', 'M1'].\nBearish timeframes: [].\nNeutral or mixed: ['D1'].\n\nM1 confirmation: False.\nM1 event: No break yet.\n\nMy current decision is WAIT.\n\nReason: Global confidence below execution threshold..\n\nDigital Todd does not currently identify a sufficiently validated trading opportunity. The correct action is WAIT.\n\nI'm currently operating in SIGNAL_ONLY mode. No live order will be placed.",
+    "metadata": {
+      "intent": "trading_intelligence",
+      "specialist": "BSTM-X"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:24:38.655171+00:00",
+    "user": "What do you remember?",
+    "assistant": "I have persistent memory enabled. I currently have recorded 1 conversation memories, 1 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:24:38.657438+00:00",
+    "user": "I want you to learn how I make decisions.",
+    "assistant": "I have persistent memory enabled. I currently have recorded 2 conversation memories, 1 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:25:22.273341+00:00",
+    "user": "What's happening with gold?",
+    "assistant": "Digital Todd market update for GC=F.\n\nCurrent reference price: 4159.60009765625.\n\nHere's what I'm seeing:\n\nGlobal bias: 0.324.\nConfidence: 58.4%.\nTimeframe agreement: 0.57.\nEvidence density: 0.5.\n\nBullish timeframes: ['H1', 'H4', 'M15', 'M1'].\nBearish timeframes: [].\nNeutral or mixed: ['D1'].\n\nM1 confirmation: False.\nM1 event: No break yet.\n\nMy current decision is WAIT.\n\nReason: Global confidence below execution threshold..\n\nDigital Todd does not currently identify a sufficiently validated trading opportunity. The correct action is WAIT.\n\nI'm currently operating in SIGNAL_ONLY mode. No live order will be placed.",
+    "metadata": {
+      "intent": "trading_intelligence",
+      "specialist": "BSTM-X"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:25:22.276266+00:00",
+    "user": "What do you remember?",
+    "assistant": "I have persistent memory enabled. I currently have recorded 4 conversation memories, 2 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:25:22.278747+00:00",
+    "user": "I want you to learn how I make decisions.",
+    "assistant": "I have persistent memory enabled. I currently have recorded 5 conversation memories, 2 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:32:04.515689+00:00",
+    "user": "What's happening with gold?",
+    "assistant": "Digital Todd market update for GC=F.\n\nCurrent reference price: 4150.7998046875.\n\nHere's what I'm seeing:\n\nGlobal bias: 0.057.\nConfidence: 57.5%.\nTimeframe agreement: 0.52.\nEvidence density: 0.61.\n\nBullish timeframes: ['H1', 'H4', 'M15'].\nBearish timeframes: ['D1', 'M1'].\nNeutral or mixed: [].\n\nM1 confirmation: False.\nM1 event: No break yet.\n\nMy current decision is WAIT.\n\nReason: Global confidence below execution threshold..\n\nDigital Todd does not currently identify a sufficiently validated trading opportunity. The correct action is WAIT.\n\nI'm currently operating in SIGNAL_ONLY mode. No live order will be placed.",
+    "metadata": {
+      "intent": "trading_intelligence",
+      "specialist": "BSTM-X"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:32:04.518868+00:00",
+    "user": "What do you remember?",
+    "assistant": "I have persistent memory enabled. I currently have recorded 7 conversation memories, 3 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:32:04.521555+00:00",
+    "user": "I want you to learn how I make decisions.",
+    "assistant": "I have persistent memory enabled. I currently have recorded 8 conversation memories, 3 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T21:13:19.935644+00:00",
+    "user": "What's happening with gold?",
+    "assistant": "Digital Todd market update for GC=F.\n\nCurrent reference price: 4126.0.\n\nHere's what I'm seeing:\n\nGlobal bias: 0.52.\nConfidence: 52.5%.\nTimeframe agreement: 0.57.\nEvidence density: 0.3.\n\nBullish timeframes: ['H1', 'H4', 'M15', 'M1'].\nBearish timeframes: [].\nNeutral or mixed: ['D1'].\n\nM1 confirmation: False.\nM1 event: No break yet.\n\nMy current decision is WAIT.\n\nReason: Global confidence below execution threshold..\n\nDigital Todd does not currently identify a sufficiently validated trading opportunity. The correct action is WAIT.\n\nI'm currently operating in SIGNAL_ONLY mode. No live order will be placed.",
+    "metadata": {
+      "intent": "trading_intelligence",
+      "specialist": "BSTM-X"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T21:13:19.939536+00:00",
+    "user": "What do you remember?",
+    "assistant": "I have persistent memory enabled. I currently have recorded 10 conversation memories, 4 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T21:13:19.942906+00:00",
+    "user": "I want you to learn how I make decisions.",
+    "assistant": "I have persistent memory enabled. I currently have recorded 11 conversation memories, 4 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-31T21:00:14.790868+00:00",
+    "user": "What's happening with gold?",
+    "assistant": "Digital Todd market update for GC=F.\n\nCurrent reference price: 4107.7001953125.\n\nHere's what I'm seeing:\n\nGlobal bias: 0.237.\nConfidence: 57.3%.\nTimeframe agreement: 0.78.\nEvidence density: 0.3.\n\nBullish timeframes: ['D1', 'H4', 'M15'].\nBearish timeframes: ['H1'].\nNeutral or mixed: ['M1'].\n\nM1 confirmation: False.\nM1 event: No break yet.\n\nMy current decision is WAIT.\n\nReason: Global confidence below execution threshold..\n\nDigital Todd does not currently identify a sufficiently validated trading opportunity. The correct action is WAIT.\n\nI'm currently operating in SIGNAL_ONLY mode. No live order will be placed.",
+    "metadata": {
+      "intent": "trading_intelligence",
+      "specialist": "BSTM-X"
+    }
+  },
+  {
+    "timestamp": "2026-07-31T21:00:14.796522+00:00",
+    "user": "What do you remember?",
+    "assistant": "I have persistent memory enabled. I currently have recorded 13 conversation memories, 5 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  },
+  {
+    "timestamp": "2026-07-31T21:00:14.799753+00:00",
+    "user": "I want you to learn how I make decisions.",
+    "assistant": "I have persistent memory enabled. I currently have recorded 14 conversation memories, 5 decision memories, and 0 learning observations.",
+    "metadata": {
+      "intent": "memory"
+    }
+  }
+]

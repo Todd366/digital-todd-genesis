@@ -1,0 +1,208 @@
+[
+  {
+    "timestamp": "2026-07-29T19:24:38.651238+00:00",
+    "decision": {
+      "action": "WAIT",
+      "side": null,
+      "confidence": 58.9,
+      "reason": "Global confidence below execution threshold.",
+      "global_bias": 0.34,
+      "global_confidence": 58.9,
+      "agreement_score": 0.57,
+      "evidence_density": 0.53,
+      "m1_confirmed": false,
+      "m1_event": "No break yet",
+      "timeframe_alignment": {
+        "bullish": [
+          "H1",
+          "H4",
+          "M15",
+          "M1"
+        ],
+        "bearish": [],
+        "neutral_or_mixed": [
+          "D1"
+        ]
+      }
+    },
+    "context": {
+      "user_message": "What's happening with gold?",
+      "ticker": "GC=F",
+      "global": {
+        "side": 1,
+        "confidence": 58.9,
+        "verdict": "Bullish evidence stronger",
+        "combined_bias": 0.34,
+        "agreement_score": 0.57,
+        "avg_module_conf": 65.9,
+        "evidence_density": 0.53,
+        "freshness_multiplier": 1.0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:25:22.270714+00:00",
+    "decision": {
+      "action": "WAIT",
+      "side": null,
+      "confidence": 58.4,
+      "reason": "Global confidence below execution threshold.",
+      "global_bias": 0.324,
+      "global_confidence": 58.4,
+      "agreement_score": 0.57,
+      "evidence_density": 0.5,
+      "m1_confirmed": false,
+      "m1_event": "No break yet",
+      "timeframe_alignment": {
+        "bullish": [
+          "H1",
+          "H4",
+          "M15",
+          "M1"
+        ],
+        "bearish": [],
+        "neutral_or_mixed": [
+          "D1"
+        ]
+      }
+    },
+    "context": {
+      "user_message": "What's happening with gold?",
+      "ticker": "GC=F",
+      "global": {
+        "side": 1,
+        "confidence": 58.4,
+        "verdict": "Bullish evidence stronger",
+        "combined_bias": 0.324,
+        "agreement_score": 0.57,
+        "avg_module_conf": 66.2,
+        "evidence_density": 0.5,
+        "freshness_multiplier": 1.0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-29T19:32:04.513136+00:00",
+    "decision": {
+      "action": "WAIT",
+      "side": null,
+      "confidence": 57.5,
+      "reason": "Global confidence below execution threshold.",
+      "global_bias": 0.057,
+      "global_confidence": 57.5,
+      "agreement_score": 0.52,
+      "evidence_density": 0.61,
+      "m1_confirmed": false,
+      "m1_event": "No break yet",
+      "timeframe_alignment": {
+        "bullish": [
+          "H1",
+          "H4",
+          "M15"
+        ],
+        "bearish": [
+          "D1",
+          "M1"
+        ],
+        "neutral_or_mixed": []
+      }
+    },
+    "context": {
+      "user_message": "What's happening with gold?",
+      "ticker": "GC=F",
+      "global": {
+        "side": 1,
+        "confidence": 57.5,
+        "verdict": "Bullish evidence stronger",
+        "combined_bias": 0.057,
+        "agreement_score": 0.52,
+        "avg_module_conf": 61.2,
+        "evidence_density": 0.61,
+        "freshness_multiplier": 1.0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-29T21:13:19.932869+00:00",
+    "decision": {
+      "action": "WAIT",
+      "side": null,
+      "confidence": 52.5,
+      "reason": "Global confidence below execution threshold.",
+      "global_bias": 0.52,
+      "global_confidence": 52.5,
+      "agreement_score": 0.57,
+      "evidence_density": 0.3,
+      "m1_confirmed": false,
+      "m1_event": "No break yet",
+      "timeframe_alignment": {
+        "bullish": [
+          "H1",
+          "H4",
+          "M15",
+          "M1"
+        ],
+        "bearish": [],
+        "neutral_or_mixed": [
+          "D1"
+        ]
+      }
+    },
+    "context": {
+      "user_message": "What's happening with gold?",
+      "ticker": "GC=F",
+      "global": {
+        "side": 1,
+        "confidence": 52.5,
+        "verdict": "Bullish evidence stronger",
+        "combined_bias": 0.52,
+        "agreement_score": 0.57,
+        "avg_module_conf": 63.5,
+        "evidence_density": 0.3,
+        "freshness_multiplier": 1.0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-31T21:00:14.786416+00:00",
+    "decision": {
+      "action": "WAIT",
+      "side": null,
+      "confidence": 57.3,
+      "reason": "Global confidence below execution threshold.",
+      "global_bias": 0.237,
+      "global_confidence": 57.3,
+      "agreement_score": 0.78,
+      "evidence_density": 0.3,
+      "m1_confirmed": false,
+      "m1_event": "No break yet",
+      "timeframe_alignment": {
+        "bullish": [
+          "D1",
+          "H4",
+          "M15"
+        ],
+        "bearish": [
+          "H1"
+        ],
+        "neutral_or_mixed": [
+          "M1"
+        ]
+      }
+    },
+    "context": {
+      "user_message": "What's happening with gold?",
+      "ticker": "GC=F",
+      "global": {
+        "side": 1,
+        "confidence": 57.3,
+        "verdict": "Bullish evidence stronger",
+        "combined_bias": 0.237,
+        "agreement_score": 0.78,
+        "avg_module_conf": 52.8,
+        "evidence_density": 0.3,
+        "freshness_multiplier": 1.0
+      }
+    }
+  }
+]
