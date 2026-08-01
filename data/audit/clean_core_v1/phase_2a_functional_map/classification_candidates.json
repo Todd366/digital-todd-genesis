@@ -1,0 +1,2135 @@
+{
+  "note": "These are automatic review candidates only. They are NOT final classifications.",
+  "files": [
+    {
+      "file": "audit_baseline.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 286,
+      "classes": 0,
+      "functions": 10,
+      "async_functions": 0
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_epistemic_init.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_identity_init.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 5,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_init.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_metacognition_init.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_provenance_init.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 5,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_state_init.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 5,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_world_init.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 5,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/absence/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/absence/absence_engine.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 75,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/adaptation/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/capabilities/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/capabilities/registry.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 47,
+      "classes": 2,
+      "functions": 5,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognition/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognition/contradiction_engine.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 99,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognition/curiosity_engine.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 79,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognition/hypothesis_engine.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 161,
+      "classes": 1,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognition/uncertainty_engine.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 99,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_ledger/__init__.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 11,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_ledger/audit.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 30,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_ledger/entries.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 4,
+      "syntax_valid": true,
+      "line_count": 50,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_ledger/ledger.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 3,
+      "syntax_valid": true,
+      "line_count": 55,
+      "classes": 1,
+      "functions": 5,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_ledger/relationships.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 21,
+      "classes": 1,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_ledger/versions.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 36,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 10,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/adaptive_orchestrator.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 310,
+      "classes": 1,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/attention/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/cycle.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 57,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/event_bus.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 40,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/events.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 35,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/grounded_orchestrator.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 1491,
+      "classes": 1,
+      "functions": 17,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/health.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 22,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/kernel.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 5,
+      "syntax_valid": true,
+      "line_count": 367,
+      "classes": 4,
+      "functions": 10,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/metacognition/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/orchestrator.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 669,
+      "classes": 1,
+      "functions": 14,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/perception/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/planning/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/reasoning/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/reflection/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/self_model/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/semantic_orchestrator.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 1119,
+      "classes": 1,
+      "functions": 16,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/state_machine.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 46,
+      "classes": 2,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/status.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 28,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/working_memory/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/workspace/__init__.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+      "candidate_classification": "COGNITIVE_OS_REVIEW",
+      "internal_consumers": 6,
+      "syntax_valid": true,
+      "line_count": 159,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_state/__init__.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 7,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_state/manager.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 3,
+      "syntax_valid": true,
+      "line_count": 93,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_state/state.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 89,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_state/store.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 103,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_trace/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/cognitive_trace/trace.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 44,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/concepts/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/consciousness/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/consciousness/awareness/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/consciousness/metacognition/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/constitution/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/contradiction/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/contradiction/contradiction_engine.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 229,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/contradictions/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/decisions/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/ecosystem_model/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 34,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/contradiction.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 46,
+      "classes": 2,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/evidence.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 63,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/gap_detector.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 111,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/information_value.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 51,
+      "classes": 1,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/inquiry.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 93,
+      "classes": 2,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/learning.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 666,
+      "classes": 13,
+      "functions": 30,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/loop.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 171,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/memory.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 127,
+      "classes": 1,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/prioritisation.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 40,
+      "classes": 2,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/research.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 42,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/state.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 3,
+      "syntax_valid": true,
+      "line_count": 67,
+      "classes": 2,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/epistemic/verification.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 66,
+      "classes": 2,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/evidence/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/evidence/evidence_engine.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 227,
+      "classes": 1,
+      "functions": 5,
+      "async_functions": 0
+    },
+    {
+      "file": "core/evolution/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/future_simulation/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/genesis_state/__init__.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 26,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/genesis_state/genesis_state.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 5,
+      "syntax_valid": true,
+      "line_count": 274,
+      "classes": 1,
+      "functions": 10,
+      "async_functions": 0
+    },
+    {
+      "file": "core/genesis_state/persistence.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 4,
+      "syntax_valid": true,
+      "line_count": 135,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/genesis_state/transition.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 3,
+      "syntax_valid": true,
+      "line_count": 75,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/goals/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/goals/goal_memory.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 357,
+      "classes": 1,
+      "functions": 9,
+      "async_functions": 0
+    },
+    {
+      "file": "core/identity/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/identity/genesis_identity.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 5,
+      "syntax_valid": true,
+      "line_count": 134,
+      "classes": 1,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "core/identity/identity.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 70,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/identity/identity_integrity.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 69,
+      "classes": 1,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge/entities/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge/entities/entity_registry.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 3,
+      "syntax_valid": true,
+      "line_count": 299,
+      "classes": 1,
+      "functions": 11,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge/facts/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge/graph/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge/graph/knowledge_graph.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 3,
+      "syntax_valid": true,
+      "line_count": 404,
+      "classes": 1,
+      "functions": 11,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge/provenance/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge/world_model/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge_graph/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/knowledge_graph/graph.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 141,
+      "classes": 1,
+      "functions": 7,
+      "async_functions": 0
+    },
+    {
+      "file": "core/language/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/learning/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/learning/adaptation/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/learning/adaptive_learning.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 550,
+      "classes": 1,
+      "functions": 13,
+      "async_functions": 0
+    },
+    {
+      "file": "core/learning/error/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/learning/pattern/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/lineage/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 11,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/lineage/genesis_beacon.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 3,
+      "syntax_valid": true,
+      "line_count": 88,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/lineage/instance_lineage.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 90,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/lineage/lineage_validator.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 87,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/mathematics/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 5,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/mathematics/information.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 55,
+      "classes": 0,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/mathematics/probability.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 50,
+      "classes": 0,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/mathematics/statistics.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 68,
+      "classes": 0,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/memory/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/memory/episodic/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/memory/persistent_memory.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 4,
+      "syntax_valid": true,
+      "line_count": 424,
+      "classes": 1,
+      "functions": 13,
+      "async_functions": 0
+    },
+    {
+      "file": "core/memory/procedural/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/memory/semantic/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/memory/working/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/metacognition/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/metacognition/monitor.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 4,
+      "syntax_valid": true,
+      "line_count": 422,
+      "classes": 1,
+      "functions": 7,
+      "async_functions": 0
+    },
+    {
+      "file": "core/misinterpretations/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/ontology/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/provenance/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/provenance/record.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 51,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reality/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reality/actions/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reality/error_engine.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 100,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reality/observation/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reality/prediction_engine.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 99,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reality_boundary/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reality_boundary/model.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 31,
+      "classes": 1,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reasoning/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/reasoning/grounded_reasoning.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 298,
+      "classes": 1,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "core/science/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 5,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/science/experiment.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 103,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/science/hypothesis.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 48,
+      "classes": 1,
+      "functions": 5,
+      "async_functions": 0
+    },
+    {
+      "file": "core/science/measurement.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 42,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/self_correction/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/self_correction/correction_engine.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 140,
+      "classes": 1,
+      "functions": 5,
+      "async_functions": 0
+    },
+    {
+      "file": "core/self_model/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/self_model/model.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 41,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "core/self_model/persistent_self_model.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 3,
+      "syntax_valid": true,
+      "line_count": 142,
+      "classes": 1,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "core/state/__init__.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/state/state_snapshot.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 97,
+      "classes": 1,
+      "functions": 7,
+      "async_functions": 0
+    },
+    {
+      "file": "core/state/transition.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 43,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "core/succession/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/timeline/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/uncertainty/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/world/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "core/world/world_state.py",
+      "candidate_classification": "ACTIVE_DEPENDENCY_CANDIDATE",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 89,
+      "classes": 2,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "ingestion/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "ingestion/code/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "ingestion/conversations/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "ingestion/files/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "ingestion/github/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "interfaces/__init__.py",
+      "candidate_classification": "INTERFACE_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "interfaces/api/__init__.py",
+      "candidate_classification": "INTERFACE_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "interfaces/cli/__init__.py",
+      "candidate_classification": "INTERFACE_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "interfaces/cli/autonomous_cycle.py",
+      "candidate_classification": "INTERFACE_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 10,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "interfaces/cli/digital_todd.py",
+      "candidate_classification": "INTERFACE_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 105,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "interfaces/cli/research_mode.py",
+      "candidate_classification": "INTERFACE_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 157,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "interfaces/future/__init__.py",
+      "candidate_classification": "INTERFACE_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/belief_evolution/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/concept_evolution/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/contradiction_detection/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/decision_learning/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/misinterpretation_learning/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/pattern_detection/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/reality_calibration/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "learning/temporal_learning/__init__.py",
+      "candidate_classification": "LEARNING_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "processing/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "processing/classifiers/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "processing/deduplication/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "processing/extractors/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "processing/normalizers/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "processing/parsers/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "processing/validation/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "run_digital_todd.py",
+      "candidate_classification": "CANONICAL_ENTRY_CANDIDATE",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 361,
+      "classes": 0,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/autonomous_cycle/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/autonomous_cycle/cycle.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 332,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/conversation/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/conversation/engine.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 360,
+      "classes": 1,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/dashboard/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/digital_todd_runtime.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 220,
+      "classes": 1,
+      "functions": 6,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/dream/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/portal/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/portal/data_portal.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 2,
+      "syntax_valid": true,
+      "line_count": 177,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/reflection/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/research/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/research/research_loop.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 487,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/self_dialogue/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/self_dialogue/debate.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 1,
+      "syntax_valid": true,
+      "line_count": 212,
+      "classes": 2,
+      "functions": 7,
+      "async_functions": 0
+    },
+    {
+      "file": "runtime/training/__init__.py",
+      "candidate_classification": "RUNTIME_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/__init__.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 0,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/build_002_6/test_persistent_foundation.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 212,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_adaptive_learning.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 234,
+      "classes": 1,
+      "functions": 5,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_adaptive_learning_compatibility.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 227,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_build_002_6r19.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 567,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_build_002_6r19_pytest.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 131,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_build_002_6r20.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 780,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_build_002_6r20_pytest.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 533,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_cognitive_kernel.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 61,
+      "classes": 0,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_cognitive_kernel_unittest.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 90,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_epistemic_learning_loop.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 550,
+      "classes": 0,
+      "functions": 1,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_grounded_reasoning.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 211,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_metacognitive_integration.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 250,
+      "classes": 1,
+      "functions": 4,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_persistent_continuity.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 87,
+      "classes": 1,
+      "functions": 2,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_scientific_core.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 179,
+      "classes": 0,
+      "functions": 0,
+      "async_functions": 0
+    },
+    {
+      "file": "tests/test_semantic_workspace.py",
+      "candidate_classification": "NO_INTERNAL_CONSUMERS_REVIEW",
+      "internal_consumers": 0,
+      "syntax_valid": true,
+      "line_count": 142,
+      "classes": 1,
+      "functions": 3,
+      "async_functions": 0
+    }
+  ]
+}

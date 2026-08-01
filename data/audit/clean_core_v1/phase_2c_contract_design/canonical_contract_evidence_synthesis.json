@@ -1,0 +1,6100 @@
+{
+  "generated_at": "2026-07-29T07:03:56.452209+00:00",
+  "phase": "2C.1",
+  "purpose": "Synthesize Phase 2B and Phase 2B.5 evidence before canonical interface design.",
+  "preservation_policy": {
+    "files_deleted": 0,
+    "files_renamed": 0,
+    "files_moved": 0,
+    "application_logic_modified": 0
+  },
+  "inventory": {
+    "registered_python_files": 213,
+    "module_interfaces": 213,
+    "terminology_relevant_files": 80,
+    "persistence_relevant_files": 43,
+    "test_files": 16,
+    "potential_interface_issues": 5,
+    "critical_review_items": 1,
+    "high_review_items": 24
+  },
+  "high_priority_files": [
+    "run_digital_todd.py",
+    "core/cognitive_os/workspace/cognitive_workspace.py",
+    "core/cognitive_os/kernel.py",
+    "core/genesis_state/genesis_state.py",
+    "core/identity/genesis_identity.py",
+    "core/cognitive_os/adaptive_orchestrator.py",
+    "core/cognitive_os/events.py",
+    "core/cognitive_os/health.py",
+    "core/cognitive_os/semantic_orchestrator.py",
+    "core/cognitive_os/state_machine.py",
+    "core/cognitive_os/__init__.py",
+    "core/cognitive_os/attention/__init__.py",
+    "core/cognitive_os/cycle.py",
+    "core/cognitive_os/event_bus.py",
+    "core/cognitive_os/grounded_orchestrator.py",
+    "core/cognitive_os/metacognition/__init__.py",
+    "core/cognitive_os/orchestrator.py",
+    "core/cognitive_os/perception/__init__.py",
+    "core/cognitive_os/planning/__init__.py",
+    "core/cognitive_os/reasoning/__init__.py",
+    "core/cognitive_os/reflection/__init__.py",
+    "core/cognitive_os/self_model/__init__.py",
+    "core/cognitive_os/status.py",
+    "core/cognitive_os/working_memory/__init__.py",
+    "core/cognitive_os/workspace/__init__.py"
+  ],
+  "orchestrator_family": [
+    {
+      "file": "core/cognitive_os/kernel.py",
+      "exists": true,
+      "classes": [
+        "CognitiveEvent",
+        "SelfModel",
+        "CognitiveState",
+        "CognitiveKernel"
+      ],
+      "functions": [
+        "__init__",
+        "emit",
+        "perceive",
+        "interpret",
+        "recall",
+        "reason",
+        "reflect",
+        "generate_response",
+        "learn",
+        "cycle"
+      ],
+      "imports": [
+        "dataclasses",
+        "datetime",
+        "typing",
+        "uuid"
+      ],
+      "calls": [
+        "field",
+        "SelfModel",
+        "CognitiveEvent",
+        "self.events.append",
+        "self.emit",
+        "perception['text'].lower",
+        "self.emit",
+        "interpretation['original_text'].lower",
+        "self.emit",
+        "self.emit",
+        "self.emit",
+        "self.emit",
+        "self.episodic_memory.append",
+        "self.emit",
+        "str",
+        "self.emit",
+        "self.perceive",
+        "self.interpret",
+        "self.recall",
+        "self.reason",
+        "self.reflect",
+        "self.generate_response",
+        "self.learn",
+        "self.emit",
+        "CognitiveState",
+        "len",
+        "text.split",
+        "any",
+        "str(memory.get('content', '')).lower",
+        "any",
+        "datetime.now(timezone.utc).isoformat",
+        "uuid.uuid4",
+        "str",
+        "datetime.now(timezone.utc).isoformat",
+        "any",
+        "memories.append",
+        "len",
+        "uuid.uuid4",
+        "str",
+        "datetime.now",
+        "datetime.now",
+        "memory.get",
+        "query.split",
+        "len"
+      ],
+      "inheritance": [],
+      "notes": []
+    },
+    {
+      "file": "core/cognitive_os/cycle.py",
+      "exists": true,
+      "classes": [
+        "CognitiveCycle"
+      ],
+      "functions": [
+        "__init__",
+        "run"
+      ],
+      "imports": [
+        "__future__",
+        "typing",
+        "kernel",
+        "state_machine"
+      ],
+      "calls": [
+        "self.kernel.set_mode",
+        "self.kernel.emit",
+        "self.kernel.set_mode",
+        "self.kernel.emit",
+        "self.kernel.set_mode",
+        "self.kernel.emit",
+        "self.kernel.set_mode",
+        "CognitiveKernel",
+        "len"
+      ],
+      "inheritance": [],
+      "notes": []
+    },
+    {
+      "file": "core/cognitive_os/state_machine.py",
+      "exists": true,
+      "classes": [
+        "CognitiveMode",
+        "CognitiveStateMachine"
+      ],
+      "functions": [
+        "__init__",
+        "mode",
+        "previous_mode",
+        "transition"
+      ],
+      "imports": [
+        "__future__",
+        "enum"
+      ],
+      "calls": [],
+      "inheritance": [
+        {
+          "class": "CognitiveMode",
+          "base": "str"
+        },
+        {
+          "class": "CognitiveMode",
+          "base": "Enum"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "file": "core/cognitive_os/semantic_orchestrator.py",
+      "exists": true,
+      "classes": [
+        "SemanticCognitiveOrchestrator"
+      ],
+      "functions": [
+        "__init__",
+        "timestamp",
+        "perceive",
+        "extract_concepts",
+        "detect_intent",
+        "identify_entities",
+        "infer_relationships",
+        "retrieve_relevant_knowledge",
+        "build_workspace",
+        "reason",
+        "reflect",
+        "synthesize_knowledge",
+        "respond",
+        "learn",
+        "cycle",
+        "heartbeat"
+      ],
+      "imports": [
+        "re",
+        "uuid",
+        "datetime",
+        "core.memory.persistent_memory",
+        "core.self_model.persistent_self_model",
+        "core.cognitive_state.manager",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.cognitive_os.workspace.cognitive_workspace"
+      ],
+      "calls": [
+        "PersistentMemory",
+        "PersistentSelfModel",
+        "CognitiveStateManager",
+        "EntityRegistry",
+        "KnowledgeGraph",
+        "datetime.now(timezone.utc).isoformat",
+        "re.findall",
+        "text.lower",
+        "any",
+        "any",
+        "self.entities.all",
+        "re.search",
+        "text.lower",
+        "self.memory.search_episodes",
+        "str",
+        "CognitiveWorkspace",
+        "self.extract_concepts",
+        "self.identify_entities",
+        "self.retrieve_relevant_knowledge",
+        "len",
+        "len",
+        "round",
+        "round",
+        "self.synthesize_knowledge",
+        "self.infer_relationships",
+        "self.memory.save_episode",
+        "self.detect_intent",
+        "self.state.update",
+        "self.build_workspace",
+        "self.reason",
+        "self.reflect",
+        "self.respond",
+        "self.learn",
+        "self.self_model.update",
+        "self.self_model.increment_cycles",
+        "self.state.update",
+        "self.memory.save_trace",
+        "text.split",
+        "len",
+        "word.lower().strip",
+        "identity_match.group",
+        "self.entities.create_or_update",
+        "text.lower",
+        "self.entities.create_or_update",
+        "text.lower",
+        "self.entities.create_or_update",
+        "names.get",
+        "names.get",
+        "names.get",
+        "names.get",
+        "names.get",
+        "graph_results.extend",
+        "self.entities.get",
+        "uuid.uuid4",
+        "workspace.add_evidence",
+        "workspace.add_evidence",
+        "min",
+        "workspace.add_question",
+        "workspace.add_question",
+        "workspace.add_hypothesis",
+        "len",
+        "self.graph.add_relationship",
+        "text.lower",
+        "self.graph.add_fact",
+        "text.lower",
+        "self.graph.add_relationship",
+        "self.graph.add_relationship",
+        "self.graph.add_relationship",
+        "self.timestamp",
+        "workspace.snapshot",
+        "self.entities.statistics",
+        "self.graph.statistics",
+        "self.memory.get_statistics",
+        "datetime.now",
+        "concepts.append",
+        "name.lower",
+        "text.lower",
+        "found.append",
+        "found.append",
+        "found.append",
+        "found.append",
+        "relationships.append",
+        "relationships.append",
+        "relationships.append",
+        "relationships.append",
+        "self.graph.find_about",
+        "graph_results.extend",
+        "unique.append",
+        "'\\n'.join",
+        "len",
+        "len",
+        "text.lower",
+        "text.lower",
+        "text.lower",
+        "text.lower",
+        "word.lower",
+        "len",
+        "self.graph.find_about",
+        "memory.get",
+        "item.get",
+        "statements.append",
+        "workspace.snapshot",
+        "min",
+        "statements.append"
+      ],
+      "inheritance": [],
+      "notes": []
+    },
+    {
+      "file": "core/cognitive_os/grounded_orchestrator.py",
+      "exists": true,
+      "classes": [
+        "GroundedSemanticOrchestrator"
+      ],
+      "functions": [
+        "__init__",
+        "timestamp",
+        "detect_intent",
+        "extract_concepts",
+        "identify_entities",
+        "retrieve_claims",
+        "build_workspace",
+        "process_goal",
+        "reason",
+        "reflect",
+        "knowledge_response",
+        "goal_response",
+        "provenance_response",
+        "respond",
+        "learn",
+        "cycle",
+        "heartbeat"
+      ],
+      "imports": [
+        "re",
+        "uuid",
+        "datetime",
+        "core.memory.persistent_memory",
+        "core.self_model.persistent_self_model",
+        "core.cognitive_state.manager",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.reasoning.grounded_reasoning",
+        "core.goals.goal_memory"
+      ],
+      "calls": [
+        "PersistentMemory",
+        "PersistentSelfModel",
+        "CognitiveStateManager",
+        "EntityRegistry",
+        "KnowledgeGraph",
+        "GroundedReasoningEngine",
+        "GoalMemory",
+        "datetime.now(timezone.utc).isoformat",
+        "text.lower",
+        "any",
+        "any",
+        "re.findall",
+        "text.lower",
+        "self.entities.all",
+        "graph.get",
+        "graph.get",
+        "CognitiveWorkspace",
+        "self.extract_concepts",
+        "self.identify_entities",
+        "self.memory.search_episodes",
+        "self.retrieve_claims",
+        "text.lower",
+        "self.reasoning.evaluate_claims",
+        "round",
+        "set",
+        "self.goals.active_goals",
+        "self.process_goal",
+        "text.lower",
+        "self.memory.save_episode",
+        "self.detect_intent",
+        "self.state.update",
+        "self.build_workspace",
+        "self.reason",
+        "self.reflect",
+        "self.respond",
+        "self.learn",
+        "self.self_model.update",
+        "self.self_model.increment_cycles",
+        "self.state.update",
+        "self.memory.save_trace",
+        "word.lower().strip",
+        "re.search",
+        "self.entities.create_or_update",
+        "self.entities.create_or_update",
+        "claims.append",
+        "claims.append",
+        "workspace.add_evidence",
+        "str(claim.get('subject', '')).lower",
+        "str(claim.get('object', '')).lower",
+        "text.lower",
+        "self.goals.add_goal",
+        "self.goals.add_goal",
+        "isinstance",
+        "claim.get",
+        "round",
+        "max",
+        "workspace.add_question",
+        "workspace.add_question",
+        "len",
+        "len",
+        "isinstance",
+        "seen.add",
+        "self.reasoning.classify_claim",
+        "float",
+        "self.knowledge_response",
+        "self.goal_response",
+        "self.provenance_response",
+        "self.graph.add_fact",
+        "self.graph.add_relationship",
+        "self.graph.add_relationship",
+        "self.graph.add_relationship",
+        "self.timestamp",
+        "workspace.snapshot",
+        "self.entities.statistics",
+        "self.graph.statistics",
+        "self.goals.statistics",
+        "self.memory.get_statistics",
+        "datetime.now",
+        "concepts.append",
+        "entity['name'].lower",
+        "found.append",
+        "match.group",
+        "self.entities.create_or_update",
+        "found.append",
+        "found.append",
+        "str",
+        "workspace.add_evidence",
+        "claims.append",
+        "claims.append",
+        "str",
+        "str",
+        "str",
+        "claim.get",
+        "len",
+        "len",
+        "len",
+        "word.lower",
+        "len",
+        "found.append",
+        "relationship.get",
+        "relationship.get",
+        "relationship.get",
+        "relationship.get",
+        "relationship.get",
+        "relationship.get",
+        "fact.get",
+        "fact.get",
+        "fact.get",
+        "fact.get",
+        "fact.get",
+        "fact.get",
+        "uuid.uuid4",
+        "memory.get",
+        "str",
+        "str",
+        "sum",
+        "len",
+        "claim.get",
+        "claim.get",
+        "claim.get",
+        "claim.get",
+        "claim.get",
+        "claim.get",
+        "claim.get",
+        "workspace.snapshot",
+        "fact.get",
+        "fact.get",
+        "claim.get",
+        "claim.get",
+        "claim.get"
+      ],
+      "inheritance": [],
+      "notes": []
+    },
+    {
+      "file": "runtime/digital_todd_runtime.py",
+      "exists": true,
+      "classes": [
+        "DigitalToddRuntime"
+      ],
+      "functions": [
+        "__init__",
+        "learn",
+        "think",
+        "self_critique",
+        "correct",
+        "reflect"
+      ],
+      "imports": [
+        "__future__",
+        "json",
+        "pathlib",
+        "typing",
+        "core.cognitive_ledger"
+      ],
+      "calls": [
+        "CognitiveLedger",
+        "Path",
+        "Path",
+        "Path",
+        "self.hypothesis_file.parent.mkdir",
+        "self.reflection_file.parent.mkdir",
+        "self.correction_file.parent.mkdir",
+        "CognitiveEntry",
+        "self.ledger.append",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "self.ledger.all_entries",
+        "print",
+        "print",
+        "print",
+        "print",
+        "reflection.items",
+        "self.hypothesis_file.open",
+        "f.write",
+        "print",
+        "self.correction_file.open",
+        "f.write",
+        "len",
+        "sum",
+        "sum",
+        "self.reflection_file.open",
+        "f.write",
+        "print",
+        "json.dumps",
+        "json.dumps",
+        "json.dumps"
+      ],
+      "inheritance": [],
+      "notes": []
+    },
+    {
+      "file": "run_digital_todd.py",
+      "exists": true,
+      "classes": [],
+      "functions": [
+        "print_trace",
+        "main"
+      ],
+      "imports": [
+        "core.cognitive_os.adaptive_orchestrator"
+      ],
+      "calls": [
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "AdaptiveGroundedOrchestrator",
+        "todd.heartbeat",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "main",
+        "print",
+        "len",
+        "print",
+        "print",
+        "input",
+        "user_input.lower().strip",
+        "todd.cycle",
+        "print_trace",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "todd.entities.all",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "todd.corrections.load_corrections",
+        "print",
+        "print",
+        "print",
+        "todd.learning.state['unresolved_questions'].values",
+        "user_input.lower",
+        "todd.heartbeat",
+        "print",
+        "print",
+        "print"
+      ],
+      "inheritance": [],
+      "notes": []
+    }
+  ],
+  "interface_mismatch_candidates": [
+    {
+      "type": "POTENTIAL_INTERFACE_MISMATCH",
+      "consumer": "core/cognitive_os/cycle.py",
+      "provider": "core/cognitive_os/kernel.py",
+      "symbol": "CognitiveKernel",
+      "missing_methods": [
+        "set_mode"
+      ],
+      "severity": "HIGH",
+      "action": "REVIEW_BEFORE_INTEGRATION"
+    },
+    {
+      "type": "CONSUMER_CALLS_UNDEFINED_PROVIDER_METHOD",
+      "consumer": "core/cognitive_os/cycle.py",
+      "provider": "core/cognitive_os/kernel.py",
+      "method": "set_mode",
+      "severity": "HIGH",
+      "action": "REVIEW_BEFORE_INTEGRATION"
+    },
+    {
+      "type": "CONSUMER_CALLS_UNDEFINED_PROVIDER_METHOD",
+      "consumer": "core/cognitive_os/cycle.py",
+      "provider": "core/cognitive_os/kernel.py",
+      "method": "set_mode",
+      "severity": "HIGH",
+      "action": "REVIEW_BEFORE_INTEGRATION"
+    },
+    {
+      "type": "CONSUMER_CALLS_UNDEFINED_PROVIDER_METHOD",
+      "consumer": "core/cognitive_os/cycle.py",
+      "provider": "core/cognitive_os/kernel.py",
+      "method": "set_mode",
+      "severity": "HIGH",
+      "action": "REVIEW_BEFORE_INTEGRATION"
+    },
+    {
+      "type": "CONSUMER_CALLS_UNDEFINED_PROVIDER_METHOD",
+      "consumer": "core/cognitive_os/cycle.py",
+      "provider": "core/cognitive_os/kernel.py",
+      "method": "set_mode",
+      "severity": "HIGH",
+      "action": "REVIEW_BEFORE_INTEGRATION"
+    }
+  ],
+  "contracts": [
+    {
+      "contract": "Cognitive Event",
+      "evidence_file_count": 7,
+      "evidence_files": [
+        "core/cognitive_os/cycle.py",
+        "core/cognitive_os/event_bus.py",
+        "core/cognitive_os/kernel.py",
+        "core/epistemic/learning.py",
+        "core/genesis_state/genesis_state.py",
+        "tests/test_cognitive_kernel.py",
+        "tests/test_cognitive_kernel_unittest.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveCycle"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel",
+            "core.cognitive_os.state_machine"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 2,
+          "matched_terms": [
+            "emit"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/event_bus.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "EventBus"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.events"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "event",
+            "publish",
+            "subscribe"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveEvent",
+            "SelfModel",
+            "CognitiveState",
+            "CognitiveKernel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle",
+            "core.cognitive_os.health",
+            "core.cognitive_os.status",
+            "tests.test_cognitive_kernel",
+            "tests.test_cognitive_kernel_unittest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "emit",
+            "event"
+          ]
+        },
+        {
+          "file": "core/epistemic/learning.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "Evidence",
+            "EpistemicAssessment",
+            "KnowledgeGap",
+            "KnowledgeGapDetector",
+            "Inquiry",
+            "InformationValueEngine",
+            "ResearchTask",
+            "InquiryPrioritiser",
+            "ContradictionEngine",
+            "LearningVerifier",
+            "LearningEvent",
+            "EpistemicState",
+            "EpistemicLearningLoop",
+            "clamp"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.epistemic.loop",
+            "tests.test_epistemic_learning_loop"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 0,
+          "matched_terms": [
+            "event"
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "GenesisState",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.genesis_state.persistence",
+            "tests.test_build_002_6r19",
+            "tests.test_build_002_6r19_pytest",
+            "tests.test_build_002_6r20",
+            "tests.test_build_002_6r20_pytest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "event"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "test_kernel_initializes",
+            "test_kernel_processes_input",
+            "test_kernel_creates_memory",
+            "test_kernel_emits_events"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "event"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "TestCognitiveKernel"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "event"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "attributes": [
+            "observed.event_id",
+            "reasoning.event_id",
+            "reflection.event_id",
+            "self.kernel.emit",
+            "self.kernel.event_bus",
+            "self.kernel.event_bus.history"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/event_bus.py",
+          "attributes": [
+            "event.event_type",
+            "self._handlers[event_type].append"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/events.py",
+          "attributes": [
+            "self.event_id",
+            "self.event_type"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "attributes": [
+            "snapshot.events_processed"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "attributes": [
+            "self.emit",
+            "self.events",
+            "self.events.append"
+          ]
+        },
+        {
+          "file": "core/epistemic/learning.py",
+          "attributes": [
+            "epistemic_state.add_learning_event",
+            "learning_event.to_dict",
+            "self.learning_events",
+            "self.learning_events.append"
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "attributes": [
+            "self.learning_events",
+            "self.learning_events.append"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "attributes": [
+            "final_state.learning_events",
+            "state_b.add_learning_event"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "attributes": [
+            "final_state.learning_events",
+            "state_b.add_learning_event"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "attributes": [
+            "final_state.learning_events",
+            "state_b.add_learning_event"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "attributes": [
+            "event.event_type",
+            "todd.events"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "attributes": [
+            "event.event_type",
+            "todd.events"
+          ]
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "attributes": [
+            "learning_event.confidence_delta",
+            "learning_event.evidence_count",
+            "learning_event.improvement",
+            "learning_event.to_dict"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Cognitive State",
+      "evidence_file_count": 35,
+      "evidence_files": [
+        "core/cognitive_ledger/entries.py",
+        "core/cognitive_os/grounded_orchestrator.py",
+        "core/cognitive_os/health.py",
+        "core/cognitive_os/kernel.py",
+        "core/cognitive_os/orchestrator.py",
+        "core/cognitive_os/semantic_orchestrator.py",
+        "core/cognitive_os/state_machine.py",
+        "core/cognitive_os/workspace/cognitive_workspace.py",
+        "core/cognitive_state/manager.py",
+        "core/cognitive_state/store.py",
+        "core/cognitive_trace/trace.py",
+        "core/epistemic/gap_detector.py",
+        "core/epistemic/inquiry.py",
+        "core/epistemic/memory.py",
+        "core/epistemic/research.py",
+        "core/epistemic/state.py",
+        "core/genesis_state/genesis_state.py",
+        "core/genesis_state/persistence.py",
+        "core/goals/goal_memory.py",
+        "core/learning/adaptive_learning.py",
+        "core/lineage/lineage_validator.py",
+        "core/reality_boundary/model.py",
+        "core/science/experiment.py",
+        "core/self_model/model.py",
+        "core/self_model/persistent_self_model.py",
+        "run_digital_todd.py",
+        "runtime/conversation/engine.py",
+        "runtime/self_dialogue/debate.py",
+        "tests/build_002_6/test_persistent_foundation.py",
+        "tests/test_adaptive_learning.py",
+        "tests/test_build_002_6r19.py",
+        "tests/test_build_002_6r20.py",
+        "tests/test_build_002_6r20_pytest.py",
+        "tests/test_epistemic_learning_loop.py",
+        "tests/test_semantic_workspace.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/cognitive_ledger/entries.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "CognitiveEntry",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_ledger.ledger",
+            "core.cognitive_ledger.versions",
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "status"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "GroundedSemanticOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.goals.goal_memory",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.reasoning.grounded_reasoning",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 8,
+          "matched_terms": [
+            "snapshot",
+            "state"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "health_snapshot"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.status"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 1,
+          "matched_terms": [
+            "snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveEvent",
+            "SelfModel",
+            "CognitiveState",
+            "CognitiveKernel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle",
+            "core.cognitive_os.health",
+            "core.cognitive_os.status",
+            "tests.test_cognitive_kernel",
+            "tests.test_cognitive_kernel_unittest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_state.manager",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 3,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "SemanticCognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "snapshot",
+            "state"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveMode",
+            "CognitiveStateMachine"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "transition"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveWorkspace"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.semantic_orchestrator",
+            "tests.test_adaptive_learning",
+            "tests.test_adaptive_learning_compatibility",
+            "tests.test_metacognitive_integration",
+            "tests.test_semantic_workspace"
+          ],
+          "consumer_count": 6,
+          "dependency_count": 0,
+          "matched_terms": [
+            "snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "architectural_zone": "COGNITIVE_STATE",
+          "public_symbols": [
+            "CognitiveStateManager"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.orchestrator",
+            "core.cognitive_os.semantic_orchestrator"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "architectural_zone": "COGNITIVE_STATE",
+          "public_symbols": [
+            "CognitiveStateStore"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_state.state"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/cognitive_trace/trace.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "CognitiveTrace"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 0,
+          "matched_terms": [
+            "status"
+          ]
+        },
+        {
+          "file": "core/epistemic/gap_detector.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "KnowledgeGapDetector"
+          ],
+          "internal_dependencies": [
+            "core.epistemic.state"
+          ],
+          "internal_consumers": [
+            "core.epistemic.loop",
+            "tests.test_epistemic_learning_loop"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 1,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/epistemic/inquiry.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "Inquiry",
+            "InquiryGenerator"
+          ],
+          "internal_dependencies": [
+            "core.epistemic.state"
+          ],
+          "internal_consumers": [
+            "core.epistemic.loop",
+            "tests.test_epistemic_learning_loop"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 1,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/epistemic/memory.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "PersistentEpistemicMemory"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 0,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/epistemic/research.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "ResearchTask"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.epistemic.loop",
+            "tests.test_epistemic_learning_loop"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 0,
+          "matched_terms": [
+            "status"
+          ]
+        },
+        {
+          "file": "core/epistemic/state.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "EpistemicState",
+            "EpistemicAssessment"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.epistemic.gap_detector",
+            "core.epistemic.inquiry",
+            "tests.test_epistemic_learning_loop"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "GenesisState",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.genesis_state.persistence",
+            "tests.test_build_002_6r19",
+            "tests.test_build_002_6r19_pytest",
+            "tests.test_build_002_6r20",
+            "tests.test_build_002_6r20_pytest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "GenesisStatePersistence"
+          ],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state"
+          ],
+          "internal_consumers": [
+            "tests.test_build_002_6r19",
+            "tests.test_build_002_6r19_pytest",
+            "tests.test_build_002_6r20",
+            "tests.test_build_002_6r20_pytest"
+          ],
+          "consumer_count": 4,
+          "dependency_count": 1,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/goals/goal_memory.py",
+          "architectural_zone": "GOALS",
+          "public_symbols": [
+            "GoalMemory"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "tests.test_grounded_reasoning"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 0,
+          "matched_terms": [
+            "status"
+          ]
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "AdaptiveLearningEngine"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator",
+            "tests.test_adaptive_learning"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 0,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/lineage/lineage_validator.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "LineageValidator"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "tests.test_build_002_6r20",
+            "tests.test_build_002_6r20_pytest"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 0,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "core/reality_boundary/model.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "RealityStatus",
+            "classify"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 0,
+          "matched_terms": [
+            "status"
+          ]
+        },
+        {
+          "file": "core/science/experiment.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "Experiment"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "tests.test_scientific_core"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "status"
+          ]
+        },
+        {
+          "file": "core/self_model/model.py",
+          "architectural_zone": "SELF_MODEL",
+          "public_symbols": [
+            "SelfModel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 0,
+          "matched_terms": [
+            "snapshot"
+          ]
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "architectural_zone": "SELF_MODEL",
+          "public_symbols": [
+            "PersistentSelfModel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.orchestrator",
+            "core.cognitive_os.semantic_orchestrator"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "run_digital_todd.py",
+          "architectural_zone": "ENTRYPOINT",
+          "public_symbols": [
+            "print_trace",
+            "main"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "architectural_zone": "RUNTIME",
+          "public_symbols": [
+            "ConversationEngine"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_ledger",
+            "core.cognitive_state"
+          ],
+          "internal_consumers": [
+            "interfaces.cli.digital_todd"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 2,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "runtime/self_dialogue/debate.py",
+          "architectural_zone": "RUNTIME",
+          "public_symbols": [
+            "DialogueTurn",
+            "SelfDialogue",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "runtime.autonomous_cycle.cycle"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "status"
+          ]
+        },
+        {
+          "file": "tests/build_002_6/test_persistent_foundation.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [],
+          "internal_dependencies": [
+            "core.identity.identity",
+            "core.provenance.record",
+            "core.state.state_snapshot",
+            "core.state.transition",
+            "core.world.world_state"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 5,
+          "matched_terms": [
+            "transition"
+          ]
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "TestAdaptiveLearning"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.learning.adaptive_learning",
+            "core.metacognition.monitor",
+            "core.self_correction.correction_engine"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 4,
+          "matched_terms": [
+            "state"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state",
+            "core.genesis_state.persistence",
+            "core.genesis_state.transition",
+            "core.identity.genesis_identity"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 4,
+          "matched_terms": [
+            "transition"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state",
+            "core.genesis_state.persistence",
+            "core.genesis_state.transition",
+            "core.identity.genesis_identity",
+            "core.lineage.genesis_beacon",
+            "core.lineage.instance_lineage",
+            "core.lineage.lineage_validator"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 7,
+          "matched_terms": [
+            "transition"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "test_build_002_6r20_multi_instance_lineage"
+          ],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state",
+            "core.genesis_state.persistence",
+            "core.genesis_state.transition",
+            "core.identity.genesis_identity",
+            "core.lineage.genesis_beacon",
+            "core.lineage.instance_lineage",
+            "core.lineage.lineage_validator"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 7,
+          "matched_terms": [
+            "transition"
+          ]
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "test_epistemic_learning_loop"
+          ],
+          "internal_dependencies": [
+            "core.epistemic.contradiction",
+            "core.epistemic.evidence",
+            "core.epistemic.gap_detector",
+            "core.epistemic.information_value",
+            "core.epistemic.inquiry",
+            "core.epistemic.learning",
+            "core.epistemic.loop",
+            "core.epistemic.prioritisation",
+            "core.epistemic.research",
+            "core.epistemic.state",
+            "core.epistemic.verification"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 11,
+          "matched_terms": [
+            "state",
+            "status"
+          ]
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "TestSemanticWorkspace"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 3,
+          "matched_terms": [
+            "snapshot"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "self.self_model.state",
+            "self.state",
+            "self.state.update",
+            "workspace.snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "attributes": [
+            "kernel.snapshot",
+            "snapshot.events_processed",
+            "snapshot.mode",
+            "snapshot.previous_mode",
+            "snapshot.version"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "attributes": [
+            "self.self_model.state"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "attributes": [
+            "self.self_model.state",
+            "self.state",
+            "self.state.update"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "self.self_model.state",
+            "self.state",
+            "self.state.update",
+            "statements.append",
+            "workspace.snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/status.py",
+          "attributes": [
+            "health['status'].upper"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "attributes": [
+            "self.state",
+            "self.state.update"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/state.py",
+          "attributes": [
+            "self.previous_state_id",
+            "self.state_id"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "attributes": [
+            "self.all_states",
+            "state.to_dict"
+          ]
+        },
+        {
+          "file": "core/epistemic/gap_detector.py",
+          "attributes": [
+            "EpistemicState.CONFLICTED",
+            "EpistemicState.INCOMPLETE",
+            "EpistemicState.OUTDATED",
+            "EpistemicState.PERFORMANCE_GAP",
+            "EpistemicState.SUFFICIENT",
+            "EpistemicState.UNCERTAIN",
+            "EpistemicState.UNKNOWN",
+            "EpistemicState.UNVALIDATED"
+          ]
+        },
+        {
+          "file": "core/epistemic/inquiry.py",
+          "attributes": [
+            "EpistemicState.CONFLICTED",
+            "EpistemicState.INCOMPLETE",
+            "EpistemicState.OUTDATED",
+            "EpistemicState.PERFORMANCE_GAP",
+            "EpistemicState.UNCERTAIN",
+            "EpistemicState.UNKNOWN",
+            "EpistemicState.UNVALIDATED",
+            "assessment.state",
+            "self.epistemic_state",
+            "self.epistemic_state.value"
+          ]
+        },
+        {
+          "file": "core/epistemic/learning.py",
+          "attributes": [
+            "epistemic_state.add_assessment",
+            "epistemic_state.add_evidence",
+            "epistemic_state.add_gap",
+            "epistemic_state.add_inquiry",
+            "epistemic_state.add_learning_event",
+            "epistemic_state.to_dict"
+          ]
+        },
+        {
+          "file": "core/epistemic/research.py",
+          "attributes": [
+            "self.status"
+          ]
+        },
+        {
+          "file": "core/epistemic/state.py",
+          "attributes": [
+            "EpistemicState.SUFFICIENT",
+            "self.state",
+            "self.state.value"
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "attributes": [
+            "self.epistemic_state",
+            "self.previous_state_id",
+            "self.state_id"
+          ]
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "attributes": [
+            "GenesisState.from_dict",
+            "state.fingerprint",
+            "state.to_dict"
+          ]
+        },
+        {
+          "file": "core/genesis_state/transition.py",
+          "attributes": [
+            "self.new_state_id",
+            "self.previous_state_id",
+            "self.transition_id"
+          ]
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "attributes": [
+            "self.state",
+            "self.state['learning_history'].append",
+            "self.state['prediction_history'].get",
+            "self.state['unresolved_questions'].get",
+            "self.state['unresolved_questions'].values"
+          ]
+        },
+        {
+          "file": "core/lineage/lineage_validator.py",
+          "attributes": [
+            "state.get"
+          ]
+        },
+        {
+          "file": "core/metacognition/monitor.py",
+          "attributes": [
+            "self._determine_cognitive_state",
+            "self._determine_epistemic_state"
+          ]
+        },
+        {
+          "file": "core/reality_boundary/model.py",
+          "attributes": [
+            "RealityStatus.UNKNOWN",
+            "status.strip",
+            "status.strip().lower"
+          ]
+        },
+        {
+          "file": "core/science/hypothesis.py",
+          "attributes": [
+            "self.statement"
+          ]
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "attributes": [
+            "self.state",
+            "self.state.update"
+          ]
+        },
+        {
+          "file": "core/state/state_snapshot.py",
+          "attributes": [
+            "self.previous_state_id",
+            "self.state_id",
+            "self.world_state_ids",
+            "self.world_state_ids.append"
+          ]
+        },
+        {
+          "file": "core/state/transition.py",
+          "attributes": [
+            "self.new_state_id",
+            "self.previous_state_id",
+            "self.transition_id"
+          ]
+        },
+        {
+          "file": "core/world/world_state.py",
+          "attributes": [
+            "self.state_id"
+          ]
+        },
+        {
+          "file": "run_digital_todd.py",
+          "attributes": [
+            "todd.learning.state",
+            "todd.learning.state['unresolved_questions'].values"
+          ]
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "attributes": [
+            "self.search_states",
+            "self.states",
+            "self.states.all_states",
+            "self.states.latest_for",
+            "state.confidence",
+            "state.current_understanding",
+            "state.epistemic_status",
+            "state.subject",
+            "state.subject.lower",
+            "state.unresolved_questions"
+          ]
+        },
+        {
+          "file": "tests/build_002_6/test_persistent_foundation.py",
+          "attributes": [
+            "state_a.active_goals",
+            "state_a.add_capability",
+            "state_a.add_goal",
+            "state_a.add_known_fact",
+            "state_a.add_uncertainty",
+            "state_a.attach_world_state",
+            "state_a.known_facts",
+            "state_a.state_id",
+            "state_a.uncertainties",
+            "state_b.add_capability",
+            "state_b.add_goal",
+            "state_b.add_known_fact",
+            "state_b.attach_world_state",
+            "state_b.state_id",
+            "state_b.to_dict",
+            "transition.add_changed_dimension",
+            "transition.changed_dimensions",
+            "transition.new_state_id",
+            "transition.previous_state_id",
+            "transition.to_dict",
+            "world.state_id"
+          ]
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "attributes": [
+            "engine.state",
+            "engine2.state"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "attributes": [
+            "final_state.genesis_id",
+            "final_state.instance_id",
+            "final_state.learning_events",
+            "final_state.previous_state_id",
+            "final_state.state_id",
+            "recovered_state_a.active_capabilities",
+            "recovered_state_a.active_goals",
+            "recovered_state_a.fingerprint",
+            "recovered_state_a.genesis_id",
+            "recovered_state_a.instance_id",
+            "recovered_state_a.known_facts",
+            "recovered_state_a.state_id",
+            "recovered_state_a.uncertainties",
+            "state_a.add_capability",
+            "state_a.add_goal",
+            "state_a.add_known_fact",
+            "state_a.add_uncertainty",
+            "state_a.fingerprint",
+            "state_a.set_epistemic_state",
+            "state_a.state_id",
+            "state_b.active_capabilities",
+            "state_b.active_goals",
+            "state_b.add_known_fact",
+            "state_b.add_learning_event",
+            "state_b.add_uncertainty",
+            "state_b.epistemic_state",
+            "state_b.known_facts",
+            "state_b.previous_state_id",
+            "state_b.state_id",
+            "state_b.uncertainties",
+            "transition.to_dict"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19_pytest.py",
+          "attributes": [
+            "recovered_state_a.fingerprint",
+            "recovered_state_a.genesis_id",
+            "recovered_state_a.instance_id",
+            "recovered_state_a.state_id",
+            "state_a.add_capability",
+            "state_a.add_goal",
+            "state_a.add_known_fact",
+            "state_a.add_uncertainty",
+            "state_a.fingerprint",
+            "state_a.set_epistemic_state"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "attributes": [
+            "final_state.genesis_id",
+            "final_state.instance_id",
+            "final_state.learning_events",
+            "final_state.previous_state_id",
+            "final_state.state_id",
+            "recovered_state_a.active_capabilities",
+            "recovered_state_a.active_goals",
+            "recovered_state_a.known_facts",
+            "recovered_state_a.state_id",
+            "recovered_state_a.to_dict",
+            "state_a.add_capability",
+            "state_a.add_goal",
+            "state_a.add_known_fact",
+            "state_a.instance_id",
+            "state_a.set_epistemic_state",
+            "state_a.state_id",
+            "state_b.active_capabilities",
+            "state_b.active_goals",
+            "state_b.add_known_fact",
+            "state_b.add_learning_event",
+            "state_b.instance_id",
+            "state_b.known_facts",
+            "state_b.previous_state_id",
+            "state_b.set_epistemic_state",
+            "state_b.state_id",
+            "state_b.to_dict",
+            "transition.to_dict",
+            "transition.transition_id",
+            "validator.validate_state_owner",
+            "validator.validate_state_successor"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "attributes": [
+            "final_state.genesis_id",
+            "final_state.instance_id",
+            "final_state.learning_events",
+            "final_state.previous_state_id",
+            "final_state.state_id",
+            "recovered_state_a.active_capabilities",
+            "recovered_state_a.active_goals",
+            "recovered_state_a.known_facts",
+            "recovered_state_a.state_id",
+            "recovered_state_a.to_dict",
+            "state_a.add_capability",
+            "state_a.add_goal",
+            "state_a.add_known_fact",
+            "state_a.set_epistemic_state",
+            "state_a.state_id",
+            "state_b.active_capabilities",
+            "state_b.active_goals",
+            "state_b.add_known_fact",
+            "state_b.add_learning_event",
+            "state_b.genesis_id",
+            "state_b.instance_id",
+            "state_b.known_facts",
+            "state_b.previous_state_id",
+            "state_b.set_epistemic_state",
+            "state_b.state_id",
+            "state_b.to_dict",
+            "transition.to_dict",
+            "validator.validate_state_owner",
+            "validator.validate_state_successor"
+          ]
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "attributes": [
+            "EpistemicState.CONFLICTED",
+            "EpistemicState.INCOMPLETE",
+            "EpistemicState.OUTDATED",
+            "EpistemicState.PERFORMANCE_GAP",
+            "EpistemicState.SUFFICIENT",
+            "EpistemicState.UNCERTAIN",
+            "EpistemicState.UNKNOWN",
+            "EpistemicState.UNVALIDATED",
+            "conflicted.state",
+            "incomplete.state",
+            "outdated.state",
+            "performance_gap.state",
+            "sufficient.state",
+            "task.status",
+            "uncertain.state",
+            "unknown.state",
+            "unvalidated.state"
+          ]
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "attributes": [
+            "workspace.snapshot"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Cognitive Mode",
+      "evidence_file_count": 3,
+      "evidence_files": [
+        "core/cognitive_os/cycle.py",
+        "core/cognitive_os/health.py",
+        "core/cognitive_os/state_machine.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveCycle"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel",
+            "core.cognitive_os.state_machine"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 2,
+          "matched_terms": [
+            "mode",
+            "set_mode"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "health_snapshot"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.status"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 1,
+          "matched_terms": [
+            "mode"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveMode",
+            "CognitiveStateMachine"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "mode"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "attributes": [
+            "CognitiveMode.IDLE",
+            "CognitiveMode.OBSERVING",
+            "CognitiveMode.REASONING",
+            "CognitiveMode.REFLECTING",
+            "self.kernel.mode",
+            "self.kernel.mode.value",
+            "self.kernel.set_mode"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "self.self_model",
+            "self.self_model.increment_cycles",
+            "self.self_model.state",
+            "self.self_model.update"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "attributes": [
+            "snapshot.mode",
+            "snapshot.previous_mode"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "attributes": [
+            "self.self_model",
+            "self.self_model.confidence",
+            "self.self_model.state",
+            "self.self_model.uncertainty"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "attributes": [
+            "self.self_model",
+            "self.self_model.increment_cycles",
+            "self.self_model.state"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "self.self_model",
+            "self.self_model.increment_cycles",
+            "self.self_model.state",
+            "self.self_model.update"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "attributes": [
+            "CognitiveMode.IDLE",
+            "new_mode.value",
+            "self._mode",
+            "self._previous_mode"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "attributes": [
+            "todd.self_model",
+            "todd.self_model.capabilities",
+            "todd.self_model.identity"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "attributes": [
+            "todd.self_model",
+            "todd.self_model.capabilities",
+            "todd.self_model.identity"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Memory",
+      "evidence_file_count": 6,
+      "evidence_files": [
+        "core/cognitive_os/adaptive_orchestrator.py",
+        "core/cognitive_os/grounded_orchestrator.py",
+        "core/cognitive_os/kernel.py",
+        "core/cognitive_os/orchestrator.py",
+        "core/cognitive_os/semantic_orchestrator.py",
+        "tests/test_persistent_continuity.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "AdaptiveGroundedOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_ledger.entries",
+            "core.cognitive_ledger.ledger",
+            "core.cognitive_os.semantic_orchestrator",
+            "core.learning.adaptive_learning",
+            "core.metacognition.monitor",
+            "core.self_correction.correction_engine"
+          ],
+          "internal_consumers": [
+            "run_digital_todd"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "memory"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "GroundedSemanticOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.goals.goal_memory",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.reasoning.grounded_reasoning",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 8,
+          "matched_terms": [
+            "memory"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveEvent",
+            "SelfModel",
+            "CognitiveState",
+            "CognitiveKernel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle",
+            "core.cognitive_os.health",
+            "core.cognitive_os.status",
+            "tests.test_cognitive_kernel",
+            "tests.test_cognitive_kernel_unittest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "memory",
+            "recall"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_state.manager",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 3,
+          "matched_terms": [
+            "memory",
+            "recall"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "SemanticCognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "memory"
+          ]
+        },
+        {
+          "file": "tests/test_persistent_continuity.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "TestPersistentMemory"
+          ],
+          "internal_dependencies": [
+            "core.memory.persistent_memory"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "memory"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "attributes": [
+            "self.memory",
+            "self.memory.save_trace"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "memory.get",
+            "self.memory",
+            "self.memory.get_statistics",
+            "self.memory.save_episode",
+            "self.memory.save_trace",
+            "self.memory.search_episodes",
+            "self.retrieve_claims"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "attributes": [
+            "memory.get",
+            "self.episodic_memory",
+            "self.episodic_memory.append",
+            "self.recall",
+            "self.semantic_memory",
+            "self.working_memory",
+            "str(memory.get('content', '')).lower"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "attributes": [
+            "memory.get",
+            "self.memory",
+            "self.memory.add_concept",
+            "self.memory.add_relationship",
+            "self.memory.get_statistics",
+            "self.memory.save_episode",
+            "self.memory.save_trace",
+            "self.memory.search_episodes",
+            "self.recall"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "memory.get",
+            "self.memory",
+            "self.memory.get_statistics",
+            "self.memory.save_episode",
+            "self.memory.save_trace",
+            "self.memory.search_episodes",
+            "self.retrieve_relevant_knowledge"
+          ]
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "attributes": [
+            "self.remember_conversation",
+            "self.search_memory"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "attributes": [
+            "todd.episodic_memory"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "attributes": [
+            "todd.episodic_memory"
+          ]
+        },
+        {
+          "file": "tests/test_persistent_continuity.py",
+          "attributes": [
+            "memory.add_concept",
+            "memory.save_episode",
+            "memory2.load_episodes",
+            "memory2.semantic"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Knowledge",
+      "evidence_file_count": 9,
+      "evidence_files": [
+        "core/cognitive_ledger/entries.py",
+        "core/cognitive_ledger/versions.py",
+        "core/cognitive_os/grounded_orchestrator.py",
+        "core/cognitive_os/semantic_orchestrator.py",
+        "core/genesis_state/genesis_state.py",
+        "core/knowledge/graph/knowledge_graph.py",
+        "core/state/state_snapshot.py",
+        "runtime/conversation/engine.py",
+        "tests/test_grounded_reasoning.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/cognitive_ledger/entries.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "CognitiveEntry",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_ledger.ledger",
+            "core.cognitive_ledger.versions",
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "context"
+          ]
+        },
+        {
+          "file": "core/cognitive_ledger/versions.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "create_revision"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_ledger.entries"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "context"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "GroundedSemanticOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.goals.goal_memory",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.reasoning.grounded_reasoning",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 8,
+          "matched_terms": [
+            "fact"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "SemanticCognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "knowledge"
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "GenesisState",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.genesis_state.persistence",
+            "tests.test_build_002_6r19",
+            "tests.test_build_002_6r19_pytest",
+            "tests.test_build_002_6r20",
+            "tests.test_build_002_6r20_pytest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "fact"
+          ]
+        },
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "architectural_zone": "KNOWLEDGE",
+          "public_symbols": [
+            "KnowledgeGraph"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.semantic_orchestrator",
+            "tests.test_semantic_workspace"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "fact",
+            "facts"
+          ]
+        },
+        {
+          "file": "core/state/state_snapshot.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "StateSnapshot",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "tests.build_002_6.test_persistent_foundation"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "fact"
+          ]
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "architectural_zone": "RUNTIME",
+          "public_symbols": [
+            "ConversationEngine"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_ledger",
+            "core.cognitive_state"
+          ],
+          "internal_consumers": [
+            "interfaces.cli.digital_todd"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 2,
+          "matched_terms": [
+            "context"
+          ]
+        },
+        {
+          "file": "tests/test_grounded_reasoning.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "TestGroundedReasoning"
+          ],
+          "internal_dependencies": [
+            "core.contradiction.contradiction_engine",
+            "core.evidence.evidence_engine",
+            "core.goals.goal_memory",
+            "core.reasoning.grounded_reasoning"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 4,
+          "matched_terms": [
+            "fact"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_ledger/versions.py",
+          "attributes": [
+            "previous.context"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "fact.get",
+            "self.graph.add_fact",
+            "self.knowledge_response"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "self.graph.add_fact",
+            "self.retrieve_relevant_knowledge",
+            "self.synthesize_knowledge"
+          ]
+        },
+        {
+          "file": "core/epistemic/learning.py",
+          "attributes": [
+            "self.knowledge_gaps",
+            "self.knowledge_gaps.append"
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "attributes": [
+            "self.known_facts",
+            "self.known_facts.append"
+          ]
+        },
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "attributes": [
+            "fact['subject'].lower",
+            "self.data['facts'].append"
+          ]
+        },
+        {
+          "file": "core/state/state_snapshot.py",
+          "attributes": [
+            "self.known_facts",
+            "self.known_facts.append"
+          ]
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "attributes": [
+            "entry.context"
+          ]
+        },
+        {
+          "file": "tests/build_002_6/test_persistent_foundation.py",
+          "attributes": [
+            "state_a.add_known_fact",
+            "state_a.known_facts",
+            "state_b.add_known_fact"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "attributes": [
+            "recovered_state_a.known_facts",
+            "state_a.add_known_fact",
+            "state_b.add_known_fact",
+            "state_b.known_facts"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19_pytest.py",
+          "attributes": [
+            "state_a.add_known_fact"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "attributes": [
+            "recovered_state_a.known_facts",
+            "state_a.add_known_fact",
+            "state_b.add_known_fact",
+            "state_b.known_facts"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "attributes": [
+            "recovered_state_a.known_facts",
+            "state_a.add_known_fact",
+            "state_b.add_known_fact",
+            "state_b.known_facts"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Reasoning",
+      "evidence_file_count": 11,
+      "evidence_files": [
+        "core/absence/absence_engine.py",
+        "core/cognition/contradiction_engine.py",
+        "core/cognition/curiosity_engine.py",
+        "core/cognition/hypothesis_engine.py",
+        "core/cognitive_os/grounded_orchestrator.py",
+        "core/cognitive_os/kernel.py",
+        "core/cognitive_os/orchestrator.py",
+        "core/cognitive_os/semantic_orchestrator.py",
+        "core/cognitive_state/state.py",
+        "core/self_correction/correction_engine.py",
+        "core/state/transition.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/absence/absence_engine.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "AbsenceEngine",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/cognition/contradiction_engine.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "ContradictionEngine",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "runtime.research.research_loop"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/cognition/curiosity_engine.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "CuriosityEngine",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "runtime.research.research_loop"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/cognition/hypothesis_engine.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "HypothesisEngine",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "runtime.research.research_loop"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "GroundedSemanticOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.goals.goal_memory",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.reasoning.grounded_reasoning",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 8,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveEvent",
+            "SelfModel",
+            "CognitiveState",
+            "CognitiveKernel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle",
+            "core.cognitive_os.health",
+            "core.cognitive_os.status",
+            "tests.test_cognitive_kernel",
+            "tests.test_cognitive_kernel_unittest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_state.manager",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 3,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "SemanticCognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/state.py",
+          "architectural_zone": "COGNITIVE_STATE",
+          "public_symbols": [
+            "CognitiveState",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_state.store"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/self_correction/correction_engine.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "SelfCorrectionEngine"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator",
+            "tests.test_adaptive_learning"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reason"
+          ]
+        },
+        {
+          "file": "core/state/transition.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "StateTransition"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "tests.build_002_6.test_persistent_foundation"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reason"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "attributes": [
+            "CognitiveMode.REASONING",
+            "reasoning.event_id"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "self.reason",
+            "self.reasoning",
+            "self.reasoning.classify_claim",
+            "self.reasoning.evaluate_claims"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "attributes": [
+            "self.reason"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "attributes": [
+            "self.reason"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "self.infer_relationships",
+            "self.reason"
+          ]
+        },
+        {
+          "file": "core/state/transition.py",
+          "attributes": [
+            "self.reason"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Reflection",
+      "evidence_file_count": 9,
+      "evidence_files": [
+        "core/cognitive_os/cycle.py",
+        "core/cognitive_os/grounded_orchestrator.py",
+        "core/cognitive_os/kernel.py",
+        "core/cognitive_os/orchestrator.py",
+        "core/cognitive_os/semantic_orchestrator.py",
+        "core/cognitive_os/workspace/cognitive_workspace.py",
+        "runtime/digital_todd_runtime.py",
+        "tests/test_cognitive_kernel.py",
+        "tests/test_cognitive_kernel_unittest.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveCycle"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel",
+            "core.cognitive_os.state_machine"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 2,
+          "matched_terms": [
+            "reflection"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "GroundedSemanticOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.goals.goal_memory",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.reasoning.grounded_reasoning",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 8,
+          "matched_terms": [
+            "reflect",
+            "reflection",
+            "self_model"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveEvent",
+            "SelfModel",
+            "CognitiveState",
+            "CognitiveKernel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle",
+            "core.cognitive_os.health",
+            "core.cognitive_os.status",
+            "tests.test_cognitive_kernel",
+            "tests.test_cognitive_kernel_unittest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reflect",
+            "reflection",
+            "self_model"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_state.manager",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 3,
+          "matched_terms": [
+            "reflect",
+            "reflection",
+            "self_model"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "SemanticCognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "reflect",
+            "reflection",
+            "self_model"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveWorkspace"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.semantic_orchestrator",
+            "tests.test_adaptive_learning",
+            "tests.test_adaptive_learning_compatibility",
+            "tests.test_metacognitive_integration",
+            "tests.test_semantic_workspace"
+          ],
+          "consumer_count": 6,
+          "dependency_count": 0,
+          "matched_terms": [
+            "reflection"
+          ]
+        },
+        {
+          "file": "runtime/digital_todd_runtime.py",
+          "architectural_zone": "RUNTIME",
+          "public_symbols": [
+            "DigitalToddRuntime"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_ledger"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "reflect",
+            "reflection"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "test_kernel_initializes",
+            "test_kernel_processes_input",
+            "test_kernel_creates_memory",
+            "test_kernel_emits_events"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "self_model"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "TestCognitiveKernel"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "self_model"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "attributes": [
+            "CognitiveMode.REFLECTING",
+            "reflection.event_id"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "self.reflect",
+            "self.self_model",
+            "self.self_model.increment_cycles",
+            "self.self_model.state",
+            "self.self_model.update",
+            "workspace.reflection"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "attributes": [
+            "self.reflect",
+            "self.self_model",
+            "self.self_model.confidence",
+            "self.self_model.state",
+            "self.self_model.uncertainty"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "attributes": [
+            "self.reflect",
+            "self.self_model",
+            "self.self_model.increment_cycles",
+            "self.self_model.state"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "self.reflect",
+            "self.self_model",
+            "self.self_model.increment_cycles",
+            "self.self_model.state",
+            "self.self_model.update",
+            "workspace.reflection"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "attributes": [
+            "self.reflection"
+          ]
+        },
+        {
+          "file": "runtime/digital_todd_runtime.py",
+          "attributes": [
+            "reflection.items",
+            "self.reflection_file",
+            "self.reflection_file.open",
+            "self.reflection_file.parent",
+            "self.reflection_file.parent.mkdir"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "attributes": [
+            "todd.self_model",
+            "todd.self_model.capabilities",
+            "todd.self_model.identity"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "attributes": [
+            "todd.self_model",
+            "todd.self_model.capabilities",
+            "todd.self_model.identity"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Learning",
+      "evidence_file_count": 10,
+      "evidence_files": [
+        "core/cognitive_os/adaptive_orchestrator.py",
+        "core/cognitive_os/grounded_orchestrator.py",
+        "core/cognitive_os/kernel.py",
+        "core/cognitive_os/orchestrator.py",
+        "core/cognitive_os/semantic_orchestrator.py",
+        "core/cognitive_os/state_machine.py",
+        "core/epistemic/loop.py",
+        "run_digital_todd.py",
+        "runtime/digital_todd_runtime.py",
+        "tests/test_epistemic_learning_loop.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "AdaptiveGroundedOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_ledger.entries",
+            "core.cognitive_ledger.ledger",
+            "core.cognitive_os.semantic_orchestrator",
+            "core.learning.adaptive_learning",
+            "core.metacognition.monitor",
+            "core.self_correction.correction_engine"
+          ],
+          "internal_consumers": [
+            "run_digital_todd"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "learning"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "GroundedSemanticOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.goals.goal_memory",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.reasoning.grounded_reasoning",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 8,
+          "matched_terms": [
+            "learn"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveEvent",
+            "SelfModel",
+            "CognitiveState",
+            "CognitiveKernel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle",
+            "core.cognitive_os.health",
+            "core.cognitive_os.status",
+            "tests.test_cognitive_kernel",
+            "tests.test_cognitive_kernel_unittest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "learn"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_state.manager",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 3,
+          "matched_terms": [
+            "learn"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "SemanticCognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "learn"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveMode",
+            "CognitiveStateMachine"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.cycle"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 0,
+          "matched_terms": [
+            "learning"
+          ]
+        },
+        {
+          "file": "core/epistemic/loop.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "EpistemicLearningLoop"
+          ],
+          "internal_dependencies": [
+            "core.epistemic.evidence",
+            "core.epistemic.gap_detector",
+            "core.epistemic.information_value",
+            "core.epistemic.inquiry",
+            "core.epistemic.learning",
+            "core.epistemic.prioritisation",
+            "core.epistemic.research",
+            "core.epistemic.verification"
+          ],
+          "internal_consumers": [
+            "tests.test_epistemic_learning_loop"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 8,
+          "matched_terms": [
+            "learn"
+          ]
+        },
+        {
+          "file": "run_digital_todd.py",
+          "architectural_zone": "ENTRYPOINT",
+          "public_symbols": [
+            "print_trace",
+            "main"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "learning"
+          ]
+        },
+        {
+          "file": "runtime/digital_todd_runtime.py",
+          "architectural_zone": "RUNTIME",
+          "public_symbols": [
+            "DigitalToddRuntime"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_ledger"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "learn"
+          ]
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "test_epistemic_learning_loop"
+          ],
+          "internal_dependencies": [
+            "core.epistemic.contradiction",
+            "core.epistemic.evidence",
+            "core.epistemic.gap_detector",
+            "core.epistemic.information_value",
+            "core.epistemic.inquiry",
+            "core.epistemic.learning",
+            "core.epistemic.loop",
+            "core.epistemic.prioritisation",
+            "core.epistemic.research",
+            "core.epistemic.state",
+            "core.epistemic.verification"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 11,
+          "matched_terms": [
+            "learn",
+            "learning"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "attributes": [
+            "self.learn_adaptively",
+            "self.learning",
+            "self.learning.add_unresolved_question",
+            "self.learning.record_learning_cycle",
+            "self.learning.statistics"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "self.learn"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "attributes": [
+            "self.learn"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "attributes": [
+            "self.learn"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "self.learn"
+          ]
+        },
+        {
+          "file": "core/epistemic/learning.py",
+          "attributes": [
+            "epistemic_state.add_learning_event",
+            "learning_event.to_dict",
+            "self.learning_events",
+            "self.learning_events.append",
+            "self.learning_id"
+          ]
+        },
+        {
+          "file": "core/epistemic/loop.py",
+          "attributes": [
+            "assessment.requires_learning"
+          ]
+        },
+        {
+          "file": "core/epistemic/state.py",
+          "attributes": [
+            "self.requires_learning"
+          ]
+        },
+        {
+          "file": "core/epistemic/verification.py",
+          "attributes": [
+            "self.post_learning_error"
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "attributes": [
+            "self.learning_events",
+            "self.learning_events.append"
+          ]
+        },
+        {
+          "file": "core/genesis_state/transition.py",
+          "attributes": [
+            "self.learning_ids"
+          ]
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "attributes": [
+            "self.get_learning_accuracy",
+            "self.state['learning_history'].append"
+          ]
+        },
+        {
+          "file": "run_digital_todd.py",
+          "attributes": [
+            "todd.learning",
+            "todd.learning.state",
+            "todd.learning.state['unresolved_questions'].values"
+          ]
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "attributes": [
+            "engine.get_learning_accuracy",
+            "engine.record_learning_cycle"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "attributes": [
+            "final_state.learning_events",
+            "state_b.add_learning_event"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "attributes": [
+            "final_state.learning_events",
+            "state_b.add_learning_event"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "attributes": [
+            "final_state.learning_events",
+            "state_b.add_learning_event"
+          ]
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "attributes": [
+            "assessment.requires_learning",
+            "failed_learning.improved",
+            "failed_learning.meaningful",
+            "learning.confidence_delta",
+            "learning.mark_verified",
+            "learning.verified",
+            "learning_event.confidence_delta",
+            "learning_event.evidence_count",
+            "learning_event.improvement",
+            "learning_event.to_dict",
+            "loop.learn",
+            "loop.verify_learning",
+            "negative_learning.confidence_delta",
+            "negative_learning.improvement",
+            "negative_learning.to_dict",
+            "neutral_learning.confidence_delta",
+            "neutral_learning.improvement",
+            "neutral_learning.to_dict",
+            "positive_learning.confidence_delta",
+            "positive_learning.improvement",
+            "positive_learning.to_dict",
+            "sufficient.requires_learning",
+            "uncertain.requires_learning",
+            "unknown.requires_learning"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Orchestration",
+      "evidence_file_count": 0,
+      "evidence_files": [],
+      "relevant_modules": [],
+      "attribute_evidence": [
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "attributes": [
+            "self.learning.record_learning_cycle",
+            "super().cycle"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "attributes": [
+            "self.kernel",
+            "self.kernel.emit",
+            "self.kernel.event_bus",
+            "self.kernel.event_bus.history",
+            "self.kernel.mode",
+            "self.kernel.mode.value",
+            "self.kernel.set_mode"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "self.self_model.increment_cycles",
+            "workspace.cycle_id"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "attributes": [
+            "kernel.snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "attributes": [
+            "self.self_model.increment_cycles"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "self.self_model.increment_cycles",
+            "workspace.cycle_id"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "attributes": [
+            "self.cycle_id"
+          ]
+        },
+        {
+          "file": "interfaces/cli/autonomous_cycle.py",
+          "attributes": [
+            "cycle.run"
+          ]
+        },
+        {
+          "file": "run_digital_todd.py",
+          "attributes": [
+            "todd.cycle"
+          ]
+        },
+        {
+          "file": "runtime/autonomous_cycle/cycle.py",
+          "attributes": [
+            "self.cycle_dir",
+            "self.cycle_dir.mkdir"
+          ]
+        },
+        {
+          "file": "runtime/research/research_loop.py",
+          "attributes": [
+            "self.cycle_dir",
+            "self.cycle_dir.mkdir"
+          ]
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "attributes": [
+            "engine.record_learning_cycle"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "attributes": [
+            "todd.cycle"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "attributes": [
+            "todd.cycle"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Runtime",
+      "evidence_file_count": 0,
+      "evidence_files": [],
+      "relevant_modules": [],
+      "attribute_evidence": [
+        {
+          "file": "core/world/world_state.py",
+          "attributes": [
+            "self.domain"
+          ]
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "attributes": [
+            "unittest.main"
+          ]
+        },
+        {
+          "file": "tests/test_adaptive_learning_compatibility.py",
+          "attributes": [
+            "unittest.main"
+          ]
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "attributes": [
+            "unittest.main"
+          ]
+        },
+        {
+          "file": "tests/test_grounded_reasoning.py",
+          "attributes": [
+            "unittest.main"
+          ]
+        },
+        {
+          "file": "tests/test_metacognitive_integration.py",
+          "attributes": [
+            "unittest.main"
+          ]
+        },
+        {
+          "file": "tests/test_persistent_continuity.py",
+          "attributes": [
+            "unittest.main"
+          ]
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "attributes": [
+            "unittest.main"
+          ]
+        }
+      ],
+      "persistence_evidence": [],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    },
+    {
+      "contract": "Persistence",
+      "evidence_file_count": 22,
+      "evidence_files": [
+        "core/cognitive_os/grounded_orchestrator.py",
+        "core/cognitive_os/health.py",
+        "core/cognitive_os/semantic_orchestrator.py",
+        "core/cognitive_os/workspace/cognitive_workspace.py",
+        "core/cognitive_state/manager.py",
+        "core/cognitive_state/store.py",
+        "core/epistemic/memory.py",
+        "core/genesis_state/persistence.py",
+        "core/goals/goal_memory.py",
+        "core/identity/genesis_identity.py",
+        "core/knowledge/entities/entity_registry.py",
+        "core/knowledge/graph/knowledge_graph.py",
+        "core/learning/adaptive_learning.py",
+        "core/lineage/genesis_beacon.py",
+        "core/memory/persistent_memory.py",
+        "core/self_model/model.py",
+        "core/self_model/persistent_self_model.py",
+        "tests/test_build_002_6r19.py",
+        "tests/test_build_002_6r19_pytest.py",
+        "tests/test_build_002_6r20.py",
+        "tests/test_build_002_6r20_pytest.py",
+        "tests/test_semantic_workspace.py"
+      ],
+      "relevant_modules": [
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "GroundedSemanticOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.goals.goal_memory",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.reasoning.grounded_reasoning",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 8,
+          "matched_terms": [
+            "snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "health_snapshot"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.kernel"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.status"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 1,
+          "matched_terms": [
+            "snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "SemanticCognitiveOrchestrator"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.cognitive_state.manager",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph",
+            "core.memory.persistent_memory",
+            "core.self_model.persistent_self_model"
+          ],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator"
+          ],
+          "consumer_count": 1,
+          "dependency_count": 6,
+          "matched_terms": [
+            "snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "architectural_zone": "COGNITIVE_OS",
+          "public_symbols": [
+            "CognitiveWorkspace"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.semantic_orchestrator",
+            "tests.test_adaptive_learning",
+            "tests.test_adaptive_learning_compatibility",
+            "tests.test_metacognitive_integration",
+            "tests.test_semantic_workspace"
+          ],
+          "consumer_count": 6,
+          "dependency_count": 0,
+          "matched_terms": [
+            "snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "architectural_zone": "COGNITIVE_STATE",
+          "public_symbols": [
+            "CognitiveStateManager"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.orchestrator",
+            "core.cognitive_os.semantic_orchestrator"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "architectural_zone": "COGNITIVE_STATE",
+          "public_symbols": [
+            "CognitiveStateStore"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_state.state"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 1,
+          "matched_terms": [
+            "save"
+          ]
+        },
+        {
+          "file": "core/epistemic/memory.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "PersistentEpistemicMemory"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "GenesisStatePersistence"
+          ],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state"
+          ],
+          "internal_consumers": [
+            "tests.test_build_002_6r19",
+            "tests.test_build_002_6r19_pytest",
+            "tests.test_build_002_6r20",
+            "tests.test_build_002_6r20_pytest"
+          ],
+          "consumer_count": 4,
+          "dependency_count": 1,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "core/goals/goal_memory.py",
+          "architectural_zone": "GOALS",
+          "public_symbols": [
+            "GoalMemory"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "tests.test_grounded_reasoning"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "core/identity/genesis_identity.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "GenesisIdentity",
+            "utc_now"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "runtime.autonomous_cycle.cycle",
+            "tests.test_build_002_6r19",
+            "tests.test_build_002_6r19_pytest",
+            "tests.test_build_002_6r20",
+            "tests.test_build_002_6r20_pytest"
+          ],
+          "consumer_count": 5,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load"
+          ]
+        },
+        {
+          "file": "core/knowledge/entities/entity_registry.py",
+          "architectural_zone": "KNOWLEDGE",
+          "public_symbols": [
+            "EntityRegistry"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.semantic_orchestrator",
+            "tests.test_semantic_workspace"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load"
+          ]
+        },
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "architectural_zone": "KNOWLEDGE",
+          "public_symbols": [
+            "KnowledgeGraph"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.semantic_orchestrator",
+            "tests.test_semantic_workspace"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load"
+          ]
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "AdaptiveLearningEngine"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.adaptive_orchestrator",
+            "tests.test_adaptive_learning"
+          ],
+          "consumer_count": 2,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "core/lineage/genesis_beacon.py",
+          "architectural_zone": "CORE",
+          "public_symbols": [
+            "GenesisBeacon"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "runtime.research.research_loop",
+            "tests.test_build_002_6r20",
+            "tests.test_build_002_6r20_pytest"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load"
+          ]
+        },
+        {
+          "file": "core/memory/persistent_memory.py",
+          "architectural_zone": "MEMORY",
+          "public_symbols": [
+            "PersistentMemory"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.orchestrator",
+            "core.cognitive_os.semantic_orchestrator",
+            "tests.test_persistent_continuity"
+          ],
+          "consumer_count": 4,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load"
+          ]
+        },
+        {
+          "file": "core/self_model/model.py",
+          "architectural_zone": "SELF_MODEL",
+          "public_symbols": [
+            "SelfModel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 0,
+          "matched_terms": [
+            "snapshot"
+          ]
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "architectural_zone": "SELF_MODEL",
+          "public_symbols": [
+            "PersistentSelfModel"
+          ],
+          "internal_dependencies": [],
+          "internal_consumers": [
+            "core.cognitive_os.grounded_orchestrator",
+            "core.cognitive_os.orchestrator",
+            "core.cognitive_os.semantic_orchestrator"
+          ],
+          "consumer_count": 3,
+          "dependency_count": 0,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state",
+            "core.genesis_state.persistence",
+            "core.genesis_state.transition",
+            "core.identity.genesis_identity"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 4,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19_pytest.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "test_build_002_6r19_continuity"
+          ],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state",
+            "core.genesis_state.persistence",
+            "core.identity.genesis_identity"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 3,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state",
+            "core.genesis_state.persistence",
+            "core.genesis_state.transition",
+            "core.identity.genesis_identity",
+            "core.lineage.genesis_beacon",
+            "core.lineage.instance_lineage",
+            "core.lineage.lineage_validator"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 7,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "test_build_002_6r20_multi_instance_lineage"
+          ],
+          "internal_dependencies": [
+            "core.genesis_state.genesis_state",
+            "core.genesis_state.persistence",
+            "core.genesis_state.transition",
+            "core.identity.genesis_identity",
+            "core.lineage.genesis_beacon",
+            "core.lineage.instance_lineage",
+            "core.lineage.lineage_validator"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 7,
+          "matched_terms": [
+            "load",
+            "save"
+          ]
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "architectural_zone": "TEST",
+          "public_symbols": [
+            "TestSemanticWorkspace"
+          ],
+          "internal_dependencies": [
+            "core.cognitive_os.workspace.cognitive_workspace",
+            "core.knowledge.entities.entity_registry",
+            "core.knowledge.graph.knowledge_graph"
+          ],
+          "internal_consumers": [],
+          "consumer_count": 0,
+          "dependency_count": 3,
+          "matched_terms": [
+            "snapshot"
+          ]
+        }
+      ],
+      "attribute_evidence": [
+        {
+          "file": "core/cognition/contradiction_engine.py",
+          "attributes": [
+            "json.loads"
+          ]
+        },
+        {
+          "file": "core/cognition/hypothesis_engine.py",
+          "attributes": [
+            "json.loads",
+            "self._save"
+          ]
+        },
+        {
+          "file": "core/cognition/uncertainty_engine.py",
+          "attributes": [
+            "json.loads"
+          ]
+        },
+        {
+          "file": "core/cognitive_ledger/ledger.py",
+          "attributes": [
+            "json.loads"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "attributes": [
+            "self.memory.save_trace"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/events.py",
+          "attributes": [
+            "self.payload"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "attributes": [
+            "self.memory.save_episode",
+            "self.memory.save_trace",
+            "workspace.snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "attributes": [
+            "kernel.snapshot",
+            "snapshot.events_processed",
+            "snapshot.mode",
+            "snapshot.previous_mode",
+            "snapshot.version"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "attributes": [
+            "self.memory.save_episode",
+            "self.memory.save_trace"
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "attributes": [
+            "self.memory.save_episode",
+            "self.memory.save_trace",
+            "workspace.snapshot"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "attributes": [
+            "json.load",
+            "self.load",
+            "self.save"
+          ]
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "attributes": [
+            "json.loads"
+          ]
+        },
+        {
+          "file": "core/epistemic/memory.py",
+          "attributes": [
+            "json.load"
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "attributes": [
+            "hashlib.sha256(payload.encode('utf-8')).hexdigest",
+            "payload.encode"
+          ]
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "attributes": [
+            "json.load",
+            "payload.pop"
+          ]
+        },
+        {
+          "file": "core/goals/goal_memory.py",
+          "attributes": [
+            "json.load",
+            "self.load",
+            "self.save"
+          ]
+        },
+        {
+          "file": "core/identity/genesis_identity.py",
+          "attributes": [
+            "json.load",
+            "self._load_or_create",
+            "self._save"
+          ]
+        },
+        {
+          "file": "core/knowledge/entities/entity_registry.py",
+          "attributes": [
+            "json.load",
+            "self._load",
+            "self._save"
+          ]
+        },
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "attributes": [
+            "json.load",
+            "self._load",
+            "self._save"
+          ]
+        },
+        {
+          "file": "core/knowledge_graph/graph.py",
+          "attributes": [
+            "json.loads"
+          ]
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "attributes": [
+            "json.load",
+            "self._load",
+            "self.save"
+          ]
+        },
+        {
+          "file": "core/lineage/genesis_beacon.py",
+          "attributes": [
+            "json.load"
+          ]
+        },
+        {
+          "file": "core/memory/persistent_memory.py",
+          "attributes": [
+            "json.load",
+            "json.loads",
+            "self._load_semantic",
+            "self._save_semantic",
+            "self.load_episodes"
+          ]
+        },
+        {
+          "file": "core/reality/error_engine.py",
+          "attributes": [
+            "json.loads"
+          ]
+        },
+        {
+          "file": "core/reality/prediction_engine.py",
+          "attributes": [
+            "json.loads"
+          ]
+        },
+        {
+          "file": "core/self_correction/correction_engine.py",
+          "attributes": [
+            "json.loads",
+            "self.load_corrections"
+          ]
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "attributes": [
+            "json.load",
+            "self._load",
+            "self.save"
+          ]
+        },
+        {
+          "file": "run_digital_todd.py",
+          "attributes": [
+            "todd.corrections.load_corrections"
+          ]
+        },
+        {
+          "file": "runtime/autonomous_cycle/cycle.py",
+          "attributes": [
+            "self.portal.save_scan"
+          ]
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "attributes": [
+            "engine.load_corrections"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "attributes": [
+            "persistence.save",
+            "persistence_2.load",
+            "persistence_2.save"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19_pytest.py",
+          "attributes": [
+            "persistence.save",
+            "persistence_2.load"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "attributes": [
+            "persistence_a.save",
+            "persistence_a_recovery.load",
+            "persistence_b.load",
+            "persistence_b.save"
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "attributes": [
+            "persistence_a.save",
+            "persistence_a_recovery.load",
+            "persistence_b.load",
+            "persistence_b.save"
+          ]
+        },
+        {
+          "file": "tests/test_persistent_continuity.py",
+          "attributes": [
+            "memory.save_episode",
+            "memory2.load_episodes"
+          ]
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "attributes": [
+            "workspace.snapshot"
+          ]
+        }
+      ],
+      "persistence_evidence": [
+        {
+          "file": "audit_baseline.py",
+          "operations": [
+            {
+              "operation": "Path('audit_report.json').write_text",
+              "line": 242
+            },
+            {
+              "operation": "Path('audit_report.md').write_text",
+              "line": 274
+            },
+            {
+              "operation": "filepath.read_text",
+              "line": 55
+            },
+            {
+              "operation": "json.dumps",
+              "line": 242
+            },
+            {
+              "operation": "f.read_text(encoding='utf-8', errors='replace').splitlines",
+              "line": 125
+            },
+            {
+              "operation": "f.read_text",
+              "line": 125
+            }
+          ]
+        },
+        {
+          "file": "core/absence/absence_engine.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 67
+            },
+            {
+              "operation": "json.dumps",
+              "line": 68
+            }
+          ]
+        },
+        {
+          "file": "core/cognition/contradiction_engine.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 67
+            },
+            {
+              "operation": "json.dumps",
+              "line": 68
+            },
+            {
+              "operation": "json.loads",
+              "line": 96
+            }
+          ]
+        },
+        {
+          "file": "core/cognition/curiosity_engine.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 71
+            },
+            {
+              "operation": "json.dumps",
+              "line": 72
+            }
+          ]
+        },
+        {
+          "file": "core/cognition/hypothesis_engine.py",
+          "operations": [
+            {
+              "operation": "self._save",
+              "line": 65
+            },
+            {
+              "operation": "self._save",
+              "line": 114
+            },
+            {
+              "operation": "f.write",
+              "line": 155
+            },
+            {
+              "operation": "json.dumps",
+              "line": 156
+            },
+            {
+              "operation": "json.loads",
+              "line": 139
+            }
+          ]
+        },
+        {
+          "file": "core/cognition/uncertainty_engine.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 67
+            },
+            {
+              "operation": "json.dumps",
+              "line": 68
+            },
+            {
+              "operation": "json.loads",
+              "line": 96
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_ledger/ledger.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 24
+            },
+            {
+              "operation": "json.dumps",
+              "line": 24
+            },
+            {
+              "operation": "json.loads",
+              "line": 42
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "operations": [
+            {
+              "operation": "self.memory.save_trace",
+              "line": 286
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "operations": [
+            {
+              "operation": "PersistentMemory",
+              "line": 60
+            },
+            {
+              "operation": "PersistentSelfModel",
+              "line": 64
+            },
+            {
+              "operation": "self.memory.save_episode",
+              "line": 1285
+            },
+            {
+              "operation": "self.memory.save_trace",
+              "line": 1449
+            },
+            {
+              "operation": "workspace.snapshot",
+              "line": 1436
+            },
+            {
+              "operation": "workspace.snapshot",
+              "line": 1403
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "operations": [
+            {
+              "operation": "kernel.snapshot",
+              "line": 13
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "operations": [
+            {
+              "operation": "PersistentMemory",
+              "line": 43
+            },
+            {
+              "operation": "PersistentSelfModel",
+              "line": 47
+            },
+            {
+              "operation": "self.memory.save_episode",
+              "line": 463
+            },
+            {
+              "operation": "self.memory.save_trace",
+              "line": 635
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "operations": [
+            {
+              "operation": "PersistentMemory",
+              "line": 65
+            },
+            {
+              "operation": "PersistentSelfModel",
+              "line": 69
+            },
+            {
+              "operation": "self.memory.save_episode",
+              "line": 967
+            },
+            {
+              "operation": "self.memory.save_trace",
+              "line": 1083
+            },
+            {
+              "operation": "workspace.snapshot",
+              "line": 1074
+            },
+            {
+              "operation": "workspace.snapshot",
+              "line": 1048
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_os/status.py",
+          "operations": [
+            {
+              "operation": "health_snapshot",
+              "line": 12
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "operations": [
+            {
+              "operation": "self.load",
+              "line": 23
+            },
+            {
+              "operation": "self.save",
+              "line": 79
+            },
+            {
+              "operation": "json.dump",
+              "line": 88
+            },
+            {
+              "operation": "json.load",
+              "line": 57
+            }
+          ]
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 41
+            },
+            {
+              "operation": "json.loads",
+              "line": 75
+            },
+            {
+              "operation": "json.dumps",
+              "line": 42
+            }
+          ]
+        },
+        {
+          "file": "core/epistemic/memory.py",
+          "operations": [
+            {
+              "operation": "json.dumps",
+              "line": 59
+            },
+            {
+              "operation": "temporary.write",
+              "line": 72
+            },
+            {
+              "operation": "json.load",
+              "line": 97
+            }
+          ]
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "operations": [
+            {
+              "operation": "json.dumps",
+              "line": 179
+            },
+            {
+              "operation": "hashlib.sha256(payload.encode('utf-8')).hexdigest",
+              "line": 189
+            },
+            {
+              "operation": "payload.encode",
+              "line": 190
+            }
+          ]
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "operations": [
+            {
+              "operation": "json.dumps",
+              "line": 46
+            },
+            {
+              "operation": "payload.pop",
+              "line": 103
+            },
+            {
+              "operation": "temporary.write",
+              "line": 60
+            },
+            {
+              "operation": "json.load",
+              "line": 89
+            }
+          ]
+        },
+        {
+          "file": "core/goals/goal_memory.py",
+          "operations": [
+            {
+              "operation": "self.load",
+              "line": 37
+            },
+            {
+              "operation": "self.save",
+              "line": 171
+            },
+            {
+              "operation": "json.dump",
+              "line": 91
+            },
+            {
+              "operation": "json.load",
+              "line": 58
+            },
+            {
+              "operation": "self.save",
+              "line": 134
+            },
+            {
+              "operation": "self.save",
+              "line": 308
+            }
+          ]
+        },
+        {
+          "file": "core/identity/genesis_identity.py",
+          "operations": [
+            {
+              "operation": "self._load_or_create",
+              "line": 28
+            },
+            {
+              "operation": "self._save",
+              "line": 84
+            },
+            {
+              "operation": "json.dump",
+              "line": 96
+            },
+            {
+              "operation": "json.load",
+              "line": 40
+            }
+          ]
+        },
+        {
+          "file": "core/knowledge/entities/entity_registry.py",
+          "operations": [
+            {
+              "operation": "self._load",
+              "line": 40
+            },
+            {
+              "operation": "self._save",
+              "line": 198
+            },
+            {
+              "operation": "json.dump",
+              "line": 83
+            },
+            {
+              "operation": "json.load",
+              "line": 61
+            }
+          ]
+        },
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "operations": [
+            {
+              "operation": "self._load",
+              "line": 40
+            },
+            {
+              "operation": "self._save",
+              "line": 173
+            },
+            {
+              "operation": "self._save",
+              "line": 213
+            },
+            {
+              "operation": "self._save",
+              "line": 376
+            },
+            {
+              "operation": "json.dump",
+              "line": 103
+            },
+            {
+              "operation": "json.load",
+              "line": 72
+            }
+          ]
+        },
+        {
+          "file": "core/knowledge_graph/graph.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 89
+            },
+            {
+              "operation": "json.dumps(record, ensure_ascii=False).lower",
+              "line": 132
+            },
+            {
+              "operation": "json.dumps",
+              "line": 90
+            },
+            {
+              "operation": "json.dumps",
+              "line": 132
+            },
+            {
+              "operation": "json.loads",
+              "line": 118
+            }
+          ]
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "operations": [
+            {
+              "operation": "self._load",
+              "line": 38
+            },
+            {
+              "operation": "self.save",
+              "line": 177
+            },
+            {
+              "operation": "self.save",
+              "line": 272
+            },
+            {
+              "operation": "self.save",
+              "line": 337
+            },
+            {
+              "operation": "self.save",
+              "line": 380
+            },
+            {
+              "operation": "self.save",
+              "line": 410
+            },
+            {
+              "operation": "self.save",
+              "line": 459
+            },
+            {
+              "operation": "json.dump",
+              "line": 114
+            },
+            {
+              "operation": "json.load",
+              "line": 84
+            }
+          ]
+        },
+        {
+          "file": "core/lineage/genesis_beacon.py",
+          "operations": [
+            {
+              "operation": "self.identity_path.read_bytes",
+              "line": 28
+            },
+            {
+              "operation": "json.load",
+              "line": 46
+            }
+          ]
+        },
+        {
+          "file": "core/memory/persistent_memory.py",
+          "operations": [
+            {
+              "operation": "self._load_semantic",
+              "line": 48
+            },
+            {
+              "operation": "self._append_jsonl",
+              "line": 193
+            },
+            {
+              "operation": "self._read_jsonl",
+              "line": 202
+            },
+            {
+              "operation": "self.load_episodes",
+              "line": 223
+            },
+            {
+              "operation": "self._save_semantic",
+              "line": 333
+            },
+            {
+              "operation": "self._append_jsonl",
+              "line": 390
+            },
+            {
+              "operation": "file.write",
+              "line": 68
+            },
+            {
+              "operation": "json.dump",
+              "line": 152
+            },
+            {
+              "operation": "self._save_semantic",
+              "line": 381
+            },
+            {
+              "operation": "json.load",
+              "line": 127
+            },
+            {
+              "operation": "self.load_episodes",
+              "line": 401
+            },
+            {
+              "operation": "self._read_jsonl",
+              "line": 420
+            },
+            {
+              "operation": "json.dumps",
+              "line": 69
+            },
+            {
+              "operation": "json.loads",
+              "line": 102
+            }
+          ]
+        },
+        {
+          "file": "core/reality/error_engine.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 68
+            },
+            {
+              "operation": "json.dumps",
+              "line": 69
+            },
+            {
+              "operation": "json.loads",
+              "line": 97
+            }
+          ]
+        },
+        {
+          "file": "core/reality/prediction_engine.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 67
+            },
+            {
+              "operation": "json.dumps",
+              "line": 68
+            },
+            {
+              "operation": "json.loads",
+              "line": 96
+            }
+          ]
+        },
+        {
+          "file": "core/self_correction/correction_engine.py",
+          "operations": [
+            {
+              "operation": "self.load_corrections",
+              "line": 128
+            },
+            {
+              "operation": "file.write",
+              "line": 80
+            },
+            {
+              "operation": "json.dumps",
+              "line": 81
+            },
+            {
+              "operation": "json.loads",
+              "line": 114
+            }
+          ]
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "operations": [
+            {
+              "operation": "self._load",
+              "line": 24
+            },
+            {
+              "operation": "self.save",
+              "line": 134
+            },
+            {
+              "operation": "self.save",
+              "line": 142
+            },
+            {
+              "operation": "json.dump",
+              "line": 114
+            },
+            {
+              "operation": "json.load",
+              "line": 86
+            }
+          ]
+        },
+        {
+          "file": "run_digital_todd.py",
+          "operations": [
+            {
+              "operation": "todd.corrections.load_corrections",
+              "line": 315
+            }
+          ]
+        },
+        {
+          "file": "runtime/autonomous_cycle/cycle.py",
+          "operations": [
+            {
+              "operation": "self.portal.save_scan",
+              "line": 133
+            },
+            {
+              "operation": "json.dump",
+              "line": 299
+            }
+          ]
+        },
+        {
+          "file": "runtime/digital_todd_runtime.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 111
+            },
+            {
+              "operation": "f.write",
+              "line": 161
+            },
+            {
+              "operation": "f.write",
+              "line": 204
+            },
+            {
+              "operation": "json.dumps",
+              "line": 112
+            },
+            {
+              "operation": "json.dumps",
+              "line": 162
+            },
+            {
+              "operation": "json.dumps",
+              "line": 205
+            }
+          ]
+        },
+        {
+          "file": "runtime/portal/data_portal.py",
+          "operations": [
+            {
+              "operation": "f.write",
+              "line": 152
+            },
+            {
+              "operation": "f.read",
+              "line": 64
+            },
+            {
+              "operation": "json.dumps",
+              "line": 154
+            }
+          ]
+        },
+        {
+          "file": "runtime/research/research_loop.py",
+          "operations": [
+            {
+              "operation": "json.dump",
+              "line": 455
+            }
+          ]
+        },
+        {
+          "file": "tests/build_002_6/test_persistent_foundation.py",
+          "operations": [
+            {
+              "operation": "StateSnapshot",
+              "line": 97
+            },
+            {
+              "operation": "StateSnapshot",
+              "line": 130
+            }
+          ]
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "operations": [
+            {
+              "operation": "engine.load_corrections",
+              "line": 168
+            }
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "operations": [
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 137
+            },
+            {
+              "operation": "persistence.save",
+              "line": 141
+            },
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 221
+            },
+            {
+              "operation": "persistence_2.load",
+              "line": 226
+            },
+            {
+              "operation": "persistence_2.save",
+              "line": 377
+            },
+            {
+              "operation": "persistence_2.load",
+              "line": 404
+            }
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r19_pytest.py",
+          "operations": [
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 71
+            },
+            {
+              "operation": "persistence.save",
+              "line": 75
+            },
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 101
+            },
+            {
+              "operation": "persistence_2.load",
+              "line": 106
+            }
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "operations": [
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 183
+            },
+            {
+              "operation": "persistence_a.save",
+              "line": 188
+            },
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 338
+            },
+            {
+              "operation": "persistence_a_recovery.load",
+              "line": 345
+            },
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 448
+            },
+            {
+              "operation": "persistence_b.save",
+              "line": 454
+            },
+            {
+              "operation": "persistence_b.load",
+              "line": 561
+            }
+          ]
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "operations": [
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 139
+            },
+            {
+              "operation": "persistence_a.save",
+              "line": 144
+            },
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 235
+            },
+            {
+              "operation": "persistence_a_recovery.load",
+              "line": 241
+            },
+            {
+              "operation": "GenesisStatePersistence",
+              "line": 342
+            },
+            {
+              "operation": "persistence_b.save",
+              "line": 347
+            },
+            {
+              "operation": "persistence_b.load",
+              "line": 434
+            }
+          ]
+        },
+        {
+          "file": "tests/test_persistent_continuity.py",
+          "operations": [
+            {
+              "operation": "PersistentMemory",
+              "line": 18
+            },
+            {
+              "operation": "memory.save_episode",
+              "line": 22
+            },
+            {
+              "operation": "PersistentMemory",
+              "line": 37
+            },
+            {
+              "operation": "memory2.load_episodes",
+              "line": 42
+            },
+            {
+              "operation": "PersistentMemory",
+              "line": 62
+            },
+            {
+              "operation": "PersistentMemory",
+              "line": 71
+            }
+          ]
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "operations": [
+            {
+              "operation": "workspace.snapshot",
+              "line": 107
+            }
+          ]
+        }
+      ],
+      "test_import_evidence": [
+        "core.cognitive_os.kernel",
+        "core.cognitive_os.workspace.cognitive_workspace",
+        "core.contradiction.contradiction_engine",
+        "core.epistemic.contradiction",
+        "core.epistemic.evidence",
+        "core.epistemic.gap_detector",
+        "core.epistemic.information_value",
+        "core.epistemic.inquiry",
+        "core.epistemic.learning",
+        "core.epistemic.loop",
+        "core.epistemic.prioritisation",
+        "core.epistemic.research",
+        "core.epistemic.state",
+        "core.epistemic.verification",
+        "core.evidence.evidence_engine",
+        "core.genesis_state.genesis_state",
+        "core.genesis_state.persistence",
+        "core.genesis_state.transition",
+        "core.goals.goal_memory",
+        "core.identity.genesis_identity",
+        "core.identity.identity",
+        "core.knowledge.entities.entity_registry",
+        "core.knowledge.graph.knowledge_graph",
+        "core.learning.adaptive_learning",
+        "core.lineage.genesis_beacon",
+        "core.lineage.instance_lineage",
+        "core.lineage.lineage_validator",
+        "core.mathematics.information",
+        "core.mathematics.probability",
+        "core.mathematics.statistics",
+        "core.memory.persistent_memory",
+        "core.metacognition.monitor",
+        "core.provenance.record",
+        "core.reasoning.grounded_reasoning",
+        "core.science.experiment",
+        "core.science.hypothesis",
+        "core.science.measurement",
+        "core.self_correction.correction_engine",
+        "core.state.state_snapshot",
+        "core.state.transition",
+        "core.world.world_state",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "unittest"
+      ],
+      "canonical_owner": "UNRESOLVED",
+      "provider_candidates": [],
+      "consumer_candidates": [],
+      "ownership_confidence": "NOT_ASSESSED",
+      "design_status": "EVIDENCE_ONLY"
+    }
+  ]
+}

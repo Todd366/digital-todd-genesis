@@ -1,0 +1,4370 @@
+{
+  "generated_at": "2026-07-29T07:29:37.306188+00:00",
+  "phase": "2C.4R1",
+  "title": "Canonical Ownership Decision Matrix",
+  "policy": "Evidence ranks candidates but does not automatically select canonical ownership.",
+  "automatic_owner_selection": false,
+  "implementation_modification_allowed": false,
+  "deletion_allowed": false,
+  "rows": [
+    {
+      "contract": "Cognitive Event",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 7,
+      "ranked_candidates": [
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "ownership_score": 7,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "EVENT_RELATED_PUBLIC_SYMBOL",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/kernel.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "CognitiveEvent"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/event_bus.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "EVENT_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/event_bus.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "EventBus"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/learning.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "EVENT_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/epistemic/learning.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "LearningEvent"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "EVENT_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_cognitive_kernel.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "test_kernel_emits_events"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/genesis_state/genesis_state.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/cycle.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_cognitive_kernel_unittest.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 7,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 4,
+      "conflicts": [
+        {
+          "contract": "Cognitive Event",
+          "file": "core/cognitive_os/kernel.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 1,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive Event",
+          "file": "core/genesis_state/genesis_state.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive Event",
+          "file": "core/cognitive_os/cycle.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive Event",
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Cognitive State",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 35,
+      "ranked_candidates": [
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "ownership_score": 7,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT",
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/kernel.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "CognitiveState"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "ownership_score": 6,
+          "ownership_reasons": [
+            "HIGH_CONSUMER_COUNT",
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/genesis_state/genesis_state.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "GenesisState"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/health.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "health_snapshot"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/state_machine.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "CognitiveStateMachine"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_state/manager.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "CognitiveStateManager"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_state/store.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "CognitiveStateStore"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/state.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/epistemic/state.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "EpistemicState"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/genesis_state/persistence.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "GenesisStatePersistence"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "ownership_score": 3,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/grounded_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/semantic_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "runtime/conversation/engine.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/self_dialogue/debate.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "runtime/self_dialogue/debate.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/build_002_6/test_persistent_foundation.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/build_002_6/test_persistent_foundation.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE",
+                "NO_PUBLIC_SYMBOL_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_build_002_6r20.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE",
+                "NO_PUBLIC_SYMBOL_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_build_002_6r20_pytest.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_epistemic_learning_loop.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_ledger/entries.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_ledger/entries.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_trace/trace.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_trace/trace.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/gap_detector.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/epistemic/gap_detector.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/inquiry.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/epistemic/inquiry.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/memory.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/epistemic/memory.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/research.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/epistemic/research.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/goals/goal_memory.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/goals/goal_memory.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/learning/adaptive_learning.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/lineage/lineage_validator.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/lineage/lineage_validator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/reality_boundary/model.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/reality_boundary/model.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "RealityStatus"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/science/experiment.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/science/experiment.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_model/model.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/self_model/model.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/self_model/persistent_self_model.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "run_digital_todd.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "run_digital_todd.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_adaptive_learning.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_build_002_6r19.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE",
+                "NO_PUBLIC_SYMBOL_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_semantic_workspace.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 35,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 27,
+      "conflicts": [
+        {
+          "contract": "Cognitive State",
+          "file": "core/cognitive_os/kernel.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 1,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/cognitive_os/orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "runtime/conversation/engine.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "runtime/self_dialogue/debate.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "tests/build_002_6/test_persistent_foundation.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE",
+            "NO_PUBLIC_SYMBOL_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "tests/test_build_002_6r20.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE",
+            "NO_PUBLIC_SYMBOL_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "tests/test_epistemic_learning_loop.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/cognitive_ledger/entries.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/cognitive_trace/trace.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/epistemic/gap_detector.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/epistemic/inquiry.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/epistemic/memory.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/epistemic/research.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/goals/goal_memory.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/learning/adaptive_learning.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/lineage/lineage_validator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/science/experiment.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/self_model/model.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "core/self_model/persistent_self_model.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "run_digital_todd.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "tests/test_adaptive_learning.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "tests/test_build_002_6r19.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE",
+            "NO_PUBLIC_SYMBOL_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive State",
+          "file": "tests/test_semantic_workspace.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Cognitive Mode",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 3,
+      "ranked_candidates": [
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "MODE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/state_machine.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "CognitiveMode"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/cycle.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/health.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 3,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 2,
+      "conflicts": [
+        {
+          "contract": "Cognitive Mode",
+          "file": "core/cognitive_os/cycle.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Cognitive Mode",
+          "file": "core/cognitive_os/health.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Memory",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 6,
+      "ranked_candidates": [
+        {
+          "file": "tests/test_persistent_continuity.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "MEMORY_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_persistent_continuity.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "TestPersistentMemory"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "ownership_score": 3,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/kernel.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/adaptive_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/grounded_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/semantic_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 6,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 5,
+      "conflicts": [
+        {
+          "contract": "Memory",
+          "file": "core/cognitive_os/kernel.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Memory",
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Memory",
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Memory",
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Memory",
+          "file": "core/cognitive_os/orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Knowledge",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 9,
+      "ranked_candidates": [
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "KNOWLEDGE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/knowledge/graph/knowledge_graph.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "KnowledgeGraph"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/grounded_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/semantic_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/genesis_state/genesis_state.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "runtime/conversation/engine.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_ledger/entries.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_ledger/entries.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_ledger/versions.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_ledger/versions.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/state/state_snapshot.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/state/state_snapshot.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_grounded_reasoning.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_grounded_reasoning.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 9,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 8,
+      "conflicts": [
+        {
+          "contract": "Knowledge",
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Knowledge",
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Knowledge",
+          "file": "core/genesis_state/genesis_state.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Knowledge",
+          "file": "runtime/conversation/engine.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Knowledge",
+          "file": "core/cognitive_ledger/entries.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Knowledge",
+          "file": "core/cognitive_ledger/versions.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Knowledge",
+          "file": "core/state/state_snapshot.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Knowledge",
+          "file": "tests/test_grounded_reasoning.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Reasoning",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 11,
+      "ranked_candidates": [
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "ownership_score": 3,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/kernel.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/grounded_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/semantic_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/absence/absence_engine.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/absence/absence_engine.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognition/contradiction_engine.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognition/contradiction_engine.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognition/curiosity_engine.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognition/curiosity_engine.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognition/hypothesis_engine.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognition/hypothesis_engine.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/state.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_state/state.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_correction/correction_engine.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/self_correction/correction_engine.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/state/transition.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/state/transition.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 11,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 11,
+      "conflicts": [
+        {
+          "contract": "Reasoning",
+          "file": "core/cognitive_os/kernel.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/cognitive_os/orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/absence/absence_engine.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/cognition/contradiction_engine.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/cognition/curiosity_engine.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/cognition/hypothesis_engine.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/cognitive_state/state.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/self_correction/correction_engine.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reasoning",
+          "file": "core/state/transition.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Reflection",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 9,
+      "ranked_candidates": [
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "ownership_score": 7,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT",
+            "REFLECTION_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/kernel.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "ownership_score": 3,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/grounded_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/semantic_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/cycle.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/digital_todd_runtime.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "runtime/digital_todd_runtime.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_cognitive_kernel.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_cognitive_kernel_unittest.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 9,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 9,
+      "conflicts": [
+        {
+          "contract": "Reflection",
+          "file": "core/cognitive_os/kernel.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reflection",
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reflection",
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reflection",
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reflection",
+          "file": "core/cognitive_os/cycle.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reflection",
+          "file": "core/cognitive_os/orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reflection",
+          "file": "runtime/digital_todd_runtime.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reflection",
+          "file": "tests/test_cognitive_kernel.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Reflection",
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Learning",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 10,
+      "ranked_candidates": [
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "ownership_score": 6,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT",
+            "LEARNING_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/adaptive_orchestrator.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "AdaptiveGroundedOrchestrator"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/loop.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "HIGH_DEPENDENCY_COUNT",
+            "LEARNING_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/epistemic/loop.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 1,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "EpistemicLearningLoop"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "HIGH_DEPENDENCY_COUNT",
+            "LEARNING_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_epistemic_learning_loop.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 2,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "test_epistemic_learning_loop"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "ownership_score": 3,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/kernel.py",
+              "compatibility_status": "ADAPTER_REQUIRED",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 5,
+              "evidence_gaps": [
+                "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/grounded_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/semantic_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/state_machine.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/digital_todd_runtime.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "runtime/digital_todd_runtime.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "run_digital_todd.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "run_digital_todd.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 10,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 7,
+      "conflicts": [
+        {
+          "contract": "Learning",
+          "file": "core/cognitive_os/kernel.py",
+          "compatibility_status": "ADAPTER_REQUIRED",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 5,
+          "evidence_gaps": [
+            "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Learning",
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Learning",
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Learning",
+          "file": "core/cognitive_os/orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Learning",
+          "file": "core/cognitive_os/state_machine.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Learning",
+          "file": "runtime/digital_todd_runtime.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Learning",
+          "file": "run_digital_todd.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Orchestration",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 0,
+      "ranked_candidates": [],
+      "compatibility_summary": {
+        "candidate_records": 0,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 0,
+      "conflicts": [],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Runtime",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 0,
+      "ranked_candidates": [],
+      "compatibility_summary": {
+        "candidate_records": 0,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 0,
+      "conflicts": [],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "contract": "Persistence",
+      "current_status": "UNRESOLVED",
+      "proposed_owner": "UNRESOLVED",
+      "confidence": "NOT_ASSESSED",
+      "decision_basis": "Human architectural review required.",
+      "candidate_count": 22,
+      "ranked_candidates": [
+        {
+          "file": "core/cognitive_os/health.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/health.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 3,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED",
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "health_snapshot"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/memory/persistent_memory.py",
+          "ownership_score": 5,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/memory/persistent_memory.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 4,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED",
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "PersistentMemory"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/memory.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/epistemic/memory.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 3,
+              "evidence": [
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED",
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "PersistentEpistemicMemory"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/genesis_state/persistence.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 4,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED",
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "GenesisStatePersistence"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "ownership_score": 4,
+          "ownership_reasons": [
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/self_model/persistent_self_model.py",
+              "compatibility_status": "PARTIALLY_COMPATIBLE",
+              "compatibility_score": 4,
+              "evidence": [
+                "CONTRACT_RELEVANT_FILE_PATH",
+                "CONTRACT_RELEVANT_SYMBOLS_OBSERVED",
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [
+                "PersistentSelfModel"
+              ],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "ownership_score": 3,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE",
+                "NO_PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/grounded_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_os/semantic_orchestrator.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/identity/genesis_identity.py",
+          "ownership_score": 2,
+          "ownership_reasons": [
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/identity/genesis_identity.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/knowledge/entities/entity_registry.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/knowledge/entities/entity_registry.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "core/knowledge/graph/knowledge_graph.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_build_002_6r20.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE",
+                "NO_PUBLIC_SYMBOL_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "ownership_score": 1,
+          "ownership_reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_build_002_6r20_pytest.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_state/manager.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/cognitive_state/store.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/goals/goal_memory.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/goals/goal_memory.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/learning/adaptive_learning.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/lineage/genesis_beacon.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/lineage/genesis_beacon.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_model/model.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "core/self_model/model.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 0,
+              "evidence": [],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE",
+                "NO_PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_build_002_6r19.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE",
+                "NO_PUBLIC_SYMBOL_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r19_pytest.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_build_002_6r19_pytest.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "ownership_score": 0,
+          "ownership_reasons": [],
+          "compatibility_evidence": [
+            {
+              "file": "tests/test_semantic_workspace.py",
+              "compatibility_status": "UNKNOWN",
+              "compatibility_score": 2,
+              "evidence": [
+                "PERSISTENCE_OPERATIONS_OBSERVED"
+              ],
+              "observed_contract_symbols": [],
+              "observed_required_operations": [],
+              "interface_mismatch_count": 0,
+              "evidence_gaps": [
+                "NO_DEEP_CONTRACT_INSPECTION",
+                "NO_FUNCTION_SIGNATURE_EVIDENCE"
+              ],
+              "candidate_only": true,
+              "canonical_owner_selected": false
+            }
+          ],
+          "review_status": "CANDIDATE_ONLY"
+        }
+      ],
+      "compatibility_summary": {
+        "candidate_records": 22,
+        "compatible": 0,
+        "partially_compatible": 0,
+        "incompatible": 0
+      },
+      "conflict_count": 17,
+      "conflicts": [
+        {
+          "contract": "Persistence",
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE",
+            "NO_PERSISTENCE_OPERATIONS_OBSERVED"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/identity/genesis_identity.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/knowledge/entities/entity_registry.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "tests/test_build_002_6r20.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE",
+            "NO_PUBLIC_SYMBOL_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/cognitive_state/manager.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/cognitive_state/store.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/goals/goal_memory.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/learning/adaptive_learning.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/lineage/genesis_beacon.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "core/self_model/model.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 0,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE",
+            "NO_PERSISTENCE_OPERATIONS_OBSERVED"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "tests/test_build_002_6r19.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE",
+            "NO_PUBLIC_SYMBOL_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "tests/test_build_002_6r19_pytest.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        },
+        {
+          "contract": "Persistence",
+          "file": "tests/test_semantic_workspace.py",
+          "compatibility_status": "UNKNOWN",
+          "compatibility_score": 2,
+          "interface_mismatch_count": 0,
+          "evidence_gaps": [
+            "NO_DEEP_CONTRACT_INSPECTION",
+            "NO_FUNCTION_SIGNATURE_EVIDENCE"
+          ],
+          "decision": "UNRESOLVED",
+          "human_review_required": true
+        }
+      ],
+      "required_decisions": [
+        "Select canonical contract owner.",
+        "Confirm ownership boundary.",
+        "Confirm mutation authority.",
+        "Confirm event authority.",
+        "Confirm persistence authority.",
+        "Determine whether adapters are required.",
+        "Determine whether legacy implementations remain supported."
+      ],
+      "decision": "BLOCKED_PENDING_HUMAN_REVIEW"
+    }
+  ]
+}

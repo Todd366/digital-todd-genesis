@@ -1,0 +1,1216 @@
+{
+  "generated_at": "2026-07-29T07:40:05.697433+00:00",
+  "phase": "2C.5R1",
+  "title": "Human-Reviewed Ownership Decision Register",
+  "status": "OPEN_HUMAN_REVIEW",
+  "purpose": "Record explicit human architectural decisions for canonical contract ownership without automatically selecting implementations.",
+  "decision_policy": "No canonical owner, adapter, migration, modification, consolidation, or deletion is authorized automatically.",
+  "preservation_policy": {
+    "files_deleted": 0,
+    "files_renamed": 0,
+    "files_moved": 0,
+    "application_logic_modified": 0
+  },
+  "source_resolution": {
+    "cycle_kernel_artifact": "cycle_kernel_architectural_boundary_review.json",
+    "cycle_kernel_status": "BLOCKED_PENDING_HUMAN_REVIEW",
+    "conflict_records_loaded": 95
+  },
+  "contracts": [
+    {
+      "contract": "Cognitive Event",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 7,
+      "candidates": [
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "score": 7,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "EVENT_RELATED_PUBLIC_SYMBOL",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/event_bus.py",
+          "score": 5,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "EVENT_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/learning.py",
+          "score": 4,
+          "reasons": [
+            "EVENT_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "score": 4,
+          "reasons": [
+            "EVENT_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "score": 2,
+          "reasons": [
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 4,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Cognitive State",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 35,
+      "candidates": [
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "score": 7,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT",
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "score": 6,
+          "reasons": [
+            "HIGH_CONSUMER_COUNT",
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "score": 5,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "score": 5,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "score": 4,
+          "reasons": [
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "score": 4,
+          "reasons": [
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/state.py",
+          "score": 4,
+          "reasons": [
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "score": 4,
+          "reasons": [
+            "STATE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "score": 3,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/self_dialogue/debate.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/build_002_6/test_persistent_foundation.py",
+          "score": 1,
+          "reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "score": 1,
+          "reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "score": 1,
+          "reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "score": 1,
+          "reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_ledger/entries.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_trace/trace.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/gap_detector.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/inquiry.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/memory.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/research.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/goals/goal_memory.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/lineage/lineage_validator.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/reality_boundary/model.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/science/experiment.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_model/model.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "run_digital_todd.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_adaptive_learning.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 27,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Cognitive Mode",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 3,
+      "candidates": [
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "score": 5,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "MODE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/health.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 2,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Memory",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 6,
+      "candidates": [
+        {
+          "file": "tests/test_persistent_continuity.py",
+          "score": 4,
+          "reasons": [
+            "MEMORY_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "score": 3,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 5,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Knowledge",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 9,
+      "candidates": [
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "score": 5,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "KNOWLEDGE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/genesis_state.py",
+          "score": 2,
+          "reasons": [
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/conversation/engine.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_ledger/entries.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_ledger/versions.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/state/state_snapshot.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_grounded_reasoning.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 8,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Reasoning",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 11,
+      "candidates": [
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "score": 3,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/absence/absence_engine.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognition/contradiction_engine.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognition/curiosity_engine.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognition/hypothesis_engine.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/state.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_correction/correction_engine.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/state/transition.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 11,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Reflection",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 9,
+      "candidates": [
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "score": 7,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT",
+            "REFLECTION_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "score": 3,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/cycle.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/digital_todd_runtime.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_cognitive_kernel.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_cognitive_kernel_unittest.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 9,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Learning",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 10,
+      "candidates": [
+        {
+          "file": "core/cognitive_os/adaptive_orchestrator.py",
+          "score": 6,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT",
+            "LEARNING_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/loop.py",
+          "score": 5,
+          "reasons": [
+            "HIGH_DEPENDENCY_COUNT",
+            "LEARNING_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_epistemic_learning_loop.py",
+          "score": 5,
+          "reasons": [
+            "HIGH_DEPENDENCY_COUNT",
+            "LEARNING_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/kernel.py",
+          "score": 3,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/orchestrator.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/state_machine.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "runtime/digital_todd_runtime.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "run_digital_todd.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 7,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Orchestration",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 0,
+      "candidates": [],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 0,
+      "conflict_categories": [],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Runtime",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 0,
+      "candidates": [],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 0,
+      "conflict_categories": [],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    },
+    {
+      "contract": "Persistence",
+      "decision_status": "PENDING_HUMAN_DECISION",
+      "canonical_owner": "UNRESOLVED",
+      "ownership_confidence": "NOT_ASSESSED",
+      "automatic_owner_selection": false,
+      "human_review_required": true,
+      "candidate_count": 22,
+      "candidates": [
+        {
+          "file": "core/cognitive_os/health.py",
+          "score": 5,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/memory/persistent_memory.py",
+          "score": 5,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/epistemic/memory.py",
+          "score": 4,
+          "reasons": [
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/genesis_state/persistence.py",
+          "score": 4,
+          "reasons": [
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_model/persistent_self_model.py",
+          "score": 4,
+          "reasons": [
+            "PERSISTENCE_RELATED_PUBLIC_SYMBOL"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+          "score": 3,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/grounded_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_os/semantic_orchestrator.py",
+          "score": 2,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE",
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/identity/genesis_identity.py",
+          "score": 2,
+          "reasons": [
+            "HIGH_CONSUMER_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/knowledge/entities/entity_registry.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/knowledge/graph/knowledge_graph.py",
+          "score": 1,
+          "reasons": [
+            "ARCHITECTURAL_ZONE_RELEVANCE"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r20.py",
+          "score": 1,
+          "reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r20_pytest.py",
+          "score": 1,
+          "reasons": [
+            "HIGH_DEPENDENCY_COUNT"
+          ],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/manager.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/cognitive_state/store.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/goals/goal_memory.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/learning/adaptive_learning.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/lineage/genesis_beacon.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "core/self_model/model.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r19.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_build_002_6r19_pytest.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        },
+        {
+          "file": "tests/test_semantic_workspace.py",
+          "score": 0,
+          "reasons": [],
+          "status": "CANDIDATE_ONLY"
+        }
+      ],
+      "specification_status": "DRAFT_FOR_REVIEW",
+      "compatibility_status": "UNKNOWN",
+      "adapter_status": "UNKNOWN",
+      "boundary_status": "UNKNOWN",
+      "adapter_architecture_status": "UNKNOWN",
+      "unresolved_conflict_count": 17,
+      "conflict_categories": [
+        "UNSPECIFIED"
+      ],
+      "human_decision": "UNRESOLVED",
+      "selected_owner": null,
+      "selected_adapter": null,
+      "decision_rationale": null,
+      "decision_author": null,
+      "decision_timestamp": null,
+      "implementation_authorized": false,
+      "modification_authorized": false,
+      "deletion_authorized": false,
+      "migration_authorized": false,
+      "notes": "Human architectural review required before ownership, adapter selection, implementation migration, modification, consolidation, or deletion."
+    }
+  ],
+  "global_decision": {
+    "canonical_architecture": "UNRESOLVED",
+    "ownership_decisions_complete": false,
+    "adapter_decisions_complete": false,
+    "implementation_migration_authorized": false,
+    "cycle_kernel_resolution": "BLOCKED_PENDING_HUMAN_REVIEW"
+  }
+}

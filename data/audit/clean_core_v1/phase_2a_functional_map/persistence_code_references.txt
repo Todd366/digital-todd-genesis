@@ -1,0 +1,194 @@
+core/memory/persistent_memory.py:25:        self.base_path = Path(base_path)
+core/memory/persistent_memory.py:27:        self.base_path.mkdir(
+core/memory/persistent_memory.py:34:            / "episodic_memory.jsonl"
+core/memory/persistent_memory.py:39:            / "semantic_memory.json"
+core/memory/persistent_memory.py:44:            / "cognitive_traces.jsonl"
+core/memory/persistent_memory.py:63:        with path.open(
+core/memory/persistent_memory.py:69:                json.dumps(
+core/memory/persistent_memory.py:87:        with path.open(
+core/memory/persistent_memory.py:102:                        json.loads(line)
+core/memory/persistent_memory.py:122:            with self.semantic_file.open(
+core/memory/persistent_memory.py:127:                return json.load(file)
+core/memory/persistent_memory.py:147:        with temporary.open(
+core/memory/persistent_memory.py:152:            json.dump(
+core/learning/adaptive_learning.py:28:        path: str = "data/learning/learning_state.json"
+core/learning/adaptive_learning.py:31:        self.path = Path(path)
+core/learning/adaptive_learning.py:33:        self.path.parent.mkdir(
+core/learning/adaptive_learning.py:79:            with self.path.open(
+core/learning/adaptive_learning.py:84:                data = json.load(file)
+core/learning/adaptive_learning.py:109:        with temporary.open(
+core/learning/adaptive_learning.py:114:            json.dump(
+core/identity/genesis_identity.py:19:        storage_path: str = "data/identity/genesis_identity.json"
+core/identity/genesis_identity.py:22:        self.storage_path = Path(storage_path)
+core/identity/genesis_identity.py:23:        self.storage_path.parent.mkdir(
+core/identity/genesis_identity.py:35:            with self.storage_path.open(
+core/identity/genesis_identity.py:40:                return json.load(f)
+core/identity/genesis_identity.py:91:        with self.storage_path.open(
+core/identity/genesis_identity.py:96:            json.dump(
+core/identity/identity_integrity.py:10:        "data/identity/genesis_identity.json",
+core/identity/identity_integrity.py:14:        "genesis_manifest.json",
+core/identity/identity_integrity.py:25:            path = Path(file)
+core/absence/absence_engine.py:20:        storage_path="data/absence/absence.jsonl"
+core/absence/absence_engine.py:23:        self.storage_path = Path(
+core/absence/absence_engine.py:27:        self.storage_path.parent.mkdir(
+core/absence/absence_engine.py:62:        with self.storage_path.open(
+core/absence/absence_engine.py:68:                json.dumps(
+core/knowledge_graph/graph.py:17:        storage_path="data/knowledge_graph/graph.jsonl"
+core/knowledge_graph/graph.py:20:        self.storage_path = Path(storage_path)
+core/knowledge_graph/graph.py:22:        self.storage_path.parent.mkdir(
+core/knowledge_graph/graph.py:84:        with self.storage_path.open(
+core/knowledge_graph/graph.py:90:                json.dumps(
+core/knowledge_graph/graph.py:106:        with self.storage_path.open(
+core/knowledge_graph/graph.py:118:                        json.loads(line)
+core/knowledge_graph/graph.py:132:            searchable = json.dumps(
+core/self_model/persistent_self_model.py:14:        path: str = "data/self/self_model.json"
+core/self_model/persistent_self_model.py:17:        self.path = Path(path)
+core/self_model/persistent_self_model.py:19:        self.path.parent.mkdir(
+core/self_model/persistent_self_model.py:81:            with self.path.open(
+core/self_model/persistent_self_model.py:86:                return json.load(file)
+core/self_model/persistent_self_model.py:109:        with temporary.open(
+core/self_model/persistent_self_model.py:114:            json.dump(
+core/cognitive_ledger/ledger.py:18:    def __init__(self, storage_path: str = "data/cognitive_ledger/ledger.jsonl"):
+core/cognitive_ledger/ledger.py:19:        self.storage_path = Path(storage_path)
+core/cognitive_ledger/ledger.py:20:        self.storage_path.parent.mkdir(parents=True, exist_ok=True)
+core/cognitive_ledger/ledger.py:23:        with self.storage_path.open("a", encoding="utf-8") as f:
+core/cognitive_ledger/ledger.py:24:            f.write(json.dumps(entry.to_dict(), ensure_ascii=False) + "\n")
+core/cognitive_ledger/ledger.py:34:        with self.storage_path.open("r", encoding="utf-8") as f:
+core/cognitive_ledger/ledger.py:42:                    CognitiveEntry.from_dict(json.loads(line))
+core/cognitive_state/store.py:18:        "data/cognitive_state/states.jsonl"
+core/cognitive_state/store.py:21:        self.storage_path = Path(
+core/cognitive_state/store.py:25:        self.storage_path.parent.mkdir(
+core/cognitive_state/store.py:36:        with self.storage_path.open(
+core/cognitive_state/store.py:42:                json.dumps(
+core/cognitive_state/store.py:62:        with self.storage_path.open(
+core/cognitive_state/store.py:75:                data = json.loads(
+core/cognitive_state/manager.py:13:        path: str = "data/cognition/current_state.json"
+core/cognitive_state/manager.py:16:        self.path = Path(path)
+core/cognitive_state/manager.py:18:        self.path.parent.mkdir(
+core/cognitive_state/manager.py:52:            with self.path.open(
+core/cognitive_state/manager.py:57:                return json.load(file)
+core/cognitive_state/manager.py:83:        with self.path.open(
+core/cognitive_state/manager.py:88:            json.dump(
+core/cognition/hypothesis_engine.py:20:        storage_path="data/hypotheses/hypotheses.jsonl"
+core/cognition/hypothesis_engine.py:23:        self.storage_path = Path(
+core/cognition/hypothesis_engine.py:27:        self.storage_path.parent.mkdir(
+core/cognition/hypothesis_engine.py:127:        with self.storage_path.open(
+core/cognition/hypothesis_engine.py:139:                        json.loads(line)
+core/cognition/hypothesis_engine.py:150:        with self.storage_path.open(
+core/cognition/hypothesis_engine.py:156:                json.dumps(
+core/cognition/contradiction_engine.py:20:        storage_path="data/contradictions/contradictions.jsonl"
+core/cognition/contradiction_engine.py:23:        self.storage_path = Path(
+core/cognition/contradiction_engine.py:27:        self.storage_path.parent.mkdir(
+core/cognition/contradiction_engine.py:62:        with self.storage_path.open(
+core/cognition/contradiction_engine.py:68:                json.dumps(
+core/cognition/contradiction_engine.py:86:        with self.storage_path.open(
+core/cognition/contradiction_engine.py:96:                        json.loads(line)
+core/cognition/uncertainty_engine.py:20:        storage_path="data/uncertainties/uncertainties.jsonl"
+core/cognition/uncertainty_engine.py:23:        self.storage_path = Path(
+core/cognition/uncertainty_engine.py:27:        self.storage_path.parent.mkdir(
+core/cognition/uncertainty_engine.py:62:        with self.storage_path.open(
+core/cognition/uncertainty_engine.py:68:                json.dumps(
+core/cognition/uncertainty_engine.py:86:        with self.storage_path.open(
+core/cognition/uncertainty_engine.py:96:                        json.loads(line)
+core/cognition/curiosity_engine.py:20:        storage_path="data/questions/questions.jsonl"
+core/cognition/curiosity_engine.py:23:        self.storage_path = Path(
+core/cognition/curiosity_engine.py:27:        self.storage_path.parent.mkdir(
+core/cognition/curiosity_engine.py:66:        with self.storage_path.open(
+core/cognition/curiosity_engine.py:72:                json.dumps(
+core/reality/prediction_engine.py:20:        storage_path="data/predictions/predictions.jsonl"
+core/reality/prediction_engine.py:23:        self.storage_path = Path(
+core/reality/prediction_engine.py:27:        self.storage_path.parent.mkdir(
+core/reality/prediction_engine.py:62:        with self.storage_path.open(
+core/reality/prediction_engine.py:68:                json.dumps(
+core/reality/prediction_engine.py:86:        with self.storage_path.open(
+core/reality/prediction_engine.py:96:                        json.loads(line)
+core/reality/error_engine.py:20:        storage_path="data/errors/errors.jsonl"
+core/reality/error_engine.py:23:        self.storage_path = Path(
+core/reality/error_engine.py:27:        self.storage_path.parent.mkdir(
+core/reality/error_engine.py:63:        with self.storage_path.open(
+core/reality/error_engine.py:69:                json.dumps(
+core/reality/error_engine.py:87:        with self.storage_path.open(
+core/reality/error_engine.py:97:                        json.loads(line)
+core/lineage/genesis_beacon.py:14:        "data/identity/genesis_identity.json"
+core/lineage/genesis_beacon.py:17:        self.identity_path = Path(
+core/lineage/genesis_beacon.py:41:            with self.identity_path.open(
+core/lineage/genesis_beacon.py:46:                identity = json.load(f)
+core/cognitive_os/adaptive_orchestrator.py:85:                storage_path="data/cognitive_ledger/runtime_ledger.jsonl"
+core/cognitive_os/adaptive_orchestrator.py:93:                storage_path="data/cognitive_ledger/runtime_ledger.jsonl"
+core/knowledge/graph/knowledge_graph.py:30:        path="data/knowledge/knowledge_graph.json"
+core/knowledge/graph/knowledge_graph.py:33:        self.path = Path(path)
+core/knowledge/graph/knowledge_graph.py:35:        self.path.parent.mkdir(
+core/knowledge/graph/knowledge_graph.py:67:            with self.path.open(
+core/knowledge/graph/knowledge_graph.py:72:                data = json.load(file)
+core/knowledge/graph/knowledge_graph.py:98:        with temporary.open(
+core/knowledge/graph/knowledge_graph.py:103:            json.dump(
+core/knowledge/entities/entity_registry.py:30:        path="data/knowledge/entities.json"
+core/knowledge/entities/entity_registry.py:33:        self.path = Path(path)
+core/knowledge/entities/entity_registry.py:35:        self.path.parent.mkdir(
+core/knowledge/entities/entity_registry.py:56:            with self.path.open(
+core/knowledge/entities/entity_registry.py:61:                return json.load(file)
+core/knowledge/entities/entity_registry.py:78:        with temporary.open(
+core/knowledge/entities/entity_registry.py:83:            json.dump(
+core/goals/goal_memory.py:25:        path="data/goals/goals.json"
+core/goals/goal_memory.py:28:        self.path = Path(
+core/goals/goal_memory.py:32:        self.path.parent.mkdir(
+core/goals/goal_memory.py:53:            with self.path.open(
+core/goals/goal_memory.py:58:                data = json.load(
+core/goals/goal_memory.py:86:        with temporary.open(
+core/goals/goal_memory.py:91:            json.dump(
+core/self_correction/correction_engine.py:25:        path: str = "data/corrections/corrections.jsonl"
+core/self_correction/correction_engine.py:28:        self.path = Path(path)
+core/self_correction/correction_engine.py:30:        self.path.parent.mkdir(
+core/self_correction/correction_engine.py:75:        with self.path.open(
+core/self_correction/correction_engine.py:81:                json.dumps(
+core/self_correction/correction_engine.py:98:        with self.path.open(
+core/self_correction/correction_engine.py:114:                        json.loads(
+core/epistemic/memory.py:38:        self.path = Path(self.path)
+core/epistemic/memory.py:54:        self.path.parent.mkdir(
+core/epistemic/memory.py:59:        payload = json.dumps(
+core/epistemic/memory.py:73:            temporary_path = Path(
+core/epistemic/memory.py:92:        with self.path.open(
+core/epistemic/memory.py:97:            state = json.load(file)
+core/genesis_state/genesis_state.py:179:        payload = json.dumps(
+core/genesis_state/persistence.py:25:        self.path = Path(path)
+core/genesis_state/persistence.py:33:        self.path.parent.mkdir(
+core/genesis_state/persistence.py:46:        serialized = json.dumps(
+core/genesis_state/persistence.py:64:            temporary_path = Path(
+core/genesis_state/persistence.py:84:        with self.path.open(
+core/genesis_state/persistence.py:89:            payload = json.load(
+runtime/conversation/engine.py:15:            "data/cognitive_ledger/runtime_ledger.jsonl"
+runtime/conversation/engine.py:19:            "data/cognitive_state/states.jsonl"
+runtime/digital_todd_runtime.py:35:            "data/cognitive_ledger/runtime_ledger.jsonl"
+runtime/digital_todd_runtime.py:38:        self.hypothesis_file = Path(
+runtime/digital_todd_runtime.py:39:            "data/hypotheses/hypotheses.jsonl"
+runtime/digital_todd_runtime.py:42:        self.reflection_file = Path(
+runtime/digital_todd_runtime.py:43:            "data/self_reflections/reflections.jsonl"
+runtime/digital_todd_runtime.py:46:        self.correction_file = Path(
+runtime/digital_todd_runtime.py:47:            "data/corrections/corrections.jsonl"
+runtime/digital_todd_runtime.py:50:        self.hypothesis_file.parent.mkdir(
+runtime/digital_todd_runtime.py:55:        self.reflection_file.parent.mkdir(
+runtime/digital_todd_runtime.py:60:        self.correction_file.parent.mkdir(
+runtime/digital_todd_runtime.py:106:        with self.hypothesis_file.open(
+runtime/digital_todd_runtime.py:112:                json.dumps(
+runtime/digital_todd_runtime.py:156:        with self.correction_file.open(
+runtime/digital_todd_runtime.py:162:                json.dumps(
+runtime/digital_todd_runtime.py:199:        with self.reflection_file.open(
+runtime/digital_todd_runtime.py:205:                json.dumps(
+runtime/autonomous_cycle/cycle.py:35:        self.cycle_dir = Path(
+runtime/autonomous_cycle/cycle.py:39:        self.cycle_dir.mkdir(
+runtime/autonomous_cycle/cycle.py:285:                ".json"
+runtime/autonomous_cycle/cycle.py:291:        with output.open(
+runtime/autonomous_cycle/cycle.py:299:            json.dump(
+runtime/portal/data_portal.py:15:        ".json",
+runtime/portal/data_portal.py:30:            "data/portal/ingestion_manifest.jsonl"
+runtime/portal/data_portal.py:34:        self.source_root = Path(
+runtime/portal/data_portal.py:38:        self.manifest_path = Path(
+runtime/portal/data_portal.py:42:        self.manifest_path.parent.mkdir(
+runtime/portal/data_portal.py:58:        with path.open(
+runtime/portal/data_portal.py:144:        with self.manifest_path.open(
+runtime/portal/data_portal.py:154:                json.dumps(
+runtime/research/research_loop.py:68:        self.cycle_dir = Path(
+runtime/research/research_loop.py:72:        self.cycle_dir.mkdir(
+runtime/research/research_loop.py:443:                ".json"
+runtime/research/research_loop.py:450:        with output.open(
+runtime/research/research_loop.py:455:            json.dump(

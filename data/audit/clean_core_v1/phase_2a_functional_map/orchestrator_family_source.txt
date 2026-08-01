@@ -1,0 +1,2900 @@
+DIGITAL TODD GENESIS — ORCHESTRATOR FAMILY
+==========================================
+
+
+############################################################
+FILE: core/cognitive_os/orchestrator.py
+############################################################
+"""
+Digital Todd Cognitive Orchestrator v0.7
+
+Coordinates:
+
+PERCEPTION
+INTERPRETATION
+MEMORY
+CONCEPT EXTRACTION
+KNOWLEDGE
+REASONING
+PREDICTION
+UNCERTAINTY
+REFLECTION
+RESPONSE
+LEARNING
+SELF-MODEL UPDATE
+PERSISTENCE
+"""
+
+import re
+import uuid
+from datetime import datetime, timezone
+
+from core.memory.persistent_memory import (
+    PersistentMemory
+)
+
+from core.self_model.persistent_self_model import (
+    PersistentSelfModel
+)
+
+from core.cognitive_state.manager import (
+    CognitiveStateManager
+)
+
+
+class CognitiveOrchestrator:
+
+    def __init__(self):
+
+        self.memory = (
+            PersistentMemory()
+        )
+
+        self.self_model = (
+            PersistentSelfModel()
+        )
+
+        self.state = (
+            CognitiveStateManager()
+        )
+
+    def timestamp(self):
+
+        return datetime.now(
+            timezone.utc
+        ).isoformat()
+
+    def perceive(
+        self,
+        text
+    ):
+
+        return {
+
+            "text":
+                text,
+
+            "tokens":
+                text.split(),
+
+            "length":
+                len(text)
+        }
+
+    def interpret(
+        self,
+        perception
+    ):
+
+        text = (
+            perception[
+                "text"
+            ]
+            .lower()
+        )
+
+        if "?" in text:
+
+            intent = "question"
+
+        elif any(
+            word in text
+            for word in [
+                "build",
+                "create",
+                "make",
+                "develop",
+                "want"
+            ]
+        ):
+
+            intent = "goal_or_creation"
+
+        elif any(
+            word in text
+            for word in [
+                "remember",
+                "recall",
+                "forget"
+            ]
+        ):
+
+            intent = "memory"
+
+        else:
+
+            intent = "statement"
+
+        return {
+
+            "intent":
+                intent,
+
+            "original_text":
+                perception[
+                    "text"
+                ]
+        }
+
+    def extract_concepts(
+        self,
+        text
+    ):
+
+        stopwords = {
+
+            "the",
+            "a",
+            "an",
+            "is",
+            "are",
+            "am",
+            "i",
+            "you",
+            "we",
+            "to",
+            "of",
+            "and",
+            "or",
+            "in",
+            "on",
+            "for",
+            "that",
+            "this",
+            "can",
+            "do",
+            "what",
+            "how",
+            "why"
+        }
+
+        words = re.findall(
+            r"[A-Za-z0-9_'-]+",
+            text
+        )
+
+        concepts = []
+
+        for word in words:
+
+            clean = (
+                word
+                .lower()
+                .strip()
+            )
+
+            if (
+                len(clean) > 3
+                and clean not in stopwords
+                and clean not in concepts
+            ):
+
+                concepts.append(
+                    clean
+                )
+
+        return concepts
+
+    def recall(
+        self,
+        text
+    ):
+
+        return self.memory.search_episodes(
+            text
+        )
+
+    def calculate_confidence(
+        self,
+        interpretation,
+        memories,
+        concepts
+    ):
+
+        confidence = 0.2
+
+        if interpretation[
+            "intent"
+        ]:
+
+            confidence += 0.15
+
+        if concepts:
+
+            confidence += 0.15
+
+        if memories:
+
+            best = max(
+                memory.get(
+                    "retrieval_score",
+                    0
+                )
+                for memory in memories
+            )
+
+            confidence += (
+                0.35
+                * best
+            )
+
+        return min(
+            round(
+                confidence,
+                3
+            ),
+            0.95
+        )
+
+    def reason(
+        self,
+        interpretation,
+        memories,
+        concepts
+    ):
+
+        confidence = (
+            self.calculate_confidence(
+                interpretation,
+                memories,
+                concepts
+            )
+        )
+
+        uncertainty = round(
+            1.0 - confidence,
+            3
+        )
+
+        if memories:
+
+            basis = (
+                "Prior episodic experience "
+                "was retrieved."
+            )
+
+        elif concepts:
+
+            basis = (
+                "The input contains identifiable "
+                "concepts, but prior experience "
+                "is limited."
+            )
+
+        else:
+
+            basis = (
+                "Insufficient internal evidence."
+            )
+
+        return {
+
+            "basis":
+                basis,
+
+            "confidence":
+                confidence,
+
+            "uncertainty":
+                uncertainty,
+
+            "evidence_count":
+                len(memories),
+
+            "concept_count":
+                len(concepts)
+        }
+
+    def predict(
+        self,
+        interpretation,
+        concepts
+    ):
+
+        if interpretation[
+            "intent"
+        ] == "goal_or_creation":
+
+            prediction = (
+                "The user is likely expressing "
+                "a goal or desired capability."
+            )
+
+        elif interpretation[
+            "intent"
+        ] == "question":
+
+            prediction = (
+                "The user is likely seeking "
+                "information or reasoning."
+            )
+
+        else:
+
+            prediction = (
+                "The user is likely providing "
+                "context or information."
+            )
+
+        return {
+
+            "prediction":
+                prediction,
+
+            "concepts":
+                concepts
+        }
+
+    def reflect(
+        self,
+        reasoning,
+        memories
+    ):
+
+        return {
+
+            "known":
+                reasoning[
+                    "confidence"
+                ] >= 0.6,
+
+            "uncertain":
+                reasoning[
+                    "uncertainty"
+                ] >= 0.4,
+
+            "needs_more_information":
+                reasoning[
+                    "confidence"
+                ] < 0.6,
+
+            "memory_support":
+                len(memories)
+        }
+
+    def respond(
+        self,
+        interpretation,
+        reasoning,
+        reflection,
+        concepts
+    ):
+
+        intent = (
+            interpretation[
+                "intent"
+            ]
+        )
+
+        confidence = (
+            reasoning[
+                "confidence"
+            ]
+        )
+
+        if intent == "goal_or_creation":
+
+            return (
+                "I understand that you are "
+                "expressing a goal or creation "
+                "intent. I have identified the "
+                f"concepts {concepts} and stored "
+                "this experience for future "
+                "reasoning. My current confidence "
+                f"in my interpretation is "
+                f"{confidence:.0%}."
+            )
+
+        if intent == "question":
+
+            if reflection[
+                "needs_more_information"
+            ]:
+
+                return (
+                    "I understand your question, "
+                    "but my internal knowledge is "
+                    "still limited. I have identified "
+                    f"the concepts {concepts}, but "
+                    "I need more evidence or learning "
+                    "before I can confidently answer."
+                )
+
+            return (
+                "I have processed your question "
+                "using my current memory and "
+                f"knowledge. My interpretation "
+                f"confidence is {confidence:.0%}."
+            )
+
+        return (
+            "I have received and recorded your "
+            f"input. I identified the concepts "
+            f"{concepts}. My current interpretation "
+            f"confidence is {confidence:.0%}."
+        )
+
+    def learn(
+        self,
+        text,
+        interpretation,
+        concepts,
+        response,
+        reasoning
+    ):
+
+        for concept in concepts:
+
+            self.memory.add_concept(
+                concept,
+                concept_type="observed",
+                source="user_input"
+            )
+
+        if (
+            interpretation[
+                "intent"
+            ]
+            == "goal_or_creation"
+            and len(concepts) >= 2
+        ):
+
+            self.memory.add_relationship(
+                concepts[0],
+                "associated_with",
+                concepts[1],
+                confidence=0.5,
+                source="user_input"
+            )
+
+        return self.memory.save_episode(
+            content=text,
+            interpretation=interpretation,
+            response=response,
+            confidence=reasoning[
+                "confidence"
+            ],
+            uncertainty=reasoning[
+                "uncertainty"
+            ]
+        )
+
+    def cycle(
+        self,
+        text
+    ):
+
+        cycle_id = str(
+            uuid.uuid4()
+        )
+
+        start_time = (
+            self.timestamp()
+        )
+
+        self.state.update(
+            state="perceiving",
+            attention=text
+        )
+
+        perception = self.perceive(
+            text
+        )
+
+        self.state.update(
+            state="interpreting"
+        )
+
+
+############################################################
+FILE: core/cognitive_os/adaptive_orchestrator.py
+############################################################
+"""
+Digital Todd Genesis v1.0
+
+Adaptive Grounded Cognitive Orchestrator
+
+Pipeline:
+
+PERCEIVE
+    ->
+INTERPRET
+    ->
+WORKSPACE
+    ->
+RECALL
+    ->
+EVIDENCE
+    ->
+GROUNDING
+    ->
+REASON
+    ->
+REFLECT
+    ->
+RESPOND
+    ->
+LEARN
+    ->
+MONITOR
+    ->
+SELF-CORRECT
+    ->
+PERSIST
+
+This layer introduces adaptive learning
+without requiring a foundation model.
+"""
+
+from datetime import datetime, timezone
+
+from core.cognitive_os.semantic_orchestrator import (
+    SemanticCognitiveOrchestrator
+)
+
+from core.learning.adaptive_learning import (
+    AdaptiveLearningEngine
+)
+
+from core.self_correction.correction_engine import (
+    SelfCorrectionEngine
+)
+
+from core.metacognition.monitor import (
+    MetacognitiveMonitor
+)
+
+from core.cognitive_ledger.ledger import CognitiveLedger
+from core.cognitive_ledger.entries import CognitiveEntry
+
+from core.cognitive_ledger.ledger import CognitiveLedger
+from core.cognitive_ledger.entries import CognitiveEntry
+
+
+class AdaptiveGroundedOrchestrator(
+    SemanticCognitiveOrchestrator
+):
+
+    def __init__(self):
+
+        super().__init__()
+
+        self.learning = (
+            AdaptiveLearningEngine()
+        )
+
+        self.corrections = (
+            SelfCorrectionEngine()
+        )
+
+        self.metacognition = (
+            MetacognitiveMonitor()
+        )
+
+        self.ledger = (
+            CognitiveLedger(
+                storage_path="data/cognitive_ledger/runtime_ledger.jsonl"
+            )
+        )
+
+        self.last_entry_id = None
+
+        self.ledger = (
+            CognitiveLedger(
+                storage_path="data/cognitive_ledger/runtime_ledger.jsonl"
+            )
+        )
+
+        self.last_entry_id = None
+
+    def timestamp(self):
+
+        return datetime.now(
+            timezone.utc
+        ).isoformat()
+
+    def learn_adaptively(
+        self,
+        trace
+    ):
+
+        workspace = (
+            trace[
+                "workspace"
+            ]
+        )
+
+        learning_record = (
+            self.learning
+            .record_learning_cycle(
+
+                cycle_id=trace[
+                    "cycle_id"
+                ],
+
+                concepts=workspace[
+                    "concepts"
+                ],
+
+                confidence=workspace[
+                    "confidence"
+                ],
+
+                uncertainty=workspace[
+                    "uncertainty"
+                ]
+            )
+        )
+
+        for question in workspace[
+            "internal_questions"
+        ]:
+
+            self.learning.add_unresolved_question(
+
+                question,
+
+                trace[
+                    "cycle_id"
+                ]
+            )
+
+        return learning_record
+
+    def detect_self_correction(
+        self,
+        trace
+    ):
+
+        workspace = (
+            trace[
+                "workspace"
+            ]
+        )
+
+        corrections = []
+
+        # A low-confidence conclusion
+        # is not automatically a correction.
+        # It becomes a correction candidate
+        # only when contradictory evidence exists.
+
+        for contradiction in workspace[
+            "contradictions"
+        ]:
+
+            correction = (
+                self.corrections
+                .record_correction(
+
+                    cycle_id=trace[
+                        "cycle_id"
+                    ],
+
+                    original_belief=
+                        contradiction.get(
+                            "existing",
+                            "unknown"
+                        ),
+
+                    corrected_belief=
+                        contradiction.get(
+                            "incoming",
+                            "unknown"
+                        ),
+
+                    reason=
+                        "Contradictory evidence detected.",
+
+                    old_confidence=
+                        contradiction.get(
+                            "existing_confidence",
+                            0.0
+                        ),
+
+                    new_confidence=
+                        contradiction.get(
+                            "incoming_confidence",
+                            0.0
+                        )
+                )
+            )
+
+            corrections.append(
+                correction
+            )
+
+        return corrections
+
+    def cycle(
+        self,
+        text
+    ):
+
+        trace = (
+            super().cycle(
+                text
+            )
+        )
+
+        learning_record = (
+            self.learn_adaptively(
+                trace
+            )
+        )
+
+        corrections = (
+            self.detect_self_correction(
+                trace
+            )
+        )
+
+        monitoring = (
+            self.metacognition.evaluate(
+
+                workspace=
+                    trace[
+                        "workspace"
+                    ],
+
+                learning_statistics=
+                    self.learning.statistics()
+            )
+        )
+
+        trace[
+            "adaptive_learning"
+        ] = learning_record
+
+        trace[
+            "self_corrections"
+        ] = corrections
+
+        trace[
+            "metacognition"
+        ] = monitoring
+
+        entry = CognitiveEntry(
+            entry_type="cognitive_cycle",
+            content=trace["response"],
+            subject=trace["input"],
+            confidence=trace["workspace"]["confidence"],
+            evidence=[str(e) for e in trace["workspace"]["evidence"]],
+            previous_entry_id=self.last_entry_id,
+            metadata={
+                "cycle_id": trace["cycle_id"],
+                "self_corrections": len(corrections),
+                "unresolved_questions": len(
+                    trace["workspace"]["internal_questions"]
+                ),
+            },
+        )
+
+        self.ledger.append(entry)
+
+        self.last_entry_id = entry.entry_id
+
+        self.memory.save_trace(
+            trace
+        )
+
+        return trace
+
+    def heartbeat(self):
+
+        heartbeat = (
+            super().heartbeat()
+        )
+
+        heartbeat[
+            "adaptive_learning"
+        ] = (
+            self.learning.statistics()
+        )
+
+        heartbeat[
+            "self_correction"
+        ] = (
+            self.corrections.statistics()
+        )
+
+        return heartbeat
+
+############################################################
+FILE: core/cognitive_os/semantic_orchestrator.py
+############################################################
+"""
+Digital Todd Semantic Cognitive Orchestrator v0.8
+
+Transforms:
+
+INPUT
+    ->
+PERCEPTION
+    ->
+ENTITY RECOGNITION
+    ->
+MEMORY RETRIEVAL
+    ->
+KNOWLEDGE GRAPH
+    ->
+EVIDENCE
+    ->
+HYPOTHESIS
+    ->
+REASONING
+    ->
+REFLECTION
+    ->
+GROUNDED RESPONSE
+    ->
+LEARNING
+
+No foundation model required.
+"""
+
+import re
+import uuid
+from datetime import datetime, timezone
+
+from core.memory.persistent_memory import (
+    PersistentMemory
+)
+
+from core.self_model.persistent_self_model import (
+    PersistentSelfModel
+)
+
+from core.cognitive_state.manager import (
+    CognitiveStateManager
+)
+
+from core.knowledge.entities.entity_registry import (
+    EntityRegistry
+)
+
+from core.knowledge.graph.knowledge_graph import (
+    KnowledgeGraph
+)
+
+from core.cognitive_os.workspace.cognitive_workspace import (
+    CognitiveWorkspace
+)
+
+
+class SemanticCognitiveOrchestrator:
+
+    def __init__(self):
+
+        self.memory = (
+            PersistentMemory()
+        )
+
+        self.self_model = (
+            PersistentSelfModel()
+        )
+
+        self.state = (
+            CognitiveStateManager()
+        )
+
+        self.entities = (
+            EntityRegistry()
+        )
+
+        self.graph = (
+            KnowledgeGraph()
+        )
+
+    def timestamp(self):
+
+        return datetime.now(
+            timezone.utc
+        ).isoformat()
+
+    def perceive(
+        self,
+        text
+    ):
+
+        return {
+
+            "text":
+                text,
+
+            "tokens":
+                text.split(),
+
+            "length":
+                len(text)
+        }
+
+    def extract_concepts(
+        self,
+        text
+    ):
+
+        stopwords = {
+
+            "the",
+            "a",
+            "an",
+            "is",
+            "are",
+            "am",
+            "i",
+            "you",
+            "we",
+            "to",
+            "of",
+            "and",
+            "or",
+            "in",
+            "on",
+            "for",
+            "that",
+            "this",
+            "can",
+            "do",
+            "what",
+            "how",
+            "why",
+            "about"
+        }
+
+        words = re.findall(
+            r"[A-Za-z0-9_'-]+",
+            text
+        )
+
+        concepts = []
+
+        for word in words:
+
+            clean = (
+                word
+                .lower()
+                .strip()
+            )
+
+            if (
+                len(clean) > 3
+                and clean not in stopwords
+                and clean not in concepts
+            ):
+
+                concepts.append(
+                    clean
+                )
+
+        return concepts
+
+    def detect_intent(
+        self,
+        text
+    ):
+
+        lower = (
+            text.lower()
+        )
+
+        if (
+            "what do you know"
+            in lower
+        ):
+
+            return "knowledge_query"
+
+        if (
+            "who are you"
+            in lower
+        ):
+
+            return "self_query"
+
+        if (
+            "what is your"
+            in lower
+        ):
+
+            return "self_query"
+
+        if "?" in text:
+
+            return "question"
+
+        if any(
+            word in lower
+            for word in [
+                "build",
+                "create",
+                "make",
+                "develop",
+                "want",
+                "plan"
+            ]
+        ):
+
+            return "goal_or_creation"
+
+        if any(
+            word in lower
+            for word in [
+                "my name is",
+                "i am",
+                "i'm"
+            ]
+        ):
+
+            return "identity_statement"
+
+        return "statement"
+
+    def identify_entities(
+        self,
+        text,
+        concepts
+    ):
+
+        found = []
+
+        # Known entities first.
+
+        for entity in self.entities.all():
+
+            name = entity[
+                "name"
+            ]
+
+            if (
+                name.lower()
+                in text.lower()
+            ):
+
+                found.append(
+                    entity
+                )
+
+        # Explicit identity pattern.
+
+        identity_match = re.search(
+            r"my name is ([A-Za-z0-9_-]+)",
+            text,
+            re.IGNORECASE
+        )
+
+        if identity_match:
+
+            name = (
+                identity_match
+                .group(1)
+            )
+
+            entity = (
+                self.entities
+                .create_or_update(
+                    name,
+                    entity_type="PERSON",
+                    confidence=0.95,
+                    source="explicit_user_statement"
+                )
+            )
+
+            if entity not in found:
+
+                found.append(
+                    entity
+                )
+
+        # Recognise Digital Todd.
+
+        if (
+            "digital todd"
+            in text.lower()
+        ):
+
+            entity = (
+                self.entities
+                .create_or_update(
+                    "Digital Todd",
+                    entity_type="SYSTEM",
+                    description=(
+                        "A cognitive system "
+                        "under development."
+                    ),
+                    confidence=0.95,
+                    source="user_project_context"
+                )
+            )
+
+            if entity not in found:
+
+                found.append(
+                    entity
+                )
+
+        # Recognise Genesis.
+
+        if (
+            "digital todd genesis"
+            in text.lower()
+        ):
+
+            entity = (
+                self.entities
+                .create_or_update(
+                    "Digital Todd Genesis",
+                    entity_type="PROJECT",
+                    description=(
+                        "The project for "
+                        "building Digital Todd."
+                    ),
+                    confidence=0.95,
+                    source="user_project_context"
+                )
+            )
+
+            if entity not in found:
+
+                found.append(
+                    entity
+                )
+
+        return found
+
+    def infer_relationships(
+        self,
+        text,
+        entities
+    ):
+
+        lower = (
+            text.lower()
+        )
+
+        names = {
+            entity[
+                "normalized_name"
+            ]:
+                entity[
+                    "name"
+                ]
+
+            for entity in entities
+        }
+
+        relationships = []
+
+        if (
+            "my name is"
+            in lower
+        ):
+
+            person = names.get(
+                "todd"
+            )
+
+            if person:
+
+                relationships.append(
+                    (
+                        person,
+                        "identity",
+                        "Todd"
+                    )
+                )
+
+        if (
+            "building digital todd"
+            in lower
+        ):
+
+            person = names.get(
+                "todd"
+            )
+
+            genesis = names.get(
+                "digital todd genesis"
+            )
+
+            if person and genesis:
+
+                relationships.append(
+                    (
+                        person,
+                        "building",
+                        genesis
+                    )
+                )
+
+        if (
+            "digital todd"
+            in lower
+            and (
+                "cognitive system"
+                in lower
+                or "cognitive"
+                in lower
+            )
+        ):
+
+            digital_todd = names.get(
+                "digital todd"
+            )
+
+            if digital_todd:
+
+                relationships.append(
+                    (
+                        digital_todd,
+                        "intended_capability",
+                        "cognitive system"
+                    )
+                )
+
+        if (
+            "can learn"
+            in lower
+            or "to learn"
+            in lower
+            or "learning"
+            in lower
+        ):
+
+            digital_todd = names.get(
+                "digital todd"
+            )
+
+            if digital_todd:
+
+                relationships.append(
+                    (
+                        digital_todd,
+                        "goal",
+                        "learning"
+                    )
+                )
+
+        return relationships
+
+    def retrieve_relevant_knowledge(
+        self,
+        text,
+        entities,
+        concepts
+    ):
+
+        memories = (
+            self.memory.search_episodes(
+                text
+            )
+        )
+
+        graph_results = []
+
+        for entity in entities:
+
+            graph_results.extend(
+                self.graph.find_about(
+                    entity[
+                        "name"
+                    ]
+                )
+            )
+
+        # Search known concepts.
+
+        for concept in concepts:
+
+            entity = (
+                self.entities.get(
+                    concept
+                )
+            )
+
+            if entity:
+
+                graph_results.extend(
+                    self.graph.find_about(
+                        entity[
+                            "name"
+                        ]
+                    )
+                )
+
+        return (
+
+############################################################
+FILE: core/cognitive_os/grounded_orchestrator.py
+############################################################
+"""
+Digital Todd Grounded Semantic Orchestrator v0.9
+
+Build 002.3 integrates:
+
+- persistent memory
+- entities
+- semantic graph
+- cognitive workspace
+- evidence evaluation
+- contradiction detection
+- goal memory
+- grounded reasoning
+- provenance
+- metacognition
+"""
+
+import re
+import uuid
+from datetime import datetime, timezone
+
+from core.memory.persistent_memory import (
+    PersistentMemory
+)
+
+from core.self_model.persistent_self_model import (
+    PersistentSelfModel
+)
+
+from core.cognitive_state.manager import (
+    CognitiveStateManager
+)
+
+from core.knowledge.entities.entity_registry import (
+    EntityRegistry
+)
+
+from core.knowledge.graph.knowledge_graph import (
+    KnowledgeGraph
+)
+
+from core.cognitive_os.workspace.cognitive_workspace import (
+    CognitiveWorkspace
+)
+
+from core.reasoning.grounded_reasoning import (
+    GroundedReasoningEngine
+)
+
+from core.goals.goal_memory import (
+    GoalMemory
+)
+
+
+class GroundedSemanticOrchestrator:
+
+    def __init__(self):
+
+        self.memory = (
+            PersistentMemory()
+        )
+
+        self.self_model = (
+            PersistentSelfModel()
+        )
+
+        self.state = (
+            CognitiveStateManager()
+        )
+
+        self.entities = (
+            EntityRegistry()
+        )
+
+        self.graph = (
+            KnowledgeGraph()
+        )
+
+        self.reasoning = (
+            GroundedReasoningEngine()
+        )
+
+        self.goals = (
+            GoalMemory()
+        )
+
+    def timestamp(self):
+
+        return datetime.now(
+            timezone.utc
+        ).isoformat()
+
+    def detect_intent(
+        self,
+        text
+    ):
+
+        lower = text.lower()
+
+        if (
+            "what do you know"
+            in lower
+        ):
+
+            return "knowledge_query"
+
+        if (
+            "what are your goals"
+            in lower
+            or
+            "what is your goal"
+            in lower
+        ):
+
+            return "goal_query"
+
+        if (
+            "why do you believe"
+            in lower
+            or
+            "why do you know"
+            in lower
+        ):
+
+            return "provenance_query"
+
+        if (
+            "who are you"
+            in lower
+        ):
+
+            return "self_query"
+
+        if "?" in text:
+
+            return "question"
+
+        if any(
+
+            word
+            in lower
+
+            for word
+            in [
+
+                "build",
+
+                "create",
+
+                "make",
+
+                "develop",
+
+                "want",
+
+                "plan",
+
+                "goal"
+
+            ]
+
+        ):
+
+            return "goal_or_creation"
+
+        if any(
+
+            phrase
+            in lower
+
+            for phrase
+            in [
+
+                "my name is",
+
+                "i am",
+
+                "i'm"
+
+            ]
+
+        ):
+
+            return "identity_statement"
+
+        return "statement"
+
+    def extract_concepts(
+        self,
+        text
+    ):
+
+        stopwords = {
+
+            "the",
+            "this",
+            "that",
+            "what",
+            "about",
+            "know",
+            "your",
+            "you",
+            "are",
+            "is",
+            "and",
+            "the",
+            "for",
+            "with",
+            "from",
+            "have",
+            "want",
+            "will",
+            "can",
+            "into",
+            "does",
+            "how",
+            "why"
+        }
+
+        words = re.findall(
+
+            r"[A-Za-z0-9_'-]+",
+
+            text
+
+        )
+
+        concepts = []
+
+        for word in words:
+
+            clean = (
+                word.lower()
+                .strip()
+            )
+
+            if (
+
+                len(clean) > 3
+
+                and clean
+                not in stopwords
+
+                and clean
+                not in concepts
+
+            ):
+
+                concepts.append(
+                    clean
+                )
+
+        return concepts
+
+    def identify_entities(
+        self,
+        text
+    ):
+
+        found = []
+
+        lower = text.lower()
+
+        for entity in (
+            self.entities.all()
+        ):
+
+            if (
+                entity[
+                    "name"
+                ].lower()
+                in lower
+            ):
+
+                found.append(
+                    entity
+                )
+
+        if (
+            "my name is"
+            in lower
+        ):
+
+            match = re.search(
+
+                r"my name is "
+                r"([A-Za-z0-9_-]+)",
+
+                text,
+
+                re.IGNORECASE
+
+            )
+
+            if match:
+
+                name = (
+                    match.group(
+                        1
+                    )
+                )
+
+                entity = (
+                    self.entities
+                    .create_or_update(
+
+                        name,
+
+                        entity_type="PERSON",
+
+                        confidence=0.95,
+
+                        source=(
+                            "explicit_user_statement"
+                        )
+
+                    )
+                )
+
+                if entity not in found:
+
+                    found.append(
+                        entity
+                    )
+
+        if (
+            "digital todd"
+            in lower
+        ):
+
+            entity = (
+                self.entities
+                .create_or_update(
+
+                    "Digital Todd",
+
+                    entity_type="SYSTEM",
+
+                    description=(
+
+                        "A cognitive system "
+                        "under development."
+
+                    ),
+
+                    confidence=0.95,
+
+                    source=(
+                        "user_project_context"
+                    )
+
+                )
+            )
+
+            if entity not in found:
+
+                found.append(
+                    entity
+                )
+
+        if (
+            "digital todd genesis"
+            in lower
+        ):
+
+            entity = (
+                self.entities
+                .create_or_update(
+
+                    "Digital Todd Genesis",
+
+                    entity_type="PROJECT",
+
+                    description=(
+
+                        "The project for "
+                        "building Digital Todd."
+
+                    ),
+
+                    confidence=0.95,
+
+                    source=(
+                        "user_project_context"
+                    )
+
+                )
+            )
+
+            if entity not in found:
+
+                found.append(
+                    entity
+                )
+
+        return found
+
+    def retrieve_claims(
+        self,
+        text
+    ):
+
+        claims = []
+
+        graph = self.graph.data
+
+        for relationship in graph.get(
+            "relationships",
+            []
+        ):
+
+            claims.append(
+
+                {
+
+                    "subject":
+                        relationship.get(
+                            "subject"
+                        ),
+
+                    "relation":
+                        relationship.get(
+                            "relation"
+                        ),
+
+                    "object":
+                        relationship.get(
+                            "object"
+                        ),
+
+                    "confidence":
+                        relationship.get(
+                            "confidence",
+                            0.5
+                        ),
+
+                    "source":
+                        relationship.get(
+                            "source",
+                            "knowledge_graph"
+                        ),
+
+                    "provenance":
+                        relationship.get(
+                            "timestamp"
+                        )
+                }
+
+            )
+
+        for fact in graph.get(
+            "facts",
+            []
+        ):
+
+            claims.append(
+
+                {
+
+                    "subject":
+                        fact.get(
+                            "subject"
+                        ),
+
+                    "relation":
+                        fact.get(
+                            "predicate",
+                            fact.get(
+                                "relation"
+                            )
+                        ),
+
+                    "object":
+                        fact.get(
+                            "value",
+                            fact.get(
+                                "object"
+                            )
+                        ),
+
+                    "confidence":
+                        fact.get(
+                            "confidence",
+                            0.5
+                        ),
+
+                    "source":
+                        fact.get(
+                            "source",
+                            "knowledge_graph"
+                        ),
+
+                    "provenance":
+                        fact.get(
+                            "timestamp"
+                        )
+                }
+
+            )
+
+
+############################################################
+FILE: core/cognitive_os/kernel.py
+############################################################
+"""
+Digital Todd Cognitive Kernel
+Build 002
+
+The kernel coordinates the cognitive cycle:
+
+PERCEIVE
+    -> REMEMBER
+    -> INTERPRET
+    -> REASON
+    -> REFLECT
+    -> RESPOND
+    -> LEARN
+"""
+
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+from typing import Any, Dict, List
+import uuid
+
+
+@dataclass
+class CognitiveEvent:
+    event_id: str
+    timestamp: str
+    event_type: str
+    payload: Dict[str, Any]
+
+
+@dataclass
+class SelfModel:
+    identity: str = "Digital Todd"
+    state: str = "idle"
+    active_goal: str | None = None
+    confidence: float = 0.0
+    uncertainty: float = 1.0
+    capabilities: List[str] = field(default_factory=list)
+
+
+@dataclass
+class CognitiveState:
+    cycle_id: str
+    input_text: str
+    interpretation: Dict[str, Any]
+    memories: List[Dict[str, Any]]
+    reasoning: Dict[str, Any]
+    reflection: Dict[str, Any]
+    response: str
+    confidence: float
+    uncertainty: float
+
+
+class CognitiveKernel:
+
+    def __init__(self):
+        self.self_model = SelfModel(
+            capabilities=[
+                "perception",
+                "memory",
+                "reasoning",
+                "reflection",
+                "uncertainty_detection",
+                "self_monitoring",
+                "learning"
+            ]
+        )
+
+        self.working_memory: List[Dict[str, Any]] = []
+        self.episodic_memory: List[Dict[str, Any]] = []
+        self.semantic_memory: Dict[str, Any] = {}
+        self.events: List[CognitiveEvent] = []
+
+    def emit(self, event_type: str, payload: Dict[str, Any]):
+        event = CognitiveEvent(
+            event_id=str(uuid.uuid4()),
+            timestamp=datetime.now(timezone.utc).isoformat(),
+            event_type=event_type,
+            payload=payload
+        )
+
+        self.events.append(event)
+
+        return event
+
+    def perceive(self, text: str):
+
+        self.self_model.state = "perceiving"
+
+        self.emit(
+            "PERCEPTION",
+            {
+                "text": text
+            }
+        )
+
+        return {
+            "text": text,
+            "length": len(text),
+            "tokens": text.split()
+        }
+
+    def interpret(self, perception):
+
+        self.self_model.state = "interpreting"
+
+        text = perception["text"].lower()
+
+        if "?" in text:
+            intent = "question"
+        elif any(
+            word in text
+            for word in [
+                "build",
+                "create",
+                "make",
+                "develop"
+            ]
+        ):
+            intent = "creation"
+        elif any(
+            word in text
+            for word in [
+                "why",
+                "how",
+                "what",
+                "explain"
+            ]
+        ):
+            intent = "information"
+        else:
+            intent = "statement"
+
+        interpretation = {
+            "intent": intent,
+            "original_text": perception["text"]
+        }
+
+        self.emit(
+            "INTERPRETATION",
+            interpretation
+        )
+
+        return interpretation
+
+    def recall(self, interpretation):
+
+        self.self_model.state = "recalling"
+
+        memories = []
+
+        query = interpretation["original_text"].lower()
+
+        for memory in self.episodic_memory:
+
+            content = str(
+                memory.get("content", "")
+            ).lower()
+
+            if any(
+                token in content
+                for token in query.split()
+                if len(token) > 3
+            ):
+                memories.append(memory)
+
+        self.emit(
+            "MEMORY_RECALL",
+            {
+                "matches": len(memories)
+            }
+        )
+
+        return memories
+
+    def reason(
+        self,
+        interpretation,
+        memories
+    ):
+
+        self.self_model.state = "reasoning"
+
+        uncertainty = 0.5
+
+        if memories:
+            confidence = 0.75
+            basis = "relevant episodic memory found"
+        else:
+            confidence = 0.35
+            basis = "limited internal evidence"
+
+        reasoning = {
+            "intent": interpretation["intent"],
+            "basis": basis,
+            "confidence": confidence,
+            "uncertainty": uncertainty
+        }
+
+        self.emit(
+            "REASONING",
+            reasoning
+        )
+
+        return reasoning
+
+    def reflect(
+        self,
+        interpretation,
+        reasoning
+    ):
+
+        self.self_model.state = "reflecting"
+
+        reflection = {
+            "known": reasoning["confidence"] >= 0.5,
+            "uncertain": reasoning["uncertainty"] >= 0.5,
+            "needs_more_information": reasoning["confidence"] < 0.5,
+            "question": interpretation["original_text"]
+        }
+
+        self.emit(
+            "REFLECTION",
+            reflection
+        )
+
+        return reflection
+
+    def generate_response(
+        self,
+        interpretation,
+        reasoning,
+        reflection
+    ):
+
+        self.self_model.state = "responding"
+
+        if reflection["needs_more_information"]:
+
+            response = (
+                "I understand the input, but my current internal "
+                "knowledge is insufficient to reason about it with "
+                "high confidence. I have marked the uncertainty "
+                "so the system can investigate or learn more."
+            )
+
+        else:
+
+            response = (
+                f"I understand this as a "
+                f"{interpretation['intent']} request. "
+                f"My current confidence is "
+                f"{reasoning['confidence']:.0%}."
+            )
+
+        self.emit(
+            "RESPONSE",
+            {
+                "response": response
+            }
+        )
+
+        return response
+
+    def learn(
+        self,
+        input_text,
+        interpretation,
+        response
+    ):
+
+        self.self_model.state = "learning"
+
+        memory = {
+            "timestamp": datetime.now(
+                timezone.utc
+            ).isoformat(),
+
+            "content": input_text,
+
+            "interpretation": interpretation,
+
+            "response": response
+        }
+
+        self.episodic_memory.append(memory)
+
+        self.emit(
+            "LEARNING",
+            {
+                "memory_created": True
+            }
+        )
+
+    def cycle(
+        self,
+        text: str
+    ) -> CognitiveState:
+
+        cycle_id = str(uuid.uuid4())
+
+        self.emit(
+            "CYCLE_START",
+            {
+                "cycle_id": cycle_id
+            }
+        )
+
+        perception = self.perceive(text)
+
+        interpretation = self.interpret(
+            perception
+        )
+
+        memories = self.recall(
+            interpretation
+        )
+
+        reasoning = self.reason(
+            interpretation,
+            memories
+        )
+
+        reflection = self.reflect(
+            interpretation,
+            reasoning
+        )
+
+        response = self.generate_response(
+            interpretation,
+            reasoning,
+            reflection
+        )
+
+        self.learn(
+            text,
+            interpretation,
+            response
+        )
+
+        self.self_model.confidence = (
+            reasoning["confidence"]
+        )
+
+        self.self_model.uncertainty = (
+            reasoning["uncertainty"]
+        )
+
+        self.self_model.state = "idle"
+
+        self.emit(
+            "CYCLE_END",
+            {
+                "cycle_id": cycle_id
+            }
+        )
+
+        return CognitiveState(
+            cycle_id=cycle_id,
+            input_text=text,
+            interpretation=interpretation,
+            memories=memories,
+            reasoning=reasoning,
+            reflection=reflection,
+            response=response,
+            confidence=reasoning["confidence"],
+            uncertainty=reasoning["uncertainty"]
+        )
+
+############################################################
+FILE: core/cognitive_os/cycle.py
+############################################################
+"""
+First-generation cognitive cycle.
+
+The cycle intentionally exposes the architecture without pretending
+that every stage is already fully intelligent.
+"""
+
+from __future__ import annotations
+
+from typing import Any
+
+from .kernel import CognitiveKernel
+from .state_machine import CognitiveMode
+
+
+class CognitiveCycle:
+    def __init__(self, kernel: CognitiveKernel | None = None) -> None:
+        self.kernel = kernel or CognitiveKernel()
+
+    def run(self, observation: dict[str, Any]) -> dict[str, Any]:
+        self.kernel.set_mode(CognitiveMode.OBSERVING)
+
+        observed = self.kernel.emit(
+            event_type="cognition.observation",
+            source="cognitive_cycle",
+            payload=observation,
+        )
+
+        self.kernel.set_mode(CognitiveMode.REASONING)
+
+        reasoning = self.kernel.emit(
+            event_type="cognition.reasoning_requested",
+            source="cognitive_cycle",
+            payload={
+                "observation_event_id": observed.event_id,
+            },
+        )
+
+        self.kernel.set_mode(CognitiveMode.REFLECTING)
+
+        reflection = self.kernel.emit(
+            event_type="cognition.reflection_requested",
+            source="cognitive_cycle",
+            payload={
+                "reasoning_event_id": reasoning.event_id,
+            },
+        )
+
+        self.kernel.set_mode(CognitiveMode.IDLE)
+
+        return {
+            "observation_event_id": observed.event_id,
+            "reasoning_event_id": reasoning.event_id,
+            "reflection_event_id": reflection.event_id,
+            "final_mode": self.kernel.mode.value,
+            "events_processed": len(self.kernel.event_bus.history),
+        }
+
+############################################################
+FILE: core/cognitive_os/state_machine.py
+############################################################
+"""
+Cognitive OS lifecycle state machine.
+"""
+
+from __future__ import annotations
+
+from enum import Enum
+
+
+class CognitiveMode(str, Enum):
+    IDLE = "idle"
+    OBSERVING = "observing"
+    RESEARCHING = "researching"
+    REASONING = "reasoning"
+    DEBATING = "debating"
+    DECIDING = "deciding"
+    ACTING = "acting"
+    VALIDATING = "validating"
+    LEARNING = "learning"
+    REFLECTING = "reflecting"
+    UNCERTAIN = "uncertain"
+    ERROR = "error"
+
+
+class CognitiveStateMachine:
+    def __init__(self) -> None:
+        self._mode = CognitiveMode.IDLE
+        self._previous_mode: CognitiveMode | None = None
+
+    @property
+    def mode(self) -> CognitiveMode:
+        return self._mode
+
+    @property
+    def previous_mode(self) -> CognitiveMode | None:
+        return self._previous_mode
+
+    def transition(self, new_mode: CognitiveMode) -> dict[str, str | None]:
+        previous = self._mode
+        self._previous_mode = previous
+        self._mode = new_mode
+
+        return {
+            "previous": previous.value,
+            "current": new_mode.value,
+        }
+
+############################################################
+FILE: runtime/digital_todd_runtime.py
+############################################################
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import List, Dict
+
+from core.cognitive_ledger import CognitiveEntry, CognitiveLedger
+
+
+class DigitalToddRuntime:
+    """
+    Digital Todd Genesis local cognitive runtime.
+
+    Current loop:
+
+        LEARN
+          ↓
+        THINK
+          ↓
+        SELF-CRITIQUE
+          ↓
+        CORRECT
+          ↓
+        REMEMBER
+          ↓
+        REFLECT
+
+    This is a transparent research prototype.
+    It does not claim consciousness.
+    """
+
+
+    def __init__(self):
+        self.ledger = CognitiveLedger(
+            "data/cognitive_ledger/runtime_ledger.jsonl"
+        )
+
+        self.hypothesis_file = Path(
+            "data/hypotheses/hypotheses.jsonl"
+        )
+
+        self.reflection_file = Path(
+            "data/self_reflections/reflections.jsonl"
+        )
+
+        self.correction_file = Path(
+            "data/corrections/corrections.jsonl"
+        )
+
+        self.hypothesis_file.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        self.reflection_file.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        self.correction_file.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+
+    def learn(self, content: str, source: str = "Todd"):
+
+        entry = CognitiveEntry(
+            entry_type="observation",
+            content=content,
+            subject="Todd",
+            source_type="human_input",
+            source_reference=source,
+            confidence=None,
+            status="active",
+        )
+
+        self.ledger.append(entry)
+
+        print()
+        print("[LEARN]")
+        print("Information received.")
+        print()
+        print("Memory ID:")
+        print(entry.entry_id)
+
+        return entry
+
+
+    def think(self, content: str):
+
+        print()
+        print("[THINK]")
+        print("I am examining the information.")
+        print()
+        print("Input:")
+        print(content)
+
+        hypothesis = {
+            "type": "hypothesis",
+            "content": content,
+            "status": "unverified",
+            "confidence": None,
+        }
+
+        with self.hypothesis_file.open(
+            "a",
+            encoding="utf-8"
+        ) as f:
+
+            f.write(
+                json.dumps(
+                    hypothesis,
+                    ensure_ascii=False
+                )
+                + "\n"
+            )
+
+        print()
+        print("Hypothesis recorded.")
+        print("Status: UNVERIFIED")
+
+        return hypothesis
+
+
+    def self_critique(self, content: str):
+
+        print()
+        print("[SELF-CRITIQUE]")
+
+        critique = {
+            "subject": content,
+            "questions": [
+                "What evidence supports this?",
+                "What evidence contradicts this?",
+                "What assumptions am I making?",
+                "What information is missing?",
+                "Could another interpretation be possible?",
+            ],
+        }
+
+        for question in critique["questions"]:
+            print("- " + question)
+
+        return critique
+
+
+    def correct(self, original: str, correction: str):
+
+        record = {
+            "original": original,
+            "correction": correction,
+            "source": "Todd",
+        }
+
+        with self.correction_file.open(
+            "a",
+            encoding="utf-8"
+        ) as f:
+
+            f.write(
+                json.dumps(
+                    record,
+                    ensure_ascii=False
+                )
+                + "\n"
+            )
+
+        print()
+        print("[CORRECTION]")
+        print("Previous understanding:")
+        print(original)
+
+        print()
+        print("Updated understanding:")
+        print(correction)
+
+        return record
+
+
+    def reflect(self):
+
+        entries = self.ledger.all_entries()
+
+        reflection = {
+            "memory_count": len(entries),
+            "observations": sum(
+                1
+                for e in entries
+                if e.entry_type == "observation"
+            ),
+            "beliefs": sum(
+                1
+                for e in entries
+                if e.entry_type == "belief"
+            ),
+        }
+
+        with self.reflection_file.open(
+            "a",
+            encoding="utf-8"
+        ) as f:
+
+            f.write(
+                json.dumps(
+                    reflection,
+                    ensure_ascii=False
+                )
+                + "\n"
+            )
+
+        print()
+        print("[REFLECT]")
+        print("Current cognitive state:")
+        print()
+
+        for key, value in reflection.items():
+            print(f"{key}: {value}")
+
+        return reflection
+
+############################################################
+FILE: run_digital_todd.py
+############################################################
+from core.cognitive_os.adaptive_orchestrator import (
+    AdaptiveGroundedOrchestrator
+)
+
+
+def print_trace(trace):
+
+    workspace = (
+        trace[
+            "workspace"
+        ]
+    )
+
+    print()
+    print("=" * 80)
+    print("DIGITAL TODD — ADAPTIVE GROUNDED COGNITIVE TRACE")
+    print("=" * 80)
+
+    print()
+    print("CYCLE:")
+    print(
+        trace[
+            "cycle_id"
+        ]
+    )
+
+    print()
+    print("INPUT:")
+    print(
+        trace[
+            "input"
+        ]
+    )
+
+    print()
+    print("INTENT:")
+    print(
+        trace[
+            "intent"
+        ]
+    )
+
+    print()
+    print("ENTITIES:")
+
+    for entity in workspace[
+        "entities"
+    ]:
+
+        print(
+            f"  - {entity['name']} "
+            f"[{entity['type']}] "
+            f"confidence="
+            f"{entity['confidence']:.0%}"
+        )
+
+    print()
+    print("CONCEPTS:")
+
+    print(
+        workspace[
+            "concepts"
+        ]
+    )
+
+    print()
+    print("EVIDENCE COUNT:")
+
+    print(
+        len(
+            workspace[
+                "evidence"
+            ]
+        )
+    )
+
+    print()
+    print("CONFIDENCE:")
+
+    print(
+        f"{workspace['confidence']:.0%}"
+    )
+
+    print()
+    print("UNCERTAINTY:")
+
+    print(
+        f"{workspace['uncertainty']:.0%}"
+    )
+
+    print()
+    print("HYPOTHESES:")
+
+    for hypothesis in workspace[
+        "hypotheses"
+    ]:
+
+        print(
+            f"  - {hypothesis}"
+        )
+
+    print()
+    print("INTERNAL QUESTIONS:")
+
+    for question in workspace[
+        "internal_questions"
+    ]:
+
+        print(
+            f"  - {question}"
+        )
+
+    print()
+    print("METACOGNITION:")
+
+    print(
+        trace[
+            "metacognition"
+        ]
+    )
+
+    print()
+    print("ADAPTIVE LEARNING:")
+
+    print(
+        trace[
+            "adaptive_learning"
+        ]
+    )
+
+    print()
+    print("SELF-CORRECTIONS:")
+
+    print(
+        trace[
+            "self_corrections"
+        ]
+    )
+
+    print()
+    print("DIGITAL TODD:")
+
+    print(
+        trace[
+            "response"
+        ]
+    )
+
+    print()
+    print("=" * 80)
+
+
+def main():
+
+    todd = (
+        AdaptiveGroundedOrchestrator()
+    )
+
+    heartbeat = (
+        todd.heartbeat()
+    )
+
+    print()
+    print(
+        "============================================================"
+    )
+
+    print(
+        "DIGITAL TODD GENESIS v1.0"
+    )
+
+    print(
+        "ADAPTIVE GROUNDED COGNITION ONLINE"
+    )
+
+    print(
+        "============================================================"
+    )
+
+    print()
+    print("IDENTITY:")
+
+    print(
+        heartbeat[
+            "identity"
+        ]
+    )
+
+    print()
+    print("PREVIOUS CYCLES:")
+
+    print(
+        heartbeat[
+            "cycles"
+        ]
+    )
+
+    print()
+    print("ADAPTIVE LEARNING:")
+
+    print(
+        heartbeat[
+            "adaptive_learning"
+        ]
+    )
+
+    print()
+    print("SELF-CORRECTION:")
+
+    print(
+        heartbeat[
+            "self_correction"
+        ]
+    )
+
+    print()
+    print("Commands:")
+
+    print("  heartbeat")
+    print("  knowledge")
+    print("  entities")
+    print("  learning")
+    print("  corrections")
+    print("  questions")
+    print("  exit")
+
+    while True:
+
+        user_input = input(
+            "\nYOU: "
+        )
+
+        command = (
+            user_input
+            .lower()
+            .strip()
+        )
+
+        if command == "exit":
+
+            print(
+                "\nDigital Todd entering idle state."
+            )
+
+            break
+
+        if command == "heartbeat":
+
+            print()
+            print(
+                todd.heartbeat()
+            )
+
+            continue
+
+        if command == "knowledge":
+
+            print()
+            print(
+                "===== KNOWLEDGE GRAPH ====="
+            )
+
+            print()
+
+            print(
+                todd.graph.data
+            )
+
+            continue
+
+        if command == "entities":
+
+            print()
+            print(
+                "===== ENTITY REGISTRY ====="
+            )
+
+            print()
+
+            for entity in (
+                todd.entities.all()
+            ):
+
+                print(
+                    entity
+                )
+
+            continue
+
+        if command == "learning":
+
+            print()
+            print(
+                "===== ADAPTIVE LEARNING ====="
+            )
+
+            print()
+
+            print(
+                todd.learning.state
+            )
+
+            continue
+
+        if command == "corrections":
+
+            print()
+            print(
+                "===== SELF-CORRECTIONS ====="
+            )
+
+            print()
+
+            for correction in (
+                todd.corrections
+                .load_corrections()
+            ):
+
+                print(
+                    correction
+                )
+
+            continue
+
+        if command == "questions":
+
+            print()
+            print(
+                "===== UNRESOLVED QUESTIONS ====="
+            )
+
+            print()
+
+            for question in (
+                todd.learning.state[
+                    "unresolved_questions"
+                ].values()
+            ):
+
+                if not question[
+                    "resolved"
+                ]:
+
+                    print(
+                        question
+                    )
+
+            continue
+
+        trace = todd.cycle(
+            user_input
+        )
+
+        print_trace(
+            trace
+        )
+
+
+if __name__ == "__main__":
+
+    main()

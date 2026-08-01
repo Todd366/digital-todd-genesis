@@ -1,0 +1,19 @@
+{
+  "audit": "Digital Todd Phase 1 Full System Audit",
+  "version": "1.0",
+  "timestamp": "2026-07-30T12:25:25.294587+00:00",
+  "repository": "/data/data/com.termux/files/home/digital-todd-genesis",
+  "read_only": true,
+  "outputs": [
+    "audit_report.json",
+    "audit_report.txt",
+    "connectivity_report.json",
+    "data_inventory.json",
+    "duplicate_candidates.json",
+    "import_graph.json",
+    "python_inventory.json",
+    "runtime_entrypoints.json",
+    "source_quality_signals.json",
+    "suspicious_files.json"
+  ]
+}

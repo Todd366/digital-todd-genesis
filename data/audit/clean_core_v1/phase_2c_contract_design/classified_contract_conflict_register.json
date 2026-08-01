@@ -1,0 +1,2013 @@
+{
+  "generated_at": "2026-07-29T07:29:37.591657+00:00",
+  "phase": "2C.4R1",
+  "title": "Classified Contract Conflict Register",
+  "total_conflicts": 95,
+  "category_counts": {
+    "UNCLASSIFIED_ARCHITECTURAL_CONFLICT": 90,
+    "MODE_OWNERSHIP_CONFLICT": 5
+  },
+  "conflicts": [
+    {
+      "conflict_id": "CONFLICT-001",
+      "contract": "Cognitive Event",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive Event",
+        "file": "core/cognitive_os/kernel.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 1,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-002",
+      "contract": "Cognitive Event",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive Event",
+        "file": "core/genesis_state/genesis_state.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-003",
+      "contract": "Cognitive Event",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive Event",
+        "file": "core/cognitive_os/cycle.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-004",
+      "contract": "Cognitive Event",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive Event",
+        "file": "tests/test_cognitive_kernel_unittest.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-005",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/cognitive_os/kernel.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 1,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-006",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-007",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/cognitive_os/grounded_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-008",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/cognitive_os/semantic_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-009",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/cognitive_os/orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-010",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "runtime/conversation/engine.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-011",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "runtime/self_dialogue/debate.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-012",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "tests/build_002_6/test_persistent_foundation.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE",
+          "NO_PUBLIC_SYMBOL_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-013",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "tests/test_build_002_6r20.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE",
+          "NO_PUBLIC_SYMBOL_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-014",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "tests/test_build_002_6r20_pytest.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-015",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "tests/test_epistemic_learning_loop.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-016",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/cognitive_ledger/entries.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-017",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/cognitive_trace/trace.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-018",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/epistemic/gap_detector.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-019",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/epistemic/inquiry.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-020",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/epistemic/memory.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-021",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/epistemic/research.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-022",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/goals/goal_memory.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-023",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/learning/adaptive_learning.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-024",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/lineage/lineage_validator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-025",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/science/experiment.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-026",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/self_model/model.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-027",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "core/self_model/persistent_self_model.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-028",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "run_digital_todd.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-029",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "tests/test_adaptive_learning.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-030",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "tests/test_build_002_6r19.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE",
+          "NO_PUBLIC_SYMBOL_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-031",
+      "contract": "Cognitive State",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive State",
+        "file": "tests/test_semantic_workspace.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-032",
+      "contract": "Cognitive Mode",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive Mode",
+        "file": "core/cognitive_os/cycle.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-033",
+      "contract": "Cognitive Mode",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Cognitive Mode",
+        "file": "core/cognitive_os/health.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-034",
+      "contract": "Memory",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Memory",
+        "file": "core/cognitive_os/kernel.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-035",
+      "contract": "Memory",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Memory",
+        "file": "core/cognitive_os/adaptive_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-036",
+      "contract": "Memory",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Memory",
+        "file": "core/cognitive_os/grounded_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-037",
+      "contract": "Memory",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Memory",
+        "file": "core/cognitive_os/semantic_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-038",
+      "contract": "Memory",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Memory",
+        "file": "core/cognitive_os/orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-039",
+      "contract": "Knowledge",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Knowledge",
+        "file": "core/cognitive_os/grounded_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-040",
+      "contract": "Knowledge",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Knowledge",
+        "file": "core/cognitive_os/semantic_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-041",
+      "contract": "Knowledge",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Knowledge",
+        "file": "core/genesis_state/genesis_state.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-042",
+      "contract": "Knowledge",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Knowledge",
+        "file": "runtime/conversation/engine.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-043",
+      "contract": "Knowledge",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Knowledge",
+        "file": "core/cognitive_ledger/entries.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-044",
+      "contract": "Knowledge",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Knowledge",
+        "file": "core/cognitive_ledger/versions.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-045",
+      "contract": "Knowledge",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Knowledge",
+        "file": "core/state/state_snapshot.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-046",
+      "contract": "Knowledge",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Knowledge",
+        "file": "tests/test_grounded_reasoning.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-047",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/cognitive_os/kernel.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-048",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/cognitive_os/grounded_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-049",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/cognitive_os/semantic_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-050",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/cognitive_os/orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-051",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/absence/absence_engine.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-052",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/cognition/contradiction_engine.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-053",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/cognition/curiosity_engine.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-054",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/cognition/hypothesis_engine.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-055",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/cognitive_state/state.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-056",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/self_correction/correction_engine.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-057",
+      "contract": "Reasoning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reasoning",
+        "file": "core/state/transition.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-058",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "core/cognitive_os/kernel.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-059",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-060",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "core/cognitive_os/grounded_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-061",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "core/cognitive_os/semantic_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-062",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "core/cognitive_os/cycle.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-063",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "core/cognitive_os/orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-064",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "runtime/digital_todd_runtime.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-065",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "tests/test_cognitive_kernel.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-066",
+      "contract": "Reflection",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Reflection",
+        "file": "tests/test_cognitive_kernel_unittest.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-067",
+      "contract": "Learning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Learning",
+        "file": "core/cognitive_os/kernel.py",
+        "compatibility_status": "ADAPTER_REQUIRED",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 5,
+        "evidence_gaps": [
+          "INTERFACE_MISMATCH_CANDIDATE_PRESENT",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-068",
+      "contract": "Learning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Learning",
+        "file": "core/cognitive_os/grounded_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-069",
+      "contract": "Learning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Learning",
+        "file": "core/cognitive_os/semantic_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-070",
+      "contract": "Learning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Learning",
+        "file": "core/cognitive_os/orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-071",
+      "contract": "Learning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Learning",
+        "file": "core/cognitive_os/state_machine.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-072",
+      "contract": "Learning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Learning",
+        "file": "runtime/digital_todd_runtime.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-073",
+      "contract": "Learning",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Learning",
+        "file": "run_digital_todd.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-074",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE",
+          "NO_PERSISTENCE_OPERATIONS_OBSERVED"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-075",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/cognitive_os/grounded_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-076",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/cognitive_os/semantic_orchestrator.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-077",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/identity/genesis_identity.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-078",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/knowledge/entities/entity_registry.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-079",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/knowledge/graph/knowledge_graph.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-080",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "tests/test_build_002_6r20.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE",
+          "NO_PUBLIC_SYMBOL_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-081",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "tests/test_build_002_6r20_pytest.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-082",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/cognitive_state/manager.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-083",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/cognitive_state/store.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-084",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/goals/goal_memory.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-085",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/learning/adaptive_learning.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-086",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/lineage/genesis_beacon.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-087",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "core/self_model/model.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 0,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE",
+          "NO_PERSISTENCE_OPERATIONS_OBSERVED"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-088",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "tests/test_build_002_6r19.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE",
+          "NO_PUBLIC_SYMBOL_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-089",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "tests/test_build_002_6r19_pytest.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-090",
+      "contract": "Persistence",
+      "category": "UNCLASSIFIED_ARCHITECTURAL_CONFLICT",
+      "original": {
+        "contract": "Persistence",
+        "file": "tests/test_semantic_workspace.py",
+        "compatibility_status": "UNKNOWN",
+        "compatibility_score": 2,
+        "interface_mismatch_count": 0,
+        "evidence_gaps": [
+          "NO_DEEP_CONTRACT_INSPECTION",
+          "NO_FUNCTION_SIGNATURE_EVIDENCE"
+        ],
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-091",
+      "contract": "CROSS_CONTRACT_INTERFACE",
+      "category": "MODE_OWNERSHIP_CONFLICT",
+      "original": {
+        "contract": "CROSS_CONTRACT_INTERFACE",
+        "file": "core/cognitive_os/cycle.py",
+        "provider": "core/cognitive_os/kernel.py",
+        "compatibility_status": "REQUIRES_HUMAN_REVIEW",
+        "issue": {
+          "type": "POTENTIAL_INTERFACE_MISMATCH",
+          "consumer": "core/cognitive_os/cycle.py",
+          "provider": "core/cognitive_os/kernel.py",
+          "symbol": "CognitiveKernel",
+          "missing_methods": [
+            "set_mode"
+          ],
+          "severity": "HIGH",
+          "action": "REVIEW_BEFORE_INTEGRATION"
+        },
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-092",
+      "contract": "CROSS_CONTRACT_INTERFACE",
+      "category": "MODE_OWNERSHIP_CONFLICT",
+      "original": {
+        "contract": "CROSS_CONTRACT_INTERFACE",
+        "file": "core/cognitive_os/cycle.py",
+        "provider": "core/cognitive_os/kernel.py",
+        "compatibility_status": "REQUIRES_HUMAN_REVIEW",
+        "issue": {
+          "type": "CONSUMER_CALLS_UNDEFINED_PROVIDER_METHOD",
+          "consumer": "core/cognitive_os/cycle.py",
+          "provider": "core/cognitive_os/kernel.py",
+          "method": "set_mode",
+          "severity": "HIGH",
+          "action": "REVIEW_BEFORE_INTEGRATION"
+        },
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-093",
+      "contract": "CROSS_CONTRACT_INTERFACE",
+      "category": "MODE_OWNERSHIP_CONFLICT",
+      "original": {
+        "contract": "CROSS_CONTRACT_INTERFACE",
+        "file": "core/cognitive_os/cycle.py",
+        "provider": "core/cognitive_os/kernel.py",
+        "compatibility_status": "REQUIRES_HUMAN_REVIEW",
+        "issue": {
+          "type": "CONSUMER_CALLS_UNDEFINED_PROVIDER_METHOD",
+          "consumer": "core/cognitive_os/cycle.py",
+          "provider": "core/cognitive_os/kernel.py",
+          "method": "set_mode",
+          "severity": "HIGH",
+          "action": "REVIEW_BEFORE_INTEGRATION"
+        },
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-094",
+      "contract": "CROSS_CONTRACT_INTERFACE",
+      "category": "MODE_OWNERSHIP_CONFLICT",
+      "original": {
+        "contract": "CROSS_CONTRACT_INTERFACE",
+        "file": "core/cognitive_os/cycle.py",
+        "provider": "core/cognitive_os/kernel.py",
+        "compatibility_status": "REQUIRES_HUMAN_REVIEW",
+        "issue": {
+          "type": "CONSUMER_CALLS_UNDEFINED_PROVIDER_METHOD",
+          "consumer": "core/cognitive_os/cycle.py",
+          "provider": "core/cognitive_os/kernel.py",
+          "method": "set_mode",
+          "severity": "HIGH",
+          "action": "REVIEW_BEFORE_INTEGRATION"
+        },
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    },
+    {
+      "conflict_id": "CONFLICT-095",
+      "contract": "CROSS_CONTRACT_INTERFACE",
+      "category": "MODE_OWNERSHIP_CONFLICT",
+      "original": {
+        "contract": "CROSS_CONTRACT_INTERFACE",
+        "file": "core/cognitive_os/cycle.py",
+        "provider": "core/cognitive_os/kernel.py",
+        "compatibility_status": "REQUIRES_HUMAN_REVIEW",
+        "issue": {
+          "type": "CONSUMER_CALLS_UNDEFINED_PROVIDER_METHOD",
+          "consumer": "core/cognitive_os/cycle.py",
+          "provider": "core/cognitive_os/kernel.py",
+          "method": "set_mode",
+          "severity": "HIGH",
+          "action": "REVIEW_BEFORE_INTEGRATION"
+        },
+        "decision": "UNRESOLVED",
+        "human_review_required": true
+      },
+      "resolution_status": "UNRESOLVED",
+      "required_action": "Human architectural review required.",
+      "implementation_change_allowed": false
+    }
+  ]
+}

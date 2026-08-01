@@ -1,0 +1,1412 @@
+{
+  "graph": {
+    "activate_digital_todd": [
+      "core.cognitive_os.adaptive_orchestrator",
+      "core.conversation.conversation_manager",
+      "core.todd.todd_core"
+    ],
+    "audit.trace_live_runtime": [],
+    "audit_baseline": [],
+    "audit_digital_todd_brain": [],
+    "audit_end_to_end_live_trace": [],
+    "audit_live_brain_connections": [],
+    "audit_message_flow": [],
+    "audit_model_connection": [],
+    "audit_precise_runtime_flow": [],
+    "audit_project_files": [],
+    "audit_runtime_pipeline": [],
+    "backtesting.engine": [],
+    "backtesting.execution": [
+      "backtesting.trade"
+    ],
+    "backtesting.full_runner": [
+      "backtesting.execution",
+      "backtesting.portfolio_manager"
+    ],
+    "backtesting.metrics": [],
+    "backtesting.performance": [],
+    "backtesting.portfolio": [],
+    "backtesting.portfolio_manager": [],
+    "backtesting.replay": [],
+    "backtesting.report": [],
+    "backtesting.trade": [],
+    "backups.removed_stray_init_files_20260729.core_epistemic_init": [],
+    "backups.removed_stray_init_files_20260729.core_identity_init": [],
+    "backups.removed_stray_init_files_20260729.core_init": [],
+    "backups.removed_stray_init_files_20260729.core_metacognition_init": [],
+    "backups.removed_stray_init_files_20260729.core_provenance_init": [],
+    "backups.removed_stray_init_files_20260729.core_state_init": [],
+    "backups.removed_stray_init_files_20260729.core_world_init": [],
+    "checkpoints.bstm_x_phase3_complete": [
+      "engines.bstm_x.bstm_engine"
+    ],
+    "checkpoints.bstm_x_phase3_complete.bstm_engine": [
+      "engines.bstm_x.core.confidence_fusion",
+      "engines.bstm_x.core.decision_object",
+      "engines.bstm_x.core.price_provider",
+      "engines.bstm_x.core.real_analyser",
+      "engines.bstm_x.core.reasoning",
+      "engines.bstm_x.core.risk_engine",
+      "engines.bstm_x.core.scoring",
+      "engines.bstm_x.core.timeframe_engine",
+      "engines.bstm_x.core.trade_decision",
+      "engines.bstm_x.core.validation_engine"
+    ],
+    "checkpoints.bstm_x_phase3_complete.bstm_x_engine": [],
+    "checkpoints.bstm_x_phase3_complete.core.confidence_fusion": [],
+    "checkpoints.bstm_x_phase3_complete.core.data_engine": [],
+    "checkpoints.bstm_x_phase3_complete.core.decision_object": [],
+    "checkpoints.bstm_x_phase3_complete.core.price_provider": [],
+    "checkpoints.bstm_x_phase3_complete.core.real_analyser": [
+      "engines.bstm_x"
+    ],
+    "checkpoints.bstm_x_phase3_complete.core.reasoning": [],
+    "checkpoints.bstm_x_phase3_complete.core.risk_engine": [],
+    "checkpoints.bstm_x_phase3_complete.core.safety": [],
+    "checkpoints.bstm_x_phase3_complete.core.scoring": [],
+    "checkpoints.bstm_x_phase3_complete.core.timeframe_engine": [
+      "engines.bstm_x"
+    ],
+    "checkpoints.bstm_x_phase3_complete.core.trade_decision": [],
+    "checkpoints.bstm_x_phase3_complete.core.validation_engine": [],
+    "checkpoints.bstm_x_phase3_complete.diagnostics.data_probe": [],
+    "checkpoints.bstm_x_phase3_complete.diagnostics.health_check": [],
+    "checkpoints.bstm_x_phase3_complete.migration_source.bstm_x": [],
+    "checkpoints.bstm_x_phase3_complete.modules.real_modules": [
+      "engines.bstm_x"
+    ],
+    "connect_cognitive_router": [],
+    "connect_response_intelligence": [],
+    "connect_response_pipeline": [],
+    "connect_response_synthesis": [],
+    "connect_trading_intelligence": [],
+    "core": [],
+    "core.absence": [],
+    "core.absence.absence_engine": [],
+    "core.adaptation": [],
+    "core.agents.analyst_agent": [],
+    "core.agents.coordinator": [
+      "core.agents.analyst_agent",
+      "core.agents.critic_agent",
+      "core.agents.planner_agent",
+      "core.agents.researcher_agent"
+    ],
+    "core.agents.critic_agent": [],
+    "core.agents.planner_agent": [],
+    "core.agents.researcher_agent": [],
+    "core.autonomous_evolution.evolution_engine": [
+      "core.knowledge_learning.learning_processor",
+      "core.knowledge_learning.verification_engine",
+      "core.knowledge_library.library_runtime"
+    ],
+    "core.autonomous_evolution.init": [],
+    "core.autonomy.autonomy_manager": [
+      "core.autonomy.curiosity_engine",
+      "core.autonomy.goal_generator",
+      "core.autonomy.motivation_engine"
+    ],
+    "core.autonomy.curiosity_engine": [],
+    "core.autonomy.goal_generator": [],
+    "core.autonomy.motivation_engine": [],
+    "core.capabilities": [],
+    "core.capabilities.registry": [],
+    "core.cognition": [],
+    "core.cognition.cognitive_loop": [],
+    "core.cognition.contradiction_engine": [],
+    "core.cognition.curiosity_engine": [],
+    "core.cognition.human_signal_extractor": [],
+    "core.cognition.hypothesis_engine": [],
+    "core.cognition.hypothesis_evolution": [],
+    "core.cognition.knowledge_assimilator": [],
+    "core.cognition.module_coordinator": [],
+    "core.cognition.strategy_memory": [],
+    "core.cognition.uncertainty_engine": [],
+    "core.cognitive_ledger": [],
+    "core.cognitive_ledger.audit": [],
+    "core.cognitive_ledger.entries": [],
+    "core.cognitive_ledger.ledger": [],
+    "core.cognitive_ledger.relationships": [],
+    "core.cognitive_ledger.versions": [],
+    "core.cognitive_os": [],
+    "core.cognitive_os.adaptive_orchestrator": [
+      "core.cognitive_ledger.entries",
+      "core.cognitive_ledger.ledger",
+      "core.cognitive_os.semantic_orchestrator",
+      "core.knowledge_library.library_runtime",
+      "core.learning.adaptive_learning",
+      "core.metacognition.monitor",
+      "core.self_correction.correction_engine"
+    ],
+    "core.cognitive_os.attention": [],
+    "core.cognitive_os.cycle": [],
+    "core.cognitive_os.event_bus": [],
+    "core.cognitive_os.events": [],
+    "core.cognitive_os.grounded_orchestrator": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.cognitive_state.manager",
+      "core.goals.goal_memory",
+      "core.knowledge.entities.entity_registry",
+      "core.knowledge.graph.knowledge_graph",
+      "core.memory.persistent_memory",
+      "core.reasoning.grounded_reasoning",
+      "core.self_model.persistent_self_model"
+    ],
+    "core.cognitive_os.health": [],
+    "core.cognitive_os.kernel": [],
+    "core.cognitive_os.metacognition": [],
+    "core.cognitive_os.orchestrator": [
+      "core.cognitive_state.manager",
+      "core.memory.persistent_memory",
+      "core.self_model.persistent_self_model"
+    ],
+    "core.cognitive_os.perception": [],
+    "core.cognitive_os.planning": [],
+    "core.cognitive_os.reasoning": [],
+    "core.cognitive_os.reflection": [],
+    "core.cognitive_os.self_model": [],
+    "core.cognitive_os.semantic_orchestrator": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.cognitive_state.manager",
+      "core.knowledge.entities.entity_registry",
+      "core.knowledge.graph.knowledge_graph",
+      "core.memory.persistent_memory",
+      "core.self_model.persistent_self_model"
+    ],
+    "core.cognitive_os.state_machine": [],
+    "core.cognitive_os.status": [],
+    "core.cognitive_os.working_memory": [],
+    "core.cognitive_os.workspace": [],
+    "core.cognitive_os.workspace.cognitive_workspace": [],
+    "core.cognitive_state": [],
+    "core.cognitive_state.manager": [],
+    "core.cognitive_state.state": [],
+    "core.cognitive_state.store": [],
+    "core.cognitive_trace": [],
+    "core.cognitive_trace.trace": [],
+    "core.communication.communication_manager": [
+      "core.communication.explanation_engine",
+      "core.communication.language_engine",
+      "core.communication.report_engine"
+    ],
+    "core.communication.explanation_engine": [],
+    "core.communication.language_engine": [],
+    "core.communication.report_engine": [],
+    "core.communication.response_intelligence": [],
+    "core.concepts": [],
+    "core.consciousness": [],
+    "core.consciousness.awareness": [],
+    "core.consciousness.metacognition": [],
+    "core.constitution": [],
+    "core.contradiction": [],
+    "core.contradiction.contradiction_engine": [],
+    "core.contradictions": [],
+    "core.conversation.conversation_manager": [
+      "core.cognition.human_signal_extractor",
+      "core.conversation.dialogue_memory",
+      "core.conversation.response_formatter"
+    ],
+    "core.conversation.dialogue_memory": [
+      "core.memory.context_manager"
+    ],
+    "core.conversation.response_formatter": [],
+    "core.conversation.response_synthesizer": [],
+    "core.data.chunk_processor": [],
+    "core.data.ingestion_manager": [
+      "core.data.chunk_processor",
+      "core.data.priority_filter"
+    ],
+    "core.data.priority_filter": [],
+    "core.decision.decision_registry": [],
+    "core.decision.trading_brain": [
+      "core.market.market_data",
+      "core.market.signal_engine",
+      "core.market.technical_analysis"
+    ],
+    "core.decisions": [],
+    "core.ecosystem_model": [],
+    "core.epistemic": [],
+    "core.epistemic.contradiction": [],
+    "core.epistemic.evidence": [],
+    "core.epistemic.gap_detector": [
+      "core.epistemic.state"
+    ],
+    "core.epistemic.information_value": [],
+    "core.epistemic.inquiry": [
+      "core.epistemic.state"
+    ],
+    "core.epistemic.learning": [],
+    "core.epistemic.loop": [
+      "core.epistemic.evidence",
+      "core.epistemic.gap_detector",
+      "core.epistemic.information_value",
+      "core.epistemic.inquiry",
+      "core.epistemic.learning",
+      "core.epistemic.prioritisation",
+      "core.epistemic.research",
+      "core.epistemic.verification"
+    ],
+    "core.epistemic.memory": [],
+    "core.epistemic.prioritisation": [],
+    "core.epistemic.research": [],
+    "core.epistemic.state": [],
+    "core.epistemic.verification": [],
+    "core.evidence": [],
+    "core.evidence.evidence_engine": [],
+    "core.evolution": [],
+    "core.executive.executive_engine": [
+      "core.executive.goal_manager",
+      "core.executive.planner",
+      "core.executive.task_queue"
+    ],
+    "core.executive.goal_manager": [],
+    "core.executive.planner": [],
+    "core.executive.task_queue": [],
+    "core.future_simulation": [],
+    "core.genesis_state": [],
+    "core.genesis_state.genesis_state": [],
+    "core.genesis_state.persistence": [],
+    "core.genesis_state.transition": [],
+    "core.goals": [],
+    "core.goals.goal_memory": [],
+    "core.identity": [],
+    "core.identity.genesis_identity": [],
+    "core.identity.identity": [],
+    "core.identity.identity_integrity": [],
+    "core.intelligence.cognitive_router": [],
+    "core.intelligence.model_bridge": [],
+    "core.intelligence.todd_brain": [],
+    "core.intelligence.trading_intelligence": [],
+    "core.knowledge": [],
+    "core.knowledge.entities": [],
+    "core.knowledge.entities.entity_registry": [],
+    "core.knowledge.facts": [],
+    "core.knowledge.graph": [],
+    "core.knowledge.graph.knowledge_graph": [],
+    "core.knowledge.knowledge_engine": [],
+    "core.knowledge.provenance": [],
+    "core.knowledge.world_model": [],
+    "core.knowledge_graph": [],
+    "core.knowledge_graph.graph": [],
+    "core.knowledge_learning": [],
+    "core.knowledge_learning.learning_processor": [],
+    "core.knowledge_learning.verification_engine": [],
+    "core.knowledge_library": [],
+    "core.knowledge_library.document_ingestor": [],
+    "core.knowledge_library.library_index": [],
+    "core.knowledge_library.library_runtime": [
+      "core.knowledge_library.document_ingestor",
+      "core.knowledge_library.library_index"
+    ],
+    "core.language": [],
+    "core.learning": [],
+    "core.learning.action_engine": [],
+    "core.learning.adaptation": [],
+    "core.learning.adaptive_learning": [],
+    "core.learning.error": [],
+    "core.learning.evaluator": [],
+    "core.learning.improvement_engine": [],
+    "core.learning.pattern": [],
+    "core.learning.trade_feedback": [],
+    "core.lineage": [],
+    "core.lineage.genesis_beacon": [],
+    "core.lineage.instance_lineage": [],
+    "core.lineage.lineage_validator": [],
+    "core.market": [],
+    "core.market.market_data": [],
+    "core.market.multi_timeframe": [
+      "core.trading.analysis_types"
+    ],
+    "core.market.signal_engine": [],
+    "core.market.technical_analysis": [],
+    "core.mathematics": [],
+    "core.mathematics.information": [],
+    "core.mathematics.probability": [],
+    "core.mathematics.statistics": [],
+    "core.memory": [],
+    "core.memory.context_manager": [],
+    "core.memory.episodic": [],
+    "core.memory.memory_engine": [],
+    "core.memory.persistent_memory": [],
+    "core.memory.procedural": [],
+    "core.memory.semantic": [],
+    "core.memory.working": [],
+    "core.metacognition": [],
+    "core.metacognition.monitor": [],
+    "core.misinterpretations": [],
+    "core.ontology": [],
+    "core.planning.adaptive_planner": [],
+    "core.provenance": [],
+    "core.provenance.record": [],
+    "core.reality": [],
+    "core.reality.actions": [],
+    "core.reality.confidence_calibrator": [],
+    "core.reality.error_engine": [],
+    "core.reality.health_history": [],
+    "core.reality.improvement_engine": [],
+    "core.reality.meta_controller": [],
+    "core.reality.observation": [],
+    "core.reality.prediction_engine": [],
+    "core.reality.prediction_evaluator": [],
+    "core.reality.prediction_ledger": [],
+    "core.reality.prediction_resolver": [],
+    "core.reality.system_health": [],
+    "core.reality_boundary": [],
+    "core.reality_boundary.model": [],
+    "core.reasoning": [],
+    "core.reasoning.grounded_reasoning": [
+      "core.contradiction.contradiction_engine",
+      "core.evidence.evidence_engine"
+    ],
+    "core.reflection.adaptation_engine": [],
+    "core.reflection.error_detector": [],
+    "core.reflection.reflection_engine": [],
+    "core.reflection.reflection_manager": [
+      "core.reflection.adaptation_engine",
+      "core.reflection.error_detector",
+      "core.reflection.reflection_engine"
+    ],
+    "core.router.capability_router": [],
+    "core.runtime.autonomous_loop": [
+      "core.runtime.cycle_manager",
+      "core.runtime.heartbeat"
+    ],
+    "core.runtime.cycle_manager": [],
+    "core.runtime.heartbeat": [],
+    "core.science": [],
+    "core.science.experiment": [],
+    "core.science.hypothesis": [],
+    "core.science.measurement": [],
+    "core.self_correction": [],
+    "core.self_correction.correction_engine": [],
+    "core.self_model": [],
+    "core.self_model.capability_state": [],
+    "core.self_model.identity": [],
+    "core.self_model.model": [],
+    "core.self_model.persistent_self_model": [],
+    "core.self_model.priority_engine": [],
+    "core.self_model.self_model": [
+      "core.self_model.capability_state",
+      "core.self_model.identity",
+      "core.self_model.priority_engine"
+    ],
+    "core.state": [],
+    "core.state.state_snapshot": [],
+    "core.state.transition": [],
+    "core.succession": [],
+    "core.system.event_bus": [],
+    "core.system.module_registry": [],
+    "core.system.system_manager": [
+      "core.system.event_bus",
+      "core.system.module_registry"
+    ],
+    "core.timeline": [],
+    "core.todd": [
+      "core.todd.todd_core"
+    ],
+    "core.todd.todd_core": [
+      "core.agents.coordinator",
+      "core.autonomy.autonomy_manager",
+      "core.cognition.cognitive_loop",
+      "core.communication.communication_manager",
+      "core.executive.executive_engine",
+      "core.intelligence.todd_brain",
+      "core.knowledge.knowledge_engine",
+      "core.learning.action_engine",
+      "core.learning.evaluator",
+      "core.learning.improvement_engine",
+      "core.memory.memory_engine",
+      "core.reflection.reflection_manager",
+      "core.router.capability_router",
+      "core.runtime.autonomous_loop",
+      "core.self_model.self_model",
+      "core.system.system_manager",
+      "core.world_model.world_model"
+    ],
+    "core.trading.analysis_types": [],
+    "core.trading.bstm_module_adapter": [
+      "core.trading.analysis_types",
+      "engines.bstm_x.core.analysis_modules"
+    ],
+    "core.trading.digital_todd_trading_intelligence": [
+      "core.trading.analysis_types"
+    ],
+    "core.trading.trading_conversation": [
+      "core.trading.analysis_types",
+      "core.trading.digital_todd_trading_intelligence"
+    ],
+    "core.trading.trading_conversation_engine": [
+      "core.trading.analysis_types",
+      "core.trading.digital_todd_trading_intelligence",
+      "core.trading.trading_conversation"
+    ],
+    "core.uncertainty": [],
+    "core.world": [],
+    "core.world.world_state": [],
+    "core.world_model.entity_memory": [],
+    "core.world_model.observation_engine": [],
+    "core.world_model.outcome_tracker": [],
+    "core.world_model.prediction_engine": [],
+    "core.world_model.world_model": [
+      "core.world_model.entity_memory",
+      "core.world_model.observation_engine",
+      "core.world_model.outcome_tracker",
+      "core.world_model.prediction_engine"
+    ],
+    "digital_todd": [],
+    "digital_todd.__main__": [
+      "digital_todd.core.digital_todd"
+    ],
+    "digital_todd.core": [],
+    "digital_todd.core.conversation_engine": [
+      "digital_todd.memory.memory_manager"
+    ],
+    "digital_todd.core.digital_todd": [
+      "digital_todd.core.conversation_engine",
+      "digital_todd.memory.memory_manager",
+      "digital_todd.storage.storage_manager",
+      "digital_todd.trading.bstm_adapter"
+    ],
+    "digital_todd.knowledge": [],
+    "digital_todd.memory": [],
+    "digital_todd.memory.memory_manager": [
+      "digital_todd.storage.storage_manager"
+    ],
+    "digital_todd.models": [],
+    "digital_todd.storage": [],
+    "digital_todd.storage.storage_manager": [],
+    "digital_todd.trading": [],
+    "digital_todd.trading.bstm_adapter": [
+      "engines.bstm_x.core.digital_todd_trading"
+    ],
+    "engines.bstm_x": [
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x.bstm_engine": [
+      "engines.bstm_x.core.confidence_fusion",
+      "engines.bstm_x.core.decision_object",
+      "engines.bstm_x.core.price_provider",
+      "engines.bstm_x.core.real_analyser",
+      "engines.bstm_x.core.reasoning",
+      "engines.bstm_x.core.risk_engine",
+      "engines.bstm_x.core.scoring",
+      "engines.bstm_x.core.timeframe_engine",
+      "engines.bstm_x.core.trade_decision",
+      "engines.bstm_x.core.validation_engine"
+    ],
+    "engines.bstm_x.bstm_x_engine": [],
+    "engines.bstm_x.core.analysis_modules": [],
+    "engines.bstm_x.core.bstm_engine": [
+      "engines.bstm_x.core.analysis_modules",
+      "engines.bstm_x.core.data_engine"
+    ],
+    "engines.bstm_x.core.confidence_fusion": [],
+    "engines.bstm_x.core.data_engine": [],
+    "engines.bstm_x.core.decision_engine": [],
+    "engines.bstm_x.core.decision_object": [],
+    "engines.bstm_x.core.digital_todd_trading": [
+      "engines.bstm_x.core.bstm_engine",
+      "engines.bstm_x.core.decision_engine",
+      "engines.bstm_x.core.trade_plan"
+    ],
+    "engines.bstm_x.core.price_provider": [],
+    "engines.bstm_x.core.real_analyser": [
+      "engines.bstm_x.core.analysis_modules"
+    ],
+    "engines.bstm_x.core.reasoning": [],
+    "engines.bstm_x.core.risk_engine": [],
+    "engines.bstm_x.core.safety": [],
+    "engines.bstm_x.core.scoring": [],
+    "engines.bstm_x.core.timeframe_engine": [
+      "engines.bstm_x.core.data_engine"
+    ],
+    "engines.bstm_x.core.trade_decision": [],
+    "engines.bstm_x.core.trade_plan": [],
+    "engines.bstm_x.core.validation_engine": [],
+    "engines.bstm_x.diagnostics.data_probe": [],
+    "engines.bstm_x.diagnostics.health_check": [],
+    "engines.bstm_x_phase2_backup": [
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x_phase2_backup.bstm_engine": [
+      "engines.bstm_x.core.price_provider",
+      "engines.bstm_x.core.reasoning",
+      "engines.bstm_x.core.risk_engine"
+    ],
+    "engines.bstm_x_phase2_backup.bstm_x_engine": [],
+    "engines.bstm_x_phase2_backup.core.data_engine": [],
+    "engines.bstm_x_phase2_backup.core.price_provider": [],
+    "engines.bstm_x_phase2_backup.core.reasoning": [],
+    "engines.bstm_x_phase2_backup.core.risk_engine": [],
+    "engines.bstm_x_phase2_backup.diagnostics.data_probe": [],
+    "engines.bstm_x_phase2_backup.diagnostics.health_check": [],
+    "ingestion": [],
+    "ingestion.code": [],
+    "ingestion.conversations": [],
+    "ingestion.files": [],
+    "ingestion.github": [],
+    "inspect_cognitive_response": [],
+    "inspect_conversation_architecture": [
+      "core.todd.todd_core"
+    ],
+    "inspect_engine_constructor": [],
+    "inspect_engine_flow": [
+      "runtime.conversation.engine"
+    ],
+    "inspect_engine_header": [],
+    "inspect_live_dependencies": [
+      "core.intelligence.cognitive_router",
+      "core.intelligence.model_bridge",
+      "core.intelligence.trading_intelligence"
+    ],
+    "inspect_orchestrator_runtime": [
+      "core.cognitive_os.adaptive_orchestrator"
+    ],
+    "inspect_response_layers": [
+      "core.communication.language_engine",
+      "core.communication.response_intelligence",
+      "core.conversation.response_synthesizer"
+    ],
+    "inspect_response_priority": [
+      "core.communication.response_intelligence",
+      "core.conversation.response_synthesizer",
+      "runtime.conversation.engine"
+    ],
+    "install_cognitive_router": [],
+    "install_model_bridge": [],
+    "install_response_intelligence": [],
+    "install_response_synthesis": [],
+    "install_trading_intelligence": [],
+    "interfaces": [],
+    "interfaces.api": [],
+    "interfaces.cli": [],
+    "interfaces.cli.autonomous_cycle": [
+      "runtime.autonomous_cycle.cycle"
+    ],
+    "interfaces.cli.digital_todd": [
+      "runtime.conversation.engine"
+    ],
+    "interfaces.cli.research_mode": [
+      "runtime.research.research_loop"
+    ],
+    "interfaces.future": [],
+    "learning": [],
+    "learning.belief_evolution": [],
+    "learning.concept_evolution": [],
+    "learning.contradiction_detection": [],
+    "learning.decision_learning": [],
+    "learning.misinterpretation_learning": [],
+    "learning.pattern_detection": [],
+    "learning.reality_calibration": [],
+    "learning.temporal_learning": [],
+    "locate_runtime_modules": [],
+    "phase_1_full_system_audit": [],
+    "primary_runtime_components": [],
+    "processing": [],
+    "processing.classifiers": [],
+    "processing.deduplication": [],
+    "processing.extractors": [],
+    "processing.normalizers": [],
+    "processing.parsers": [],
+    "processing.validation": [],
+    "repair_engine_import_block": [],
+    "repair_engine_integrity": [],
+    "repair_language_engine_connection": [],
+    "repair_language_import": [],
+    "repair_language_import_safe": [],
+    "repair_response_bridge": [],
+    "repair_response_pipeline_constructor": [],
+    "repair_trading_intelligence": [],
+    "run_digital_todd": [
+      "core.cognitive_os.adaptive_orchestrator"
+    ],
+    "runtime": [],
+    "runtime.autonomous_cycle": [],
+    "runtime.autonomous_cycle.cycle": [
+      "core.identity.genesis_identity",
+      "core.identity.identity_integrity",
+      "runtime.portal.data_portal",
+      "runtime.self_dialogue.debate"
+    ],
+    "runtime.conversation": [],
+    "runtime.conversation.engine": [
+      "core.cognition.module_coordinator",
+      "core.cognitive_ledger",
+      "core.cognitive_os.adaptive_orchestrator",
+      "core.cognitive_state",
+      "core.communication.language_engine",
+      "core.communication.response_intelligence",
+      "core.conversation.response_synthesizer",
+      "core.decision.trading_brain",
+      "core.intelligence.cognitive_router",
+      "core.intelligence.model_bridge",
+      "core.intelligence.trading_intelligence"
+    ],
+    "runtime.dashboard": [],
+    "runtime.digital_todd_runtime": [
+      "core.cognitive_ledger",
+      "runtime.research.research_loop",
+      "runtime.self_dialogue.debate"
+    ],
+    "runtime.dream": [],
+    "runtime.portal": [],
+    "runtime.portal.data_portal": [],
+    "runtime.reflection": [],
+    "runtime.research": [],
+    "runtime.research.research_loop": [
+      "core.cognition.contradiction_engine",
+      "core.cognition.curiosity_engine",
+      "core.cognition.hypothesis_engine",
+      "core.cognition.hypothesis_evolution",
+      "core.cognition.knowledge_assimilator",
+      "core.cognition.strategy_memory",
+      "core.cognition.uncertainty_engine",
+      "core.conversation.dialogue_memory",
+      "core.decision.decision_registry",
+      "core.decision.trading_brain",
+      "core.knowledge.graph.knowledge_graph",
+      "core.lineage.genesis_beacon",
+      "core.planning.adaptive_planner",
+      "core.reality.confidence_calibrator",
+      "core.reality.health_history",
+      "core.reality.improvement_engine",
+      "core.reality.meta_controller",
+      "core.reality.prediction_engine",
+      "core.reality.prediction_evaluator",
+      "core.reality.prediction_ledger",
+      "core.reality.prediction_resolver",
+      "core.reality.system_health",
+      "engines.bstm_x.bstm_engine",
+      "runtime.portal.data_portal"
+    ],
+    "runtime.self_dialogue": [],
+    "runtime.self_dialogue.debate": [],
+    "runtime.training": [],
+    "test_full_cognitive_pipeline": [
+      "runtime.conversation.engine"
+    ],
+    "tests": [],
+    "tests.build_002_6.test_persistent_foundation": [
+      "core.identity.identity",
+      "core.provenance.record",
+      "core.state.state_snapshot",
+      "core.state.transition",
+      "core.world.world_state"
+    ],
+    "tests.test_adaptive_learning": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.learning.adaptive_learning",
+      "core.metacognition.monitor",
+      "core.self_correction.correction_engine"
+    ],
+    "tests.test_adaptive_learning_compatibility": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.metacognition.monitor"
+    ],
+    "tests.test_build_002_6r19": [
+      "core.genesis_state.genesis_state",
+      "core.genesis_state.persistence",
+      "core.genesis_state.transition",
+      "core.identity.genesis_identity"
+    ],
+    "tests.test_build_002_6r19_pytest": [
+      "core.genesis_state.genesis_state",
+      "core.genesis_state.persistence",
+      "core.identity.genesis_identity"
+    ],
+    "tests.test_build_002_6r20": [
+      "core.genesis_state.genesis_state",
+      "core.genesis_state.persistence",
+      "core.genesis_state.transition",
+      "core.identity.genesis_identity",
+      "core.lineage.genesis_beacon",
+      "core.lineage.instance_lineage",
+      "core.lineage.lineage_validator"
+    ],
+    "tests.test_build_002_6r20_pytest": [
+      "core.genesis_state.genesis_state",
+      "core.genesis_state.persistence",
+      "core.genesis_state.transition",
+      "core.identity.genesis_identity",
+      "core.lineage.genesis_beacon",
+      "core.lineage.instance_lineage",
+      "core.lineage.lineage_validator"
+    ],
+    "tests.test_cognitive_kernel": [
+      "core.cognitive_os.kernel"
+    ],
+    "tests.test_cognitive_kernel_unittest": [
+      "core.cognitive_os.kernel"
+    ],
+    "tests.test_epistemic_learning_loop": [
+      "core.epistemic.contradiction",
+      "core.epistemic.evidence",
+      "core.epistemic.gap_detector",
+      "core.epistemic.information_value",
+      "core.epistemic.inquiry",
+      "core.epistemic.learning",
+      "core.epistemic.loop",
+      "core.epistemic.prioritisation",
+      "core.epistemic.research",
+      "core.epistemic.state",
+      "core.epistemic.verification"
+    ],
+    "tests.test_grounded_reasoning": [
+      "core.contradiction.contradiction_engine",
+      "core.evidence.evidence_engine",
+      "core.goals.goal_memory",
+      "core.reasoning.grounded_reasoning"
+    ],
+    "tests.test_metacognitive_integration": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.metacognition.monitor"
+    ],
+    "tests.test_persistent_continuity": [
+      "core.memory.persistent_memory"
+    ],
+    "tests.test_scientific_core": [
+      "core.mathematics.information",
+      "core.mathematics.probability",
+      "core.mathematics.statistics",
+      "core.science.experiment",
+      "core.science.hypothesis",
+      "core.science.measurement"
+    ],
+    "tests.test_semantic_workspace": [
+      "core.cognitive_os.workspace.cognitive_workspace",
+      "core.knowledge.entities.entity_registry",
+      "core.knowledge.graph.knowledge_graph",
+      "runtime.research.research_loop"
+    ],
+    "trace_autonomous_runtime": [
+      "runtime.digital_todd_runtime"
+    ],
+    "trace_live_conversation": [
+      "runtime.conversation.engine"
+    ],
+    "trace_live_trading": [
+      "runtime.conversation.engine"
+    ],
+    "upgrade_conversation_bridge": [],
+    "upgrade_response_synthesizer_intelligence": []
+  },
+  "reverse_graph": {
+    "core.todd.todd_core": [
+      "activate_digital_todd",
+      "core.todd",
+      "inspect_conversation_architecture"
+    ],
+    "core.cognitive_os.adaptive_orchestrator": [
+      "activate_digital_todd",
+      "inspect_orchestrator_runtime",
+      "run_digital_todd",
+      "runtime.conversation.engine"
+    ],
+    "core.conversation.conversation_manager": [
+      "activate_digital_todd"
+    ],
+    "backtesting.trade": [
+      "backtesting.execution"
+    ],
+    "backtesting.portfolio_manager": [
+      "backtesting.full_runner"
+    ],
+    "backtesting.execution": [
+      "backtesting.full_runner"
+    ],
+    "engines.bstm_x.bstm_engine": [
+      "checkpoints.bstm_x_phase3_complete",
+      "engines.bstm_x",
+      "engines.bstm_x_phase2_backup",
+      "runtime.research.research_loop"
+    ],
+    "engines.bstm_x.core.risk_engine": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine",
+      "engines.bstm_x_phase2_backup.bstm_engine"
+    ],
+    "engines.bstm_x.core.confidence_fusion": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x.core.price_provider": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine",
+      "engines.bstm_x_phase2_backup.bstm_engine"
+    ],
+    "engines.bstm_x.core.decision_object": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x.core.validation_engine": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x.core.scoring": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x.core.real_analyser": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x.core.reasoning": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine",
+      "engines.bstm_x_phase2_backup.bstm_engine"
+    ],
+    "engines.bstm_x.core.timeframe_engine": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x.core.trade_decision": [
+      "checkpoints.bstm_x_phase3_complete.bstm_engine",
+      "engines.bstm_x.bstm_engine"
+    ],
+    "engines.bstm_x": [
+      "checkpoints.bstm_x_phase3_complete.core.real_analyser",
+      "checkpoints.bstm_x_phase3_complete.core.timeframe_engine",
+      "checkpoints.bstm_x_phase3_complete.modules.real_modules"
+    ],
+    "core.agents.analyst_agent": [
+      "core.agents.coordinator"
+    ],
+    "core.agents.planner_agent": [
+      "core.agents.coordinator"
+    ],
+    "core.agents.researcher_agent": [
+      "core.agents.coordinator"
+    ],
+    "core.agents.critic_agent": [
+      "core.agents.coordinator"
+    ],
+    "core.knowledge_learning.verification_engine": [
+      "core.autonomous_evolution.evolution_engine"
+    ],
+    "core.knowledge_library.library_runtime": [
+      "core.autonomous_evolution.evolution_engine",
+      "core.cognitive_os.adaptive_orchestrator"
+    ],
+    "core.knowledge_learning.learning_processor": [
+      "core.autonomous_evolution.evolution_engine"
+    ],
+    "core.autonomy.curiosity_engine": [
+      "core.autonomy.autonomy_manager"
+    ],
+    "core.autonomy.goal_generator": [
+      "core.autonomy.autonomy_manager"
+    ],
+    "core.autonomy.motivation_engine": [
+      "core.autonomy.autonomy_manager"
+    ],
+    "core.metacognition.monitor": [
+      "core.cognitive_os.adaptive_orchestrator",
+      "tests.test_adaptive_learning",
+      "tests.test_adaptive_learning_compatibility",
+      "tests.test_metacognitive_integration"
+    ],
+    "core.self_correction.correction_engine": [
+      "core.cognitive_os.adaptive_orchestrator",
+      "tests.test_adaptive_learning"
+    ],
+    "core.cognitive_os.semantic_orchestrator": [
+      "core.cognitive_os.adaptive_orchestrator"
+    ],
+    "core.learning.adaptive_learning": [
+      "core.cognitive_os.adaptive_orchestrator",
+      "tests.test_adaptive_learning"
+    ],
+    "core.cognitive_ledger.ledger": [
+      "core.cognitive_os.adaptive_orchestrator"
+    ],
+    "core.cognitive_ledger.entries": [
+      "core.cognitive_os.adaptive_orchestrator"
+    ],
+    "core.knowledge.graph.knowledge_graph": [
+      "core.cognitive_os.grounded_orchestrator",
+      "core.cognitive_os.semantic_orchestrator",
+      "runtime.research.research_loop",
+      "tests.test_semantic_workspace"
+    ],
+    "core.knowledge.entities.entity_registry": [
+      "core.cognitive_os.grounded_orchestrator",
+      "core.cognitive_os.semantic_orchestrator",
+      "tests.test_semantic_workspace"
+    ],
+    "core.reasoning.grounded_reasoning": [
+      "core.cognitive_os.grounded_orchestrator",
+      "tests.test_grounded_reasoning"
+    ],
+    "core.memory.persistent_memory": [
+      "core.cognitive_os.grounded_orchestrator",
+      "core.cognitive_os.orchestrator",
+      "core.cognitive_os.semantic_orchestrator",
+      "tests.test_persistent_continuity"
+    ],
+    "core.cognitive_state.manager": [
+      "core.cognitive_os.grounded_orchestrator",
+      "core.cognitive_os.orchestrator",
+      "core.cognitive_os.semantic_orchestrator"
+    ],
+    "core.goals.goal_memory": [
+      "core.cognitive_os.grounded_orchestrator",
+      "tests.test_grounded_reasoning"
+    ],
+    "core.cognitive_os.workspace.cognitive_workspace": [
+      "core.cognitive_os.grounded_orchestrator",
+      "core.cognitive_os.semantic_orchestrator",
+      "tests.test_adaptive_learning",
+      "tests.test_adaptive_learning_compatibility",
+      "tests.test_metacognitive_integration",
+      "tests.test_semantic_workspace"
+    ],
+    "core.self_model.persistent_self_model": [
+      "core.cognitive_os.grounded_orchestrator",
+      "core.cognitive_os.orchestrator",
+      "core.cognitive_os.semantic_orchestrator"
+    ],
+    "core.communication.language_engine": [
+      "core.communication.communication_manager",
+      "inspect_response_layers",
+      "runtime.conversation.engine"
+    ],
+    "core.communication.report_engine": [
+      "core.communication.communication_manager"
+    ],
+    "core.communication.explanation_engine": [
+      "core.communication.communication_manager"
+    ],
+    "core.cognition.human_signal_extractor": [
+      "core.conversation.conversation_manager"
+    ],
+    "core.conversation.response_formatter": [
+      "core.conversation.conversation_manager"
+    ],
+    "core.conversation.dialogue_memory": [
+      "core.conversation.conversation_manager",
+      "runtime.research.research_loop"
+    ],
+    "core.memory.context_manager": [
+      "core.conversation.dialogue_memory"
+    ],
+    "core.data.chunk_processor": [
+      "core.data.ingestion_manager"
+    ],
+    "core.data.priority_filter": [
+      "core.data.ingestion_manager"
+    ],
+    "core.market.market_data": [
+      "core.decision.trading_brain"
+    ],
+    "core.market.technical_analysis": [
+      "core.decision.trading_brain"
+    ],
+    "core.market.signal_engine": [
+      "core.decision.trading_brain"
+    ],
+    "core.epistemic.state": [
+      "core.epistemic.gap_detector",
+      "core.epistemic.inquiry",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.prioritisation": [
+      "core.epistemic.loop",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.evidence": [
+      "core.epistemic.loop",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.inquiry": [
+      "core.epistemic.loop",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.information_value": [
+      "core.epistemic.loop",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.verification": [
+      "core.epistemic.loop",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.research": [
+      "core.epistemic.loop",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.gap_detector": [
+      "core.epistemic.loop",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.learning": [
+      "core.epistemic.loop",
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.executive.planner": [
+      "core.executive.executive_engine"
+    ],
+    "core.executive.goal_manager": [
+      "core.executive.executive_engine"
+    ],
+    "core.executive.task_queue": [
+      "core.executive.executive_engine"
+    ],
+    "core.knowledge_library.document_ingestor": [
+      "core.knowledge_library.library_runtime"
+    ],
+    "core.knowledge_library.library_index": [
+      "core.knowledge_library.library_runtime"
+    ],
+    "core.trading.analysis_types": [
+      "core.market.multi_timeframe",
+      "core.trading.bstm_module_adapter",
+      "core.trading.digital_todd_trading_intelligence",
+      "core.trading.trading_conversation",
+      "core.trading.trading_conversation_engine"
+    ],
+    "core.contradiction.contradiction_engine": [
+      "core.reasoning.grounded_reasoning",
+      "tests.test_grounded_reasoning"
+    ],
+    "core.evidence.evidence_engine": [
+      "core.reasoning.grounded_reasoning",
+      "tests.test_grounded_reasoning"
+    ],
+    "core.reflection.reflection_engine": [
+      "core.reflection.reflection_manager"
+    ],
+    "core.reflection.error_detector": [
+      "core.reflection.reflection_manager"
+    ],
+    "core.reflection.adaptation_engine": [
+      "core.reflection.reflection_manager"
+    ],
+    "core.runtime.heartbeat": [
+      "core.runtime.autonomous_loop"
+    ],
+    "core.runtime.cycle_manager": [
+      "core.runtime.autonomous_loop"
+    ],
+    "core.self_model.priority_engine": [
+      "core.self_model.self_model"
+    ],
+    "core.self_model.identity": [
+      "core.self_model.self_model"
+    ],
+    "core.self_model.capability_state": [
+      "core.self_model.self_model"
+    ],
+    "core.system.module_registry": [
+      "core.system.system_manager"
+    ],
+    "core.system.event_bus": [
+      "core.system.system_manager"
+    ],
+    "core.memory.memory_engine": [
+      "core.todd.todd_core"
+    ],
+    "core.runtime.autonomous_loop": [
+      "core.todd.todd_core"
+    ],
+    "core.communication.communication_manager": [
+      "core.todd.todd_core"
+    ],
+    "core.intelligence.todd_brain": [
+      "core.todd.todd_core"
+    ],
+    "core.world_model.world_model": [
+      "core.todd.todd_core"
+    ],
+    "core.system.system_manager": [
+      "core.todd.todd_core"
+    ],
+    "core.agents.coordinator": [
+      "core.todd.todd_core"
+    ],
+    "core.knowledge.knowledge_engine": [
+      "core.todd.todd_core"
+    ],
+    "core.learning.evaluator": [
+      "core.todd.todd_core"
+    ],
+    "core.reflection.reflection_manager": [
+      "core.todd.todd_core"
+    ],
+    "core.learning.action_engine": [
+      "core.todd.todd_core"
+    ],
+    "core.learning.improvement_engine": [
+      "core.todd.todd_core"
+    ],
+    "core.self_model.self_model": [
+      "core.todd.todd_core"
+    ],
+    "core.autonomy.autonomy_manager": [
+      "core.todd.todd_core"
+    ],
+    "core.cognition.cognitive_loop": [
+      "core.todd.todd_core"
+    ],
+    "core.router.capability_router": [
+      "core.todd.todd_core"
+    ],
+    "core.executive.executive_engine": [
+      "core.todd.todd_core"
+    ],
+    "engines.bstm_x.core.analysis_modules": [
+      "core.trading.bstm_module_adapter",
+      "engines.bstm_x.core.bstm_engine",
+      "engines.bstm_x.core.real_analyser"
+    ],
+    "core.trading.digital_todd_trading_intelligence": [
+      "core.trading.trading_conversation",
+      "core.trading.trading_conversation_engine"
+    ],
+    "core.trading.trading_conversation": [
+      "core.trading.trading_conversation_engine"
+    ],
+    "core.world_model.prediction_engine": [
+      "core.world_model.world_model"
+    ],
+    "core.world_model.outcome_tracker": [
+      "core.world_model.world_model"
+    ],
+    "core.world_model.entity_memory": [
+      "core.world_model.world_model"
+    ],
+    "core.world_model.observation_engine": [
+      "core.world_model.world_model"
+    ],
+    "digital_todd.core.digital_todd": [
+      "digital_todd.__main__"
+    ],
+    "digital_todd.memory.memory_manager": [
+      "digital_todd.core.conversation_engine",
+      "digital_todd.core.digital_todd"
+    ],
+    "digital_todd.storage.storage_manager": [
+      "digital_todd.core.digital_todd",
+      "digital_todd.memory.memory_manager"
+    ],
+    "digital_todd.trading.bstm_adapter": [
+      "digital_todd.core.digital_todd"
+    ],
+    "digital_todd.core.conversation_engine": [
+      "digital_todd.core.digital_todd"
+    ],
+    "engines.bstm_x.core.digital_todd_trading": [
+      "digital_todd.trading.bstm_adapter"
+    ],
+    "engines.bstm_x.core.data_engine": [
+      "engines.bstm_x.core.bstm_engine",
+      "engines.bstm_x.core.timeframe_engine"
+    ],
+    "engines.bstm_x.core.trade_plan": [
+      "engines.bstm_x.core.digital_todd_trading"
+    ],
+    "engines.bstm_x.core.bstm_engine": [
+      "engines.bstm_x.core.digital_todd_trading"
+    ],
+    "engines.bstm_x.core.decision_engine": [
+      "engines.bstm_x.core.digital_todd_trading"
+    ],
+    "runtime.conversation.engine": [
+      "inspect_engine_flow",
+      "inspect_response_priority",
+      "interfaces.cli.digital_todd",
+      "test_full_cognitive_pipeline",
+      "trace_live_conversation",
+      "trace_live_trading"
+    ],
+    "core.intelligence.trading_intelligence": [
+      "inspect_live_dependencies",
+      "runtime.conversation.engine"
+    ],
+    "core.intelligence.model_bridge": [
+      "inspect_live_dependencies",
+      "runtime.conversation.engine"
+    ],
+    "core.intelligence.cognitive_router": [
+      "inspect_live_dependencies",
+      "runtime.conversation.engine"
+    ],
+    "core.communication.response_intelligence": [
+      "inspect_response_layers",
+      "inspect_response_priority",
+      "runtime.conversation.engine"
+    ],
+    "core.conversation.response_synthesizer": [
+      "inspect_response_layers",
+      "inspect_response_priority",
+      "runtime.conversation.engine"
+    ],
+    "runtime.autonomous_cycle.cycle": [
+      "interfaces.cli.autonomous_cycle"
+    ],
+    "runtime.research.research_loop": [
+      "interfaces.cli.research_mode",
+      "runtime.digital_todd_runtime",
+      "tests.test_semantic_workspace"
+    ],
+    "runtime.portal.data_portal": [
+      "runtime.autonomous_cycle.cycle",
+      "runtime.research.research_loop"
+    ],
+    "runtime.self_dialogue.debate": [
+      "runtime.autonomous_cycle.cycle",
+      "runtime.digital_todd_runtime"
+    ],
+    "core.identity.identity_integrity": [
+      "runtime.autonomous_cycle.cycle"
+    ],
+    "core.identity.genesis_identity": [
+      "runtime.autonomous_cycle.cycle",
+      "tests.test_build_002_6r19",
+      "tests.test_build_002_6r19_pytest",
+      "tests.test_build_002_6r20",
+      "tests.test_build_002_6r20_pytest"
+    ],
+    "core.cognition.module_coordinator": [
+      "runtime.conversation.engine"
+    ],
+    "core.cognitive_state": [
+      "runtime.conversation.engine"
+    ],
+    "core.cognitive_ledger": [
+      "runtime.conversation.engine",
+      "runtime.digital_todd_runtime"
+    ],
+    "core.decision.trading_brain": [
+      "runtime.conversation.engine",
+      "runtime.research.research_loop"
+    ],
+    "core.reality.prediction_evaluator": [
+      "runtime.research.research_loop"
+    ],
+    "core.reality.prediction_resolver": [
+      "runtime.research.research_loop"
+    ],
+    "core.cognition.hypothesis_engine": [
+      "runtime.research.research_loop"
+    ],
+    "core.lineage.genesis_beacon": [
+      "runtime.research.research_loop",
+      "tests.test_build_002_6r20",
+      "tests.test_build_002_6r20_pytest"
+    ],
+    "core.cognition.uncertainty_engine": [
+      "runtime.research.research_loop"
+    ],
+    "core.reality.health_history": [
+      "runtime.research.research_loop"
+    ],
+    "core.planning.adaptive_planner": [
+      "runtime.research.research_loop"
+    ],
+    "core.reality.confidence_calibrator": [
+      "runtime.research.research_loop"
+    ],
+    "core.cognition.curiosity_engine": [
+      "runtime.research.research_loop"
+    ],
+    "core.reality.improvement_engine": [
+      "runtime.research.research_loop"
+    ],
+    "core.cognition.hypothesis_evolution": [
+      "runtime.research.research_loop"
+    ],
+    "core.decision.decision_registry": [
+      "runtime.research.research_loop"
+    ],
+    "core.reality.meta_controller": [
+      "runtime.research.research_loop"
+    ],
+    "core.cognition.knowledge_assimilator": [
+      "runtime.research.research_loop"
+    ],
+    "core.cognition.strategy_memory": [
+      "runtime.research.research_loop"
+    ],
+    "core.cognition.contradiction_engine": [
+      "runtime.research.research_loop"
+    ],
+    "core.reality.prediction_ledger": [
+      "runtime.research.research_loop"
+    ],
+    "core.reality.prediction_engine": [
+      "runtime.research.research_loop"
+    ],
+    "core.reality.system_health": [
+      "runtime.research.research_loop"
+    ],
+    "core.provenance.record": [
+      "tests.build_002_6.test_persistent_foundation"
+    ],
+    "core.identity.identity": [
+      "tests.build_002_6.test_persistent_foundation"
+    ],
+    "core.world.world_state": [
+      "tests.build_002_6.test_persistent_foundation"
+    ],
+    "core.state.transition": [
+      "tests.build_002_6.test_persistent_foundation"
+    ],
+    "core.state.state_snapshot": [
+      "tests.build_002_6.test_persistent_foundation"
+    ],
+    "core.genesis_state.transition": [
+      "tests.test_build_002_6r19",
+      "tests.test_build_002_6r20",
+      "tests.test_build_002_6r20_pytest"
+    ],
+    "core.genesis_state.genesis_state": [
+      "tests.test_build_002_6r19",
+      "tests.test_build_002_6r19_pytest",
+      "tests.test_build_002_6r20",
+      "tests.test_build_002_6r20_pytest"
+    ],
+    "core.genesis_state.persistence": [
+      "tests.test_build_002_6r19",
+      "tests.test_build_002_6r19_pytest",
+      "tests.test_build_002_6r20",
+      "tests.test_build_002_6r20_pytest"
+    ],
+    "core.lineage.lineage_validator": [
+      "tests.test_build_002_6r20",
+      "tests.test_build_002_6r20_pytest"
+    ],
+    "core.lineage.instance_lineage": [
+      "tests.test_build_002_6r20",
+      "tests.test_build_002_6r20_pytest"
+    ],
+    "core.cognitive_os.kernel": [
+      "tests.test_cognitive_kernel",
+      "tests.test_cognitive_kernel_unittest"
+    ],
+    "core.epistemic.loop": [
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.epistemic.contradiction": [
+      "tests.test_epistemic_learning_loop"
+    ],
+    "core.mathematics.statistics": [
+      "tests.test_scientific_core"
+    ],
+    "core.science.measurement": [
+      "tests.test_scientific_core"
+    ],
+    "core.science.hypothesis": [
+      "tests.test_scientific_core"
+    ],
+    "core.science.experiment": [
+      "tests.test_scientific_core"
+    ],
+    "core.mathematics.information": [
+      "tests.test_scientific_core"
+    ],
+    "core.mathematics.probability": [
+      "tests.test_scientific_core"
+    ],
+    "runtime.digital_todd_runtime": [
+      "trace_autonomous_runtime"
+    ]
+  }
+}

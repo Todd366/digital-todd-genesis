@@ -1,0 +1,3514 @@
+{
+  "generated_at": "2026-07-29T06:57:51.174182+00:00",
+  "modules": [
+    {
+      "file": "audit_baseline.py",
+      "module": "audit_baseline",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "sh",
+          "line": 10,
+          "public": true
+        },
+        {
+          "name": "git_info",
+          "line": 13,
+          "public": true
+        },
+        {
+          "name": "git_tracked_files",
+          "line": 22,
+          "public": true
+        },
+        {
+          "name": "git_ignored_files",
+          "line": 25,
+          "public": true
+        },
+        {
+          "name": "find_py_files",
+          "line": 36,
+          "public": true
+        },
+        {
+          "name": "module_name",
+          "line": 45,
+          "public": true
+        },
+        {
+          "name": "parse_imports",
+          "line": 51,
+          "public": true
+        },
+        {
+          "name": "build_module_index",
+          "line": 70,
+          "public": true
+        },
+        {
+          "name": "resolve_local",
+          "line": 77,
+          "public": true
+        },
+        {
+          "name": "main",
+          "line": 87,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "sh",
+        "git_info",
+        "git_tracked_files",
+        "git_ignored_files",
+        "find_py_files",
+        "module_name",
+        "parse_imports",
+        "build_module_index",
+        "resolve_local",
+        "main"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_epistemic_init.py",
+      "module": "backups.removed_stray_init_files_20260729.core_epistemic_init",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_identity_init.py",
+      "module": "backups.removed_stray_init_files_20260729.core_identity_init",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_init.py",
+      "module": "backups.removed_stray_init_files_20260729.core_init",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_metacognition_init.py",
+      "module": "backups.removed_stray_init_files_20260729.core_metacognition_init",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_provenance_init.py",
+      "module": "backups.removed_stray_init_files_20260729.core_provenance_init",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_state_init.py",
+      "module": "backups.removed_stray_init_files_20260729.core_state_init",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "backups/removed_stray_init_files_20260729/core_world_init.py",
+      "module": "backups.removed_stray_init_files_20260729.core_world_init",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/__init__.py",
+      "module": "core",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/absence/__init__.py",
+      "module": "core.absence",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/absence/absence_engine.py",
+      "module": "core.absence.absence_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "AbsenceEngine",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "AbsenceEngine",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/adaptation/__init__.py",
+      "module": "core.adaptation",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/capabilities/__init__.py",
+      "module": "core.capabilities",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/capabilities/registry.py",
+      "module": "core.capabilities.registry",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "Capability",
+          "line": 15,
+          "public": true
+        },
+        {
+          "name": "CapabilityRegistry",
+          "line": 22,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "Capability",
+        "CapabilityRegistry"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognition/__init__.py",
+      "module": "core.cognition",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognition/contradiction_engine.py",
+      "module": "core.cognition.contradiction_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "ContradictionEngine",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "ContradictionEngine",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognition/curiosity_engine.py",
+      "module": "core.cognition.curiosity_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CuriosityEngine",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "CuriosityEngine",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognition/hypothesis_engine.py",
+      "module": "core.cognition.hypothesis_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "HypothesisEngine",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "HypothesisEngine",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognition/uncertainty_engine.py",
+      "module": "core.cognition.uncertainty_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "UncertaintyEngine",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "UncertaintyEngine",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_ledger/__init__.py",
+      "module": "core.cognitive_ledger",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_ledger/audit.py",
+      "module": "core.cognitive_ledger.audit",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "audit_ledger",
+          "line": 8,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "audit_ledger"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_ledger/entries.py",
+      "module": "core.cognitive_ledger.entries",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveEntry",
+          "line": 14,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveEntry",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_ledger/ledger.py",
+      "module": "core.cognitive_ledger.ledger",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveLedger",
+          "line": 10,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveLedger"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_ledger/relationships.py",
+      "module": "core.cognitive_ledger.relationships",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveRelationship",
+          "line": 8,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveRelationship"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_ledger/versions.py",
+      "module": "core.cognitive_ledger.versions",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "create_revision",
+          "line": 8,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "create_revision"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/__init__.py",
+      "module": "core.cognitive_os",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/adaptive_orchestrator.py",
+      "module": "core.cognitive_os.adaptive_orchestrator",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "AdaptiveGroundedOrchestrator",
+          "line": 63,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "AdaptiveGroundedOrchestrator"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/attention/__init__.py",
+      "module": "core.cognitive_os.attention",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/cycle.py",
+      "module": "core.cognitive_os.cycle",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveCycle",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveCycle"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/event_bus.py",
+      "module": "core.cognitive_os.event_bus",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "EventBus",
+          "line": 20,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "EventBus"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/events.py",
+      "module": "core.cognitive_os.events",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveEvent",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveEvent",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/grounded_orchestrator.py",
+      "module": "core.cognitive_os.grounded_orchestrator",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "GroundedSemanticOrchestrator",
+          "line": 55,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "GroundedSemanticOrchestrator"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/health.py",
+      "module": "core.cognitive_os.health",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "health_snapshot",
+          "line": 12,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "health_snapshot"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/kernel.py",
+      "module": "core.cognitive_os.kernel",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveEvent",
+          "line": 23,
+          "public": true
+        },
+        {
+          "name": "SelfModel",
+          "line": 31,
+          "public": true
+        },
+        {
+          "name": "CognitiveState",
+          "line": 41,
+          "public": true
+        },
+        {
+          "name": "CognitiveKernel",
+          "line": 53,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveEvent",
+        "SelfModel",
+        "CognitiveState",
+        "CognitiveKernel"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/metacognition/__init__.py",
+      "module": "core.cognitive_os.metacognition",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/orchestrator.py",
+      "module": "core.cognitive_os.orchestrator",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveOrchestrator",
+          "line": 38,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveOrchestrator"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/perception/__init__.py",
+      "module": "core.cognitive_os.perception",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/planning/__init__.py",
+      "module": "core.cognitive_os.planning",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/reasoning/__init__.py",
+      "module": "core.cognitive_os.reasoning",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/reflection/__init__.py",
+      "module": "core.cognitive_os.reflection",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/self_model/__init__.py",
+      "module": "core.cognitive_os.self_model",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/semantic_orchestrator.py",
+      "module": "core.cognitive_os.semantic_orchestrator",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "SemanticCognitiveOrchestrator",
+          "line": 60,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "SemanticCognitiveOrchestrator"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/state_machine.py",
+      "module": "core.cognitive_os.state_machine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveMode",
+          "line": 10,
+          "public": true
+        },
+        {
+          "name": "CognitiveStateMachine",
+          "line": 25,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveMode",
+        "CognitiveStateMachine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/status.py",
+      "module": "core.cognitive_os.status",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "format_status",
+          "line": 11,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "format_status"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/working_memory/__init__.py",
+      "module": "core.cognitive_os.working_memory",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/workspace/__init__.py",
+      "module": "core.cognitive_os.workspace",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+      "module": "core.cognitive_os.workspace.cognitive_workspace",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveWorkspace",
+          "line": 26,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveWorkspace"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_state/__init__.py",
+      "module": "core.cognitive_state",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_state/manager.py",
+      "module": "core.cognitive_state.manager",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveStateManager",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveStateManager"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_state/state.py",
+      "module": "core.cognitive_state.state",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveState",
+          "line": 14,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveState",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_state/store.py",
+      "module": "core.cognitive_state.store",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveStateStore",
+          "line": 12,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveStateStore"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_trace/__init__.py",
+      "module": "core.cognitive_trace",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/cognitive_trace/trace.py",
+      "module": "core.cognitive_trace.trace",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "CognitiveTrace",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "CognitiveTrace"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/concepts/__init__.py",
+      "module": "core.concepts",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/consciousness/__init__.py",
+      "module": "core.consciousness",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/consciousness/awareness/__init__.py",
+      "module": "core.consciousness.awareness",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/consciousness/metacognition/__init__.py",
+      "module": "core.consciousness.metacognition",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/constitution/__init__.py",
+      "module": "core.constitution",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/contradiction/__init__.py",
+      "module": "core.contradiction",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/contradiction/contradiction_engine.py",
+      "module": "core.contradiction.contradiction_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "ContradictionEngine",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "ContradictionEngine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/contradictions/__init__.py",
+      "module": "core.contradictions",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/decisions/__init__.py",
+      "module": "core.decisions",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/ecosystem_model/__init__.py",
+      "module": "core.ecosystem_model",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/__init__.py",
+      "module": "core.epistemic",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/contradiction.py",
+      "module": "core.epistemic.contradiction",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "ContradictionResult",
+          "line": 16,
+          "public": true
+        },
+        {
+          "name": "ContradictionEngine",
+          "line": 23,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "ContradictionResult",
+        "ContradictionEngine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/evidence.py",
+      "module": "core.epistemic.evidence",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "Evidence",
+          "line": 17,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "Evidence"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/gap_detector.py",
+      "module": "core.epistemic.gap_detector",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "KnowledgeGapDetector",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "KnowledgeGapDetector"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/information_value.py",
+      "module": "core.epistemic.information_value",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "InformationValueEngine",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "InformationValueEngine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/inquiry.py",
+      "module": "core.epistemic.inquiry",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "Inquiry",
+          "line": 20,
+          "public": true
+        },
+        {
+          "name": "InquiryGenerator",
+          "line": 39,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "Inquiry",
+        "InquiryGenerator"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/learning.py",
+      "module": "core.epistemic.learning",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "Evidence",
+          "line": 14,
+          "public": true
+        },
+        {
+          "name": "EpistemicAssessment",
+          "line": 47,
+          "public": true
+        },
+        {
+          "name": "KnowledgeGap",
+          "line": 89,
+          "public": true
+        },
+        {
+          "name": "KnowledgeGapDetector",
+          "line": 121,
+          "public": true
+        },
+        {
+          "name": "Inquiry",
+          "line": 147,
+          "public": true
+        },
+        {
+          "name": "InformationValueEngine",
+          "line": 167,
+          "public": true
+        },
+        {
+          "name": "ResearchTask",
+          "line": 188,
+          "public": true
+        },
+        {
+          "name": "InquiryPrioritiser",
+          "line": 214,
+          "public": true
+        },
+        {
+          "name": "ContradictionEngine",
+          "line": 233,
+          "public": true
+        },
+        {
+          "name": "LearningVerifier",
+          "line": 259,
+          "public": true
+        },
+        {
+          "name": "LearningEvent",
+          "line": 279,
+          "public": true
+        },
+        {
+          "name": "EpistemicState",
+          "line": 341,
+          "public": true
+        },
+        {
+          "name": "EpistemicLearningLoop",
+          "line": 424,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "clamp",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "Evidence",
+        "EpistemicAssessment",
+        "KnowledgeGap",
+        "KnowledgeGapDetector",
+        "Inquiry",
+        "InformationValueEngine",
+        "ResearchTask",
+        "InquiryPrioritiser",
+        "ContradictionEngine",
+        "LearningVerifier",
+        "LearningEvent",
+        "EpistemicState",
+        "EpistemicLearningLoop",
+        "clamp"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/loop.py",
+      "module": "core.epistemic.loop",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "EpistemicLearningLoop",
+          "line": 69,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "EpistemicLearningLoop"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/memory.py",
+      "module": "core.epistemic.memory",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "PersistentEpistemicMemory",
+          "line": 11,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "PersistentEpistemicMemory"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/prioritisation.py",
+      "module": "core.epistemic.prioritisation",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "PrioritisedInquiry",
+          "line": 13,
+          "public": true
+        },
+        {
+          "name": "InquiryPrioritiser",
+          "line": 19,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "PrioritisedInquiry",
+        "InquiryPrioritiser"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/research.py",
+      "module": "core.epistemic.research",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "ResearchTask",
+          "line": 18,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "ResearchTask"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/state.py",
+      "module": "core.epistemic.state",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "EpistemicState",
+          "line": 19,
+          "public": true
+        },
+        {
+          "name": "EpistemicAssessment",
+          "line": 31,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "EpistemicState",
+        "EpistemicAssessment"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/epistemic/verification.py",
+      "module": "core.epistemic.verification",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "LearningVerification",
+          "line": 22,
+          "public": true
+        },
+        {
+          "name": "LearningVerifier",
+          "line": 39,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "LearningVerification",
+        "LearningVerifier"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/evidence/__init__.py",
+      "module": "core.evidence",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/evidence/evidence_engine.py",
+      "module": "core.evidence.evidence_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "EvidenceEngine",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "EvidenceEngine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/evolution/__init__.py",
+      "module": "core.evolution",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/future_simulation/__init__.py",
+      "module": "core.future_simulation",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/genesis_state/__init__.py",
+      "module": "core.genesis_state",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/genesis_state/genesis_state.py",
+      "module": "core.genesis_state.genesis_state",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "GenesisState",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 11,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "GenesisState",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/genesis_state/persistence.py",
+      "module": "core.genesis_state.persistence",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "GenesisStatePersistence",
+          "line": 11,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "GenesisStatePersistence"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/genesis_state/transition.py",
+      "module": "core.genesis_state.transition",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "StateTransition",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "StateTransition",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/goals/__init__.py",
+      "module": "core.goals",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/goals/goal_memory.py",
+      "module": "core.goals.goal_memory",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "GoalMemory",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "GoalMemory"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/identity/__init__.py",
+      "module": "core.identity",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/identity/genesis_identity.py",
+      "module": "core.identity.genesis_identity",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "GenesisIdentity",
+          "line": 15,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 11,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "GenesisIdentity",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/identity/identity.py",
+      "module": "core.identity.identity",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "IdentityProfile",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "IdentityProfile"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/identity/identity_integrity.py",
+      "module": "core.identity.identity_integrity",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "IdentityIntegrity",
+          "line": 6,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "IdentityIntegrity"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge/__init__.py",
+      "module": "core.knowledge",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge/entities/__init__.py",
+      "module": "core.knowledge.entities",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge/entities/entity_registry.py",
+      "module": "core.knowledge.entities.entity_registry",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "EntityRegistry",
+          "line": 26,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "EntityRegistry"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge/facts/__init__.py",
+      "module": "core.knowledge.facts",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge/graph/__init__.py",
+      "module": "core.knowledge.graph",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge/graph/knowledge_graph.py",
+      "module": "core.knowledge.graph.knowledge_graph",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "KnowledgeGraph",
+          "line": 26,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "KnowledgeGraph"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge/provenance/__init__.py",
+      "module": "core.knowledge.provenance",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge/world_model/__init__.py",
+      "module": "core.knowledge.world_model",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge_graph/__init__.py",
+      "module": "core.knowledge_graph",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/knowledge_graph/graph.py",
+      "module": "core.knowledge_graph.graph",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "KnowledgeGraph",
+          "line": 13,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "KnowledgeGraph",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/language/__init__.py",
+      "module": "core.language",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/learning/__init__.py",
+      "module": "core.learning",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/learning/adaptation/__init__.py",
+      "module": "core.learning.adaptation",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/learning/adaptive_learning.py",
+      "module": "core.learning.adaptive_learning",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "AdaptiveLearningEngine",
+          "line": 24,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "AdaptiveLearningEngine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/learning/error/__init__.py",
+      "module": "core.learning.error",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/learning/pattern/__init__.py",
+      "module": "core.learning.pattern",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/lineage/__init__.py",
+      "module": "core.lineage",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/lineage/genesis_beacon.py",
+      "module": "core.lineage.genesis_beacon",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "GenesisBeacon",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "GenesisBeacon"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/lineage/instance_lineage.py",
+      "module": "core.lineage.instance_lineage",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "InstanceLineage",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "InstanceLineage",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/lineage/lineage_validator.py",
+      "module": "core.lineage.lineage_validator",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "LineageValidator",
+          "line": 6,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "LineageValidator"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/mathematics/__init__.py",
+      "module": "core.mathematics",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/mathematics/information.py",
+      "module": "core.mathematics.information",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "entropy",
+          "line": 12,
+          "public": true
+        },
+        {
+          "name": "self_information",
+          "line": 36,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "entropy",
+        "self_information"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/mathematics/probability.py",
+      "module": "core.mathematics.probability",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "clamp_probability",
+          "line": 8,
+          "public": true
+        },
+        {
+          "name": "bayesian_update",
+          "line": 15,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "clamp_probability",
+        "bayesian_update"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/mathematics/statistics.py",
+      "module": "core.mathematics.statistics",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "mean",
+          "line": 13,
+          "public": true
+        },
+        {
+          "name": "variance",
+          "line": 22,
+          "public": true
+        },
+        {
+          "name": "standard_deviation",
+          "line": 45,
+          "public": true
+        },
+        {
+          "name": "z_score",
+          "line": 57,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "mean",
+        "variance",
+        "standard_deviation",
+        "z_score"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/memory/__init__.py",
+      "module": "core.memory",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/memory/episodic/__init__.py",
+      "module": "core.memory.episodic",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/memory/persistent_memory.py",
+      "module": "core.memory.persistent_memory",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "PersistentMemory",
+          "line": 18,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "PersistentMemory"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/memory/procedural/__init__.py",
+      "module": "core.memory.procedural",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/memory/semantic/__init__.py",
+      "module": "core.memory.semantic",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/memory/working/__init__.py",
+      "module": "core.memory.working",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/metacognition/__init__.py",
+      "module": "core.metacognition",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/metacognition/monitor.py",
+      "module": "core.metacognition.monitor",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "MetacognitiveMonitor",
+          "line": 40,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "MetacognitiveMonitor"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/misinterpretations/__init__.py",
+      "module": "core.misinterpretations",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/ontology/__init__.py",
+      "module": "core.ontology",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/provenance/__init__.py",
+      "module": "core.provenance",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/provenance/record.py",
+      "module": "core.provenance.record",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "ProvenanceRecord",
+          "line": 14,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "ProvenanceRecord",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reality/__init__.py",
+      "module": "core.reality",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reality/actions/__init__.py",
+      "module": "core.reality.actions",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reality/error_engine.py",
+      "module": "core.reality.error_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "ErrorEngine",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "ErrorEngine",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reality/observation/__init__.py",
+      "module": "core.reality.observation",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reality/prediction_engine.py",
+      "module": "core.reality.prediction_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "PredictionEngine",
+          "line": 16,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "PredictionEngine",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reality_boundary/__init__.py",
+      "module": "core.reality_boundary",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reality_boundary/model.py",
+      "module": "core.reality_boundary.model",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "RealityStatus",
+          "line": 13,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "classify",
+          "line": 24,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "RealityStatus",
+        "classify"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reasoning/__init__.py",
+      "module": "core.reasoning",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/reasoning/grounded_reasoning.py",
+      "module": "core.reasoning.grounded_reasoning",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "GroundedReasoningEngine",
+          "line": 32,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "GroundedReasoningEngine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/science/__init__.py",
+      "module": "core.science",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/science/experiment.py",
+      "module": "core.science.experiment",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "Experiment",
+          "line": 15,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "Experiment"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/science/hypothesis.py",
+      "module": "core.science.hypothesis",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "Hypothesis",
+          "line": 15,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "Hypothesis"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/science/measurement.py",
+      "module": "core.science.measurement",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "Measurement",
+          "line": 22,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 17,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "Measurement",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/self_correction/__init__.py",
+      "module": "core.self_correction",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/self_correction/correction_engine.py",
+      "module": "core.self_correction.correction_engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "SelfCorrectionEngine",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "SelfCorrectionEngine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/self_model/__init__.py",
+      "module": "core.self_model",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/self_model/model.py",
+      "module": "core.self_model.model",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "SelfModel",
+          "line": 15,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "SelfModel"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/self_model/persistent_self_model.py",
+      "module": "core.self_model.persistent_self_model",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "PersistentSelfModel",
+          "line": 10,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "PersistentSelfModel"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/state/__init__.py",
+      "module": "core.state",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/state/state_snapshot.py",
+      "module": "core.state.state_snapshot",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "StateSnapshot",
+          "line": 14,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "StateSnapshot",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/state/transition.py",
+      "module": "core.state.transition",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "StateTransition",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "StateTransition"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/succession/__init__.py",
+      "module": "core.succession",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/timeline/__init__.py",
+      "module": "core.timeline",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/uncertainty/__init__.py",
+      "module": "core.uncertainty",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/world/__init__.py",
+      "module": "core.world",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "core/world/world_state.py",
+      "module": "core.world.world_state",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "WorldObservation",
+          "line": 14,
+          "public": true
+        },
+        {
+          "name": "WorldState",
+          "line": 55,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "WorldObservation",
+        "WorldState",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "ingestion/__init__.py",
+      "module": "ingestion",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "ingestion/code/__init__.py",
+      "module": "ingestion.code",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "ingestion/conversations/__init__.py",
+      "module": "ingestion.conversations",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "ingestion/files/__init__.py",
+      "module": "ingestion.files",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "ingestion/github/__init__.py",
+      "module": "ingestion.github",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "interfaces/__init__.py",
+      "module": "interfaces",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "interfaces/api/__init__.py",
+      "module": "interfaces.api",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "interfaces/cli/__init__.py",
+      "module": "interfaces.cli",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "interfaces/cli/autonomous_cycle.py",
+      "module": "interfaces.cli.autonomous_cycle",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "interfaces/cli/digital_todd.py",
+      "module": "interfaces.cli.digital_todd",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "main",
+          "line": 6,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "main"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "interfaces/cli/research_mode.py",
+      "module": "interfaces.cli.research_mode",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "main",
+          "line": 6,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "main"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "interfaces/future/__init__.py",
+      "module": "interfaces.future",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/__init__.py",
+      "module": "learning",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/belief_evolution/__init__.py",
+      "module": "learning.belief_evolution",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/concept_evolution/__init__.py",
+      "module": "learning.concept_evolution",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/contradiction_detection/__init__.py",
+      "module": "learning.contradiction_detection",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/decision_learning/__init__.py",
+      "module": "learning.decision_learning",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/misinterpretation_learning/__init__.py",
+      "module": "learning.misinterpretation_learning",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/pattern_detection/__init__.py",
+      "module": "learning.pattern_detection",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/reality_calibration/__init__.py",
+      "module": "learning.reality_calibration",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "learning/temporal_learning/__init__.py",
+      "module": "learning.temporal_learning",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "processing/__init__.py",
+      "module": "processing",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "processing/classifiers/__init__.py",
+      "module": "processing.classifiers",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "processing/deduplication/__init__.py",
+      "module": "processing.deduplication",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "processing/extractors/__init__.py",
+      "module": "processing.extractors",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "processing/normalizers/__init__.py",
+      "module": "processing.normalizers",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "processing/parsers/__init__.py",
+      "module": "processing.parsers",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "processing/validation/__init__.py",
+      "module": "processing.validation",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "run_digital_todd.py",
+      "module": "run_digital_todd",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "print_trace",
+          "line": 6,
+          "public": true
+        },
+        {
+          "name": "main",
+          "line": 153,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "print_trace",
+        "main"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "runtime/__init__.py",
+      "module": "runtime",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/autonomous_cycle/__init__.py",
+      "module": "runtime.autonomous_cycle",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/autonomous_cycle/cycle.py",
+      "module": "runtime.autonomous_cycle.cycle",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "AutonomousCycle",
+          "line": 24,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "AutonomousCycle"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/conversation/__init__.py",
+      "module": "runtime.conversation",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/conversation/engine.py",
+      "module": "runtime.conversation.engine",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "ConversationEngine",
+          "line": 10,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "ConversationEngine"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/dashboard/__init__.py",
+      "module": "runtime.dashboard",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/digital_todd_runtime.py",
+      "module": "runtime.digital_todd_runtime",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "DigitalToddRuntime",
+          "line": 10,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "DigitalToddRuntime"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/dream/__init__.py",
+      "module": "runtime.dream",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/portal/__init__.py",
+      "module": "runtime.portal",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/portal/data_portal.py",
+      "module": "runtime.portal.data_portal",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "DataPortal",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "DataPortal"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/reflection/__init__.py",
+      "module": "runtime.reflection",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/research/__init__.py",
+      "module": "runtime.research",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/research/research_loop.py",
+      "module": "runtime.research.research_loop",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "ResearchLoop",
+          "line": 40,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "ResearchLoop"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/self_dialogue/__init__.py",
+      "module": "runtime.self_dialogue",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/self_dialogue/debate.py",
+      "module": "runtime.self_dialogue.debate",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "DialogueTurn",
+          "line": 17,
+          "public": true
+        },
+        {
+          "name": "SelfDialogue",
+          "line": 24,
+          "public": true
+        }
+      ],
+      "functions": [
+        {
+          "name": "utc_now",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "DialogueTurn",
+        "SelfDialogue",
+        "utc_now"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "runtime/training/__init__.py",
+      "module": "runtime.training",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/__init__.py",
+      "module": "tests",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/build_002_6/test_persistent_foundation.py",
+      "module": "tests.build_002_6.test_persistent_foundation",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/test_adaptive_learning.py",
+      "module": "tests.test_adaptive_learning",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "TestAdaptiveLearning",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "TestAdaptiveLearning"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "tests/test_adaptive_learning_compatibility.py",
+      "module": "tests.test_adaptive_learning_compatibility",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "TestAdaptiveLearningCompatibility",
+          "line": 12,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "TestAdaptiveLearningCompatibility"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "tests/test_build_002_6r19.py",
+      "module": "tests.test_build_002_6r19",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/test_build_002_6r19_pytest.py",
+      "module": "tests.test_build_002_6r19_pytest",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_build_002_6r19_continuity",
+          "line": 9,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "test_build_002_6r19_continuity"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/test_build_002_6r20.py",
+      "module": "tests.test_build_002_6r20",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/test_build_002_6r20_pytest.py",
+      "module": "tests.test_build_002_6r20_pytest",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_build_002_6r20_multi_instance_lineage",
+          "line": 33,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "test_build_002_6r20_multi_instance_lineage"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/test_cognitive_kernel.py",
+      "module": "tests.test_cognitive_kernel",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_kernel_initializes",
+          "line": 4,
+          "public": true
+        },
+        {
+          "name": "test_kernel_processes_input",
+          "line": 15,
+          "public": true
+        },
+        {
+          "name": "test_kernel_creates_memory",
+          "line": 32,
+          "public": true
+        },
+        {
+          "name": "test_kernel_emits_events",
+          "line": 45,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "test_kernel_initializes",
+        "test_kernel_processes_input",
+        "test_kernel_creates_memory",
+        "test_kernel_emits_events"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/test_cognitive_kernel_unittest.py",
+      "module": "tests.test_cognitive_kernel_unittest",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "TestCognitiveKernel",
+          "line": 6,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "TestCognitiveKernel"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "tests/test_epistemic_learning_loop.py",
+      "module": "tests.test_epistemic_learning_loop",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_epistemic_learning_loop",
+          "line": 46,
+          "public": true
+        }
+      ],
+      "async_functions": [],
+      "public_symbols": [
+        "test_epistemic_learning_loop"
+      ],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/test_grounded_reasoning.py",
+      "module": "tests.test_grounded_reasoning",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "TestGroundedReasoning",
+          "line": 21,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "TestGroundedReasoning"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "tests/test_metacognitive_integration.py",
+      "module": "tests.test_metacognitive_integration",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "TestMetacognitiveIntegration",
+          "line": 12,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "TestMetacognitiveIntegration"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "tests/test_persistent_continuity.py",
+      "module": "tests.test_persistent_continuity",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "TestPersistentMemory",
+          "line": 12,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "TestPersistentMemory"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    },
+    {
+      "file": "tests/test_scientific_core.py",
+      "module": "tests.test_scientific_core",
+      "syntax_valid": true,
+      "classes": [],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [],
+      "private_symbols": [],
+      "entrypoint": false
+    },
+    {
+      "file": "tests/test_semantic_workspace.py",
+      "module": "tests.test_semantic_workspace",
+      "syntax_valid": true,
+      "classes": [
+        {
+          "name": "TestSemanticWorkspace",
+          "line": 17,
+          "public": true
+        }
+      ],
+      "functions": [],
+      "async_functions": [],
+      "public_symbols": [
+        "TestSemanticWorkspace"
+      ],
+      "private_symbols": [],
+      "entrypoint": true
+    }
+  ]
+}

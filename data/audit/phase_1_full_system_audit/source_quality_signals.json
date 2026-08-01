@@ -1,0 +1,596 @@
+[
+  {
+    "path": "activate_digital_todd.py",
+    "module": "activate_digital_todd",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit/trace_live_runtime.py",
+    "module": "audit.trace_live_runtime",
+    "signals": [
+      "broad_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_baseline.py",
+    "module": "audit_baseline",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_digital_todd_brain.py",
+    "module": "audit_digital_todd_brain",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_end_to_end_live_trace.py",
+    "module": "audit_end_to_end_live_trace",
+    "signals": [
+      "broad_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_live_brain_connections.py",
+    "module": "audit_live_brain_connections",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_message_flow.py",
+    "module": "audit_message_flow",
+    "signals": [
+      "broad_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_model_connection.py",
+    "module": "audit_model_connection",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_precise_runtime_flow.py",
+    "module": "audit_precise_runtime_flow",
+    "signals": [
+      "broad_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_project_files.py",
+    "module": "audit_project_files",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "audit_runtime_pipeline.py",
+    "module": "audit_runtime_pipeline",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "backtesting/replay.py",
+    "module": "backtesting.replay",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "checkpoints/bstm_x_phase3_complete/bstm_x_engine.py",
+    "module": "checkpoints.bstm_x_phase3_complete.bstm_x_engine",
+    "signals": [
+      "bare_exception_handler",
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "checkpoints/bstm_x_phase3_complete/diagnostics/data_probe.py",
+    "module": "checkpoints.bstm_x_phase3_complete.diagnostics.data_probe",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "checkpoints/bstm_x_phase3_complete/diagnostics/health_check.py",
+    "module": "checkpoints.bstm_x_phase3_complete.diagnostics.health_check",
+    "signals": [
+      "bare_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "checkpoints/bstm_x_phase3_complete/migration_source/bstm_x.py",
+    "module": "checkpoints.bstm_x_phase3_complete.migration_source.bstm_x",
+    "signals": [
+      "bare_exception_handler",
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "connect_cognitive_router.py",
+    "module": "connect_cognitive_router",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "connect_response_intelligence.py",
+    "module": "connect_response_intelligence",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "connect_response_pipeline.py",
+    "module": "connect_response_pipeline",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "connect_response_synthesis.py",
+    "module": "connect_response_synthesis",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "connect_trading_intelligence.py",
+    "module": "connect_trading_intelligence",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "core/genesis_state/genesis_state.py",
+    "module": "core.genesis_state.genesis_state",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "core/genesis_state/persistence.py",
+    "module": "core.genesis_state.persistence",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "core/knowledge/knowledge_engine.py",
+    "module": "core.knowledge.knowledge_engine",
+    "signals": [
+      "broad_exception_handler"
+    ]
+  },
+  {
+    "path": "core/lineage/genesis_beacon.py",
+    "module": "core.lineage.genesis_beacon",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "core/market/market_data.py",
+    "module": "core.market.market_data",
+    "signals": [
+      "broad_exception_handler"
+    ]
+  },
+  {
+    "path": "core/memory/context_manager.py",
+    "module": "core.memory.context_manager",
+    "signals": [
+      "broad_exception_handler"
+    ]
+  },
+  {
+    "path": "core/memory/memory_engine.py",
+    "module": "core.memory.memory_engine",
+    "signals": [
+      "broad_exception_handler"
+    ]
+  },
+  {
+    "path": "digital_todd/__main__.py",
+    "module": "digital_todd.__main__",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "engines/bstm_x/bstm_x_engine.py",
+    "module": "engines.bstm_x.bstm_x_engine",
+    "signals": [
+      "bare_exception_handler",
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "engines/bstm_x/core/data_engine.py",
+    "module": "engines.bstm_x.core.data_engine",
+    "signals": [
+      "broad_exception_handler"
+    ]
+  },
+  {
+    "path": "engines/bstm_x/diagnostics/data_probe.py",
+    "module": "engines.bstm_x.diagnostics.data_probe",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "engines/bstm_x/diagnostics/health_check.py",
+    "module": "engines.bstm_x.diagnostics.health_check",
+    "signals": [
+      "bare_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "engines/bstm_x_phase2_backup/bstm_x_engine.py",
+    "module": "engines.bstm_x_phase2_backup.bstm_x_engine",
+    "signals": [
+      "bare_exception_handler",
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "engines/bstm_x_phase2_backup/diagnostics/data_probe.py",
+    "module": "engines.bstm_x_phase2_backup.diagnostics.data_probe",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "engines/bstm_x_phase2_backup/diagnostics/health_check.py",
+    "module": "engines.bstm_x_phase2_backup.diagnostics.health_check",
+    "signals": [
+      "bare_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_cognitive_response.py",
+    "module": "inspect_cognitive_response",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_conversation_architecture.py",
+    "module": "inspect_conversation_architecture",
+    "signals": [
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_engine_constructor.py",
+    "module": "inspect_engine_constructor",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_engine_flow.py",
+    "module": "inspect_engine_flow",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_engine_header.py",
+    "module": "inspect_engine_header",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_live_dependencies.py",
+    "module": "inspect_live_dependencies",
+    "signals": [
+      "broad_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_orchestrator_runtime.py",
+    "module": "inspect_orchestrator_runtime",
+    "signals": [
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_response_layers.py",
+    "module": "inspect_response_layers",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "inspect_response_priority.py",
+    "module": "inspect_response_priority",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "install_cognitive_router.py",
+    "module": "install_cognitive_router",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "install_model_bridge.py",
+    "module": "install_model_bridge",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "install_response_intelligence.py",
+    "module": "install_response_intelligence",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "install_response_synthesis.py",
+    "module": "install_response_synthesis",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "install_trading_intelligence.py",
+    "module": "install_trading_intelligence",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "interfaces/cli/digital_todd.py",
+    "module": "interfaces.cli.digital_todd",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "interfaces/cli/research_mode.py",
+    "module": "interfaces.cli.research_mode",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "locate_runtime_modules.py",
+    "module": "locate_runtime_modules",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "phase_1_full_system_audit.py",
+    "module": "phase_1_full_system_audit",
+    "signals": [
+      "FIXME",
+      "NotImplementedError",
+      "TODO",
+      "broad_exception_handler",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "primary_runtime_components.py",
+    "module": "primary_runtime_components",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "repair_engine_import_block.py",
+    "module": "repair_engine_import_block",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "repair_engine_integrity.py",
+    "module": "repair_engine_integrity",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "repair_language_engine_connection.py",
+    "module": "repair_language_engine_connection",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "repair_language_import.py",
+    "module": "repair_language_import",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "repair_language_import_safe.py",
+    "module": "repair_language_import_safe",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "repair_response_bridge.py",
+    "module": "repair_response_bridge",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "repair_response_pipeline_constructor.py",
+    "module": "repair_response_pipeline_constructor",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "repair_trading_intelligence.py",
+    "module": "repair_trading_intelligence",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "run_digital_todd.py",
+    "module": "run_digital_todd",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "runtime/autonomous_cycle/cycle.py",
+    "module": "runtime.autonomous_cycle.cycle",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "runtime/digital_todd_runtime.py",
+    "module": "runtime.digital_todd_runtime",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "runtime/portal/data_portal.py",
+    "module": "runtime.portal.data_portal",
+    "signals": [
+      "broad_exception_handler"
+    ]
+  },
+  {
+    "path": "runtime/research/research_loop.py",
+    "module": "runtime.research.research_loop",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "test_full_cognitive_pipeline.py",
+    "module": "test_full_cognitive_pipeline",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "tests/build_002_6/test_persistent_foundation.py",
+    "module": "tests.build_002_6.test_persistent_foundation",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "tests/test_build_002_6r19.py",
+    "module": "tests.test_build_002_6r19",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "tests/test_build_002_6r19_pytest.py",
+    "module": "tests.test_build_002_6r19_pytest",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "tests/test_build_002_6r20.py",
+    "module": "tests.test_build_002_6r20",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "tests/test_epistemic_learning_loop.py",
+    "module": "tests.test_epistemic_learning_loop",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "tests/test_scientific_core.py",
+    "module": "tests.test_scientific_core",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "trace_autonomous_runtime.py",
+    "module": "trace_autonomous_runtime",
+    "signals": [
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "trace_live_conversation.py",
+    "module": "trace_live_conversation",
+    "signals": [
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "trace_live_trading.py",
+    "module": "trace_live_trading",
+    "signals": [
+      "broad_exception_handler",
+      "pass_statement",
+      "print_usage"
+    ]
+  },
+  {
+    "path": "upgrade_conversation_bridge.py",
+    "module": "upgrade_conversation_bridge",
+    "signals": [
+      "print_usage"
+    ]
+  },
+  {
+    "path": "upgrade_response_synthesizer_intelligence.py",
+    "module": "upgrade_response_synthesizer_intelligence",
+    "signals": [
+      "print_usage"
+    ]
+  }
+]

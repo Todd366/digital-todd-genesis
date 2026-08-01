@@ -1,0 +1,1837 @@
+TOTAL FILES: 336
+==========================================================================================
+
+### core/__init__.py  (1 lines)
+
+### core/absence/__init__.py  (1 lines)
+
+### core/absence/absence_engine.py  (76 lines)
+  def utc_now()
+  class AbsenceEngine
+      def __init__(storage_path)
+      def register(subject, expected, reason)
+
+### core/adaptation/__init__.py  (1 lines)
+
+### core/agents/analyst_agent.py  (21 lines)
+  class AnalystAgent
+      def analyse(context)
+
+### core/agents/coordinator.py  (60 lines)
+  class Coordinator
+      def __init__()
+      def deliberate(objective)
+
+### core/agents/critic_agent.py  (21 lines)
+  class CriticAgent
+      def review(proposal)
+
+### core/agents/planner_agent.py  (25 lines)
+  class PlannerAgent
+      def plan(objective)
+
+### core/agents/researcher_agent.py  (21 lines)
+  class ResearcherAgent
+      def research(question)
+
+### core/autonomous_evolution/evolution_engine.py  (946 lines)  — Digital Todd Genesis
+  class AutonomousEvolutionEngine
+      def __init__(evolution_log_path)
+      def timestamp()
+      def _append_log(record)
+      def _extract_learning_inputs(documents)
+      def _discover_knowledge_gaps(learning_inputs)  — Identify meaningful knowledge gaps instead of treating
+      def _retrieve_evidence(learning_input, limit)
+      def _process_learning_inputs(learning_inputs, knowledge_gaps)  — Process learning inputs while preserving the intelligent
+      def _verify_learning_records(learning_records)  — Verify learning records after they have been created.
+      def _build_evolution_record(cycle_id, synchronization, learning_inputs, knowledge_gaps, learning_records, verification_records, library_statistics)
+      def evolve_once()
+      def retrieve_learning_material(query, limit)
+      def statistics()
+
+### core/autonomous_evolution/init.py  (1 lines)
+
+### core/autonomy/autonomy_manager.py  (46 lines)
+  class AutonomyManager
+      def __init__()
+      def evaluate(knowledge, capabilities)
+
+### core/autonomy/curiosity_engine.py  (45 lines)
+  class CuriosityEngine
+      def __init__()
+      def inspect(knowledge, capabilities)
+      def get_questions()
+
+### core/autonomy/goal_generator.py  (32 lines)
+  class GoalGenerator
+      def generate(curiosity)
+
+### core/autonomy/motivation_engine.py  (28 lines)
+  class MotivationEngine
+      def score(goal)
+
+### core/capabilities/__init__.py  (1 lines)
+
+### core/capabilities/registry.py  (48 lines)  — Capability registry.
+  class Capability
+  class CapabilityRegistry
+      def __init__()
+      def register(capability)
+      def find(name)
+      def all()
+      def summary()
+
+### core/cognition/__init__.py  (1 lines)
+
+### core/cognition/cognitive_loop.py  (79 lines)
+  class CognitiveLoop
+      def __init__(memory, knowledge, brain, system)
+      def process(input_data)
+
+### core/cognition/contradiction_engine.py  (100 lines)
+  def utc_now()
+  class ContradictionEngine
+      def __init__(storage_path)
+      def register(claim_a, claim_b, reason)
+      def all()
+
+### core/cognition/curiosity_engine.py  (80 lines)
+  def utc_now()
+  class CuriosityEngine
+      def __init__(storage_path)
+      def generate(subject, question, reason, priority)
+
+### core/cognition/human_signal_extractor.py  (124 lines)
+  class HumanSignalExtractor
+      def extract(message)
+
+### core/cognition/hypothesis_engine.py  (755 lines)
+  def utc_now()
+  class HypothesisEngine  — Persistent hypothesis management engine.
+      def __init__(storage_path)
+      def _normalize(hypothesis)  — Normalize a hypothesis record into the
+      def create(statement, evidence_ids, confidence)
+      def get(hypothesis_id)
+      def find_similar(statement)  — Find an existing hypothesis with
+      def reinforce(hypothesis_id, evidence_strength, reason)  — Increase confidence in a hypothesis
+      def update_confidence(hypothesis_id, confidence, reason)
+      def merge_duplicates()  — Consolidate hypotheses with identical
+      def all()
+      def _rewrite_all(hypotheses)
+      def _save(hypothesis)
+
+### core/cognition/hypothesis_evolution.py  (104 lines)
+  def utc_now()
+  class HypothesisEvolution
+      def __init__(storage_path)
+      def record(hypothesis_id, event, delta, reason)
+      def history(hypothesis_id)
+
+### core/cognition/knowledge_assimilator.py  (45 lines)
+  class KnowledgeAssimilator
+      def __init__(graph, memory)
+      def assimilate(information, source)
+
+### core/cognition/module_coordinator.py  (487 lines)
+  class CognitiveModuleCoordinator  — Coordinates the major Digital Todd Genesis cognitive modules.
+      def __init__(router, trading_intelligence, trading_brain, orchestrator, model_bridge, response_intelligence, response_synthesizer, language_engine)
+      def detect_domains(message)
+      def detect_intent(message, domains)
+      def determine_modules(intent, domains)
+      def execute(message, memory, states, previous_trading_analysis)
+      def build_model_context(trace)
+
+### core/cognition/strategy_memory.py  (50 lines)
+  class StrategyMemory
+      def __init__(path)
+      def record(strategy)
+      def history()
+
+### core/cognition/uncertainty_engine.py  (100 lines)
+  def utc_now()
+  class UncertaintyEngine
+      def __init__(storage_path)
+      def register(subject, question, importance)
+      def all()
+
+### core/cognitive_ledger/__init__.py  (12 lines)
+
+### core/cognitive_ledger/audit.py  (31 lines)
+  def audit_ledger(ledger)  — Basic integrity audit of the cognitive ledger.
+
+### core/cognitive_ledger/entries.py  (51 lines)
+  def utc_now()
+  class CognitiveEntry  — The atomic unit of Digital Todd Genesis memory.
+      def to_dict()
+      def from_dict(cls, data)
+
+### core/cognitive_ledger/ledger.py  (56 lines)
+  class CognitiveLedger  — Append-oriented cognitive memory ledger.
+      def __init__(storage_path)
+      def append(entry)
+      def all_entries()
+      def get(entry_id)
+      def count()
+
+### core/cognitive_ledger/relationships.py  (22 lines)
+  class CognitiveRelationship  — Represents a typed relationship between two cognitive entries.
+      def __post_init__()
+
+### core/cognitive_ledger/versions.py  (37 lines)
+  def create_revision(previous, new_content, entry_type)  — Creates a new cognitive state while preserving the previous state.
+
+### core/cognitive_os/__init__.py  (11 lines)  — Digital Todd Genesis Cognitive OS.
+
+### core/cognitive_os/adaptive_orchestrator.py  (516 lines)  — Digital Todd Genesis v1.0
+  class AdaptiveGroundedOrchestrator(SemanticCognitiveOrchestrator)
+      def __init__()
+      def timestamp()
+      def synchronize_knowledge_library()
+      def retrieve_library_knowledge(text, limit)
+      def attach_library_evidence(trace, library_results)
+      def learn_adaptively(trace)
+      def detect_self_correction(trace)
+      def cycle(text)
+      def heartbeat()
+
+### core/cognitive_os/attention/__init__.py  (1 lines)
+
+### core/cognitive_os/cycle.py  (58 lines)  — First-generation cognitive cycle.
+  class CognitiveCycle
+      def __init__(kernel)
+      def run(observation)
+
+### core/cognitive_os/event_bus.py  (41 lines)  — In-process event bus for the Cognitive OS.
+  class EventBus
+      def __init__()
+      def subscribe(event_type, handler)
+      def publish(event)
+      def history()
+
+### core/cognitive_os/events.py  (36 lines)  — Core event primitives for Digital Todd Genesis.
+  def utc_now()
+  class CognitiveEvent
+      def to_dict()
+
+### core/cognitive_os/grounded_orchestrator.py  (1492 lines)  — Digital Todd Grounded Semantic Orchestrator v0.9
+  class GroundedSemanticOrchestrator
+      def __init__()
+      def timestamp()
+      def detect_intent(text)
+      def extract_concepts(text)
+      def identify_entities(text)
+      def retrieve_claims(text)
+      def build_workspace(text)
+      def process_goal(text, workspace)
+      def reason(workspace, intent)
+      def reflect(workspace, intent, evaluation)
+      def knowledge_response(text, workspace)
+      def goal_response()
+      def provenance_response(workspace)
+      def respond(text, intent, workspace)
+      def learn(text, intent, workspace, response)
+      def cycle(text)
+      def heartbeat()
+
+### core/cognitive_os/health.py  (23 lines)  — Basic health reporting for the Cognitive OS.
+  def health_snapshot(kernel)
+
+### core/cognitive_os/kernel.py  (368 lines)  — Digital Todd Cognitive Kernel
+  class CognitiveEvent
+  class SelfModel
+  class CognitiveState
+  class CognitiveKernel
+      def __init__()
+      def emit(event_type, payload)
+      def perceive(text)
+      def interpret(perception)
+      def recall(interpretation)
+      def reason(interpretation, memories)
+      def reflect(interpretation, reasoning)
+      def generate_response(interpretation, reasoning, reflection)
+      def learn(input_text, interpretation, response)
+      def cycle(text)
+
+### core/cognitive_os/metacognition/__init__.py  (1 lines)
+
+### core/cognitive_os/orchestrator.py  (670 lines)  — Digital Todd Cognitive Orchestrator v0.7
+  class CognitiveOrchestrator
+      def __init__()
+      def timestamp()
+      def perceive(text)
+      def interpret(perception)
+      def extract_concepts(text)
+      def recall(text)
+      def calculate_confidence(interpretation, memories, concepts)
+      def reason(interpretation, memories, concepts)
+      def predict(interpretation, concepts)
+      def reflect(reasoning, memories)
+      def respond(interpretation, reasoning, reflection, concepts)
+      def learn(text, interpretation, concepts, response, reasoning)
+      def cycle(text)
+      def heartbeat()
+
+### core/cognitive_os/perception/__init__.py  (1 lines)
+
+### core/cognitive_os/planning/__init__.py  (1 lines)
+
+### core/cognitive_os/reasoning/__init__.py  (1 lines)
+
+### core/cognitive_os/reflection/__init__.py  (1 lines)
+
+### core/cognitive_os/self_model/__init__.py  (1 lines)
+
+### core/cognitive_os/semantic_orchestrator.py  (1120 lines)  — Digital Todd Semantic Cognitive Orchestrator v0.8
+  class SemanticCognitiveOrchestrator
+      def __init__()
+      def timestamp()
+      def perceive(text)
+      def extract_concepts(text)
+      def detect_intent(text)
+      def identify_entities(text, concepts)
+      def infer_relationships(text, entities)
+      def retrieve_relevant_knowledge(text, entities, concepts)
+      def build_workspace(text)
+      def reason(workspace)
+      def reflect(workspace, intent)
+      def synthesize_knowledge(workspace)
+      def respond(text, intent, workspace)
+      def learn(text, intent, workspace, response)
+      def cycle(text)
+      def heartbeat()
+
+### core/cognitive_os/state_machine.py  (47 lines)  — Cognitive OS lifecycle state machine.
+  class CognitiveMode(str, Enum)
+  class CognitiveStateMachine
+      def __init__()
+      def mode()
+      def previous_mode()
+      def transition(new_mode)
+
+### core/cognitive_os/status.py  (29 lines)  — Human-readable Cognitive OS status.
+  def format_status(kernel)
+
+### core/cognitive_os/working_memory/__init__.py  (1 lines)
+
+### core/cognitive_os/workspace/__init__.py  (1 lines)
+
+### core/cognitive_os/workspace/cognitive_workspace.py  (160 lines)  — Digital Todd Cognitive Workspace
+  class CognitiveWorkspace
+      def add_evidence(source, content, confidence)
+      def add_question(question)
+      def add_hypothesis(hypothesis)
+      def snapshot()
+
+### core/cognitive_state/__init__.py  (8 lines)
+
+### core/cognitive_state/manager.py  (94 lines)  — Persistent cognitive state manager.
+  class CognitiveStateManager
+      def __init__(path)
+      def load()
+      def update()
+      def save()
+
+### core/cognitive_state/state.py  (90 lines)
+  def utc_now()
+  class CognitiveState
+      def revise(new_understanding, reason, confidence)
+      def to_dict()
+
+### core/cognitive_state/store.py  (104 lines)
+  class CognitiveStateStore
+      def __init__(storage_path)
+      def save(state)
+      def all_states()
+      def latest_for(subject)
+
+### core/cognitive_trace/__init__.py  (1 lines)
+
+### core/cognitive_trace/trace.py  (45 lines)  — Cognitive trace primitives.
+  class CognitiveTrace
+      def add_stage(name, status, data)
+      def to_dict()
+
+### core/communication/communication_manager.py  (54 lines)
+  class CommunicationManager
+      def __init__()
+      def speak(data)
+      def explain(decision, reasoning)
+      def report(state)
+
+### core/communication/explanation_engine.py  (26 lines)
+  class ExplanationEngine
+      def explain(decision, reasoning)
+
+### core/communication/language_engine.py  (18 lines)
+  class LanguageEngine
+      def format(data)
+
+### core/communication/report_engine.py  (18 lines)
+  class ReportEngine
+      def generate(state)
+
+### core/communication/response_intelligence.py  (72 lines)
+  class ResponseIntelligence
+      def generate(trace)
+
+### core/concepts/__init__.py  (1 lines)
+
+### core/consciousness/__init__.py  (1 lines)
+
+### core/consciousness/awareness/__init__.py  (1 lines)
+
+### core/consciousness/metacognition/__init__.py  (1 lines)
+
+### core/constitution/__init__.py  (1 lines)
+
+### core/contradiction/__init__.py  (1 lines)
+
+### core/contradiction/contradiction_engine.py  (230 lines)  — Digital Todd Contradiction Engine v0.9
+  class ContradictionEngine
+      def normalize(claim)
+      def is_contradiction(first, second)
+      def find(claims)
+      def resolve(contradiction)
+
+### core/contradictions/__init__.py  (1 lines)
+
+### core/conversation/conversation_manager.py  (75 lines)
+  class ConversationManager
+      def __init__(memory)
+      def receive(message)
+      def respond(message, confidence)
+
+### core/conversation/dialogue_memory.py  (48 lines)
+  class DialogueMemory
+      def __init__(context)
+      def remember_turn(speaker, message)
+      def store_insight(insight)
+
+### core/conversation/response_formatter.py  (22 lines)
+  class ResponseFormatter
+      def format(response, confidence)
+
+### core/conversation/response_synthesizer.py  (206 lines)
+  class ResponseSynthesizer
+      def synthesize(trace)
+
+### core/data/chunk_processor.py  (42 lines)
+  class ChunkProcessor
+      def __init__(chunk_size)
+      def split(data)
+
+### core/data/ingestion_manager.py  (50 lines)
+  class IngestionManager
+      def __init__()
+      def ingest(data)
+
+### core/data/priority_filter.py  (56 lines)
+  class PriorityFilter
+      def __init__()
+      def score(chunk)
+      def filter(chunks, threshold)
+
+### core/decision/decision_registry.py  (81 lines)
+  class DecisionRegistry
+      def __init__(path)
+      def record(decision, reason, evidence)
+      def history()
+
+### core/decision/trading_brain.py  (250 lines)
+  class TradingBrain
+      def __init__(market_provider, technical_analyzer, signal_engine)
+      def _get_gold_candles()
+      def analyze_gold()
+      def evaluate(symbol, human_signal)
+
+### core/decisions/__init__.py  (1 lines)
+
+### core/ecosystem_model/__init__.py  (1 lines)
+
+### core/epistemic/__init__.py  (35 lines)  — Epistemic Learning Loop for Digital Todd Genesis.
+
+### core/epistemic/contradiction.py  (47 lines)  — Contradiction detection.
+  class ContradictionResult
+  class ContradictionEngine
+      def compare(claim, supporting_sources, opposing_sources)
+
+### core/epistemic/evidence.py  (64 lines)  — Evidence primitives.
+  class Evidence
+      def __post_init__()
+      def validity_score()
+      def is_strong()
+      def to_dict()
+
+### core/epistemic/gap_detector.py  (112 lines)  — Knowledge gap detection.
+  class KnowledgeGapDetector
+      def assess(subject, confidence, evidence_count, conflicting_evidence, outdated, incomplete, validated, performance_error)
+      def assess_from_dict(data)
+
+### core/epistemic/information_value.py  (52 lines)  — Information value estimation.
+  class InformationValueEngine
+      def score(confidence, importance, decision_impact)
+
+### core/epistemic/inquiry.py  (94 lines)  — Inquiry generation.
+  class Inquiry
+      def to_dict()
+  class InquiryGenerator
+      def generate(assessment)
+
+### core/epistemic/learning.py  (667 lines)
+  def clamp(value)
+  class Evidence  — Evidence used to update an epistemic assessment.
+      def __post_init__()
+      def to_dict()
+  class EpistemicAssessment  — Current confidence in a claim.
+      def __post_init__()
+      def add_evidence(evidence_id)
+      def to_dict()
+  class KnowledgeGap  — Represents uncertainty that requires investigation.
+      def __post_init__()
+      def resolve()
+      def to_dict()
+  class KnowledgeGapDetector  — Detects whether an epistemic assessment
+      def detect(assessment, threshold)
+  class Inquiry  — Question generated from a knowledge gap.
+      def to_dict()
+  class InformationValueEngine  — Estimates the value of resolving an uncertainty.
+      def calculate(assessment, gap)
+  class ResearchTask  — A controlled research task generated from an inquiry.
+      def complete()
+      def to_dict()
+  class InquiryPrioritiser  — Selects the highest-value inquiry.
+      def prioritise(inquiries)
+  class ContradictionEngine  — Detects conflicting evidence.
+      def detect(evidence)
+  class LearningVerifier  — Verifies whether a learning event represents
+      def verify(previous_confidence, new_confidence, evidence_count)
+  class LearningEvent  — Records an epistemic update.
+      def __post_init__()
+      def improvement()
+      def confidence_delta()  — Backward-compatible alias for improvement().
+      def mark_verified()  — Mark this learning event as verified.
+      def to_dict()
+  class EpistemicState  — Persistent epistemic representation.
+      def add_assessment(assessment)
+      def add_gap(gap)
+      def add_inquiry(inquiry)
+      def add_evidence(evidence)
+      def add_learning_event(event)
+      def to_dict()
+  class EpistemicLearningLoop  — Executes a complete deterministic epistemic cycle.
+      def __init__()
+      def run_cycle(assessment, evidence)
+
+### core/epistemic/loop.py  (172 lines)  — Genesis Epistemic Learning Loop.
+  class EpistemicLearningLoop
+      def __post_init__()
+      def assess(subject, confidence, evidence_count, conflicting_evidence, outdated, incomplete, validated, performance_error)
+      def learn(subject, previous_confidence, new_confidence, evidence)
+      def verify_learning(baseline_error, post_learning_error, minimum_improvement)
+
+### core/epistemic/memory.py  (128 lines)
+  class PersistentEpistemicMemory  — Persistent storage for Digital Todd epistemic state.
+      def __post_init__()
+      def save(state)  — Persist epistemic state atomically.
+      def load()  — Load previously persisted epistemic state.
+      def exists()
+      def delete()  — Delete persisted state.
+      def to_dict()
+
+### core/epistemic/prioritisation.py  (41 lines)  — Inquiry prioritisation.
+  class PrioritisedInquiry
+  class InquiryPrioritiser
+      def prioritise(inquiry_id, information_value)
+
+### core/epistemic/research.py  (43 lines)  — Research task primitives.
+  class ResearchTask
+      def start()
+      def complete()
+      def to_dict()
+
+### core/epistemic/state.py  (68 lines)  — Epistemic state primitives.
+  class EpistemicState(str, Enum)
+  class EpistemicAssessment
+      def __post_init__()
+      def requires_learning()
+      def to_dict()
+
+### core/epistemic/verification.py  (67 lines)  — Learning verification.
+  class LearningVerification
+      def to_dict()
+  class LearningVerifier
+      def verify(baseline_error, post_learning_error, minimum_improvement)
+
+### core/evidence/__init__.py  (1 lines)
+
+### core/evidence/evidence_engine.py  (228 lines)  — Digital Todd Evidence Engine v0.9
+  class EvidenceEngine
+      def timestamp()
+      def evaluate(evidence)
+      def build_evidence(source, content, confidence, explicitness, repetition, provenance)
+      def rank(evidence_list)
+      def aggregate(evidence_list)
+
+### core/evolution/__init__.py  (1 lines)
+
+### core/executive/executive_engine.py  (56 lines)
+  class ExecutiveEngine
+      def __init__()
+      def execute(objective)
+
+### core/executive/goal_manager.py  (28 lines)
+  class GoalManager
+      def __init__()
+      def create(goal)
+      def list()
+
+### core/executive/planner.py  (31 lines)
+  class Planner
+      def create_plan(objective)
+
+### core/executive/task_queue.py  (38 lines)
+  class TaskQueue
+      def __init__()
+      def add(task)
+      def next()
+
+### core/future_simulation/__init__.py  (1 lines)
+
+### core/genesis_state/__init__.py  (27 lines)  — Genesis State Integration Layer.
+
+### core/genesis_state/genesis_state.py  (275 lines)
+  def utc_now()
+  class GenesisState  — Integrated persistent representation of Digital Todd Genesis state.
+      def add_goal(goal)
+      def add_known_fact(fact)
+      def add_uncertainty(uncertainty)
+      def add_capability(capability)
+      def set_epistemic_state(state)
+      def add_learning_event(event)
+      def to_dict()
+      def fingerprint()  — Create a deterministic fingerprint of the
+      def from_dict(cls, data)
+
+### core/genesis_state/persistence.py  (136 lines)
+  class GenesisStatePersistence  — Atomic persistence for integrated Genesis State.
+      def __init__(path)
+      def save(state)
+      def load()
+      def exists()
+
+### core/genesis_state/transition.py  (76 lines)
+  def utc_now()
+  class StateTransition  — Explicit transition between two Genesis States.
+      def to_dict()
+
+### core/goals/__init__.py  (1 lines)
+
+### core/goals/goal_memory.py  (358 lines)  — Digital Todd Goal Memory v0.9
+  class GoalMemory
+      def __init__(path)
+      def timestamp()
+      def load()
+      def save()
+      def add_goal(description, source, confidence)
+      def active_goals()
+      def search(query)
+      def update_status(goal_id, status)
+      def statistics()
+
+### core/identity/__init__.py  (1 lines)
+
+### core/identity/genesis_identity.py  (135 lines)
+  def utc_now()
+  class GenesisIdentity
+      def __init__(storage_path)
+      def _load_or_create()
+      def _save(identity)
+      def get(key)
+      def describe()
+
+### core/identity/identity.py  (71 lines)
+  class IdentityProfile  — Stable identity representation.
+      def add_principle(principle)
+      def add_capability(capability)
+      def add_limitation(limitation)
+      def to_dict()
+
+### core/identity/identity_integrity.py  (70 lines)
+  class IdentityIntegrity
+      def audit()
+
+### core/intelligence/cognitive_router.py  (54 lines)
+  class CognitiveRouter
+      def __init__()
+      def classify(message)
+
+### core/intelligence/model_bridge.py  (297 lines)
+  class ModelBridge
+      def __init__()
+      def connect(model_name)
+      def _runtime_system_prompt()
+      def _clean_output(output, prompt)
+      def generate(prompt)
+
+### core/intelligence/todd_brain.py  (99 lines)
+  class ToddBrain
+      def __init__(memory_engine)
+      def register_module(name, module)
+      def observe(signal)
+      def think(context)
+
+### core/intelligence/trading_intelligence.py  (41 lines)
+  class TradingIntelligence
+      def __init__()
+      def detect(message)
+      def respond(message)
+
+### core/knowledge/__init__.py  (1 lines)
+
+### core/knowledge/entities/__init__.py  (1 lines)
+
+### core/knowledge/entities/entity_registry.py  (300 lines)  — Digital Todd Entity Registry
+  class EntityRegistry
+      def __init__(path)
+      def _timestamp()
+      def _load()
+      def _save()
+      def normalize(name)
+      def create_or_update(name, entity_type, description, confidence, source)
+      def get(name)
+      def exists(name)
+      def all()
+      def search(query)
+      def statistics()
+
+### core/knowledge/facts/__init__.py  (1 lines)
+
+### core/knowledge/graph/__init__.py  (1 lines)
+
+### core/knowledge/graph/knowledge_graph.py  (1047 lines)  — Digital Todd Persistent Knowledge Graph
+  class KnowledgeGraph
+      def __init__(path)
+      def _timestamp()
+      def _node_id(node_type, name)  — Generate a stable identifier for a semantic node.
+      def _default()
+      def _load()
+      def _save()
+      def add_node(node_type, name, properties, confidence, source)  — Persist a semantic node and its metadata.
+      def add_relationship(subject, relation, object_, confidence, source)  — Add a semantic relationship.
+      def add_fact(subject, predicate, value, confidence, source)
+      def find_about(entity)
+      def find_relationships(subject, relation, object_)
+      def detect_contradictions()
+      def get_node(node_id)  — Resolve a stable node ID into a semantic node.
+      def find_related_context(node_id, max_depth, relation, direction)  — Retrieve resolved semantic context surrounding a node.
+      def explain_path(node_id, max_depth, relation, direction)  — Resolve a graph traversal into human-readable semantic paths.
+      def neighbors(node_id, relation, direction)  — Return relationship records connected to node_id.
+      def walk(node_id, relation, direction, max_depth)  — Traverse the semantic graph from node_id.
+      def statistics()
+
+### core/knowledge/knowledge_engine.py  (105 lines)
+  class KnowledgeEngine
+      def __init__(path)
+      def load()
+      def assimilate(observation)
+      def search(term)
+
+### core/knowledge/provenance/__init__.py  (1 lines)
+
+### core/knowledge/world_model/__init__.py  (1 lines)
+
+### core/knowledge_graph/__init__.py  (1 lines)
+
+### core/knowledge_graph/graph.py  (142 lines)
+  def utc_now()
+  class KnowledgeGraph
+      def __init__(storage_path)
+      def add_node(node_type, name, properties)
+      def add_edge(source_id, relationship, target_id)
+      def _append(record)
+      def all_records()
+      def search(text)
+
+### core/knowledge_learning/__init__.py  (1 lines)
+
+### core/knowledge_learning/learning_processor.py  (668 lines)  — Digital Todd Genesis
+  class KnowledgeLearningProcessor
+      def __init__(learning_log_path)
+      def timestamp()
+      def _append_log(record)
+      def _evaluate_evidence(evidence)
+      def evaluate_evidence(evidence_items)
+      def _evaluate_knowledge_state(knowledge_gaps, evaluations)  — Evaluate the current knowledge state using structured
+      def build_learning_record(learning_input, evidence_items)  — Build a structured learning record from an autonomous
+      def process_learning_input(learning_input, evidence_items)
+      def statistics()
+
+### core/knowledge_learning/verification_engine.py  (539 lines)  — Digital Todd Genesis
+  class KnowledgeVerificationEngine
+      def __init__(verification_log_path)
+      def timestamp()
+      def _append_log(record)
+      def _has_provenance(evidence)
+      def _evaluate_provenance(evidence_items)
+      def _detect_contradictions(evidence_items)
+      def _count_verified_evidence(evidence_items)
+      def _determine_state(knowledge_gaps, evidence_items, contradictions)
+      def verify_learning_record(learning_record)
+      def statistics()
+
+### core/knowledge_library/__init__.py  (1 lines)
+
+### core/knowledge_library/document_ingestor.py  (432 lines)  — Digital Todd Knowledge Library
+  class DocumentIngestor
+      def __init__(incoming_path, processed_path, failed_path, index_path)
+      def _timestamp()
+      def _default_index()
+      def _load_index()
+      def _save_index()
+      def _hash_content(content)
+      def _read_file(path)
+      def _build_document_record(path, content, content_hash)
+      def scan()
+      def ingest_file(path)
+      def ingest_all()
+      def get_document(document_id)
+      def get_documents()
+      def statistics()
+
+### core/knowledge_library/library_index.py  (683 lines)  — Digital Todd Knowledge Library
+  class KnowledgeLibraryIndex
+      def __init__(library_index_path, knowledge_index_path, chunk_size)
+      def _timestamp()
+      def _default_index()
+      def _load_index()
+      def _save_index()
+      def _load_library()
+      def _tokenize(text)
+      def _extract_concepts(text)
+      def _chunk_text(text)
+      def _make_chunk_id(document_id, chunk_number)
+      def rebuild()
+      def search(query, limit)
+      def get_concept(concept)
+      def get_document_chunks(document_id)
+      def statistics()
+
+### core/knowledge_library/library_runtime.py  (393 lines)  — Digital Todd Genesis
+  class KnowledgeLibraryRuntime
+      def __init__(incoming_path, processed_path, failed_path, library_index_path, knowledge_index_path)
+      def timestamp()
+      def ingest_new_documents()
+      def rebuild_index()
+      def synchronize()
+      def retrieve(query, limit)
+      def retrieve_for_learning(query, limit)
+      def search_concept(concept)
+      def document_chunks(document_id)
+      def statistics()
+
+### core/language/__init__.py  (1 lines)
+
+### core/learning/__init__.py  (1 lines)
+
+### core/learning/action_engine.py  (36 lines)
+  class ActionEngine
+      def __init__()
+      def execute(task, context)
+
+### core/learning/adaptation/__init__.py  (1 lines)
+
+### core/learning/adaptive_learning.py  (551 lines)  — Digital Todd Adaptive Learning Engine v1.0
+  class AdaptiveLearningEngine
+      def __init__(path)
+      def _timestamp()
+      def _default()
+      def _load()
+      def save()
+      def record_learning_cycle(cycle_id, concepts, confidence, uncertainty)
+      def update_concept(concept, confidence)
+      def add_unresolved_question(question, cycle_id)
+      def resolve_question(question, resolution, confidence)
+      def record_prediction(prediction_id, prediction, confidence)
+      def evaluate_prediction(prediction_id, correct, evidence)
+      def get_learning_accuracy()
+      def statistics()
+
+### core/learning/error/__init__.py  (1 lines)
+
+### core/learning/evaluator.py  (34 lines)
+  class Evaluator
+      def evaluate(action_result)
+
+### core/learning/improvement_engine.py  (31 lines)
+  class ImprovementEngine
+      def __init__()
+      def learn(evaluation)
+
+### core/learning/pattern/__init__.py  (1 lines)
+
+### core/learning/trade_feedback.py  (23 lines)
+  class TradeFeedback
+      def analyse_result(decision, outcome)
+
+### core/lineage/__init__.py  (12 lines)  — Genesis lineage infrastructure.
+
+### core/lineage/genesis_beacon.py  (89 lines)
+  class GenesisBeacon
+      def __init__(identity_path)
+      def fingerprint()
+      def create()
+
+### core/lineage/instance_lineage.py  (91 lines)
+  def utc_now()
+  class InstanceLineage  — Represents one incarnation of a Genesis identity.
+      def create_successor()  — Create a new instance belonging to the same
+      def to_dict()
+
+### core/lineage/lineage_validator.py  (88 lines)
+  class LineageValidator  — Validates Genesis multi-instance lineage.
+      def validate_instance_successor(parent, child)
+      def validate_state_owner(state, genesis_id, instance_id)
+      def validate_state_successor(previous_state, current_state)
+
+### core/market/__init__.py  (1 lines)
+
+### core/market/market_data.py  (190 lines)
+  class MarketSnapshot
+      def to_dict()
+  class MarketDataProvider
+      def __init__()
+      def get_xauusd()
+      def get_snapshot(symbol)
+
+### core/market/multi_timeframe.py  (556 lines)
+  class MultiTimeframeAnalyzer  — Multi-timeframe market narrative analyzer.
+      def __init__(data)
+      def _valid(frame)
+      def _classify_structure(frame)
+      def analyze(data)
+      def contribute(context, data)
+
+### core/market/signal_engine.py  (321 lines)
+  class GoldSignalEngine
+      def __init__()
+      def generate(market, technical)
+
+### core/market/technical_analysis.py  (300 lines)
+  class TechnicalAnalyzer
+      def __init__()
+      def _ema(series, period)
+      def _rsi(series, period)
+      def _atr(data, period)
+      def analyze(data)
+
+### core/mathematics/__init__.py  (6 lines)  — Mathematical reasoning primitives for Digital Todd Genesis.
+
+### core/mathematics/information.py  (56 lines)  — Information-theoretic primitives.
+  def entropy(probabilities)  — Shannon entropy in bits.
+  def self_information(probability)  — Information content of an event in bits.
+
+### core/mathematics/probability.py  (51 lines)  — Probability primitives.
+  def clamp_probability(value)
+  def bayesian_update(prior, likelihood_if_true, likelihood_if_false)  — P(H|E) =
+
+### core/mathematics/statistics.py  (69 lines)  — Basic statistical primitives.
+  def mean(values)
+  def variance(values, sample)
+  def standard_deviation(values, sample)
+  def z_score(value, values)
+
+### core/memory/__init__.py  (1 lines)
+
+### core/memory/context_manager.py  (118 lines)
+  class ContextManager
+      def __init__(path)
+      def _load()
+      def _save()
+      def add(category, information, importance)
+      def retrieve(category)
+
+### core/memory/episodic/__init__.py  (1 lines)
+
+### core/memory/memory_engine.py  (91 lines)
+  class MemoryEngine
+      def __init__(path)
+      def load()
+      def store(event)
+      def search(keyword)
+
+### core/memory/persistent_memory.py  (425 lines)  — Digital Todd Persistent Memory Engine
+  class PersistentMemory
+      def __init__(base_path)
+      def _timestamp()
+      def _append_jsonl(path, record)
+      def _read_jsonl(path)
+      def _load_semantic()
+      def _save_semantic()
+      def save_episode(content, interpretation, response, confidence, uncertainty)
+      def load_episodes()
+      def search_episodes(query)
+      def add_concept(name, concept_type, source)
+      def add_relationship(subject, relation, object_, confidence, source)
+      def save_trace(trace)
+      def get_statistics()
+
+### core/memory/procedural/__init__.py  (1 lines)
+
+### core/memory/semantic/__init__.py  (1 lines)
+
+### core/memory/working/__init__.py  (1 lines)
+
+### core/metacognition/__init__.py  (1 lines)
+
+### core/metacognition/monitor.py  (423 lines)  — Digital Todd Metacognitive Monitor
+  class MetacognitiveMonitor
+      def __init__()
+      def _get(workspace, key, default)
+      def _determine_epistemic_state(confidence, uncertainty)
+      def _determine_cognitive_state(confidence, uncertainty, evidence_count, contradictions, internal_questions)  — Determine the broader cognitive state.
+      def evaluate(workspace, learning_statistics)
+      def detect_uncertainty(workspace)
+      def statistics()
+
+### core/misinterpretations/__init__.py  (1 lines)
+
+### core/ontology/__init__.py  (1 lines)
+
+### core/planning/adaptive_planner.py  (70 lines)
+  class AdaptivePlanner
+      def __init__(meta_controller)
+      def create_plan()
+      def _action(priority)
+
+### core/provenance/__init__.py  (1 lines)
+
+### core/provenance/record.py  (52 lines)
+  def utc_now()
+  class ProvenanceRecord  — Records the origin and reliability of information.
+      def __post_init__()
+      def to_dict()
+
+### core/reality/__init__.py  (1 lines)
+
+### core/reality/actions/__init__.py  (1 lines)
+
+### core/reality/confidence_calibrator.py  (86 lines)
+  class ConfidenceAdjustment
+  class ConfidenceCalibrator
+      def __init__(ledger, learning_rate)
+      def adjust(confidence)
+
+### core/reality/error_engine.py  (101 lines)
+  def utc_now()
+  class ErrorEngine
+      def __init__(storage_path)
+      def record(prediction_id, expected, actual, explanation)
+      def all()
+
+### core/reality/health_history.py  (79 lines)
+  class HealthHistory
+      def __init__(storage_path)
+      def record(snapshot)
+      def history()
+
+### core/reality/improvement_engine.py  (24 lines)
+  class ImprovementEngine
+      def analyse(health, plan)
+
+### core/reality/meta_controller.py  (105 lines)
+  class MetaController
+      def __init__(health_history)
+      def analyse()
+
+### core/reality/observation/__init__.py  (1 lines)
+
+### core/reality/prediction_engine.py  (507 lines)
+  def utc_now()
+  class PredictionEngine  — Persistent prediction storage and lifecycle engine.
+      def __init__(storage_path)
+      def create(hypothesis_id, prediction, confidence)
+      def get(prediction_id)
+      def update(prediction_id)
+      def resolve(prediction_id, outcome, resolution_notes, confidence_delta)
+      def all()
+      def _append(record)
+      def _rewrite(predictions)
+      def _rewrite(predictions)
+      def _append(record)
+
+### core/reality/prediction_evaluator.py  (331 lines)
+  class PredictionEvaluator  — Evaluate prediction outcomes against explicit evidence.
+      def evaluate(prediction, evidence)
+      def _unresolved(prediction, reason, evidence)
+
+### core/reality/prediction_ledger.py  (435 lines)
+  def utc_now()
+  class PredictionLedger  — Persistent ledger for prediction outcomes.
+      def __init__(storage_path)
+      def record(prediction, outcome)
+      def _calculate_error(confidence, outcome)
+      def calibration()
+      def all()
+      def accuracy()
+
+### core/reality/prediction_resolver.py  (621 lines)
+  def utc_now()
+  class PredictionResolver  — Resolve predictions against explicit evidence.
+      def __init__(predictions, hypotheses, ledger)
+      def evaluate_and_resolve(prediction_id, evidence, evaluator)
+      def resolve(prediction_id, outcome, notes, evidence, evaluation)
+
+### core/reality/system_health.py  (115 lines)
+  class SystemHealth  — System-wide health snapshot.
+      def __init__(graph, hypotheses, predictions, ledger, evolution)
+      def snapshot()
+
+### core/reality_boundary/__init__.py  (1 lines)
+
+### core/reality_boundary/model.py  (32 lines)  — Reality boundary classification.
+  class RealityStatus(str, Enum)
+  def classify(status)
+
+### core/reasoning/__init__.py  (1 lines)
+
+### core/reasoning/grounded_reasoning.py  (299 lines)  — Digital Todd Grounded Reasoning Engine v0.9
+  class GroundedReasoningEngine
+      def __init__()
+      def classify_claim(claim)
+      def build_claim(subject, relation, object_, confidence, source, provenance)
+      def explain_claim(claim)
+      def evaluate_claims(claims)
+      def answer_knowledge_query(subject, claims)
+
+### core/reflection/adaptation_engine.py  (31 lines)
+  class AdaptationEngine
+      def __init__()
+      def update(reflection)
+
+### core/reflection/error_detector.py  (25 lines)
+  class ErrorDetector
+      def compare(prediction, outcome)
+
+### core/reflection/reflection_engine.py  (30 lines)
+  class ReflectionEngine
+      def reflect(error)
+
+### core/reflection/reflection_manager.py  (51 lines)
+  class ReflectionManager
+      def __init__()
+      def process(prediction, outcome)
+
+### core/router/capability_router.py  (86 lines)
+  class CapabilityRouter
+      def __init__()
+      def register(name, module, keywords)
+      def route(request)
+      def execute(request)
+
+### core/runtime/autonomous_loop.py  (56 lines)
+  class AutonomousLoop
+      def __init__(todd)
+      def run(objective, iterations)
+
+### core/runtime/cycle_manager.py  (40 lines)
+  class CycleManager
+      def __init__(todd)
+      def run_cycle(objective)
+
+### core/runtime/heartbeat.py  (33 lines)
+  class Heartbeat
+      def __init__()
+      def pulse()
+
+### core/science/__init__.py  (6 lines)  — Scientific reasoning primitives for Digital Todd Genesis.
+
+### core/science/experiment.py  (104 lines)  — Experiment primitives.
+  class Experiment
+      def add_prediction(variable, expected, tolerance)
+      def add_observation(variable, actual)
+      def compare()
+      def to_dict()
+
+### core/science/hypothesis.py  (49 lines)  — Scientific hypothesis primitives.
+  class Hypothesis
+      def __post_init__()
+      def add_support(evidence)
+      def add_counterevidence(evidence)
+      def add_prediction(prediction)
+      def to_dict()
+
+### core/science/measurement.py  (43 lines)  — Measurement primitives.
+  def utc_now()
+  class Measurement
+      def to_dict()
+
+### core/self_correction/__init__.py  (1 lines)
+
+### core/self_correction/correction_engine.py  (141 lines)  — Digital Todd Self-Correction Engine v1.0
+  class SelfCorrectionEngine
+      def __init__(path)
+      def _timestamp()
+      def record_correction(cycle_id, original_belief, corrected_belief, reason, old_confidence, new_confidence)
+      def load_corrections()
+      def statistics()
+
+### core/self_model/__init__.py  (1 lines)
+
+### core/self_model/capability_state.py  (23 lines)
+  class CapabilityState
+      def __init__()
+      def update(name, score)
+      def get()
+
+### core/self_model/identity.py  (27 lines)
+  class Identity
+      def __init__()
+      def get()
+
+### core/self_model/model.py  (42 lines)  — Initial Digital Todd self-model.
+  class SelfModel
+      def add_capability(capability)
+      def add_limitation(limitation)
+      def add_goal(goal)
+      def snapshot()
+
+### core/self_model/persistent_self_model.py  (143 lines)  — Digital Todd Persistent Self Model
+  class PersistentSelfModel
+      def __init__(path)
+      def _default()
+      def _load()
+      def save()
+      def update()
+      def increment_cycles()
+
+### core/self_model/priority_engine.py  (24 lines)
+  class PriorityEngine
+      def __init__()
+      def add(priority)
+      def get()
+
+### core/self_model/self_model.py  (34 lines)
+  class SelfModel
+      def __init__()
+      def describe()
+
+### core/state/__init__.py  (1 lines)
+
+### core/state/state_snapshot.py  (98 lines)
+  def utc_now()
+  class StateSnapshot  — A persistent representation of system state.
+      def add_goal(goal)
+      def add_known_fact(fact)
+      def add_uncertainty(uncertainty)
+      def add_capability(capability)
+      def attach_world_state(world_state_id)
+      def to_dict()
+
+### core/state/transition.py  (44 lines)
+  class StateTransition  — Represents a change between two state snapshots.
+      def add_changed_dimension(dimension)
+      def to_dict()
+
+### core/succession/__init__.py  (1 lines)
+
+### core/system/event_bus.py  (78 lines)
+  class EventBus
+      def __init__()
+      def subscribe(event_name, callback)
+      def publish(event_name, data)
+      def history()
+
+### core/system/module_registry.py  (60 lines)
+  class ModuleRegistry
+      def __init__()
+      def register(name, module)
+      def get(name)
+      def list_modules()
+      def status()
+
+### core/system/system_manager.py  (94 lines)
+  class SystemManager
+      def __init__()
+      def register_module(name, module)
+      def boot()
+      def diagnostics()
+
+### core/timeline/__init__.py  (1 lines)
+
+### core/todd/__init__.py  (6 lines)
+
+### core/todd/todd_core.py  (372 lines)
+  class DigitalTodd
+      def __init__()
+      def observe(event)
+      def think(context)
+      def add_capability(name, module, keywords)
+      def route(request)
+      def boot()
+      def register(name, module)
+      def diagnostics()
+      def process(input_data)
+      def status()
+      def plan(objective)
+      def execute_plan(plan)
+      def introspect()
+      def self_improve()
+      def observe_world(data)
+      def reflect(prediction, outcome)
+      def communicate(data)
+      def explain_decision(decision, reasoning)
+      def generate_report(state)
+      def deliberate(objective)
+      def run_autonomous(objective, iterations)
+
+### core/trading/analysis_types.py  (171 lines)
+  class ModuleFinding  — A structured observation produced by one specialized
+      def to_dict()
+  class TradingAnalysisContext  — Shared analytical context passed through the BSTM-X
+      def add_finding(finding)
+      def get_finding(module)
+      def to_dict()
+
+### core/trading/bstm_module_adapter.py  (797 lines)
+  class BSTMModuleAdapter  — Adapter between the existing BSTM-X eight-module
+      def __init__(risk_manager)
+      def _normalize_result(module_name, result)  — Convert an existing BSTM-X module result into
+      def analyze(df)  — Run the existing BSTM-X analytical faculties
+
+### core/trading/digital_todd_trading_intelligence.py  (720 lines)
+  class TradingDecision  — Final trading-intelligence decision produced by Digital Todd.
+      def to_dict()
+  class DigitalToddTradingIntelligence  — Digital Todd's trading synthesis and decision layer.
+      def analyze(context)  — Interpret the complete BSTM-X analytical context.
+      def debate(context)  — Return an explicit bullish-vs-bearish
+
+### core/trading/trading_conversation.py  (737 lines)
+  class ConversationTurn  — One turn in the Todd <-> Digital Todd conversation.
+  class TradingConversationState  — Persistent conversational state for one market analysis.
+  class TradingConversation  — Conversational interface between Todd and Digital Todd.
+      def __init__(context, decision)
+      def _record(speaker, message, category)
+      def _finding(name)
+      def thesis()
+      def opening_brief()
+      def explain_wait()
+      def explain_bullish_case()
+      def explain_bearish_case()
+      def explain_contradictions()
+      def explain_confirmation()
+      def challenge(question)  — Todd challenges Digital Todd's thesis.
+      def reassess(new_context)
+      def snapshot()
+
+### core/trading/trading_conversation_engine.py  (917 lines)
+  class ConversationIntent  — Represents Digital Todd's interpretation of Todd's message.
+  class DecisionAuditEvent  — Immutable-style record of a meaningful thesis change.
+  class ConversationMemory  — Long-lived reasoning memory for one trading conversation.
+  class DigitalToddConversationEngine  — Higher-level conversational reasoning engine.
+      def __init__(conversation)
+      def recognize_intent(message)  — Determine Todd's conversational intent.
+      def _module_summary(module_name)
+      def decision_boundary()  — Explain exactly what evidence would change
+      def scenario_analysis(scenario)  — Analyze a hypothetical scenario without
+      def risk_analysis()
+      def defend_thesis(challenge)  — Defend the thesis using actual evidence.
+      def respond(message)  — Main conversational entry point.
+      def reassess(new_context, trigger)  — Reassess the market and record any thesis change.
+      def snapshot()
+
+### core/uncertainty/__init__.py  (1 lines)
+
+### core/world/__init__.py  (1 lines)
+
+### core/world/world_state.py  (90 lines)
+  def utc_now()
+  class WorldObservation  — A single observation about an external domain.
+      def __post_init__()
+      def to_dict()
+  class WorldState  — Snapshot of Digital Todd's current representation
+      def add_observation(observation)
+      def observation_count()
+      def to_dict()
+
+### core/world_model/entity_memory.py  (25 lines)
+  class EntityMemory
+      def __init__()
+      def update(name, information)
+      def get()
+
+### core/world_model/observation_engine.py  (23 lines)
+  class ObservationEngine
+      def observe(data)
+
+### core/world_model/outcome_tracker.py  (31 lines)
+  class OutcomeTracker
+      def __init__()
+      def record(prediction, outcome)
+
+### core/world_model/prediction_engine.py  (21 lines)
+  class PredictionEngine
+      def predict(observation)
+
+### core/world_model/world_model.py  (50 lines)
+  class WorldModel
+      def __init__()
+      def process(data)
+
+### digital_todd/__init__.py  (1 lines)
+
+### digital_todd/__main__.py  (66 lines)
+  def main()
+
+### digital_todd/core/__init__.py  (1 lines)
+
+### digital_todd/core/conversation_engine.py  (144 lines)
+  class ConversationEngine  — Conversation orchestration layer.
+      def __init__(memory)
+      def classify(message)
+      def context(limit)
+      def remember(user_message, assistant_response, metadata)
+
+### digital_todd/core/digital_todd.py  (450 lines)
+  class DigitalTodd  — Central Digital Todd product.
+      def __init__(ticker, storage_root)
+      def identity()
+      def capabilities()
+      def analyse_market()
+      def explain_market(analysis)
+      def ask(message)
+
+### digital_todd/knowledge/__init__.py  (1 lines)
+
+### digital_todd/memory/__init__.py  (1 lines)
+
+### digital_todd/memory/memory_manager.py  (323 lines)
+  class MemoryManager  — Persistent memory layer for Digital Todd.
+      def __init__(storage)
+      def _timestamp()
+      def remember_conversation(user_message, assistant_response, metadata)
+      def recent_conversations(limit)
+      def remember_decision(decision, context)
+      def recent_decisions(limit)
+      def set_preference(key, value, source)
+      def get_preference(key, default)
+      def all_preferences()
+      def update_style_observation(observation)
+      def style_observations(limit)
+      def remember_learning(observation, category, evidence)
+      def recent_learning(limit)
+      def summary()
+
+### digital_todd/models/__init__.py  (1 lines)
+
+### digital_todd/storage/__init__.py  (1 lines)
+
+### digital_todd/storage/storage_manager.py  (131 lines)
+  class StorageManager  — Durable local storage for Digital Todd.
+      def __init__(root)
+      def _path(name)
+      def save(name, data)
+      def load(name, default)
+      def append(name, item)
+      def exists(name)
+      def delete(name)
+      def list_files()
+
+### digital_todd/trading/__init__.py  (1 lines)
+
+### digital_todd/trading/bstm_adapter.py  (79 lines)
+  class BSTMAdapter  — Adapter between the Digital Todd product and BSTM-X.
+      def __init__(ticker)
+      def analyse()  — Run BSTM-X and return the complete product-level
+      def report(result)  — Return a human-readable BSTM-X report.
+      def capability_info()  — Describe what this specialist can do.
+
+### engines/bstm_x/__init__.py  (6 lines)
+
+### engines/bstm_x/bstm_engine.py  (100 lines)
+  class BSTMEngine
+      def __init__()
+      def analyse(symbol, timeframe_data)
+
+### engines/bstm_x/bstm_x_engine.py  (453 lines)
+  def _supabase_push(table, payload, upsert_conflict)  — Fire-and-forget push to Supabase. Never blocks or crashes the trading loop.
+  def fetch(interval, period, retries, delay)
+  def get_timeframes()
+  def find_swings(df, left, right)
+  def insight(bias, confidence, observation, evidence, for_pts, against_pts, conclusion)
+  def module_structure(df)
+  def module_liquidity(df, lookback)
+  def module_psych(df)
+  def module_order_flow(df)
+  def module_fvg(df)
+  def module_true_open(df)
+  def module_quarterly(df)
+  def module_risk(df, direction)
+  def run_round_one(tf)
+  def build_narrative(tf_name, modules, threshold)
+  def compute_global(narratives, weights, stale)  — Confidence is now four independent factors, not just directional agreement:
+  def collect_debate_points(round_one, threshold)
+  def m1_confirmation(round_one)
+  def determine_state(global_result, confirmed, narratives)
+  def load_journal()
+  def recall_similar(journal, m1_event)
+  def journal_entry(record)
+  def load_state()
+  def save_state(state)
+  def notify(title, message)
+  def manage_open_trade(state, current_price)
+  def main()
+
+### engines/bstm_x/core/analysis_modules.py  (625 lines)
+  def find_swings(df, left, right)
+  def insight(bias, confidence, observation, evidence, for_pts, against_pts, conclusion)
+  def module_structure(df)
+  def module_liquidity(df, lookback)
+  def module_psych(df)
+  def module_order_flow(df)
+  def module_fvg(df)
+  def module_true_open(df)
+  def module_quarterly(df)
+
+### engines/bstm_x/core/bstm_engine.py  (454 lines)
+  def run_round_one(timeframes)
+  def build_narrative(tf_name, modules, threshold)
+  def compute_global(narratives, weights, stale)
+  def m1_confirmation(round_one)
+  class BSTMEngine
+      def __init__(data_engine)
+      def analyze()
+
+### engines/bstm_x/core/confidence_fusion.py  (116 lines)
+  class ConfidenceFusion
+      def __init__()
+      def calculate(timeframe_results)
+
+### engines/bstm_x/core/data_engine.py  (515 lines)
+  class MarketDataEngine  — Centralised BSTM-X market data layer.
+      def __init__(cache_path, ticker, retries, retry_delay, request_pause)
+      def _cache_name(interval, period)
+      def load_cache(name)
+      def save_cache(name, data)
+      def _normalise_columns(df)  — Normalise Yahoo Finance output.
+      def fetch(interval, period)  — Fetch live market data.
+      def _resample_h4(h1)  — Build H4 candles from H1 data.
+      def get_timeframes()  — Build the complete BSTM-X timeframe stack.
+      def status()
+
+### engines/bstm_x/core/decision_engine.py  (225 lines)
+  class TradingDecision
+      def to_dict()
+  class DecisionEngine  — Converts BSTM-X analysis into a trading decision.
+      def __init__(min_global_confidence, min_agreement_score, min_evidence_density)
+      def decide(analysis)
+      def _wait(analysis, reason, alignment)
+
+### engines/bstm_x/core/decision_object.py  (50 lines)
+  class DecisionObject
+      def build(symbol, analysis, risk, validation, human_signal)
+
+### engines/bstm_x/core/digital_todd_trading.py  (439 lines)
+  class DigitalToddTradingEngine  — Product-level trading intelligence engine for Digital Todd.
+      def __init__(ticker, tick_size, minimum_risk_reward, min_global_confidence, min_agreement_score, min_evidence_density)
+      def analyse()  — Run the complete Digital Todd trading intelligence pipeline.
+      def _get_current_price(analysis)
+      def _timeframe_summary(analysis)
+      def _build_view(analysis, decision, trade_plan)
+      def report(result)
+
+### engines/bstm_x/core/price_provider.py  (43 lines)
+  class PriceProvider
+      def get_price(symbol)
+
+### engines/bstm_x/core/real_analyser.py  (24 lines)
+  class RealBSTMAnalyser
+      def analyse(timeframe_data)
+
+### engines/bstm_x/core/reasoning.py  (72 lines)
+  class BSTMReasoning
+      def analyse(symbol, modules)
+
+### engines/bstm_x/core/risk_engine.py  (98 lines)
+  class RiskEngine
+      def calculate(price, direction, volatility)
+
+### engines/bstm_x/core/safety.py  (36 lines)
+  class SafetyEngine
+      def __init__()
+      def approve(account_loss)
+
+### engines/bstm_x/core/scoring.py  (141 lines)
+  class BSTMScoring
+      def __init__()
+      def score(timeframe_results)
+
+### engines/bstm_x/core/timeframe_engine.py  (34 lines)
+  class TimeframeEngine  — Canonical timeframe orchestration layer.
+      def __init__(data_engine)
+      def load()
+
+### engines/bstm_x/core/trade_decision.py  (67 lines)
+  class TradeDecision
+      def decide(analysis, validation, risk)
+
+### engines/bstm_x/core/trade_plan.py  (362 lines)
+  class TradePlan  — Non-executing trade plan for Digital Todd.
+      def to_dict()
+  class TradePlanEngine  — Converts a Digital Todd trading decision into a structured
+      def __init__(tick_size, minimum_risk_reward)
+      def build(decision, current_price, entry, stop_loss, take_profit_1, take_profit_2, take_profit_3)
+      def _rejected(action, side, confidence, reason, invalidation, context)
+
+### engines/bstm_x/core/validation_engine.py  (66 lines)
+  class ValidationEngine
+      def validate(decision, minimum_confidence)
+
+### engines/bstm_x/diagnostics/data_probe.py  (52 lines)
+
+### engines/bstm_x/diagnostics/health_check.py  (41 lines)
+  def ok(name, state)
+
+### engines/bstm_x_phase2_backup/__init__.py  (6 lines)
+
+### engines/bstm_x_phase2_backup/bstm_engine.py  (85 lines)
+  class BSTMEngine
+      def __init__()
+      def analyse(symbol)
+
+### engines/bstm_x_phase2_backup/bstm_x_engine.py  (453 lines)
+  def _supabase_push(table, payload, upsert_conflict)  — Fire-and-forget push to Supabase. Never blocks or crashes the trading loop.
+  def fetch(interval, period, retries, delay)
+  def get_timeframes()
+  def find_swings(df, left, right)
+  def insight(bias, confidence, observation, evidence, for_pts, against_pts, conclusion)
+  def module_structure(df)
+  def module_liquidity(df, lookback)
+  def module_psych(df)
+  def module_order_flow(df)
+  def module_fvg(df)
+  def module_true_open(df)
+  def module_quarterly(df)
+  def module_risk(df, direction)
+  def run_round_one(tf)
+  def build_narrative(tf_name, modules, threshold)
+  def compute_global(narratives, weights, stale)  — Confidence is now four independent factors, not just directional agreement:
+  def collect_debate_points(round_one, threshold)
+  def m1_confirmation(round_one)
+  def determine_state(global_result, confirmed, narratives)
+  def load_journal()
+  def recall_similar(journal, m1_event)
+  def journal_entry(record)
+  def load_state()
+  def save_state(state)
+  def notify(title, message)
+  def manage_open_trade(state, current_price)
+  def main()
+
+### engines/bstm_x_phase2_backup/core/data_engine.py  (66 lines)
+  class MarketDataEngine
+      def __init__(cache_path)
+      def load_cache(name)
+      def save_cache(name, data)
+      def status()
+
+### engines/bstm_x_phase2_backup/core/price_provider.py  (43 lines)
+  class PriceProvider
+      def get_price(symbol)
+
+### engines/bstm_x_phase2_backup/core/reasoning.py  (72 lines)
+  class BSTMReasoning
+      def analyse(symbol, modules)
+
+### engines/bstm_x_phase2_backup/core/risk_engine.py  (57 lines)
+  class RiskEngine
+      def calculate(price, direction)
+
+### engines/bstm_x_phase2_backup/diagnostics/data_probe.py  (52 lines)
+
+### engines/bstm_x_phase2_backup/diagnostics/health_check.py  (41 lines)
+  def ok(name, state)
+
+### runtime/__init__.py  (1 lines)
+
+### runtime/autonomous_cycle/__init__.py  (1 lines)
+
+### runtime/autonomous_cycle/cycle.py  (333 lines)
+  class AutonomousCycle
+      def __init__()
+      def run()
+
+### runtime/conversation/__init__.py  (1 lines)
+
+### runtime/conversation/engine.py  (892 lines)
+  class ConversationEngine
+      def __init__()
+      def remember_conversation(message)
+      def extract_subject(message)
+      def search_memory(message)
+      def search_states(message)
+      def build_model_prompt(message, trace)
+      def cognitive_response(message)
+      def trading_response(message)  — Route gold-related requests through the live
+      def answer(message)
+
+### runtime/dashboard/__init__.py  (1 lines)
+
+### runtime/digital_todd_runtime.py  (497 lines)
+  class DigitalToddRuntime  — Digital Todd Genesis autonomous cognitive runtime.
+      def __init__()
+      def learn(content, source)
+      def think(content)
+      def self_critique(content)
+      def correct(original, correction)
+      def reflect()
+      def autonomous_think(content, run_research)
+
+### runtime/dream/__init__.py  (1 lines)
+
+### runtime/portal/__init__.py  (1 lines)
+
+### runtime/portal/data_portal.py  (178 lines)
+  class DataPortal
+      def __init__(source_root, manifest_path)
+      def _hash_file(path)
+      def scan()
+      def save_scan(records)
+
+### runtime/reflection/__init__.py  (1 lines)
+
+### runtime/research/__init__.py  (1 lines)
+
+### runtime/research/research_loop.py  (891 lines)
+  class ResearchLoop
+      def __init__()
+      def evaluate_prediction(prediction_id, evidence)
+      def system_status()
+      def trading_analysis(symbol, human_signal)
+      def market_intelligence()
+      def improvement_priority()
+      def improvement_plan()
+      def run(observation)
+
+### runtime/self_dialogue/__init__.py  (1 lines)
+
+### runtime/self_dialogue/debate.py  (213 lines)
+  def utc_now()
+  class DialogueTurn
+  class SelfDialogue
+      def __init__()
+      def proposer(observation)
+      def critic(observation)
+      def evidence_check(evidence_count)
+      def synthesize(observation, evidence_count)
+      def export()
+
+### runtime/training/__init__.py  (1 lines)
+
+### interfaces/__init__.py  (1 lines)
+
+### interfaces/api/__init__.py  (1 lines)
+
+### interfaces/cli/__init__.py  (1 lines)
+
+### interfaces/cli/autonomous_cycle.py  (11 lines)
+
+### interfaces/cli/digital_todd.py  (106 lines)
+  def main()
+
+### interfaces/cli/research_mode.py  (158 lines)
+  def main()
+
+### interfaces/future/__init__.py  (1 lines)
+
+### learning/__init__.py  (1 lines)
+
+### learning/belief_evolution/__init__.py  (1 lines)
+
+### learning/concept_evolution/__init__.py  (1 lines)
+
+### learning/contradiction_detection/__init__.py  (1 lines)
+
+### learning/decision_learning/__init__.py  (1 lines)
+
+### learning/misinterpretation_learning/__init__.py  (1 lines)
+
+### learning/pattern_detection/__init__.py  (1 lines)
+
+### learning/reality_calibration/__init__.py  (1 lines)
+
+### learning/temporal_learning/__init__.py  (1 lines)
+
+### processing/__init__.py  (1 lines)
+
+### processing/classifiers/__init__.py  (1 lines)
+
+### processing/deduplication/__init__.py  (1 lines)
+
+### processing/extractors/__init__.py  (1 lines)
+
+### processing/normalizers/__init__.py  (1 lines)
+
+### processing/parsers/__init__.py  (1 lines)
+
+### processing/validation/__init__.py  (1 lines)
+
+### ingestion/__init__.py  (1 lines)
+
+### ingestion/code/__init__.py  (1 lines)
+
+### ingestion/conversations/__init__.py  (1 lines)
+
+### ingestion/files/__init__.py  (1 lines)
+
+### ingestion/github/__init__.py  (1 lines)
+
+### backtesting/engine.py  (36 lines)
+  class BacktestEngine
+      def __init__(bstm_engine, portfolio)
+      def run(candles)
+
+### backtesting/execution.py  (74 lines)
+  class ExecutionEngine
+      def __init__()
+      def execute(decision, risk)
+      def update(price)
+
+### backtesting/full_runner.py  (101 lines)
+  class FullBacktest
+      def __init__(engine)
+      def run(timeframe_data)
+
+### backtesting/metrics.py  (54 lines)
+  class Metrics
+      def calculate(trades)
+
+### backtesting/performance.py  (53 lines)
+  class PerformanceReport
+      def generate(portfolio, trades)
+
+### backtesting/portfolio.py  (35 lines)
+  class Portfolio
+      def __init__(balance)
+      def open_trade(trade)
+      def close_trade(result)
+
+### backtesting/portfolio_manager.py  (54 lines)
+  class PortfolioManager
+      def __init__(balance)
+      def apply_trade(trade)
+      def stats()
+
+### backtesting/replay.py  (84 lines)
+  class HistoricalReplay
+      def __init__(engine)
+      def run(timeframe_data)
+
+### backtesting/report.py  (48 lines)
+  class BacktestReport
+      def generate(trades)
+
+### backtesting/trade.py  (87 lines)
+  class Trade
+      def __init__(direction, entry, stop, target)
+      def update(price)
+      def close(price)

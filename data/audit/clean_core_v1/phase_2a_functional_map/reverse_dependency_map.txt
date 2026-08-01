@@ -1,0 +1,980 @@
+audit_baseline
+  FILE: audit_baseline.py
+  CONSUMERS: 0
+
+backups.removed_stray_init_files_20260729.core_epistemic_init
+  FILE: backups/removed_stray_init_files_20260729/core_epistemic_init.py
+  CONSUMERS: 0
+
+backups.removed_stray_init_files_20260729.core_identity_init
+  FILE: backups/removed_stray_init_files_20260729/core_identity_init.py
+  CONSUMERS: 0
+
+backups.removed_stray_init_files_20260729.core_init
+  FILE: backups/removed_stray_init_files_20260729/core_init.py
+  CONSUMERS: 0
+
+backups.removed_stray_init_files_20260729.core_metacognition_init
+  FILE: backups/removed_stray_init_files_20260729/core_metacognition_init.py
+  CONSUMERS: 0
+
+backups.removed_stray_init_files_20260729.core_provenance_init
+  FILE: backups/removed_stray_init_files_20260729/core_provenance_init.py
+  CONSUMERS: 0
+
+backups.removed_stray_init_files_20260729.core_state_init
+  FILE: backups/removed_stray_init_files_20260729/core_state_init.py
+  CONSUMERS: 0
+
+backups.removed_stray_init_files_20260729.core_world_init
+  FILE: backups/removed_stray_init_files_20260729/core_world_init.py
+  CONSUMERS: 0
+
+core
+  FILE: core/__init__.py
+  CONSUMERS: 0
+
+core.absence
+  FILE: core/absence/__init__.py
+  CONSUMERS: 0
+
+core.absence.absence_engine
+  FILE: core/absence/absence_engine.py
+  CONSUMERS: 0
+
+core.adaptation
+  FILE: core/adaptation/__init__.py
+  CONSUMERS: 0
+
+core.capabilities
+  FILE: core/capabilities/__init__.py
+  CONSUMERS: 0
+
+core.capabilities.registry
+  FILE: core/capabilities/registry.py
+  CONSUMERS: 0
+
+core.cognition
+  FILE: core/cognition/__init__.py
+  CONSUMERS: 0
+
+core.cognition.contradiction_engine
+  FILE: core/cognition/contradiction_engine.py
+  CONSUMERS: 1
+    <- runtime.research.research_loop
+
+core.cognition.curiosity_engine
+  FILE: core/cognition/curiosity_engine.py
+  CONSUMERS: 1
+    <- runtime.research.research_loop
+
+core.cognition.hypothesis_engine
+  FILE: core/cognition/hypothesis_engine.py
+  CONSUMERS: 1
+    <- runtime.research.research_loop
+
+core.cognition.uncertainty_engine
+  FILE: core/cognition/uncertainty_engine.py
+  CONSUMERS: 1
+    <- runtime.research.research_loop
+
+core.cognitive_ledger
+  FILE: core/cognitive_ledger/__init__.py
+  CONSUMERS: 2
+    <- runtime.conversation.engine
+    <- runtime.digital_todd_runtime
+
+core.cognitive_ledger.audit
+  FILE: core/cognitive_ledger/audit.py
+  CONSUMERS: 0
+
+core.cognitive_ledger.entries
+  FILE: core/cognitive_ledger/entries.py
+  CONSUMERS: 3
+    <- core.cognitive_ledger.ledger
+    <- core.cognitive_ledger.versions
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.cognitive_ledger.ledger
+  FILE: core/cognitive_ledger/ledger.py
+  CONSUMERS: 2
+    <- core.cognitive_ledger.audit
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.cognitive_ledger.relationships
+  FILE: core/cognitive_ledger/relationships.py
+  CONSUMERS: 0
+
+core.cognitive_ledger.versions
+  FILE: core/cognitive_ledger/versions.py
+  CONSUMERS: 0
+
+core.cognitive_os
+  FILE: core/cognitive_os/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.adaptive_orchestrator
+  FILE: core/cognitive_os/adaptive_orchestrator.py
+  CONSUMERS: 1
+    <- run_digital_todd
+
+core.cognitive_os.attention
+  FILE: core/cognitive_os/attention/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.cycle
+  FILE: core/cognitive_os/cycle.py
+  CONSUMERS: 0
+
+core.cognitive_os.event_bus
+  FILE: core/cognitive_os/event_bus.py
+  CONSUMERS: 0
+
+core.cognitive_os.events
+  FILE: core/cognitive_os/events.py
+  CONSUMERS: 1
+    <- core.cognitive_os.event_bus
+
+core.cognitive_os.grounded_orchestrator
+  FILE: core/cognitive_os/grounded_orchestrator.py
+  CONSUMERS: 0
+
+core.cognitive_os.health
+  FILE: core/cognitive_os/health.py
+  CONSUMERS: 1
+    <- core.cognitive_os.status
+
+core.cognitive_os.kernel
+  FILE: core/cognitive_os/kernel.py
+  CONSUMERS: 5
+    <- core.cognitive_os.cycle
+    <- core.cognitive_os.health
+    <- core.cognitive_os.status
+    <- tests.test_cognitive_kernel
+    <- tests.test_cognitive_kernel_unittest
+
+core.cognitive_os.metacognition
+  FILE: core/cognitive_os/metacognition/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.orchestrator
+  FILE: core/cognitive_os/orchestrator.py
+  CONSUMERS: 0
+
+core.cognitive_os.perception
+  FILE: core/cognitive_os/perception/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.planning
+  FILE: core/cognitive_os/planning/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.reasoning
+  FILE: core/cognitive_os/reasoning/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.reflection
+  FILE: core/cognitive_os/reflection/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.self_model
+  FILE: core/cognitive_os/self_model/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.semantic_orchestrator
+  FILE: core/cognitive_os/semantic_orchestrator.py
+  CONSUMERS: 1
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.cognitive_os.state_machine
+  FILE: core/cognitive_os/state_machine.py
+  CONSUMERS: 1
+    <- core.cognitive_os.cycle
+
+core.cognitive_os.status
+  FILE: core/cognitive_os/status.py
+  CONSUMERS: 0
+
+core.cognitive_os.working_memory
+  FILE: core/cognitive_os/working_memory/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.workspace
+  FILE: core/cognitive_os/workspace/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_os.workspace.cognitive_workspace
+  FILE: core/cognitive_os/workspace/cognitive_workspace.py
+  CONSUMERS: 6
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+    <- tests.test_adaptive_learning
+    <- tests.test_adaptive_learning_compatibility
+    <- tests.test_metacognitive_integration
+    <- tests.test_semantic_workspace
+
+core.cognitive_state
+  FILE: core/cognitive_state/__init__.py
+  CONSUMERS: 1
+    <- runtime.conversation.engine
+
+core.cognitive_state.manager
+  FILE: core/cognitive_state/manager.py
+  CONSUMERS: 3
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+
+core.cognitive_state.state
+  FILE: core/cognitive_state/state.py
+  CONSUMERS: 1
+    <- core.cognitive_state.store
+
+core.cognitive_state.store
+  FILE: core/cognitive_state/store.py
+  CONSUMERS: 0
+
+core.cognitive_trace
+  FILE: core/cognitive_trace/__init__.py
+  CONSUMERS: 0
+
+core.cognitive_trace.trace
+  FILE: core/cognitive_trace/trace.py
+  CONSUMERS: 0
+
+core.concepts
+  FILE: core/concepts/__init__.py
+  CONSUMERS: 0
+
+core.consciousness
+  FILE: core/consciousness/__init__.py
+  CONSUMERS: 0
+
+core.consciousness.awareness
+  FILE: core/consciousness/awareness/__init__.py
+  CONSUMERS: 0
+
+core.consciousness.metacognition
+  FILE: core/consciousness/metacognition/__init__.py
+  CONSUMERS: 0
+
+core.constitution
+  FILE: core/constitution/__init__.py
+  CONSUMERS: 0
+
+core.contradiction
+  FILE: core/contradiction/__init__.py
+  CONSUMERS: 0
+
+core.contradiction.contradiction_engine
+  FILE: core/contradiction/contradiction_engine.py
+  CONSUMERS: 2
+    <- core.reasoning.grounded_reasoning
+    <- tests.test_grounded_reasoning
+
+core.contradictions
+  FILE: core/contradictions/__init__.py
+  CONSUMERS: 0
+
+core.decisions
+  FILE: core/decisions/__init__.py
+  CONSUMERS: 0
+
+core.ecosystem_model
+  FILE: core/ecosystem_model/__init__.py
+  CONSUMERS: 0
+
+core.epistemic
+  FILE: core/epistemic/__init__.py
+  CONSUMERS: 0
+
+core.epistemic.contradiction
+  FILE: core/epistemic/contradiction.py
+  CONSUMERS: 1
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.evidence
+  FILE: core/epistemic/evidence.py
+  CONSUMERS: 2
+    <- core.epistemic.loop
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.gap_detector
+  FILE: core/epistemic/gap_detector.py
+  CONSUMERS: 2
+    <- core.epistemic.loop
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.information_value
+  FILE: core/epistemic/information_value.py
+  CONSUMERS: 2
+    <- core.epistemic.loop
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.inquiry
+  FILE: core/epistemic/inquiry.py
+  CONSUMERS: 2
+    <- core.epistemic.loop
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.learning
+  FILE: core/epistemic/learning.py
+  CONSUMERS: 2
+    <- core.epistemic.loop
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.loop
+  FILE: core/epistemic/loop.py
+  CONSUMERS: 1
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.memory
+  FILE: core/epistemic/memory.py
+  CONSUMERS: 0
+
+core.epistemic.prioritisation
+  FILE: core/epistemic/prioritisation.py
+  CONSUMERS: 2
+    <- core.epistemic.loop
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.research
+  FILE: core/epistemic/research.py
+  CONSUMERS: 2
+    <- core.epistemic.loop
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.state
+  FILE: core/epistemic/state.py
+  CONSUMERS: 3
+    <- core.epistemic.gap_detector
+    <- core.epistemic.inquiry
+    <- tests.test_epistemic_learning_loop
+
+core.epistemic.verification
+  FILE: core/epistemic/verification.py
+  CONSUMERS: 2
+    <- core.epistemic.loop
+    <- tests.test_epistemic_learning_loop
+
+core.evidence
+  FILE: core/evidence/__init__.py
+  CONSUMERS: 0
+
+core.evidence.evidence_engine
+  FILE: core/evidence/evidence_engine.py
+  CONSUMERS: 2
+    <- core.reasoning.grounded_reasoning
+    <- tests.test_grounded_reasoning
+
+core.evolution
+  FILE: core/evolution/__init__.py
+  CONSUMERS: 0
+
+core.future_simulation
+  FILE: core/future_simulation/__init__.py
+  CONSUMERS: 0
+
+core.genesis_state
+  FILE: core/genesis_state/__init__.py
+  CONSUMERS: 1
+    <- core.genesis_state
+
+core.genesis_state.genesis_state
+  FILE: core/genesis_state/genesis_state.py
+  CONSUMERS: 5
+    <- core.genesis_state.persistence
+    <- tests.test_build_002_6r19
+    <- tests.test_build_002_6r19_pytest
+    <- tests.test_build_002_6r20
+    <- tests.test_build_002_6r20_pytest
+
+core.genesis_state.persistence
+  FILE: core/genesis_state/persistence.py
+  CONSUMERS: 4
+    <- tests.test_build_002_6r19
+    <- tests.test_build_002_6r19_pytest
+    <- tests.test_build_002_6r20
+    <- tests.test_build_002_6r20_pytest
+
+core.genesis_state.transition
+  FILE: core/genesis_state/transition.py
+  CONSUMERS: 3
+    <- tests.test_build_002_6r19
+    <- tests.test_build_002_6r20
+    <- tests.test_build_002_6r20_pytest
+
+core.goals
+  FILE: core/goals/__init__.py
+  CONSUMERS: 0
+
+core.goals.goal_memory
+  FILE: core/goals/goal_memory.py
+  CONSUMERS: 2
+    <- core.cognitive_os.grounded_orchestrator
+    <- tests.test_grounded_reasoning
+
+core.identity
+  FILE: core/identity/__init__.py
+  CONSUMERS: 0
+
+core.identity.genesis_identity
+  FILE: core/identity/genesis_identity.py
+  CONSUMERS: 5
+    <- runtime.autonomous_cycle.cycle
+    <- tests.test_build_002_6r19
+    <- tests.test_build_002_6r19_pytest
+    <- tests.test_build_002_6r20
+    <- tests.test_build_002_6r20_pytest
+
+core.identity.identity
+  FILE: core/identity/identity.py
+  CONSUMERS: 1
+    <- tests.build_002_6.test_persistent_foundation
+
+core.identity.identity_integrity
+  FILE: core/identity/identity_integrity.py
+  CONSUMERS: 1
+    <- runtime.autonomous_cycle.cycle
+
+core.knowledge
+  FILE: core/knowledge/__init__.py
+  CONSUMERS: 0
+
+core.knowledge.entities
+  FILE: core/knowledge/entities/__init__.py
+  CONSUMERS: 0
+
+core.knowledge.entities.entity_registry
+  FILE: core/knowledge/entities/entity_registry.py
+  CONSUMERS: 3
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+    <- tests.test_semantic_workspace
+
+core.knowledge.facts
+  FILE: core/knowledge/facts/__init__.py
+  CONSUMERS: 0
+
+core.knowledge.graph
+  FILE: core/knowledge/graph/__init__.py
+  CONSUMERS: 0
+
+core.knowledge.graph.knowledge_graph
+  FILE: core/knowledge/graph/knowledge_graph.py
+  CONSUMERS: 3
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+    <- tests.test_semantic_workspace
+
+core.knowledge.provenance
+  FILE: core/knowledge/provenance/__init__.py
+  CONSUMERS: 0
+
+core.knowledge.world_model
+  FILE: core/knowledge/world_model/__init__.py
+  CONSUMERS: 0
+
+core.knowledge_graph
+  FILE: core/knowledge_graph/__init__.py
+  CONSUMERS: 0
+
+core.knowledge_graph.graph
+  FILE: core/knowledge_graph/graph.py
+  CONSUMERS: 1
+    <- runtime.research.research_loop
+
+core.language
+  FILE: core/language/__init__.py
+  CONSUMERS: 0
+
+core.learning
+  FILE: core/learning/__init__.py
+  CONSUMERS: 0
+
+core.learning.adaptation
+  FILE: core/learning/adaptation/__init__.py
+  CONSUMERS: 0
+
+core.learning.adaptive_learning
+  FILE: core/learning/adaptive_learning.py
+  CONSUMERS: 2
+    <- core.cognitive_os.adaptive_orchestrator
+    <- tests.test_adaptive_learning
+
+core.learning.error
+  FILE: core/learning/error/__init__.py
+  CONSUMERS: 0
+
+core.learning.pattern
+  FILE: core/learning/pattern/__init__.py
+  CONSUMERS: 0
+
+core.lineage
+  FILE: core/lineage/__init__.py
+  CONSUMERS: 0
+
+core.lineage.genesis_beacon
+  FILE: core/lineage/genesis_beacon.py
+  CONSUMERS: 3
+    <- runtime.research.research_loop
+    <- tests.test_build_002_6r20
+    <- tests.test_build_002_6r20_pytest
+
+core.lineage.instance_lineage
+  FILE: core/lineage/instance_lineage.py
+  CONSUMERS: 2
+    <- tests.test_build_002_6r20
+    <- tests.test_build_002_6r20_pytest
+
+core.lineage.lineage_validator
+  FILE: core/lineage/lineage_validator.py
+  CONSUMERS: 2
+    <- tests.test_build_002_6r20
+    <- tests.test_build_002_6r20_pytest
+
+core.mathematics
+  FILE: core/mathematics/__init__.py
+  CONSUMERS: 0
+
+core.mathematics.information
+  FILE: core/mathematics/information.py
+  CONSUMERS: 1
+    <- tests.test_scientific_core
+
+core.mathematics.probability
+  FILE: core/mathematics/probability.py
+  CONSUMERS: 1
+    <- tests.test_scientific_core
+
+core.mathematics.statistics
+  FILE: core/mathematics/statistics.py
+  CONSUMERS: 1
+    <- tests.test_scientific_core
+
+core.memory
+  FILE: core/memory/__init__.py
+  CONSUMERS: 0
+
+core.memory.episodic
+  FILE: core/memory/episodic/__init__.py
+  CONSUMERS: 0
+
+core.memory.persistent_memory
+  FILE: core/memory/persistent_memory.py
+  CONSUMERS: 4
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+    <- tests.test_persistent_continuity
+
+core.memory.procedural
+  FILE: core/memory/procedural/__init__.py
+  CONSUMERS: 0
+
+core.memory.semantic
+  FILE: core/memory/semantic/__init__.py
+  CONSUMERS: 0
+
+core.memory.working
+  FILE: core/memory/working/__init__.py
+  CONSUMERS: 0
+
+core.metacognition
+  FILE: core/metacognition/__init__.py
+  CONSUMERS: 0
+
+core.metacognition.monitor
+  FILE: core/metacognition/monitor.py
+  CONSUMERS: 4
+    <- core.cognitive_os.adaptive_orchestrator
+    <- tests.test_adaptive_learning
+    <- tests.test_adaptive_learning_compatibility
+    <- tests.test_metacognitive_integration
+
+core.misinterpretations
+  FILE: core/misinterpretations/__init__.py
+  CONSUMERS: 0
+
+core.ontology
+  FILE: core/ontology/__init__.py
+  CONSUMERS: 0
+
+core.provenance
+  FILE: core/provenance/__init__.py
+  CONSUMERS: 0
+
+core.provenance.record
+  FILE: core/provenance/record.py
+  CONSUMERS: 1
+    <- tests.build_002_6.test_persistent_foundation
+
+core.reality
+  FILE: core/reality/__init__.py
+  CONSUMERS: 0
+
+core.reality.actions
+  FILE: core/reality/actions/__init__.py
+  CONSUMERS: 0
+
+core.reality.error_engine
+  FILE: core/reality/error_engine.py
+  CONSUMERS: 0
+
+core.reality.observation
+  FILE: core/reality/observation/__init__.py
+  CONSUMERS: 0
+
+core.reality.prediction_engine
+  FILE: core/reality/prediction_engine.py
+  CONSUMERS: 1
+    <- runtime.research.research_loop
+
+core.reality_boundary
+  FILE: core/reality_boundary/__init__.py
+  CONSUMERS: 0
+
+core.reality_boundary.model
+  FILE: core/reality_boundary/model.py
+  CONSUMERS: 0
+
+core.reasoning
+  FILE: core/reasoning/__init__.py
+  CONSUMERS: 0
+
+core.reasoning.grounded_reasoning
+  FILE: core/reasoning/grounded_reasoning.py
+  CONSUMERS: 2
+    <- core.cognitive_os.grounded_orchestrator
+    <- tests.test_grounded_reasoning
+
+core.science
+  FILE: core/science/__init__.py
+  CONSUMERS: 0
+
+core.science.experiment
+  FILE: core/science/experiment.py
+  CONSUMERS: 1
+    <- tests.test_scientific_core
+
+core.science.hypothesis
+  FILE: core/science/hypothesis.py
+  CONSUMERS: 1
+    <- tests.test_scientific_core
+
+core.science.measurement
+  FILE: core/science/measurement.py
+  CONSUMERS: 1
+    <- tests.test_scientific_core
+
+core.self_correction
+  FILE: core/self_correction/__init__.py
+  CONSUMERS: 0
+
+core.self_correction.correction_engine
+  FILE: core/self_correction/correction_engine.py
+  CONSUMERS: 2
+    <- core.cognitive_os.adaptive_orchestrator
+    <- tests.test_adaptive_learning
+
+core.self_model
+  FILE: core/self_model/__init__.py
+  CONSUMERS: 0
+
+core.self_model.model
+  FILE: core/self_model/model.py
+  CONSUMERS: 0
+
+core.self_model.persistent_self_model
+  FILE: core/self_model/persistent_self_model.py
+  CONSUMERS: 3
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+
+core.state
+  FILE: core/state/__init__.py
+  CONSUMERS: 1
+    <- core.cognitive_state
+
+core.state.state_snapshot
+  FILE: core/state/state_snapshot.py
+  CONSUMERS: 1
+    <- tests.build_002_6.test_persistent_foundation
+
+core.state.transition
+  FILE: core/state/transition.py
+  CONSUMERS: 1
+    <- tests.build_002_6.test_persistent_foundation
+
+core.succession
+  FILE: core/succession/__init__.py
+  CONSUMERS: 0
+
+core.timeline
+  FILE: core/timeline/__init__.py
+  CONSUMERS: 0
+
+core.uncertainty
+  FILE: core/uncertainty/__init__.py
+  CONSUMERS: 0
+
+core.world
+  FILE: core/world/__init__.py
+  CONSUMERS: 0
+
+core.world.world_state
+  FILE: core/world/world_state.py
+  CONSUMERS: 1
+    <- tests.build_002_6.test_persistent_foundation
+
+ingestion
+  FILE: ingestion/__init__.py
+  CONSUMERS: 0
+
+ingestion.code
+  FILE: ingestion/code/__init__.py
+  CONSUMERS: 0
+
+ingestion.conversations
+  FILE: ingestion/conversations/__init__.py
+  CONSUMERS: 0
+
+ingestion.files
+  FILE: ingestion/files/__init__.py
+  CONSUMERS: 0
+
+ingestion.github
+  FILE: ingestion/github/__init__.py
+  CONSUMERS: 0
+
+interfaces
+  FILE: interfaces/__init__.py
+  CONSUMERS: 0
+
+interfaces.api
+  FILE: interfaces/api/__init__.py
+  CONSUMERS: 0
+
+interfaces.cli
+  FILE: interfaces/cli/__init__.py
+  CONSUMERS: 0
+
+interfaces.cli.autonomous_cycle
+  FILE: interfaces/cli/autonomous_cycle.py
+  CONSUMERS: 0
+
+interfaces.cli.digital_todd
+  FILE: interfaces/cli/digital_todd.py
+  CONSUMERS: 0
+
+interfaces.cli.research_mode
+  FILE: interfaces/cli/research_mode.py
+  CONSUMERS: 0
+
+interfaces.future
+  FILE: interfaces/future/__init__.py
+  CONSUMERS: 0
+
+learning
+  FILE: learning/__init__.py
+  CONSUMERS: 0
+
+learning.belief_evolution
+  FILE: learning/belief_evolution/__init__.py
+  CONSUMERS: 0
+
+learning.concept_evolution
+  FILE: learning/concept_evolution/__init__.py
+  CONSUMERS: 0
+
+learning.contradiction_detection
+  FILE: learning/contradiction_detection/__init__.py
+  CONSUMERS: 0
+
+learning.decision_learning
+  FILE: learning/decision_learning/__init__.py
+  CONSUMERS: 0
+
+learning.misinterpretation_learning
+  FILE: learning/misinterpretation_learning/__init__.py
+  CONSUMERS: 0
+
+learning.pattern_detection
+  FILE: learning/pattern_detection/__init__.py
+  CONSUMERS: 0
+
+learning.reality_calibration
+  FILE: learning/reality_calibration/__init__.py
+  CONSUMERS: 0
+
+learning.temporal_learning
+  FILE: learning/temporal_learning/__init__.py
+  CONSUMERS: 0
+
+processing
+  FILE: processing/__init__.py
+  CONSUMERS: 0
+
+processing.classifiers
+  FILE: processing/classifiers/__init__.py
+  CONSUMERS: 0
+
+processing.deduplication
+  FILE: processing/deduplication/__init__.py
+  CONSUMERS: 0
+
+processing.extractors
+  FILE: processing/extractors/__init__.py
+  CONSUMERS: 0
+
+processing.normalizers
+  FILE: processing/normalizers/__init__.py
+  CONSUMERS: 0
+
+processing.parsers
+  FILE: processing/parsers/__init__.py
+  CONSUMERS: 0
+
+processing.validation
+  FILE: processing/validation/__init__.py
+  CONSUMERS: 0
+
+run_digital_todd
+  FILE: run_digital_todd.py
+  CONSUMERS: 0
+
+runtime
+  FILE: runtime/__init__.py
+  CONSUMERS: 0
+
+runtime.autonomous_cycle
+  FILE: runtime/autonomous_cycle/__init__.py
+  CONSUMERS: 0
+
+runtime.autonomous_cycle.cycle
+  FILE: runtime/autonomous_cycle/cycle.py
+  CONSUMERS: 1
+    <- interfaces.cli.autonomous_cycle
+
+runtime.conversation
+  FILE: runtime/conversation/__init__.py
+  CONSUMERS: 0
+
+runtime.conversation.engine
+  FILE: runtime/conversation/engine.py
+  CONSUMERS: 1
+    <- interfaces.cli.digital_todd
+
+runtime.dashboard
+  FILE: runtime/dashboard/__init__.py
+  CONSUMERS: 0
+
+runtime.digital_todd_runtime
+  FILE: runtime/digital_todd_runtime.py
+  CONSUMERS: 0
+
+runtime.dream
+  FILE: runtime/dream/__init__.py
+  CONSUMERS: 0
+
+runtime.portal
+  FILE: runtime/portal/__init__.py
+  CONSUMERS: 0
+
+runtime.portal.data_portal
+  FILE: runtime/portal/data_portal.py
+  CONSUMERS: 2
+    <- runtime.autonomous_cycle.cycle
+    <- runtime.research.research_loop
+
+runtime.reflection
+  FILE: runtime/reflection/__init__.py
+  CONSUMERS: 0
+
+runtime.research
+  FILE: runtime/research/__init__.py
+  CONSUMERS: 0
+
+runtime.research.research_loop
+  FILE: runtime/research/research_loop.py
+  CONSUMERS: 1
+    <- interfaces.cli.research_mode
+
+runtime.self_dialogue
+  FILE: runtime/self_dialogue/__init__.py
+  CONSUMERS: 0
+
+runtime.self_dialogue.debate
+  FILE: runtime/self_dialogue/debate.py
+  CONSUMERS: 1
+    <- runtime.autonomous_cycle.cycle
+
+runtime.training
+  FILE: runtime/training/__init__.py
+  CONSUMERS: 0
+
+tests
+  FILE: tests/__init__.py
+  CONSUMERS: 0
+
+tests.build_002_6.test_persistent_foundation
+  FILE: tests/build_002_6/test_persistent_foundation.py
+  CONSUMERS: 0
+
+tests.test_adaptive_learning
+  FILE: tests/test_adaptive_learning.py
+  CONSUMERS: 0
+
+tests.test_adaptive_learning_compatibility
+  FILE: tests/test_adaptive_learning_compatibility.py
+  CONSUMERS: 0
+
+tests.test_build_002_6r19
+  FILE: tests/test_build_002_6r19.py
+  CONSUMERS: 0
+
+tests.test_build_002_6r19_pytest
+  FILE: tests/test_build_002_6r19_pytest.py
+  CONSUMERS: 0
+
+tests.test_build_002_6r20
+  FILE: tests/test_build_002_6r20.py
+  CONSUMERS: 0
+
+tests.test_build_002_6r20_pytest
+  FILE: tests/test_build_002_6r20_pytest.py
+  CONSUMERS: 0
+
+tests.test_cognitive_kernel
+  FILE: tests/test_cognitive_kernel.py
+  CONSUMERS: 0
+
+tests.test_cognitive_kernel_unittest
+  FILE: tests/test_cognitive_kernel_unittest.py
+  CONSUMERS: 0
+
+tests.test_epistemic_learning_loop
+  FILE: tests/test_epistemic_learning_loop.py
+  CONSUMERS: 0
+
+tests.test_grounded_reasoning
+  FILE: tests/test_grounded_reasoning.py
+  CONSUMERS: 0
+
+tests.test_metacognitive_integration
+  FILE: tests/test_metacognitive_integration.py
+  CONSUMERS: 0
+
+tests.test_persistent_continuity
+  FILE: tests/test_persistent_continuity.py
+  CONSUMERS: 0
+
+tests.test_scientific_core
+  FILE: tests/test_scientific_core.py
+  CONSUMERS: 0
+
+tests.test_semantic_workspace
+  FILE: tests/test_semantic_workspace.py
+  CONSUMERS: 0
+

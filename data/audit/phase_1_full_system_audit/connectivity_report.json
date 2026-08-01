@@ -1,0 +1,333 @@
+[
+  {
+    "requested_target": "core.todd.todd_core.DigitalTodd",
+    "resolved_module": "core",
+    "exists": true,
+    "incoming_connections": [],
+    "outgoing_connections": [],
+    "incoming_count": 0,
+    "outgoing_count": 0,
+    "connection_status": "exists_but_isolated"
+  },
+  {
+    "requested_target": "core.conversation.conversation_manager.ConversationManager",
+    "resolved_module": "core",
+    "exists": true,
+    "incoming_connections": [],
+    "outgoing_connections": [],
+    "incoming_count": 0,
+    "outgoing_count": 0,
+    "connection_status": "exists_but_isolated"
+  },
+  {
+    "requested_target": "core.cognitive_os.adaptive_orchestrator.AdaptiveGroundedOrchestrator",
+    "resolved_module": "core",
+    "exists": true,
+    "incoming_connections": [],
+    "outgoing_connections": [],
+    "incoming_count": 0,
+    "outgoing_count": 0,
+    "connection_status": "exists_but_isolated"
+  },
+  {
+    "requested_target": "runtime.conversation.engine",
+    "resolved_module": "runtime.conversation.engine",
+    "exists": true,
+    "incoming_connections": [
+      "inspect_engine_flow",
+      "inspect_response_priority",
+      "interfaces.cli.digital_todd",
+      "test_full_cognitive_pipeline",
+      "trace_live_conversation",
+      "trace_live_trading"
+    ],
+    "outgoing_connections": [
+      "core.cognition.module_coordinator",
+      "core.cognitive_ledger",
+      "core.cognitive_os.adaptive_orchestrator",
+      "core.cognitive_state",
+      "core.communication.language_engine",
+      "core.communication.response_intelligence",
+      "core.conversation.response_synthesizer",
+      "core.decision.trading_brain",
+      "core.intelligence.cognitive_router",
+      "core.intelligence.model_bridge",
+      "core.intelligence.trading_intelligence"
+    ],
+    "incoming_count": 6,
+    "outgoing_count": 11,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "runtime.digital_todd_runtime",
+    "resolved_module": "runtime.digital_todd_runtime",
+    "exists": true,
+    "incoming_connections": [
+      "trace_autonomous_runtime"
+    ],
+    "outgoing_connections": [
+      "core.cognitive_ledger",
+      "runtime.research.research_loop",
+      "runtime.self_dialogue.debate"
+    ],
+    "incoming_count": 1,
+    "outgoing_count": 3,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.intelligence.model_bridge",
+    "resolved_module": "core.intelligence.model_bridge",
+    "exists": true,
+    "incoming_connections": [
+      "inspect_live_dependencies",
+      "runtime.conversation.engine"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 2,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.intelligence.cognitive_router",
+    "resolved_module": "core.intelligence.cognitive_router",
+    "exists": true,
+    "incoming_connections": [
+      "inspect_live_dependencies",
+      "runtime.conversation.engine"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 2,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.intelligence.todd_brain",
+    "resolved_module": "core.intelligence.todd_brain",
+    "exists": true,
+    "incoming_connections": [
+      "core.todd.todd_core"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 1,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.communication.response_intelligence",
+    "resolved_module": "core.communication.response_intelligence",
+    "exists": true,
+    "incoming_connections": [
+      "inspect_response_layers",
+      "inspect_response_priority",
+      "runtime.conversation.engine"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 3,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.conversation.response_synthesizer",
+    "resolved_module": "core.conversation.response_synthesizer",
+    "exists": true,
+    "incoming_connections": [
+      "inspect_response_layers",
+      "inspect_response_priority",
+      "runtime.conversation.engine"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 3,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.memory.memory_engine",
+    "resolved_module": "core.memory.memory_engine",
+    "exists": true,
+    "incoming_connections": [
+      "core.todd.todd_core"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 1,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.memory.context_manager",
+    "resolved_module": "core.memory.context_manager",
+    "exists": true,
+    "incoming_connections": [
+      "core.conversation.dialogue_memory"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 1,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.knowledge.knowledge_engine",
+    "resolved_module": "core.knowledge.knowledge_engine",
+    "exists": true,
+    "incoming_connections": [
+      "core.todd.todd_core"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 1,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.knowledge.graph.knowledge_graph",
+    "resolved_module": "core.knowledge.graph.knowledge_graph",
+    "exists": true,
+    "incoming_connections": [
+      "core.cognitive_os.grounded_orchestrator",
+      "core.cognitive_os.semantic_orchestrator",
+      "runtime.research.research_loop",
+      "tests.test_semantic_workspace"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 4,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.learning.adaptive_learning",
+    "resolved_module": "core.learning.adaptive_learning",
+    "exists": true,
+    "incoming_connections": [
+      "core.cognitive_os.adaptive_orchestrator",
+      "tests.test_adaptive_learning"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 2,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.autonomy.autonomy_manager",
+    "resolved_module": "core.autonomy.autonomy_manager",
+    "exists": true,
+    "incoming_connections": [
+      "core.todd.todd_core"
+    ],
+    "outgoing_connections": [
+      "core.autonomy.curiosity_engine",
+      "core.autonomy.goal_generator",
+      "core.autonomy.motivation_engine"
+    ],
+    "incoming_count": 1,
+    "outgoing_count": 3,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.autonomous_evolution.evolution_engine",
+    "resolved_module": "core.autonomous_evolution.evolution_engine",
+    "exists": true,
+    "incoming_connections": [],
+    "outgoing_connections": [
+      "core.knowledge_learning.learning_processor",
+      "core.knowledge_learning.verification_engine",
+      "core.knowledge_library.library_runtime"
+    ],
+    "incoming_count": 0,
+    "outgoing_count": 3,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.reality.prediction_engine",
+    "resolved_module": "core.reality.prediction_engine",
+    "exists": true,
+    "incoming_connections": [
+      "runtime.research.research_loop"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 1,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.reality.prediction_evaluator",
+    "resolved_module": "core.reality.prediction_evaluator",
+    "exists": true,
+    "incoming_connections": [
+      "runtime.research.research_loop"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 1,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.reality.prediction_resolver",
+    "resolved_module": "core.reality.prediction_resolver",
+    "exists": true,
+    "incoming_connections": [
+      "runtime.research.research_loop"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 1,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.self_correction.correction_engine",
+    "resolved_module": "core.self_correction.correction_engine",
+    "exists": true,
+    "incoming_connections": [
+      "core.cognitive_os.adaptive_orchestrator",
+      "tests.test_adaptive_learning"
+    ],
+    "outgoing_connections": [],
+    "incoming_count": 2,
+    "outgoing_count": 0,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.self_model.self_model",
+    "resolved_module": "core.self_model.self_model",
+    "exists": true,
+    "incoming_connections": [
+      "core.todd.todd_core"
+    ],
+    "outgoing_connections": [
+      "core.self_model.capability_state",
+      "core.self_model.identity",
+      "core.self_model.priority_engine"
+    ],
+    "incoming_count": 1,
+    "outgoing_count": 3,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "core.trading.digital_todd_trading_intelligence",
+    "resolved_module": "core.trading.digital_todd_trading_intelligence",
+    "exists": true,
+    "incoming_connections": [
+      "core.trading.trading_conversation",
+      "core.trading.trading_conversation_engine"
+    ],
+    "outgoing_connections": [
+      "core.trading.analysis_types"
+    ],
+    "incoming_count": 2,
+    "outgoing_count": 1,
+    "connection_status": "connected"
+  },
+  {
+    "requested_target": "engines.bstm_x",
+    "resolved_module": "engines.bstm_x",
+    "exists": true,
+    "incoming_connections": [
+      "checkpoints.bstm_x_phase3_complete.core.real_analyser",
+      "checkpoints.bstm_x_phase3_complete.core.timeframe_engine",
+      "checkpoints.bstm_x_phase3_complete.modules.real_modules"
+    ],
+    "outgoing_connections": [
+      "engines.bstm_x.bstm_engine"
+    ],
+    "incoming_count": 3,
+    "outgoing_count": 1,
+    "connection_status": "connected"
+  }
+]

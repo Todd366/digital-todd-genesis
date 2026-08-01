@@ -1,0 +1,1027 @@
+[
+  {
+    "path": "audit_live_brain_connections.py",
+    "module": "audit_live_brain_connections",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "audit_model_connection.py",
+    "module": "audit_model_connection",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "backups/removed_stray_init_files_20260729/core_epistemic_init.py",
+    "module": "backups.removed_stray_init_files_20260729.core_epistemic_init",
+    "reasons": [
+      "backup_or_legacy_location",
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "backups/removed_stray_init_files_20260729/core_identity_init.py",
+    "module": "backups.removed_stray_init_files_20260729.core_identity_init",
+    "reasons": [
+      "backup_or_legacy_location"
+    ]
+  },
+  {
+    "path": "backups/removed_stray_init_files_20260729/core_init.py",
+    "module": "backups.removed_stray_init_files_20260729.core_init",
+    "reasons": [
+      "backup_or_legacy_location",
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "backups/removed_stray_init_files_20260729/core_metacognition_init.py",
+    "module": "backups.removed_stray_init_files_20260729.core_metacognition_init",
+    "reasons": [
+      "backup_or_legacy_location",
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "backups/removed_stray_init_files_20260729/core_provenance_init.py",
+    "module": "backups.removed_stray_init_files_20260729.core_provenance_init",
+    "reasons": [
+      "backup_or_legacy_location"
+    ]
+  },
+  {
+    "path": "backups/removed_stray_init_files_20260729/core_state_init.py",
+    "module": "backups.removed_stray_init_files_20260729.core_state_init",
+    "reasons": [
+      "backup_or_legacy_location"
+    ]
+  },
+  {
+    "path": "backups/removed_stray_init_files_20260729/core_world_init.py",
+    "module": "backups.removed_stray_init_files_20260729.core_world_init",
+    "reasons": [
+      "backup_or_legacy_location"
+    ]
+  },
+  {
+    "path": "connect_cognitive_router.py",
+    "module": "connect_cognitive_router",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "connect_response_intelligence.py",
+    "module": "connect_response_intelligence",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "connect_response_pipeline.py",
+    "module": "connect_response_pipeline",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "connect_response_synthesis.py",
+    "module": "connect_response_synthesis",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "connect_trading_intelligence.py",
+    "module": "connect_trading_intelligence",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "core/__init__.py",
+    "module": "core",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/absence/__init__.py",
+    "module": "core.absence",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/adaptation/__init__.py",
+    "module": "core.adaptation",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/autonomous_evolution/init.py",
+    "module": "core.autonomous_evolution.init",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/capabilities/__init__.py",
+    "module": "core.capabilities",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognition/__init__.py",
+    "module": "core.cognition",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/attention/__init__.py",
+    "module": "core.cognitive_os.attention",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/metacognition/__init__.py",
+    "module": "core.cognitive_os.metacognition",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/perception/__init__.py",
+    "module": "core.cognitive_os.perception",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/planning/__init__.py",
+    "module": "core.cognitive_os.planning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/reasoning/__init__.py",
+    "module": "core.cognitive_os.reasoning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/reflection/__init__.py",
+    "module": "core.cognitive_os.reflection",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/self_model/__init__.py",
+    "module": "core.cognitive_os.self_model",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/working_memory/__init__.py",
+    "module": "core.cognitive_os.working_memory",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_os/workspace/__init__.py",
+    "module": "core.cognitive_os.workspace",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/cognitive_trace/__init__.py",
+    "module": "core.cognitive_trace",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/concepts/__init__.py",
+    "module": "core.concepts",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/consciousness/__init__.py",
+    "module": "core.consciousness",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/consciousness/awareness/__init__.py",
+    "module": "core.consciousness.awareness",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/consciousness/metacognition/__init__.py",
+    "module": "core.consciousness.metacognition",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/constitution/__init__.py",
+    "module": "core.constitution",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/contradiction/__init__.py",
+    "module": "core.contradiction",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/contradictions/__init__.py",
+    "module": "core.contradictions",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/decisions/__init__.py",
+    "module": "core.decisions",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/ecosystem_model/__init__.py",
+    "module": "core.ecosystem_model",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/evidence/__init__.py",
+    "module": "core.evidence",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/evolution/__init__.py",
+    "module": "core.evolution",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/future_simulation/__init__.py",
+    "module": "core.future_simulation",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/goals/__init__.py",
+    "module": "core.goals",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/identity/__init__.py",
+    "module": "core.identity",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge/__init__.py",
+    "module": "core.knowledge",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge/entities/__init__.py",
+    "module": "core.knowledge.entities",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge/facts/__init__.py",
+    "module": "core.knowledge.facts",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge/graph/__init__.py",
+    "module": "core.knowledge.graph",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge/provenance/__init__.py",
+    "module": "core.knowledge.provenance",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge/world_model/__init__.py",
+    "module": "core.knowledge.world_model",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge_graph/__init__.py",
+    "module": "core.knowledge_graph",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge_learning/__init__.py",
+    "module": "core.knowledge_learning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/knowledge_library/__init__.py",
+    "module": "core.knowledge_library",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/language/__init__.py",
+    "module": "core.language",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/learning/__init__.py",
+    "module": "core.learning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/learning/adaptation/__init__.py",
+    "module": "core.learning.adaptation",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/learning/error/__init__.py",
+    "module": "core.learning.error",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/learning/pattern/__init__.py",
+    "module": "core.learning.pattern",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/market/__init__.py",
+    "module": "core.market",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/memory/__init__.py",
+    "module": "core.memory",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/memory/episodic/__init__.py",
+    "module": "core.memory.episodic",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/memory/procedural/__init__.py",
+    "module": "core.memory.procedural",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/memory/semantic/__init__.py",
+    "module": "core.memory.semantic",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/memory/working/__init__.py",
+    "module": "core.memory.working",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/metacognition/__init__.py",
+    "module": "core.metacognition",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/misinterpretations/__init__.py",
+    "module": "core.misinterpretations",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/ontology/__init__.py",
+    "module": "core.ontology",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/provenance/__init__.py",
+    "module": "core.provenance",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/reality/__init__.py",
+    "module": "core.reality",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/reality/actions/__init__.py",
+    "module": "core.reality.actions",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/reality/observation/__init__.py",
+    "module": "core.reality.observation",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/reality_boundary/__init__.py",
+    "module": "core.reality_boundary",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/reasoning/__init__.py",
+    "module": "core.reasoning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/self_correction/__init__.py",
+    "module": "core.self_correction",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/self_model/__init__.py",
+    "module": "core.self_model",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/state/__init__.py",
+    "module": "core.state",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/succession/__init__.py",
+    "module": "core.succession",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/timeline/__init__.py",
+    "module": "core.timeline",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/uncertainty/__init__.py",
+    "module": "core.uncertainty",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "core/world/__init__.py",
+    "module": "core.world",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "digital_todd/__init__.py",
+    "module": "digital_todd",
+    "reasons": [
+      "empty_python_file",
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/__main__.py",
+    "module": "digital_todd.__main__",
+    "reasons": [
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/core/__init__.py",
+    "module": "digital_todd.core",
+    "reasons": [
+      "empty_python_file",
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/core/conversation_engine.py",
+    "module": "digital_todd.core.conversation_engine",
+    "reasons": [
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/core/digital_todd.py",
+    "module": "digital_todd.core.digital_todd",
+    "reasons": [
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/knowledge/__init__.py",
+    "module": "digital_todd.knowledge",
+    "reasons": [
+      "empty_python_file",
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/memory/__init__.py",
+    "module": "digital_todd.memory",
+    "reasons": [
+      "empty_python_file",
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/memory/memory_manager.py",
+    "module": "digital_todd.memory.memory_manager",
+    "reasons": [
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/models/__init__.py",
+    "module": "digital_todd.models",
+    "reasons": [
+      "empty_python_file",
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/storage/__init__.py",
+    "module": "digital_todd.storage",
+    "reasons": [
+      "empty_python_file",
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/storage/storage_manager.py",
+    "module": "digital_todd.storage.storage_manager",
+    "reasons": [
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/trading/__init__.py",
+    "module": "digital_todd.trading",
+    "reasons": [
+      "empty_python_file",
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "digital_todd/trading/bstm_adapter.py",
+    "module": "digital_todd.trading.bstm_adapter",
+    "reasons": [
+      "secondary_or_legacy_package_candidate"
+    ]
+  },
+  {
+    "path": "ingestion/__init__.py",
+    "module": "ingestion",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "ingestion/code/__init__.py",
+    "module": "ingestion.code",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "ingestion/conversations/__init__.py",
+    "module": "ingestion.conversations",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "ingestion/files/__init__.py",
+    "module": "ingestion.files",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "ingestion/github/__init__.py",
+    "module": "ingestion.github",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "install_cognitive_router.py",
+    "module": "install_cognitive_router",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "install_model_bridge.py",
+    "module": "install_model_bridge",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "install_response_intelligence.py",
+    "module": "install_response_intelligence",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "install_response_synthesis.py",
+    "module": "install_response_synthesis",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "install_trading_intelligence.py",
+    "module": "install_trading_intelligence",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "interfaces/__init__.py",
+    "module": "interfaces",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "interfaces/api/__init__.py",
+    "module": "interfaces.api",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "interfaces/cli/__init__.py",
+    "module": "interfaces.cli",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "interfaces/future/__init__.py",
+    "module": "interfaces.future",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/__init__.py",
+    "module": "learning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/belief_evolution/__init__.py",
+    "module": "learning.belief_evolution",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/concept_evolution/__init__.py",
+    "module": "learning.concept_evolution",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/contradiction_detection/__init__.py",
+    "module": "learning.contradiction_detection",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/decision_learning/__init__.py",
+    "module": "learning.decision_learning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/misinterpretation_learning/__init__.py",
+    "module": "learning.misinterpretation_learning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/pattern_detection/__init__.py",
+    "module": "learning.pattern_detection",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/reality_calibration/__init__.py",
+    "module": "learning.reality_calibration",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "learning/temporal_learning/__init__.py",
+    "module": "learning.temporal_learning",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "phase_1_full_system_audit.py",
+    "module": "phase_1_full_system_audit",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "processing/__init__.py",
+    "module": "processing",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "processing/classifiers/__init__.py",
+    "module": "processing.classifiers",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "processing/deduplication/__init__.py",
+    "module": "processing.deduplication",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "processing/extractors/__init__.py",
+    "module": "processing.extractors",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "processing/normalizers/__init__.py",
+    "module": "processing.normalizers",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "processing/parsers/__init__.py",
+    "module": "processing.parsers",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "processing/validation/__init__.py",
+    "module": "processing.validation",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "repair_engine_import_block.py",
+    "module": "repair_engine_import_block",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "repair_engine_integrity.py",
+    "module": "repair_engine_integrity",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "repair_language_engine_connection.py",
+    "module": "repair_language_engine_connection",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "repair_language_import.py",
+    "module": "repair_language_import",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "repair_language_import_safe.py",
+    "module": "repair_language_import_safe",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "repair_response_bridge.py",
+    "module": "repair_response_bridge",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "repair_response_pipeline_constructor.py",
+    "module": "repair_response_pipeline_constructor",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "repair_trading_intelligence.py",
+    "module": "repair_trading_intelligence",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "runtime/__init__.py",
+    "module": "runtime",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/autonomous_cycle/__init__.py",
+    "module": "runtime.autonomous_cycle",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/conversation/__init__.py",
+    "module": "runtime.conversation",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/dashboard/__init__.py",
+    "module": "runtime.dashboard",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/dream/__init__.py",
+    "module": "runtime.dream",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/portal/__init__.py",
+    "module": "runtime.portal",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/reflection/__init__.py",
+    "module": "runtime.reflection",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/research/__init__.py",
+    "module": "runtime.research",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/self_dialogue/__init__.py",
+    "module": "runtime.self_dialogue",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "runtime/training/__init__.py",
+    "module": "runtime.training",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "tests/__init__.py",
+    "module": "tests",
+    "reasons": [
+      "empty_python_file"
+    ]
+  },
+  {
+    "path": "upgrade_conversation_bridge.py",
+    "module": "upgrade_conversation_bridge",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  },
+  {
+    "path": "upgrade_response_synthesizer_intelligence.py",
+    "module": "upgrade_response_synthesizer_intelligence",
+    "reasons": [
+      "development_or_migration_artifact"
+    ]
+  }
+]
