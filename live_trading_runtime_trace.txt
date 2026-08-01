@@ -1,0 +1,178 @@
+==========================================================================================
+DIGITAL TODD — LIVE TRADING RUNTIME TRACE
+==========================================================================================
+
+[1] Loading runtime conversation engine
+[OK] runtime.conversation.engine loaded
+
+[2] Loading trading modules
+[OK] core.intelligence.trading_intelligence
+[OK] core.decision.trading_brain
+[OK] core.trading.bstm_module_adapter
+[OK] core.trading.digital_todd_trading_intelligence
+[OK] core.trading.trading_conversation
+[OK] core.trading.trading_conversation_engine
+[OK] engines.bstm_x.bstm_engine
+[OK] engines.bstm_x.core.bstm_engine
+[OK] engines.bstm_x.core.analysis_modules
+[OK] engines.bstm_x.core.data_engine
+[OK] engines.bstm_x.core.decision_engine
+[OK] engines.bstm_x.core.digital_todd_trading
+[OK] engines.bstm_x.core.reasoning
+[OK] engines.bstm_x.core.risk_engine
+[OK] engines.bstm_x.core.validation_engine
+[OK] digital_todd.trading.bstm_adapter
+
+[3] Instrumenting trading architecture
+
+[INSTRUMENTING MODULE] runtime.conversation.engine
+[INSTRUMENTED] core.cognitive_os.adaptive_orchestrator.AdaptiveGroundedOrchestrator.respond
+[INSTRUMENTED] core.cognitive_state.store.CognitiveStateStore.save
+[INSTRUMENTED] runtime.conversation.engine.ConversationEngine.trading_response
+[INSTRUMENTED] runtime.conversation.engine.ConversationEngine.search_states
+[INSTRUMENTED] runtime.conversation.engine.ConversationEngine.remember_conversation
+[INSTRUMENTED] runtime.conversation.engine.ConversationEngine.build_model_prompt
+[INSTRUMENTED] runtime.conversation.engine.ConversationEngine.search_memory
+[INSTRUMENTED] runtime.conversation.engine.ConversationEngine.answer
+[INSTRUMENTED] runtime.conversation.engine.ConversationEngine.cognitive_response
+[INSTRUMENTED] core.communication.language_engine.LanguageEngine.format
+[INSTRUMENTED] core.intelligence.model_bridge.ModelBridge.generate
+[INSTRUMENTED] core.communication.response_intelligence.ResponseIntelligence.generate
+[INSTRUMENTED] core.conversation.response_synthesizer.ResponseSynthesizer.synthesize
+[INSTRUMENTED] core.decision.trading_brain.TradingBrain.evaluate
+[INSTRUMENTED] core.intelligence.trading_intelligence.TradingIntelligence.respond
+
+[INSTRUMENTING MODULE] core.intelligence.trading_intelligence
+
+[INSTRUMENTING MODULE] core.decision.trading_brain
+[INSTRUMENTED] core.market.signal_engine.GoldSignalEngine.generate
+[INSTRUMENTED] core.market.technical_analysis.TechnicalAnalyzer.analyze
+
+[INSTRUMENTING MODULE] core.trading.bstm_module_adapter
+[INSTRUMENTED] core.trading.bstm_module_adapter.BSTMModuleAdapter.analyze
+
+[INSTRUMENTING MODULE] core.trading.digital_todd_trading_intelligence
+[INSTRUMENTED] core.trading.digital_todd_trading_intelligence.DigitalToddTradingIntelligence.debate
+[INSTRUMENTED] core.trading.digital_todd_trading_intelligence.DigitalToddTradingIntelligence.analyze
+
+[INSTRUMENTING MODULE] core.trading.trading_conversation
+
+[INSTRUMENTING MODULE] core.trading.trading_conversation_engine
+[INSTRUMENTED] core.trading.trading_conversation_engine.DigitalToddConversationEngine.respond
+
+[INSTRUMENTING MODULE] engines.bstm_x.bstm_engine
+[INSTRUMENTED] engines.bstm_x.bstm_engine.BSTMEngine.analyse
+[INSTRUMENTED] engines.bstm_x.core.reasoning.BSTMReasoning.analyse
+[INSTRUMENTED] engines.bstm_x.core.confidence_fusion.ConfidenceFusion.calculate
+[INSTRUMENTED] engines.bstm_x.core.real_analyser.RealBSTMAnalyser.analyse
+[INSTRUMENTED] engines.bstm_x.core.risk_engine.RiskEngine.calculate
+[INSTRUMENTED] engines.bstm_x.core.timeframe_engine.TimeframeEngine.load
+[INSTRUMENTED] engines.bstm_x.core.trade_decision.TradeDecision.decide
+[INSTRUMENTED] engines.bstm_x.core.validation_engine.ValidationEngine.validate
+
+[INSTRUMENTING MODULE] engines.bstm_x.core.bstm_engine
+[INSTRUMENTED] engines.bstm_x.core.bstm_engine.BSTMEngine.analyze
+[INSTRUMENTED] engines.bstm_x.core.data_engine.MarketDataEngine.fetch
+
+[INSTRUMENTING MODULE] engines.bstm_x.core.analysis_modules
+
+[INSTRUMENTING MODULE] engines.bstm_x.core.data_engine
+
+[INSTRUMENTING MODULE] engines.bstm_x.core.decision_engine
+[INSTRUMENTED] engines.bstm_x.core.decision_engine.DecisionEngine.decide
+
+[INSTRUMENTING MODULE] engines.bstm_x.core.digital_todd_trading
+[INSTRUMENTED] engines.bstm_x.core.digital_todd_trading.DigitalToddTradingEngine.report
+[INSTRUMENTED] engines.bstm_x.core.digital_todd_trading.DigitalToddTradingEngine.analyse
+
+[INSTRUMENTING MODULE] engines.bstm_x.core.reasoning
+
+[INSTRUMENTING MODULE] engines.bstm_x.core.risk_engine
+
+[INSTRUMENTING MODULE] engines.bstm_x.core.validation_engine
+
+[INSTRUMENTING MODULE] digital_todd.trading.bstm_adapter
+[INSTRUMENTED] digital_todd.trading.bstm_adapter.BSTMAdapter.report
+[INSTRUMENTED] digital_todd.trading.bstm_adapter.BSTMAdapter.analyse
+
+[4] Creating ConversationEngine
+[OK] ConversationEngine instantiated
+
+==========================================================================================
+LIVE TRADING INPUT
+==========================================================================================
+Analyze the current gold market using the BSTM trading system. Give me the current market bias, confirmation, risk, and final trade decision.
+
+==========================================================================================
+BEGIN LIVE TRADING EXECUTION
+==========================================================================================
+→ ENTER runtime.conversation.engine.answer
+  → ENTER runtime.conversation.engine.remember_conversation
+  ← EXIT  runtime.conversation.engine.remember_conversation [return=NoneType]
+  → ENTER runtime.conversation.engine.trading_response
+    → ENTER core.decision.trading_brain.evaluate
+      → ENTER core.market.technical_analysis.analyze
+      ← EXIT  core.market.technical_analysis.analyze [return=dict]
+      → ENTER core.market.signal_engine.generate
+      ← EXIT  core.market.signal_engine.generate [return=dict]
+    ← EXIT  core.decision.trading_brain.evaluate [return=dict]
+  ← EXIT  runtime.conversation.engine.trading_response [return=str]
+← EXIT  runtime.conversation.engine.answer [return=str]
+
+==========================================================================================
+FINAL TRADING RESPONSE
+==========================================================================================
+Gold market analysis — XAU/USD
+
+Signal: BUY
+Confidence: 80%
+Price: 4124.20
+Trend: bullish
+Momentum: positive
+Volatility: low
+
+Entry: 4124.20
+Stop loss: 4115.34
+Take profit 1: 4136.01
+Take profit 2: 4141.91
+
+Technical data:
+- RSI14: 55.06
+- EMA20: 4122.34
+- EMA50: 4116.07
+- ATR14: 5.90
+
+Reasoning:
+- Price is above EMA20 and EMA20 is above EMA50.
+- RSI14 shows positive momentum at 55.06.
+
+Data source: Yahoo Finance GC=F Gold Futures
+Data timestamp: 2026-07-30T10:22:44.526836+00:00
+
+This is algorithmic market analysis, not a guaranteed prediction or financial advice.
+
+==========================================================================================
+TRADING RUNTIME TRACE SUMMARY
+==========================================================================================
+
+TOTAL TRACE EVENTS: 6
+
+EXECUTED CALL SEQUENCE
+0001 runtime.conversation.engine.answer
+0002   runtime.conversation.engine.remember_conversation
+0003   runtime.conversation.engine.trading_response
+0004     core.decision.trading_brain.evaluate
+0005       core.market.technical_analysis.analyze
+0006       core.market.signal_engine.generate
+
+==========================================================================================
+MODULE PARTICIPATION SUMMARY
+==========================================================================================
+[EXECUTED] runtime.conversation.engine
+[EXECUTED] core.decision.trading_brain
+[EXECUTED] core.market.technical_analysis
+[EXECUTED] core.market.signal_engine
+
+==========================================================================================
+END LIVE TRADING TRACE
+==========================================================================================

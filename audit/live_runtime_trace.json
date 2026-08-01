@@ -1,0 +1,6288 @@
+{
+  "repository": "/data/data/com.termux/files/home/digital-todd-genesis",
+  "targets": {
+    "digital_todd/core/digital_todd.py": {
+      "exists": true,
+      "path": "digital_todd/core/digital_todd.py",
+      "imports": [
+        {
+          "module": "__future__",
+          "symbols": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "datetime",
+          "symbols": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "typing",
+          "symbols": [
+            "Any",
+            "Dict",
+            "Optional"
+          ]
+        },
+        {
+          "module": "digital_todd.core.conversation_engine",
+          "symbols": [
+            "ConversationEngine"
+          ]
+        },
+        {
+          "module": "digital_todd.memory.memory_manager",
+          "symbols": [
+            "MemoryManager"
+          ]
+        },
+        {
+          "module": "digital_todd.storage.storage_manager",
+          "symbols": [
+            "StorageManager"
+          ]
+        },
+        {
+          "module": "digital_todd.trading.bstm_adapter",
+          "symbols": [
+            "BSTMAdapter"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "DigitalTodd",
+          "line": 20
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 44
+        },
+        {
+          "type": "FunctionDef",
+          "name": "identity",
+          "line": 98
+        },
+        {
+          "type": "FunctionDef",
+          "name": "capabilities",
+          "line": 123
+        },
+        {
+          "type": "FunctionDef",
+          "name": "analyse_market",
+          "line": 137
+        },
+        {
+          "type": "FunctionDef",
+          "name": "explain_market",
+          "line": 158
+        },
+        {
+          "type": "FunctionDef",
+          "name": "ask",
+          "line": 263
+        }
+      ],
+      "calls": [
+        {
+          "name": "StorageManager",
+          "line": 58
+        },
+        {
+          "name": "MemoryManager",
+          "line": 62
+        },
+        {
+          "name": "ConversationEngine",
+          "line": 66
+        },
+        {
+          "name": "BSTMAdapter",
+          "line": 74
+        },
+        {
+          "name": "isoformat",
+          "line": 87
+        },
+        {
+          "name": "analyse",
+          "line": 143
+        },
+        {
+          "name": "get",
+          "line": 190
+        },
+        {
+          "name": "get",
+          "line": 196
+        },
+        {
+          "name": "get",
+          "line": 200
+        },
+        {
+          "name": "get",
+          "line": 204
+        },
+        {
+          "name": "get",
+          "line": 208
+        },
+        {
+          "name": "join",
+          "line": 257
+        },
+        {
+          "name": "classify",
+          "line": 271
+        },
+        {
+          "name": "context",
+          "line": 277
+        },
+        {
+          "name": "remember",
+          "line": 434
+        },
+        {
+          "name": "list",
+          "line": 109
+        },
+        {
+          "name": "summary",
+          "line": 112
+        },
+        {
+          "name": "capability_info",
+          "line": 128
+        },
+        {
+          "name": "isoformat",
+          "line": 148
+        },
+        {
+          "name": "analyse_market",
+          "line": 166
+        },
+        {
+          "name": "get",
+          "line": 247
+        },
+        {
+          "name": "analyse_market",
+          "line": 293
+        },
+        {
+          "name": "explain_market",
+          "line": 297
+        },
+        {
+          "name": "remember_decision",
+          "line": 310
+        },
+        {
+          "name": "remember",
+          "line": 324
+        },
+        {
+          "name": "summary",
+          "line": 350
+        },
+        {
+          "name": "remember",
+          "line": 364
+        },
+        {
+          "name": "remember_learning",
+          "line": 396
+        },
+        {
+          "name": "remember",
+          "line": 404
+        },
+        {
+          "name": "now",
+          "line": 87
+        },
+        {
+          "name": "keys",
+          "line": 110
+        },
+        {
+          "name": "items",
+          "line": 130
+        },
+        {
+          "name": "now",
+          "line": 148
+        },
+        {
+          "name": "get",
+          "line": 222
+        },
+        {
+          "name": "get",
+          "line": 237
+        },
+        {
+          "name": "get",
+          "line": 239
+        },
+        {
+          "name": "get",
+          "line": 245
+        },
+        {
+          "name": "get",
+          "line": 315
+        }
+      ],
+      "entrypoint_signals": [
+        {
+          "name": "ask",
+          "line": 263
+        }
+      ],
+      "references_to_other_targets": [
+        "digital_todd/core/conversation_engine.py",
+        "digital_todd/trading/bstm_adapter.py"
+      ],
+      "errors": []
+    },
+    "digital_todd/core/conversation_engine.py": {
+      "exists": true,
+      "path": "digital_todd/core/conversation_engine.py",
+      "imports": [
+        {
+          "module": "__future__",
+          "symbols": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "typing",
+          "symbols": [
+            "Any",
+            "Dict",
+            "Optional"
+          ]
+        },
+        {
+          "module": "digital_todd.memory.memory_manager",
+          "symbols": [
+            "MemoryManager"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "ConversationEngine",
+          "line": 10
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 25
+        },
+        {
+          "type": "FunctionDef",
+          "name": "classify",
+          "line": 34
+        },
+        {
+          "type": "FunctionDef",
+          "name": "context",
+          "line": 104
+        },
+        {
+          "type": "FunctionDef",
+          "name": "remember",
+          "line": 130
+        }
+      ],
+      "calls": [
+        {
+          "name": "lower",
+          "line": 39
+        },
+        {
+          "name": "any",
+          "line": 78
+        },
+        {
+          "name": "remember_conversation",
+          "line": 139
+        },
+        {
+          "name": "MemoryManager",
+          "line": 31
+        },
+        {
+          "name": "any",
+          "line": 84
+        },
+        {
+          "name": "recent_conversations",
+          "line": 111
+        },
+        {
+          "name": "recent_decisions",
+          "line": 116
+        },
+        {
+          "name": "all_preferences",
+          "line": 121
+        },
+        {
+          "name": "recent_learning",
+          "line": 124
+        },
+        {
+          "name": "strip",
+          "line": 39
+        },
+        {
+          "name": "any",
+          "line": 90
+        }
+      ],
+      "entrypoint_signals": [],
+      "references_to_other_targets": [],
+      "errors": []
+    },
+    "runtime/conversation/engine.py": {
+      "exists": true,
+      "path": "runtime/conversation/engine.py",
+      "imports": [
+        {
+          "module": "__future__",
+          "symbols": [
+            "annotations"
+          ]
+        },
+        "re",
+        {
+          "module": "typing",
+          "symbols": [
+            "List",
+            "Optional"
+          ]
+        },
+        {
+          "module": "core.cognitive_ledger",
+          "symbols": [
+            "CognitiveLedger"
+          ]
+        },
+        {
+          "module": "core.cognitive_state",
+          "symbols": [
+            "CognitiveStateStore"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "ConversationEngine",
+          "line": 10
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 12
+        },
+        {
+          "type": "FunctionDef",
+          "name": "remember_conversation",
+          "line": 25
+        },
+        {
+          "type": "FunctionDef",
+          "name": "extract_subject",
+          "line": 37
+        },
+        {
+          "type": "FunctionDef",
+          "name": "search_memory",
+          "line": 81
+        },
+        {
+          "type": "FunctionDef",
+          "name": "search_states",
+          "line": 129
+        },
+        {
+          "type": "FunctionDef",
+          "name": "answer",
+          "line": 152
+        }
+      ],
+      "calls": [
+        {
+          "name": "CognitiveLedger",
+          "line": 14
+        },
+        {
+          "name": "CognitiveStateStore",
+          "line": 18
+        },
+        {
+          "name": "append",
+          "line": 30
+        },
+        {
+          "name": "lower",
+          "line": 42
+        },
+        {
+          "name": "all_entries",
+          "line": 46
+        },
+        {
+          "name": "all_states",
+          "line": 68
+        },
+        {
+          "name": "set",
+          "line": 86
+        },
+        {
+          "name": "all_entries",
+          "line": 95
+        },
+        {
+          "name": "sort",
+          "line": 118
+        },
+        {
+          "name": "extract_subject",
+          "line": 134
+        },
+        {
+          "name": "remember_conversation",
+          "line": 157
+        },
+        {
+          "name": "strip",
+          "line": 161
+        },
+        {
+          "name": "startswith",
+          "line": 263
+        },
+        {
+          "name": "search_memory",
+          "line": 328
+        },
+        {
+          "name": "len",
+          "line": 32
+        },
+        {
+          "name": "findall",
+          "line": 87
+        },
+        {
+          "name": "set",
+          "line": 97
+        },
+        {
+          "name": "intersection",
+          "line": 104
+        },
+        {
+          "name": "latest_for",
+          "line": 140
+        },
+        {
+          "name": "search_states",
+          "line": 193
+        },
+        {
+          "name": "search_memory",
+          "line": 197
+        },
+        {
+          "name": "search_memory",
+          "line": 265
+        },
+        {
+          "name": "search_states",
+          "line": 269
+        },
+        {
+          "name": "append",
+          "line": 50
+        },
+        {
+          "name": "append",
+          "line": 56
+        },
+        {
+          "name": "lower",
+          "line": 63
+        },
+        {
+          "name": "lower",
+          "line": 89
+        },
+        {
+          "name": "findall",
+          "line": 98
+        },
+        {
+          "name": "append",
+          "line": 110
+        },
+        {
+          "name": "lower",
+          "line": 161
+        },
+        {
+          "name": "lower",
+          "line": 72
+        },
+        {
+          "name": "lower",
+          "line": 100
+        },
+        {
+          "name": "join",
+          "line": 299
+        },
+        {
+          "name": "len",
+          "line": 112
+        }
+      ],
+      "entrypoint_signals": [],
+      "references_to_other_targets": [],
+      "errors": []
+    },
+    "runtime/digital_todd_runtime.py": {
+      "exists": true,
+      "path": "runtime/digital_todd_runtime.py",
+      "imports": [
+        {
+          "module": "__future__",
+          "symbols": [
+            "annotations"
+          ]
+        },
+        "json",
+        {
+          "module": "pathlib",
+          "symbols": [
+            "Path"
+          ]
+        },
+        {
+          "module": "typing",
+          "symbols": [
+            "List",
+            "Dict"
+          ]
+        },
+        {
+          "module": "core.cognitive_ledger",
+          "symbols": [
+            "CognitiveEntry",
+            "CognitiveLedger"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "DigitalToddRuntime",
+          "line": 10
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 33
+        },
+        {
+          "type": "FunctionDef",
+          "name": "learn",
+          "line": 66
+        },
+        {
+          "type": "FunctionDef",
+          "name": "think",
+          "line": 90
+        },
+        {
+          "type": "FunctionDef",
+          "name": "self_critique",
+          "line": 126
+        },
+        {
+          "type": "FunctionDef",
+          "name": "correct",
+          "line": 148
+        },
+        {
+          "type": "FunctionDef",
+          "name": "reflect",
+          "line": 181
+        }
+      ],
+      "calls": [
+        {
+          "name": "CognitiveLedger",
+          "line": 34
+        },
+        {
+          "name": "Path",
+          "line": 38
+        },
+        {
+          "name": "Path",
+          "line": 42
+        },
+        {
+          "name": "Path",
+          "line": 46
+        },
+        {
+          "name": "mkdir",
+          "line": 50
+        },
+        {
+          "name": "mkdir",
+          "line": 55
+        },
+        {
+          "name": "mkdir",
+          "line": 60
+        },
+        {
+          "name": "CognitiveEntry",
+          "line": 68
+        },
+        {
+          "name": "append",
+          "line": 78
+        },
+        {
+          "name": "print",
+          "line": 80
+        },
+        {
+          "name": "print",
+          "line": 81
+        },
+        {
+          "name": "print",
+          "line": 82
+        },
+        {
+          "name": "print",
+          "line": 83
+        },
+        {
+          "name": "print",
+          "line": 84
+        },
+        {
+          "name": "print",
+          "line": 85
+        },
+        {
+          "name": "print",
+          "line": 92
+        },
+        {
+          "name": "print",
+          "line": 93
+        },
+        {
+          "name": "print",
+          "line": 94
+        },
+        {
+          "name": "print",
+          "line": 95
+        },
+        {
+          "name": "print",
+          "line": 96
+        },
+        {
+          "name": "print",
+          "line": 97
+        },
+        {
+          "name": "print",
+          "line": 119
+        },
+        {
+          "name": "print",
+          "line": 120
+        },
+        {
+          "name": "print",
+          "line": 121
+        },
+        {
+          "name": "print",
+          "line": 128
+        },
+        {
+          "name": "print",
+          "line": 129
+        },
+        {
+          "name": "print",
+          "line": 169
+        },
+        {
+          "name": "print",
+          "line": 170
+        },
+        {
+          "name": "print",
+          "line": 171
+        },
+        {
+          "name": "print",
+          "line": 172
+        },
+        {
+          "name": "print",
+          "line": 174
+        },
+        {
+          "name": "print",
+          "line": 175
+        },
+        {
+          "name": "print",
+          "line": 176
+        },
+        {
+          "name": "all_entries",
+          "line": 183
+        },
+        {
+          "name": "print",
+          "line": 212
+        },
+        {
+          "name": "print",
+          "line": 213
+        },
+        {
+          "name": "print",
+          "line": 214
+        },
+        {
+          "name": "print",
+          "line": 215
+        },
+        {
+          "name": "items",
+          "line": 217
+        },
+        {
+          "name": "open",
+          "line": 106
+        },
+        {
+          "name": "write",
+          "line": 111
+        },
+        {
+          "name": "print",
+          "line": 143
+        },
+        {
+          "name": "open",
+          "line": 156
+        },
+        {
+          "name": "write",
+          "line": 161
+        },
+        {
+          "name": "len",
+          "line": 186
+        },
+        {
+          "name": "sum",
+          "line": 187
+        },
+        {
+          "name": "sum",
+          "line": 192
+        },
+        {
+          "name": "open",
+          "line": 199
+        },
+        {
+          "name": "write",
+          "line": 204
+        },
+        {
+          "name": "print",
+          "line": 218
+        },
+        {
+          "name": "dumps",
+          "line": 112
+        },
+        {
+          "name": "dumps",
+          "line": 162
+        },
+        {
+          "name": "dumps",
+          "line": 205
+        }
+      ],
+      "entrypoint_signals": [
+        {
+          "name": "learn",
+          "line": 66
+        },
+        {
+          "name": "reflect",
+          "line": 181
+        }
+      ],
+      "references_to_other_targets": [],
+      "errors": []
+    },
+    "core/cognitive_os/kernel.py": {
+      "exists": true,
+      "path": "core/cognitive_os/kernel.py",
+      "imports": [
+        {
+          "module": "dataclasses",
+          "symbols": [
+            "dataclass",
+            "field"
+          ]
+        },
+        {
+          "module": "datetime",
+          "symbols": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "typing",
+          "symbols": [
+            "Any",
+            "Dict",
+            "List"
+          ]
+        },
+        "uuid"
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "CognitiveEvent",
+          "line": 23
+        },
+        {
+          "type": "ClassDef",
+          "name": "SelfModel",
+          "line": 31
+        },
+        {
+          "type": "ClassDef",
+          "name": "CognitiveState",
+          "line": 41
+        },
+        {
+          "type": "ClassDef",
+          "name": "CognitiveKernel",
+          "line": 53
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 55
+        },
+        {
+          "type": "FunctionDef",
+          "name": "emit",
+          "line": 73
+        },
+        {
+          "type": "FunctionDef",
+          "name": "perceive",
+          "line": 85
+        },
+        {
+          "type": "FunctionDef",
+          "name": "interpret",
+          "line": 102
+        },
+        {
+          "type": "FunctionDef",
+          "name": "recall",
+          "line": 145
+        },
+        {
+          "type": "FunctionDef",
+          "name": "reason",
+          "line": 175
+        },
+        {
+          "type": "FunctionDef",
+          "name": "reflect",
+          "line": 206
+        },
+        {
+          "type": "FunctionDef",
+          "name": "generate_response",
+          "line": 228
+        },
+        {
+          "type": "FunctionDef",
+          "name": "learn",
+          "line": 264
+        },
+        {
+          "type": "FunctionDef",
+          "name": "cycle",
+          "line": 294
+        }
+      ],
+      "calls": [
+        {
+          "name": "field",
+          "line": 37
+        },
+        {
+          "name": "SelfModel",
+          "line": 56
+        },
+        {
+          "name": "CognitiveEvent",
+          "line": 74
+        },
+        {
+          "name": "append",
+          "line": 81
+        },
+        {
+          "name": "emit",
+          "line": 89
+        },
+        {
+          "name": "lower",
+          "line": 106
+        },
+        {
+          "name": "emit",
+          "line": 138
+        },
+        {
+          "name": "lower",
+          "line": 151
+        },
+        {
+          "name": "emit",
+          "line": 166
+        },
+        {
+          "name": "emit",
+          "line": 199
+        },
+        {
+          "name": "emit",
+          "line": 221
+        },
+        {
+          "name": "emit",
+          "line": 255
+        },
+        {
+          "name": "append",
+          "line": 285
+        },
+        {
+          "name": "emit",
+          "line": 287
+        },
+        {
+          "name": "str",
+          "line": 299
+        },
+        {
+          "name": "emit",
+          "line": 301
+        },
+        {
+          "name": "perceive",
+          "line": 308
+        },
+        {
+          "name": "interpret",
+          "line": 310
+        },
+        {
+          "name": "recall",
+          "line": 314
+        },
+        {
+          "name": "reason",
+          "line": 318
+        },
+        {
+          "name": "reflect",
+          "line": 323
+        },
+        {
+          "name": "generate_response",
+          "line": 328
+        },
+        {
+          "name": "learn",
+          "line": 334
+        },
+        {
+          "name": "emit",
+          "line": 350
+        },
+        {
+          "name": "CognitiveState",
+          "line": 357
+        },
+        {
+          "name": "len",
+          "line": 98
+        },
+        {
+          "name": "split",
+          "line": 99
+        },
+        {
+          "name": "any",
+          "line": 110
+        },
+        {
+          "name": "lower",
+          "line": 155
+        },
+        {
+          "name": "any",
+          "line": 159
+        },
+        {
+          "name": "isoformat",
+          "line": 274
+        },
+        {
+          "name": "uuid4",
+          "line": 299
+        },
+        {
+          "name": "str",
+          "line": 75
+        },
+        {
+          "name": "isoformat",
+          "line": 76
+        },
+        {
+          "name": "any",
+          "line": 120
+        },
+        {
+          "name": "append",
+          "line": 164
+        },
+        {
+          "name": "len",
+          "line": 169
+        },
+        {
+          "name": "uuid4",
+          "line": 75
+        },
+        {
+          "name": "str",
+          "line": 155
+        },
+        {
+          "name": "now",
+          "line": 274
+        },
+        {
+          "name": "now",
+          "line": 76
+        },
+        {
+          "name": "get",
+          "line": 156
+        },
+        {
+          "name": "split",
+          "line": 161
+        },
+        {
+          "name": "len",
+          "line": 162
+        }
+      ],
+      "entrypoint_signals": [
+        {
+          "name": "reflect",
+          "line": 206
+        },
+        {
+          "name": "learn",
+          "line": 264
+        },
+        {
+          "name": "cycle",
+          "line": 294
+        }
+      ],
+      "references_to_other_targets": [],
+      "errors": []
+    },
+    "core/cognitive_os/orchestrator.py": {
+      "exists": true,
+      "path": "core/cognitive_os/orchestrator.py",
+      "imports": [
+        "re",
+        "uuid",
+        {
+          "module": "datetime",
+          "symbols": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "core.memory.persistent_memory",
+          "symbols": [
+            "PersistentMemory"
+          ]
+        },
+        {
+          "module": "core.self_model.persistent_self_model",
+          "symbols": [
+            "PersistentSelfModel"
+          ]
+        },
+        {
+          "module": "core.cognitive_state.manager",
+          "symbols": [
+            "CognitiveStateManager"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "CognitiveOrchestrator",
+          "line": 38
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 40
+        },
+        {
+          "type": "FunctionDef",
+          "name": "timestamp",
+          "line": 54
+        },
+        {
+          "type": "FunctionDef",
+          "name": "perceive",
+          "line": 60
+        },
+        {
+          "type": "FunctionDef",
+          "name": "interpret",
+          "line": 77
+        },
+        {
+          "type": "FunctionDef",
+          "name": "extract_concepts",
+          "line": 132
+        },
+        {
+          "type": "FunctionDef",
+          "name": "recall",
+          "line": 191
+        },
+        {
+          "type": "FunctionDef",
+          "name": "calculate_confidence",
+          "line": 200
+        },
+        {
+          "type": "FunctionDef",
+          "name": "reason",
+          "line": 242
+        },
+        {
+          "type": "FunctionDef",
+          "name": "predict",
+          "line": 301
+        },
+        {
+          "type": "FunctionDef",
+          "name": "reflect",
+          "line": 341
+        },
+        {
+          "type": "FunctionDef",
+          "name": "respond",
+          "line": 368
+        },
+        {
+          "type": "FunctionDef",
+          "name": "learn",
+          "line": 430
+        },
+        {
+          "type": "FunctionDef",
+          "name": "cycle",
+          "line": 475
+        },
+        {
+          "type": "FunctionDef",
+          "name": "heartbeat",
+          "line": 641
+        }
+      ],
+      "calls": [
+        {
+          "name": "PersistentMemory",
+          "line": 43
+        },
+        {
+          "name": "PersistentSelfModel",
+          "line": 47
+        },
+        {
+          "name": "CognitiveStateManager",
+          "line": 51
+        },
+        {
+          "name": "isoformat",
+          "line": 56
+        },
+        {
+          "name": "lower",
+          "line": 83
+        },
+        {
+          "name": "findall",
+          "line": 164
+        },
+        {
+          "name": "search_episodes",
+          "line": 196
+        },
+        {
+          "name": "min",
+          "line": 234
+        },
+        {
+          "name": "calculate_confidence",
+          "line": 250
+        },
+        {
+          "name": "round",
+          "line": 257
+        },
+        {
+          "name": "save_episode",
+          "line": 463
+        },
+        {
+          "name": "str",
+          "line": 480
+        },
+        {
+          "name": "timestamp",
+          "line": 485
+        },
+        {
+          "name": "update",
+          "line": 488
+        },
+        {
+          "name": "perceive",
+          "line": 493
+        },
+        {
+          "name": "update",
+          "line": 497
+        },
+        {
+          "name": "interpret",
+          "line": 502
+        },
+        {
+          "name": "extract_concepts",
+          "line": 508
+        },
+        {
+          "name": "update",
+          "line": 513
+        },
+        {
+          "name": "recall",
+          "line": 517
+        },
+        {
+          "name": "update",
+          "line": 521
+        },
+        {
+          "name": "reason",
+          "line": 525
+        },
+        {
+          "name": "predict",
+          "line": 531
+        },
+        {
+          "name": "update",
+          "line": 536
+        },
+        {
+          "name": "reflect",
+          "line": 545
+        },
+        {
+          "name": "update",
+          "line": 550
+        },
+        {
+          "name": "respond",
+          "line": 554
+        },
+        {
+          "name": "update",
+          "line": 561
+        },
+        {
+          "name": "learn",
+          "line": 565
+        },
+        {
+          "name": "increment_cycles",
+          "line": 589
+        },
+        {
+          "name": "update",
+          "line": 591
+        },
+        {
+          "name": "save_trace",
+          "line": 635
+        },
+        {
+          "name": "get_statistics",
+          "line": 644
+        },
+        {
+          "name": "split",
+          "line": 71
+        },
+        {
+          "name": "len",
+          "line": 74
+        },
+        {
+          "name": "any",
+          "line": 93
+        },
+        {
+          "name": "strip",
+          "line": 174
+        },
+        {
+          "name": "max",
+          "line": 221
+        },
+        {
+          "name": "round",
+          "line": 235
+        },
+        {
+          "name": "len",
+          "line": 295
+        },
+        {
+          "name": "len",
+          "line": 298
+        },
+        {
+          "name": "len",
+          "line": 365
+        },
+        {
+          "name": "add_concept",
+          "line": 441
+        },
+        {
+          "name": "add_relationship",
+          "line": 455
+        },
+        {
+          "name": "uuid4",
+          "line": 481
+        },
+        {
+          "name": "len",
+          "line": 617
+        },
+        {
+          "name": "now",
+          "line": 56
+        },
+        {
+          "name": "any",
+          "line": 106
+        },
+        {
+          "name": "append",
+          "line": 185
+        },
+        {
+          "name": "len",
+          "line": 452
+        },
+        {
+          "name": "lower",
+          "line": 174
+        },
+        {
+          "name": "len",
+          "line": 180
+        },
+        {
+          "name": "get",
+          "line": 222
+        }
+      ],
+      "entrypoint_signals": [
+        {
+          "name": "reflect",
+          "line": 341
+        },
+        {
+          "name": "respond",
+          "line": 368
+        },
+        {
+          "name": "learn",
+          "line": 430
+        },
+        {
+          "name": "cycle",
+          "line": 475
+        },
+        {
+          "name": "heartbeat",
+          "line": 641
+        }
+      ],
+      "references_to_other_targets": [],
+      "errors": []
+    },
+    "core/cognitive_os/event_bus.py": {
+      "exists": true,
+      "path": "core/cognitive_os/event_bus.py",
+      "imports": [
+        {
+          "module": "__future__",
+          "symbols": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "collections",
+          "symbols": [
+            "defaultdict"
+          ]
+        },
+        {
+          "module": "typing",
+          "symbols": [
+            "Callable"
+          ]
+        },
+        {
+          "module": "events",
+          "symbols": [
+            "CognitiveEvent"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "EventBus",
+          "line": 20
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 21
+        },
+        {
+          "type": "FunctionDef",
+          "name": "subscribe",
+          "line": 25
+        },
+        {
+          "type": "FunctionDef",
+          "name": "publish",
+          "line": 29
+        },
+        {
+          "type": "FunctionDef",
+          "name": "history",
+          "line": 39
+        }
+      ],
+      "calls": [
+        {
+          "name": "defaultdict",
+          "line": 22
+        },
+        {
+          "name": "append",
+          "line": 30
+        },
+        {
+          "name": "get",
+          "line": 32
+        },
+        {
+          "name": "get",
+          "line": 35
+        },
+        {
+          "name": "list",
+          "line": 40
+        },
+        {
+          "name": "append",
+          "line": 27
+        },
+        {
+          "name": "handler",
+          "line": 33
+        },
+        {
+          "name": "handler",
+          "line": 36
+        }
+      ],
+      "entrypoint_signals": [],
+      "references_to_other_targets": [],
+      "errors": []
+    },
+    "core/system/module_registry.py": {
+      "exists": true,
+      "path": "core/system/module_registry.py",
+      "imports": [],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "ModuleRegistry",
+          "line": 1
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 4
+        },
+        {
+          "type": "FunctionDef",
+          "name": "register",
+          "line": 10
+        },
+        {
+          "type": "FunctionDef",
+          "name": "get",
+          "line": 20
+        },
+        {
+          "type": "FunctionDef",
+          "name": "list_modules",
+          "line": 31
+        },
+        {
+          "type": "FunctionDef",
+          "name": "status",
+          "line": 41
+        }
+      ],
+      "calls": [
+        {
+          "name": "get",
+          "line": 25
+        },
+        {
+          "name": "list",
+          "line": 35
+        },
+        {
+          "name": "items",
+          "line": 47
+        },
+        {
+          "name": "keys",
+          "line": 36
+        }
+      ],
+      "entrypoint_signals": [],
+      "references_to_other_targets": [],
+      "errors": []
+    },
+    "core/router/capability_router.py": {
+      "exists": true,
+      "path": "core/router/capability_router.py",
+      "imports": [],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "CapabilityRouter",
+          "line": 1
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 4
+        },
+        {
+          "type": "FunctionDef",
+          "name": "register",
+          "line": 10
+        },
+        {
+          "type": "FunctionDef",
+          "name": "route",
+          "line": 29
+        },
+        {
+          "type": "FunctionDef",
+          "name": "execute",
+          "line": 59
+        }
+      ],
+      "calls": [
+        {
+          "name": "lower",
+          "line": 34
+        },
+        {
+          "name": "items",
+          "line": 42
+        },
+        {
+          "name": "route",
+          "line": 64
+        },
+        {
+          "name": "hasattr",
+          "line": 77
+        },
+        {
+          "name": "str",
+          "line": 34
+        },
+        {
+          "name": "analyse",
+          "line": 82
+        },
+        {
+          "name": "append",
+          "line": 48
+        }
+      ],
+      "entrypoint_signals": [
+        {
+          "name": "route",
+          "line": 29
+        },
+        {
+          "name": "execute",
+          "line": 59
+        }
+      ],
+      "references_to_other_targets": [],
+      "errors": []
+    },
+    "digital_todd/trading/bstm_adapter.py": {
+      "exists": true,
+      "path": "digital_todd/trading/bstm_adapter.py",
+      "imports": [
+        {
+          "module": "__future__",
+          "symbols": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "typing",
+          "symbols": [
+            "Any",
+            "Dict",
+            "Optional"
+          ]
+        },
+        {
+          "module": "engines.bstm_x.core.digital_todd_trading",
+          "symbols": [
+            "DigitalToddTradingEngine"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "BSTMAdapter",
+          "line": 10
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 23
+        },
+        {
+          "type": "FunctionDef",
+          "name": "analyse",
+          "line": 33
+        },
+        {
+          "type": "FunctionDef",
+          "name": "report",
+          "line": 43
+        },
+        {
+          "type": "FunctionDef",
+          "name": "capability_info",
+          "line": 53
+        }
+      ],
+      "calls": [
+        {
+          "name": "DigitalToddTradingEngine",
+          "line": 27
+        },
+        {
+          "name": "analyse",
+          "line": 41
+        },
+        {
+          "name": "report",
+          "line": 51
+        }
+      ],
+      "entrypoint_signals": [],
+      "references_to_other_targets": [
+        "engines/bstm_x/core/digital_todd_trading.py"
+      ],
+      "errors": []
+    },
+    "engines/bstm_x/core/digital_todd_trading.py": {
+      "exists": true,
+      "path": "engines/bstm_x/core/digital_todd_trading.py",
+      "imports": [
+        {
+          "module": "__future__",
+          "symbols": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "datetime",
+          "symbols": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "typing",
+          "symbols": [
+            "Any",
+            "Dict",
+            "Optional"
+          ]
+        },
+        {
+          "module": "engines.bstm_x.core.bstm_engine",
+          "symbols": [
+            "BSTMEngine"
+          ]
+        },
+        {
+          "module": "engines.bstm_x.core.decision_engine",
+          "symbols": [
+            "DecisionEngine"
+          ]
+        },
+        {
+          "module": "engines.bstm_x.core.trade_plan",
+          "symbols": [
+            "TradePlanEngine"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "type": "ClassDef",
+          "name": "DigitalToddTradingEngine",
+          "line": 11
+        },
+        {
+          "type": "FunctionDef",
+          "name": "__init__",
+          "line": 33
+        },
+        {
+          "type": "FunctionDef",
+          "name": "analyse",
+          "line": 57
+        },
+        {
+          "type": "FunctionDef",
+          "name": "_get_current_price",
+          "line": 158
+        },
+        {
+          "type": "FunctionDef",
+          "name": "_timeframe_summary",
+          "line": 193
+        },
+        {
+          "type": "FunctionDef",
+          "name": "_build_view",
+          "line": 256
+        },
+        {
+          "type": "FunctionDef",
+          "name": "report",
+          "line": 370
+        }
+      ],
+      "calls": [
+        {
+          "name": "BSTMEngine",
+          "line": 44
+        },
+        {
+          "name": "DecisionEngine",
+          "line": 46
+        },
+        {
+          "name": "TradePlanEngine",
+          "line": 52
+        },
+        {
+          "name": "isoformat",
+          "line": 64
+        },
+        {
+          "name": "analyze",
+          "line": 70
+        },
+        {
+          "name": "decide",
+          "line": 76
+        },
+        {
+          "name": "_get_current_price",
+          "line": 82
+        },
+        {
+          "name": "build",
+          "line": 88
+        },
+        {
+          "name": "get",
+          "line": 163
+        },
+        {
+          "name": "get",
+          "line": 198
+        },
+        {
+          "name": "get",
+          "line": 203
+        },
+        {
+          "name": "items",
+          "line": 210
+        },
+        {
+          "name": "get",
+          "line": 263
+        },
+        {
+          "name": "get",
+          "line": 268
+        },
+        {
+          "name": "get",
+          "line": 273
+        },
+        {
+          "name": "join",
+          "line": 438
+        },
+        {
+          "name": "to_dict",
+          "line": 125
+        },
+        {
+          "name": "to_dict",
+          "line": 127
+        },
+        {
+          "name": "_build_view",
+          "line": 138
+        },
+        {
+          "name": "get",
+          "line": 170
+        },
+        {
+          "name": "get",
+          "line": 326
+        },
+        {
+          "name": "get",
+          "line": 330
+        },
+        {
+          "name": "get",
+          "line": 334
+        },
+        {
+          "name": "get",
+          "line": 338
+        },
+        {
+          "name": "analyse",
+          "line": 376
+        },
+        {
+          "name": "now",
+          "line": 64
+        },
+        {
+          "name": "_timeframe_summary",
+          "line": 107
+        },
+        {
+          "name": "get",
+          "line": 111
+        },
+        {
+          "name": "get",
+          "line": 115
+        },
+        {
+          "name": "get",
+          "line": 119
+        },
+        {
+          "name": "float",
+          "line": 176
+        },
+        {
+          "name": "float",
+          "line": 224
+        },
+        {
+          "name": "len",
+          "line": 236
+        },
+        {
+          "name": "get",
+          "line": 237
+        },
+        {
+          "name": "str",
+          "line": 242
+        },
+        {
+          "name": "str",
+          "line": 245
+        },
+        {
+          "name": "items",
+          "line": 280
+        },
+        {
+          "name": "items",
+          "line": 288
+        },
+        {
+          "name": "items",
+          "line": 296
+        },
+        {
+          "name": "get",
+          "line": 349
+        },
+        {
+          "name": "get",
+          "line": 353
+        },
+        {
+          "name": "get",
+          "line": 215
+        },
+        {
+          "name": "get",
+          "line": 281
+        },
+        {
+          "name": "get",
+          "line": 289
+        },
+        {
+          "name": "get",
+          "line": 297
+        },
+        {
+          "name": "get",
+          "line": 397
+        },
+        {
+          "name": "get",
+          "line": 398
+        },
+        {
+          "name": "get",
+          "line": 399
+        },
+        {
+          "name": "get",
+          "line": 400
+        },
+        {
+          "name": "get",
+          "line": 409
+        },
+        {
+          "name": "get",
+          "line": 410
+        }
+      ],
+      "entrypoint_signals": [],
+      "references_to_other_targets": [],
+      "errors": []
+    }
+  },
+  "reverse_references": {
+    "digital_todd/core/digital_todd.py": [
+      "digital_todd/__main__.py"
+    ],
+    "digital_todd/core/conversation_engine.py": [
+      "digital_todd/core/digital_todd.py"
+    ],
+    "runtime/conversation/engine.py": [
+      "interfaces/cli/digital_todd.py"
+    ],
+    "runtime/digital_todd_runtime.py": [],
+    "core/cognitive_os/kernel.py": [],
+    "core/cognitive_os/orchestrator.py": [],
+    "core/cognitive_os/event_bus.py": [],
+    "core/system/module_registry.py": [
+      "core/system/system_manager.py"
+    ],
+    "core/router/capability_router.py": [
+      "core/todd/todd_core.py"
+    ],
+    "digital_todd/trading/bstm_adapter.py": [
+      "digital_todd/core/digital_todd.py"
+    ],
+    "engines/bstm_x/core/digital_todd_trading.py": [
+      "digital_todd/trading/bstm_adapter.py"
+    ]
+  },
+  "runtime_entrypoints": [
+    {
+      "file": "digital_todd/__main__.py",
+      "reason": "__main__ block detected"
+    },
+    {
+      "file": "digital_todd/__main__.py",
+      "reason": "main() detected"
+    },
+    {
+      "file": "engines/bstm_x/bstm_x_engine.py",
+      "reason": "__main__ block detected"
+    },
+    {
+      "file": "engines/bstm_x/bstm_x_engine.py",
+      "reason": "main() detected"
+    },
+    {
+      "file": "engines/bstm_x_phase2_backup/bstm_x_engine.py",
+      "reason": "__main__ block detected"
+    },
+    {
+      "file": "engines/bstm_x_phase2_backup/bstm_x_engine.py",
+      "reason": "main() detected"
+    },
+    {
+      "file": "interfaces/cli/autonomous_cycle.py",
+      "reason": "__main__ block detected"
+    },
+    {
+      "file": "interfaces/cli/digital_todd.py",
+      "reason": "__main__ block detected"
+    },
+    {
+      "file": "interfaces/cli/digital_todd.py",
+      "reason": "main() detected"
+    },
+    {
+      "file": "interfaces/cli/research_mode.py",
+      "reason": "__main__ block detected"
+    },
+    {
+      "file": "interfaces/cli/research_mode.py",
+      "reason": "main() detected"
+    }
+  ],
+  "possible_runtime_bridges": [
+    {
+      "file": "core/autonomous_evolution/evolution_engine.py",
+      "matches": [
+        {
+          "pattern": "autonomous",
+          "line": 3,
+          "snippet": "Digital Todd Genesis\nAutonomous Evolution Engine v1.1\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 5,
+          "snippet": "\nBounded autonomous knowledge-evolution pipeline.\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 55,
+          "snippet": "\nclass AutonomousEvolutionEngine:\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 60,
+          "snippet": "        evolution_log_path: str = (\n            \"data/autonomous_evolution/\"\n            \"evolution_log.jsonl\""
+        },
+        {
+          "pattern": "autonomous",
+          "line": 669,
+          "snippet": "            \"event\":\n                \"autonomous_evolution_cycle\",\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 30,
+          "snippet": "Retrieved information remains unverified source material\nuntil evaluated by the cognitive system.\n\"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 21,
+          "snippet": "      ->\n    PROCESS LEARNING INPUT\n      ->"
+        },
+        {
+          "pattern": "learning",
+          "line": 23,
+          "snippet": "      ->\n    RECORD LEARNING\n      ->"
+        },
+        {
+          "pattern": "learning",
+          "line": 46,
+          "snippet": "\nfrom core.knowledge_learning.learning_processor import (\n    KnowledgeLearningProcessor"
+        },
+        {
+          "pattern": "learning",
+          "line": 46,
+          "snippet": "\nfrom core.knowledge_learning.learning_processor import (\n    KnowledgeLearningProcessor"
+        },
+        {
+          "pattern": "learning",
+          "line": 47,
+          "snippet": "from core.knowledge_learning.learning_processor import (\n    KnowledgeLearningProcessor\n)"
+        },
+        {
+          "pattern": "learning",
+          "line": 50,
+          "snippet": "\nfrom core.knowledge_learning.verification_engine import (\n    KnowledgeVerificationEngine"
+        },
+        {
+          "pattern": "learning",
+          "line": 69,
+          "snippet": "\n        self.learning_processor = (\n            KnowledgeLearningProcessor()"
+        },
+        {
+          "pattern": "learning",
+          "line": 70,
+          "snippet": "        self.learning_processor = (\n            KnowledgeLearningProcessor()\n        )"
+        },
+        {
+          "pattern": "learning",
+          "line": 92,
+          "snippet": "\n        self.total_learning_inputs = 0\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 94,
+          "snippet": "\n        self.total_learning_records = 0\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 127,
+          "snippet": "\n    def _extract_learning_inputs(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 132,
+          "snippet": "\n        learning_inputs = []\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 170,
+          "snippet": "\n            learning_inputs.append({\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 198,
+          "snippet": "\n        return learning_inputs\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 203,
+          "snippet": "        self,\n        learning_inputs\n    ):"
+        },
+        {
+          "pattern": "learning",
+          "line": 291,
+          "snippet": "\n        for item in learning_inputs:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 517,
+          "snippet": "        self,\n        learning_input,\n        limit=5"
+        },
+        {
+          "pattern": "learning",
+          "line": 522,
+          "snippet": "        concepts = (\n            learning_input.get(\n                \"concepts\","
+        },
+        {
+          "pattern": "learning",
+          "line": 538,
+          "snippet": "            self.library\n            .retrieve_for_learning(\n                query=query,"
+        },
+        {
+          "pattern": "learning",
+          "line": 545,
+          "snippet": "\n    def _process_learning_inputs(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 547,
+          "snippet": "        self,\n        learning_inputs,\n        knowledge_gaps"
+        },
+        {
+          "pattern": "learning",
+          "line": 551,
+          "snippet": "        \"\"\"\n        Process learning inputs while preserving the intelligent\n        knowledge gaps identified by the evolution engine."
+        },
+        {
+          "pattern": "learning",
+          "line": 555,
+          "snippet": "        Gaps are associated with their originating document so\n        the learning processor receives the same structured\n        evaluation targets discovered during the evolution cycle."
+        },
+        {
+          "pattern": "learning",
+          "line": 559,
+          "snippet": "\n        learning_records = []\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 580,
+          "snippet": "\n        for learning_input in learning_inputs:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 580,
+          "snippet": "\n        for learning_input in learning_inputs:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 582,
+          "snippet": "\n            document_id = learning_input.get(\n                \"document_id\""
+        },
+        {
+          "pattern": "learning",
+          "line": 586,
+          "snippet": "\n            learning_input_with_gaps = dict(\n                learning_input"
+        },
+        {
+          "pattern": "learning",
+          "line": 587,
+          "snippet": "            learning_input_with_gaps = dict(\n                learning_input\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 590,
+          "snippet": "\n            learning_input_with_gaps[\n                \"knowledge_gaps\""
+        },
+        {
+          "pattern": "learning",
+          "line": 599,
+          "snippet": "                self._retrieve_evidence(\n                    learning_input_with_gaps,\n                    limit=5"
+        },
+        {
+          "pattern": "learning",
+          "line": 604,
+          "snippet": "\n            learning_record = (\n                self.learning_processor"
+        },
+        {
+          "pattern": "learning",
+          "line": 605,
+          "snippet": "            learning_record = (\n                self.learning_processor\n                .process_learning_input("
+        },
+        {
+          "pattern": "learning",
+          "line": 606,
+          "snippet": "                self.learning_processor\n                .process_learning_input(\n                    learning_input_with_gaps,"
+        },
+        {
+          "pattern": "learning",
+          "line": 607,
+          "snippet": "                .process_learning_input(\n                    learning_input_with_gaps,\n                    evidence_items"
+        },
+        {
+          "pattern": "learning",
+          "line": 612,
+          "snippet": "\n            learning_records.append(\n                learning_record"
+        },
+        {
+          "pattern": "learning",
+          "line": 613,
+          "snippet": "            learning_records.append(\n                learning_record\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 616,
+          "snippet": "\n        return learning_records\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 619,
+          "snippet": "\n    def _verify_learning_records(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 621,
+          "snippet": "        self,\n        learning_records\n    ):"
+        },
+        {
+          "pattern": "learning",
+          "line": 624,
+          "snippet": "        \"\"\"\n        Verify learning records after they have been created.\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 626,
+          "snippet": "\n        Learning records remain immutable. Verification produces\n        separate audit records that preserve the distinction"
+        },
+        {
+          "pattern": "learning",
+          "line": 628,
+          "snippet": "        separate audit records that preserve the distinction\n        between retrieved learning material and later evaluation.\n        \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 633,
+          "snippet": "\n        for learning_record in learning_records:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 633,
+          "snippet": "\n        for learning_record in learning_records:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 637,
+          "snippet": "                self.verification_engine\n                .verify_learning_record(\n                    learning_record"
+        },
+        {
+          "pattern": "learning",
+          "line": 638,
+          "snippet": "                .verify_learning_record(\n                    learning_record\n                )"
+        },
+        {
+          "pattern": "learning",
+          "line": 653,
+          "snippet": "        synchronization,\n        learning_inputs,\n        knowledge_gaps,"
+        },
+        {
+          "pattern": "learning",
+          "line": 655,
+          "snippet": "        knowledge_gaps,\n        learning_records,\n        verification_records,"
+        },
+        {
+          "pattern": "learning",
+          "line": 674,
+          "snippet": "\n            \"learning_inputs\":\n                len("
+        },
+        {
+          "pattern": "learning",
+          "line": 676,
+          "snippet": "                len(\n                    learning_inputs\n                ),"
+        },
+        {
+          "pattern": "learning",
+          "line": 684,
+          "snippet": "\n            \"learning_records\":\n                len("
+        },
+        {
+          "pattern": "learning",
+          "line": 686,
+          "snippet": "                len(\n                    learning_records\n                ),"
+        },
+        {
+          "pattern": "learning",
+          "line": 700,
+          "snippet": "\n            \"learning_processor_statistics\":\n                self.learning_processor.statistics(),"
+        },
+        {
+          "pattern": "learning",
+          "line": 701,
+          "snippet": "            \"learning_processor_statistics\":\n                self.learning_processor.statistics(),\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 757,
+          "snippet": "\n        learning_inputs = (\n            self._extract_learning_inputs("
+        },
+        {
+          "pattern": "learning",
+          "line": 758,
+          "snippet": "        learning_inputs = (\n            self._extract_learning_inputs(\n                documents"
+        },
+        {
+          "pattern": "learning",
+          "line": 764,
+          "snippet": "\n        self.total_learning_inputs += (\n            len("
+        },
+        {
+          "pattern": "learning",
+          "line": 766,
+          "snippet": "            len(\n                learning_inputs\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 773,
+          "snippet": "            self._discover_knowledge_gaps(\n                learning_inputs\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 785,
+          "snippet": "\n        learning_records = (\n            self._process_learning_inputs("
+        },
+        {
+          "pattern": "learning",
+          "line": 786,
+          "snippet": "        learning_records = (\n            self._process_learning_inputs(\n                learning_inputs,"
+        },
+        {
+          "pattern": "learning",
+          "line": 787,
+          "snippet": "            self._process_learning_inputs(\n                learning_inputs,\n                knowledge_gaps"
+        },
+        {
+          "pattern": "learning",
+          "line": 793,
+          "snippet": "\n        self.total_learning_records += (\n            len("
+        },
+        {
+          "pattern": "learning",
+          "line": 795,
+          "snippet": "            len(\n                learning_records\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 801,
+          "snippet": "        verification_records = (\n            self._verify_learning_records(\n                learning_records"
+        },
+        {
+          "pattern": "learning",
+          "line": 802,
+          "snippet": "            self._verify_learning_records(\n                learning_records\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 814,
+          "snippet": "\n                learning_inputs,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 818,
+          "snippet": "\n                learning_records,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 862,
+          "snippet": "\n            \"learning_inputs\":\n                len("
+        },
+        {
+          "pattern": "learning",
+          "line": 864,
+          "snippet": "                len(\n                    learning_inputs\n                ),"
+        },
+        {
+          "pattern": "learning",
+          "line": 872,
+          "snippet": "\n            \"learning_records\":\n                len("
+        },
+        {
+          "pattern": "learning",
+          "line": 874,
+          "snippet": "                len(\n                    learning_records\n                ),"
+        },
+        {
+          "pattern": "learning",
+          "line": 888,
+          "snippet": "\n            \"learning_processor\":\n                self.learning_processor.statistics(),"
+        },
+        {
+          "pattern": "learning",
+          "line": 889,
+          "snippet": "            \"learning_processor\":\n                self.learning_processor.statistics(),\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 897,
+          "snippet": "\n    def retrieve_learning_material(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 905,
+          "snippet": "            self.library\n            .retrieve_for_learning(\n                query=query,"
+        },
+        {
+          "pattern": "learning",
+          "line": 927,
+          "snippet": "\n            \"total_learning_inputs\":\n                self.total_learning_inputs,"
+        },
+        {
+          "pattern": "learning",
+          "line": 928,
+          "snippet": "            \"total_learning_inputs\":\n                self.total_learning_inputs,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 930,
+          "snippet": "\n            \"total_learning_records\":\n                self.total_learning_records,"
+        },
+        {
+          "pattern": "learning",
+          "line": 931,
+          "snippet": "            \"total_learning_records\":\n                self.total_learning_records,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 942,
+          "snippet": "\n            \"learning_processor\":\n                self.learning_processor.statistics()"
+        },
+        {
+          "pattern": "learning",
+          "line": 943,
+          "snippet": "            \"learning_processor\":\n                self.learning_processor.statistics()\n"
+        }
+      ]
+    },
+    {
+      "file": "core/cognition/cognitive_loop.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 4,
+          "snippet": "\nclass CognitiveLoop:\n"
+        }
+      ]
+    },
+    {
+      "file": "core/cognition/knowledge_assimilator.py",
+      "matches": [
+        {
+          "pattern": "conversation",
+          "line": 20,
+          "snippet": "        information,\n        source=\"conversation\"\n    ):"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_ledger/__init__.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 1,
+          "snippet": "from .entries import CognitiveEntry\nfrom .ledger import CognitiveLedger"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "from .entries import CognitiveEntry\nfrom .ledger import CognitiveLedger\nfrom .relationships import CognitiveRelationship"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 3,
+          "snippet": "from .ledger import CognitiveLedger\nfrom .relationships import CognitiveRelationship\nfrom .versions import create_revision"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 7,
+          "snippet": "__all__ = [\n    \"CognitiveEntry\",\n    \"CognitiveLedger\","
+        },
+        {
+          "pattern": "cognitive",
+          "line": 8,
+          "snippet": "    \"CognitiveEntry\",\n    \"CognitiveLedger\",\n    \"CognitiveRelationship\","
+        },
+        {
+          "pattern": "cognitive",
+          "line": 9,
+          "snippet": "    \"CognitiveLedger\",\n    \"CognitiveRelationship\",\n    \"create_revision\","
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_ledger/audit.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 5,
+          "snippet": "\nfrom .ledger import CognitiveLedger\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 8,
+          "snippet": "\ndef audit_ledger(ledger: CognitiveLedger) -> Dict[str, int]:\n    \"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 10,
+          "snippet": "    \"\"\"\n    Basic integrity audit of the cognitive ledger.\n    \"\"\""
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_ledger/entries.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 14,
+          "snippet": "@dataclass\nclass CognitiveEntry:\n    \"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 49,
+          "snippet": "    @classmethod\n    def from_dict(cls, data: Dict[str, Any]) -> \"CognitiveEntry\":\n        return cls(**data)"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_ledger/ledger.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 7,
+          "snippet": "\nfrom .entries import CognitiveEntry\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 10,
+          "snippet": "\nclass CognitiveLedger:\n    \"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 12,
+          "snippet": "    \"\"\"\n    Append-oriented cognitive memory ledger.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 18,
+          "snippet": "\n    def __init__(self, storage_path: str = \"data/cognitive_ledger/ledger.jsonl\"):\n        self.storage_path = Path(storage_path)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 22,
+          "snippet": "\n    def append(self, entry: CognitiveEntry) -> CognitiveEntry:\n        with self.storage_path.open(\"a\", encoding=\"utf-8\") as f:"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 22,
+          "snippet": "\n    def append(self, entry: CognitiveEntry) -> CognitiveEntry:\n        with self.storage_path.open(\"a\", encoding=\"utf-8\") as f:"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 28,
+          "snippet": "\n    def all_entries(self) -> List[CognitiveEntry]:\n        if not self.storage_path.exists():"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 42,
+          "snippet": "                entries.append(\n                    CognitiveEntry.from_dict(json.loads(line))\n                )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 47,
+          "snippet": "\n    def get(self, entry_id: str) -> Optional[CognitiveEntry]:\n        for entry in self.all_entries():"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_ledger/relationships.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 8,
+          "snippet": "@dataclass\nclass CognitiveRelationship:\n    \"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 10,
+          "snippet": "    \"\"\"\n    Represents a typed relationship between two cognitive entries.\n    \"\"\""
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_ledger/versions.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 5,
+          "snippet": "\nfrom .entries import CognitiveEntry\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 9,
+          "snippet": "def create_revision(\n    previous: CognitiveEntry,\n    new_content: str,"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 12,
+          "snippet": "    entry_type: Optional[str] = None,\n) -> CognitiveEntry:\n    \"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 14,
+          "snippet": "    \"\"\"\n    Creates a new cognitive state while preserving the previous state.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 20,
+          "snippet": "\n    return CognitiveEntry(\n        entry_type=entry_type or previous.entry_type,"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/__init__.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nDigital Todd Genesis Cognitive OS.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 4,
+          "snippet": "\nThe Cognitive OS is the orchestration layer connecting:\nidentity, state, memory, cognition, reality, learning,"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 6,
+          "snippet": "identity, state, memory, cognition, reality, learning,\ncapabilities, and observable cognitive traces.\n\"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 10,
+          "snippet": "__version__ = \"0.5.0\"\n__codename__ = \"Cognitive OS Spine\""
+        },
+        {
+          "pattern": "learning",
+          "line": 5,
+          "snippet": "The Cognitive OS is the orchestration layer connecting:\nidentity, state, memory, cognition, reality, learning,\ncapabilities, and observable cognitive traces."
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/adaptive_orchestrator.py",
+      "matches": [
+        {
+          "pattern": "Orchestrator\\s*\\(",
+          "line": 71,
+          "snippet": "\nclass AdaptiveGroundedOrchestrator(\n    SemanticCognitiveOrchestrator"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 484,
+          "snippet": "\n    def heartbeat(self):\n"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 486,
+          "snippet": "\n        heartbeat = (\n            super().heartbeat()"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 487,
+          "snippet": "        heartbeat = (\n            super().heartbeat()\n        )"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 490,
+          "snippet": "\n        heartbeat[\n            \"adaptive_learning\""
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 496,
+          "snippet": "\n        heartbeat[\n            \"self_correction\""
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 502,
+          "snippet": "\n        heartbeat[\n            \"metacognition\""
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 508,
+          "snippet": "\n        heartbeat[\n            \"knowledge_library\""
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 515,
+          "snippet": "\n        return heartbeat"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 4,
+          "snippet": "\nAdaptive Grounded Cognitive Orchestrator\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 35,
+          "snippet": "This layer introduces adaptive learning,\nself-correction, metacognition, cognitive\nledger persistence, and trace persistence."
+        },
+        {
+          "pattern": "cognitive",
+          "line": 41,
+          "snippet": "\nfrom core.cognitive_os.semantic_orchestrator import (\n    SemanticCognitiveOrchestrator"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 42,
+          "snippet": "from core.cognitive_os.semantic_orchestrator import (\n    SemanticCognitiveOrchestrator\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 54,
+          "snippet": "from core.metacognition.monitor import (\n    MetacognitiveMonitor\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 57,
+          "snippet": "\nfrom core.cognitive_ledger.ledger import (\n    CognitiveLedger"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 58,
+          "snippet": "from core.cognitive_ledger.ledger import (\n    CognitiveLedger\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 61,
+          "snippet": "\nfrom core.cognitive_ledger.entries import (\n    CognitiveEntry"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 62,
+          "snippet": "from core.cognitive_ledger.entries import (\n    CognitiveEntry\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 72,
+          "snippet": "class AdaptiveGroundedOrchestrator(\n    SemanticCognitiveOrchestrator\n):"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 88,
+          "snippet": "        self.metacognition = (\n            MetacognitiveMonitor()\n        )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 92,
+          "snippet": "        self.ledger = (\n            CognitiveLedger(\n                storage_path=("
+        },
+        {
+          "pattern": "cognitive",
+          "line": 94,
+          "snippet": "                storage_path=(\n                    \"data/cognitive_ledger/\"\n                    \"runtime_ledger.jsonl\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 408,
+          "snippet": "\n        entry = CognitiveEntry(\n            entry_type=("
+        },
+        {
+          "pattern": "cognitive",
+          "line": 410,
+          "snippet": "            entry_type=(\n                \"cognitive_cycle\"\n            ),"
+        },
+        {
+          "pattern": "learning",
+          "line": 34,
+          "snippet": "\nThis layer introduces adaptive learning,\nself-correction, metacognition, cognitive"
+        },
+        {
+          "pattern": "learning",
+          "line": 45,
+          "snippet": "\nfrom core.learning.adaptive_learning import (\n    AdaptiveLearningEngine"
+        },
+        {
+          "pattern": "learning",
+          "line": 45,
+          "snippet": "\nfrom core.learning.adaptive_learning import (\n    AdaptiveLearningEngine"
+        },
+        {
+          "pattern": "learning",
+          "line": 46,
+          "snippet": "from core.learning.adaptive_learning import (\n    AdaptiveLearningEngine\n)"
+        },
+        {
+          "pattern": "learning",
+          "line": 79,
+          "snippet": "\n        self.learning = (\n            AdaptiveLearningEngine()"
+        },
+        {
+          "pattern": "learning",
+          "line": 80,
+          "snippet": "        self.learning = (\n            AdaptiveLearningEngine()\n        )"
+        },
+        {
+          "pattern": "learning",
+          "line": 129,
+          "snippet": "            self.knowledge_library\n            .retrieve_for_learning(\n                query=text,"
+        },
+        {
+          "pattern": "learning",
+          "line": 233,
+          "snippet": "\n        learning_record = (\n            self.learning"
+        },
+        {
+          "pattern": "learning",
+          "line": 234,
+          "snippet": "        learning_record = (\n            self.learning\n            .record_learning_cycle("
+        },
+        {
+          "pattern": "learning",
+          "line": 235,
+          "snippet": "            self.learning\n            .record_learning_cycle(\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 259,
+          "snippet": "\n            self.learning.add_unresolved_question(\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 268,
+          "snippet": "\n        return learning_record\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 371,
+          "snippet": "\n        learning_record = (\n            self.learn_adaptively("
+        },
+        {
+          "pattern": "learning",
+          "line": 391,
+          "snippet": "\n                learning_statistics=\n                    self.learning.statistics()"
+        },
+        {
+          "pattern": "learning",
+          "line": 392,
+          "snippet": "                learning_statistics=\n                    self.learning.statistics()\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 397,
+          "snippet": "        trace[\n            \"adaptive_learning\"\n        ] = learning_record"
+        },
+        {
+          "pattern": "learning",
+          "line": 398,
+          "snippet": "            \"adaptive_learning\"\n        ] = learning_record\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 491,
+          "snippet": "        heartbeat[\n            \"adaptive_learning\"\n        ] = ("
+        },
+        {
+          "pattern": "learning",
+          "line": 493,
+          "snippet": "        ] = (\n            self.learning.statistics()\n        )"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/cycle.py",
+      "matches": [
+        {
+          "pattern": "Kernel\\s*\\(",
+          "line": 18,
+          "snippet": "    def __init__(self, kernel: CognitiveKernel | None = None) -> None:\n        self.kernel = kernel or CognitiveKernel()\n"
+        },
+        {
+          "pattern": "event_bus",
+          "line": 56,
+          "snippet": "            \"final_mode\": self.kernel.mode.value,\n            \"events_processed\": len(self.kernel.event_bus.history),\n        }"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nFirst-generation cognitive cycle.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 12,
+          "snippet": "\nfrom .kernel import CognitiveKernel\nfrom .state_machine import CognitiveMode"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 13,
+          "snippet": "from .kernel import CognitiveKernel\nfrom .state_machine import CognitiveMode\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 16,
+          "snippet": "\nclass CognitiveCycle:\n    def __init__(self, kernel: CognitiveKernel | None = None) -> None:"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 17,
+          "snippet": "class CognitiveCycle:\n    def __init__(self, kernel: CognitiveKernel | None = None) -> None:\n        self.kernel = kernel or CognitiveKernel()"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 18,
+          "snippet": "    def __init__(self, kernel: CognitiveKernel | None = None) -> None:\n        self.kernel = kernel or CognitiveKernel()\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 21,
+          "snippet": "    def run(self, observation: dict[str, Any]) -> dict[str, Any]:\n        self.kernel.set_mode(CognitiveMode.OBSERVING)\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 25,
+          "snippet": "            event_type=\"cognition.observation\",\n            source=\"cognitive_cycle\",\n            payload=observation,"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 29,
+          "snippet": "\n        self.kernel.set_mode(CognitiveMode.REASONING)\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 33,
+          "snippet": "            event_type=\"cognition.reasoning_requested\",\n            source=\"cognitive_cycle\",\n            payload={"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 39,
+          "snippet": "\n        self.kernel.set_mode(CognitiveMode.REFLECTING)\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 43,
+          "snippet": "            event_type=\"cognition.reflection_requested\",\n            source=\"cognitive_cycle\",\n            payload={"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 49,
+          "snippet": "\n        self.kernel.set_mode(CognitiveMode.IDLE)\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 41,
+          "snippet": "\n        reflection = self.kernel.emit(\n            event_type=\"cognition.reflection_requested\","
+        },
+        {
+          "pattern": "reflection",
+          "line": 42,
+          "snippet": "        reflection = self.kernel.emit(\n            event_type=\"cognition.reflection_requested\",\n            source=\"cognitive_cycle\","
+        },
+        {
+          "pattern": "reflection",
+          "line": 54,
+          "snippet": "            \"reasoning_event_id\": reasoning.event_id,\n            \"reflection_event_id\": reflection.event_id,\n            \"final_mode\": self.kernel.mode.value,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 54,
+          "snippet": "            \"reasoning_event_id\": reasoning.event_id,\n            \"reflection_event_id\": reflection.event_id,\n            \"final_mode\": self.kernel.mode.value,"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/event_bus.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nIn-process event bus for the Cognitive OS.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 14,
+          "snippet": "\nfrom .events import CognitiveEvent\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 17,
+          "snippet": "\nHandler = Callable[[CognitiveEvent], None]\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 23,
+          "snippet": "        self._handlers: dict[str, list[Handler]] = defaultdict(list)\n        self._history: list[CognitiveEvent] = []\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 29,
+          "snippet": "\n    def publish(self, event: CognitiveEvent) -> None:\n        self._history.append(event)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 39,
+          "snippet": "    @property\n    def history(self) -> list[CognitiveEvent]:\n        return list(self._history)"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/events.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 5,
+          "snippet": "Events are immutable records representing meaningful changes\nor observations entering the Cognitive OS.\n\"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 21,
+          "snippet": "@dataclass(frozen=True)\nclass CognitiveEvent:\n    event_type: str"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/grounded_orchestrator.py",
+      "matches": [
+        {
+          "pattern": "heartbeat",
+          "line": 1457,
+          "snippet": "\n    def heartbeat(self):\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 9,
+          "snippet": "- semantic graph\n- cognitive workspace\n- evidence evaluation"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 30,
+          "snippet": "\nfrom core.cognitive_state.manager import (\n    CognitiveStateManager"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 31,
+          "snippet": "from core.cognitive_state.manager import (\n    CognitiveStateManager\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 42,
+          "snippet": "\nfrom core.cognitive_os.workspace.cognitive_workspace import (\n    CognitiveWorkspace"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 42,
+          "snippet": "\nfrom core.cognitive_os.workspace.cognitive_workspace import (\n    CognitiveWorkspace"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 43,
+          "snippet": "from core.cognitive_os.workspace.cognitive_workspace import (\n    CognitiveWorkspace\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 68,
+          "snippet": "        self.state = (\n            CognitiveStateManager()\n        )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 341,
+          "snippet": "\n                        \"A cognitive system \"\n                        \"under development.\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 509,
+          "snippet": "        workspace = (\n            CognitiveWorkspace(\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 630,
+          "snippet": "                in lower\n                or \"cognitive system\"\n                in lower"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 641,
+          "snippet": "                        \"Build Digital Todd \"\n                        \"as a cognitive system \"\n                        \"capable of learning.\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 843,
+          "snippet": "\n            \"metacognitive_statement\": (\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 1125,
+          "snippet": "                \"I am Digital Todd, \"\n                \"a cognitive system under \"\n                \"development. I maintain \""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 1167,
+          "snippet": "            \"I processed the input through \"\n            \"my grounded cognitive workspace. \"\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 1245,
+          "snippet": "            and\n            \"cognitive system\"\n            in lower"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 1255,
+          "snippet": "\n                \"cognitive system\",\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 811,
+          "snippet": "\n        reflection = {\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 852,
+          "snippet": "\n        workspace.reflection = (\n            reflection"
+        },
+        {
+          "pattern": "reflection",
+          "line": 853,
+          "snippet": "        workspace.reflection = (\n            reflection\n        )"
+        },
+        {
+          "pattern": "reflection",
+          "line": 856,
+          "snippet": "\n        return reflection\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 1341,
+          "snippet": "\n        reflection = (\n            self.reflect("
+        },
+        {
+          "pattern": "reflection",
+          "line": 1438,
+          "snippet": "\n            \"reflection\":\n                reflection,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 1439,
+          "snippet": "            \"reflection\":\n                reflection,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 642,
+          "snippet": "                        \"as a cognitive system \"\n                        \"capable of learning.\"\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 1277,
+          "snippet": "\n                \"learning\",\n"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/health.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nBasic health reporting for the Cognitive OS.\n\"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 9,
+          "snippet": "\nfrom .kernel import CognitiveKernel\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 12,
+          "snippet": "\ndef health_snapshot(kernel: CognitiveKernel) -> dict[str, Any]:\n    snapshot = kernel.snapshot()"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 16,
+          "snippet": "    return {\n        \"system\": \"Digital Todd Genesis Cognitive OS\",\n        \"status\": \"operational\","
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/kernel.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nDigital Todd Cognitive Kernel\nBuild 002"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 5,
+          "snippet": "\nThe kernel coordinates the cognitive cycle:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 23,
+          "snippet": "@dataclass\nclass CognitiveEvent:\n    event_id: str"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 41,
+          "snippet": "@dataclass\nclass CognitiveState:\n    cycle_id: str"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 53,
+          "snippet": "\nclass CognitiveKernel:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 71,
+          "snippet": "        self.semantic_memory: Dict[str, Any] = {}\n        self.events: List[CognitiveEvent] = []\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 74,
+          "snippet": "    def emit(self, event_type: str, payload: Dict[str, Any]):\n        event = CognitiveEvent(\n            event_id=str(uuid.uuid4()),"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 297,
+          "snippet": "        text: str\n    ) -> CognitiveState:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 357,
+          "snippet": "\n        return CognitiveState(\n            cycle_id=cycle_id,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 47,
+          "snippet": "    reasoning: Dict[str, Any]\n    reflection: Dict[str, Any]\n    response: str"
+        },
+        {
+          "pattern": "reflection",
+          "line": 61,
+          "snippet": "                \"reasoning\",\n                \"reflection\",\n                \"uncertainty_detection\","
+        },
+        {
+          "pattern": "reflection",
+          "line": 214,
+          "snippet": "\n        reflection = {\n            \"known\": reasoning[\"confidence\"] >= 0.5,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 222,
+          "snippet": "        self.emit(\n            \"REFLECTION\",\n            reflection"
+        },
+        {
+          "pattern": "reflection",
+          "line": 223,
+          "snippet": "            \"REFLECTION\",\n            reflection\n        )"
+        },
+        {
+          "pattern": "reflection",
+          "line": 226,
+          "snippet": "\n        return reflection\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 232,
+          "snippet": "        reasoning,\n        reflection\n    ):"
+        },
+        {
+          "pattern": "reflection",
+          "line": 237,
+          "snippet": "\n        if reflection[\"needs_more_information\"]:\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 323,
+          "snippet": "\n        reflection = self.reflect(\n            interpretation,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 331,
+          "snippet": "            reasoning,\n            reflection\n        )"
+        },
+        {
+          "pattern": "reflection",
+          "line": 363,
+          "snippet": "            reasoning=reasoning,\n            reflection=reflection,\n            response=response,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 363,
+          "snippet": "            reasoning=reasoning,\n            reflection=reflection,\n            response=response,"
+        },
+        {
+          "pattern": "learning",
+          "line": 64,
+          "snippet": "                \"self_monitoring\",\n                \"learning\"\n            ]"
+        },
+        {
+          "pattern": "learning",
+          "line": 271,
+          "snippet": "\n        self.self_model.state = \"learning\"\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 288,
+          "snippet": "        self.emit(\n            \"LEARNING\",\n            {"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/orchestrator.py",
+      "matches": [
+        {
+          "pattern": "heartbeat",
+          "line": 641,
+          "snippet": "\n    def heartbeat(self):\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nDigital Todd Cognitive Orchestrator v0.7\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 33,
+          "snippet": "\nfrom core.cognitive_state.manager import (\n    CognitiveStateManager"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 34,
+          "snippet": "from core.cognitive_state.manager import (\n    CognitiveStateManager\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 38,
+          "snippet": "\nclass CognitiveOrchestrator:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 51,
+          "snippet": "        self.state = (\n            CognitiveStateManager()\n        )"
+        },
+        {
+          "pattern": "reflection",
+          "line": 14,
+          "snippet": "UNCERTAINTY\nREFLECTION\nRESPONSE"
+        },
+        {
+          "pattern": "reflection",
+          "line": 372,
+          "snippet": "        reasoning,\n        reflection,\n        concepts"
+        },
+        {
+          "pattern": "reflection",
+          "line": 403,
+          "snippet": "\n            if reflection[\n                \"needs_more_information\""
+        },
+        {
+          "pattern": "reflection",
+          "line": 545,
+          "snippet": "\n        reflection = self.reflect(\n            reasoning,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 557,
+          "snippet": "            reasoning,\n            reflection,\n            concepts"
+        },
+        {
+          "pattern": "reflection",
+          "line": 625,
+          "snippet": "\n            \"reflection\":\n                reflection,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 626,
+          "snippet": "            \"reflection\":\n                reflection,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 16,
+          "snippet": "RESPONSE\nLEARNING\nSELF-MODEL UPDATE"
+        },
+        {
+          "pattern": "learning",
+          "line": 412,
+          "snippet": "                    f\"the concepts {concepts}, but \"\n                    \"I need more evidence or learning \"\n                    \"before I can confidently answer.\""
+        },
+        {
+          "pattern": "learning",
+          "line": 562,
+          "snippet": "        self.state.update(\n            state=\"learning\"\n        )"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/semantic_orchestrator.py",
+      "matches": [
+        {
+          "pattern": "heartbeat",
+          "line": 1089,
+          "snippet": "\n    def heartbeat(self):\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nDigital Todd Semantic Cognitive Orchestrator v0.8\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 43,
+          "snippet": "\nfrom core.cognitive_state.manager import (\n    CognitiveStateManager"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 44,
+          "snippet": "from core.cognitive_state.manager import (\n    CognitiveStateManager\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 55,
+          "snippet": "\nfrom core.cognitive_os.workspace.cognitive_workspace import (\n    CognitiveWorkspace"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 55,
+          "snippet": "\nfrom core.cognitive_os.workspace.cognitive_workspace import (\n    CognitiveWorkspace"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 56,
+          "snippet": "from core.cognitive_os.workspace.cognitive_workspace import (\n    CognitiveWorkspace\n)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 60,
+          "snippet": "\nclass SemanticCognitiveOrchestrator:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 73,
+          "snippet": "        self.state = (\n            CognitiveStateManager()\n        )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 297,
+          "snippet": "                    description=(\n                        \"A cognitive system \"\n                        \"under development.\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 409,
+          "snippet": "            and (\n                \"cognitive system\"\n                in lower"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 411,
+          "snippet": "                in lower\n                or \"cognitive\"\n                in lower"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 426,
+          "snippet": "                        \"intended_capability\",\n                        \"cognitive system\"\n                    )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 515,
+          "snippet": "        workspace = (\n            CognitiveWorkspace(\n                cycle_id=cycle_id,"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 831,
+          "snippet": "                \"knowledge graph, persistent memory, \"\n                \"and cognitive workspace, but I do \"\n                \"not yet have enough structured \""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 869,
+          "snippet": "            \"I have processed your input and \"\n            \"updated my semantic cognitive workspace. \"\n            f\"I identified {len(workspace.entities)} \""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 938,
+          "snippet": "            in text.lower()\n            and \"cognitive system\"\n            in text.lower()"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 945,
+          "snippet": "                \"intended_to_be\",\n                \"cognitive system\",\n                confidence=0.9,"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 990,
+          "snippet": "        self.state.update(\n            state=\"cognitive_workspace\",\n            attention=text"
+        },
+        {
+          "pattern": "reflection",
+          "line": 22,
+          "snippet": "    ->\nREFLECTION\n    ->"
+        },
+        {
+          "pattern": "reflection",
+          "line": 663,
+          "snippet": "\n        reflection = {\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 695,
+          "snippet": "\n        workspace.reflection = reflection\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 695,
+          "snippet": "\n        workspace.reflection = reflection\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 697,
+          "snippet": "\n        return reflection\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 1006,
+          "snippet": "\n        reflection = (\n            self.reflect("
+        },
+        {
+          "pattern": "reflection",
+          "line": 1076,
+          "snippet": "\n            \"reflection\":\n                reflection,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 1077,
+          "snippet": "            \"reflection\":\n                reflection,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 26,
+          "snippet": "    ->\nLEARNING\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 435,
+          "snippet": "            in lower\n            or \"learning\"\n            in lower"
+        },
+        {
+          "pattern": "learning",
+          "line": 449,
+          "snippet": "                        \"goal\",\n                        \"learning\"\n                    )"
+        },
+        {
+          "pattern": "learning",
+          "line": 950,
+          "snippet": "\n        # Learning goal.\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 962,
+          "snippet": "                \"goal\",\n                \"learning\",\n                confidence=0.9,"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/state_machine.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nCognitive OS lifecycle state machine.\n\"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 10,
+          "snippet": "\nclass CognitiveMode(str, Enum):\n    IDLE = \"idle\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 25,
+          "snippet": "\nclass CognitiveStateMachine:\n    def __init__(self) -> None:"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 27,
+          "snippet": "    def __init__(self) -> None:\n        self._mode = CognitiveMode.IDLE\n        self._previous_mode: CognitiveMode | None = None"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 28,
+          "snippet": "        self._mode = CognitiveMode.IDLE\n        self._previous_mode: CognitiveMode | None = None\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 31,
+          "snippet": "    @property\n    def mode(self) -> CognitiveMode:\n        return self._mode"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 35,
+          "snippet": "    @property\n    def previous_mode(self) -> CognitiveMode | None:\n        return self._previous_mode"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 38,
+          "snippet": "\n    def transition(self, new_mode: CognitiveMode) -> dict[str, str | None]:\n        previous = self._mode"
+        },
+        {
+          "pattern": "learning",
+          "line": 19,
+          "snippet": "    VALIDATING = \"validating\"\n    LEARNING = \"learning\"\n    REFLECTING = \"reflecting\""
+        },
+        {
+          "pattern": "learning",
+          "line": 19,
+          "snippet": "    VALIDATING = \"validating\"\n    LEARNING = \"learning\"\n    REFLECTING = \"reflecting\""
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/status.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nHuman-readable Cognitive OS status.\n\"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 8,
+          "snippet": "from .health import health_snapshot\nfrom .kernel import CognitiveKernel\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 11,
+          "snippet": "\ndef format_status(kernel: CognitiveKernel) -> str:\n    health = health_snapshot(kernel)"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 17,
+          "snippet": "        \"DIGITAL TODD GENESIS\",\n        \"COGNITIVE OS STATUS\",\n        \"============================================================\","
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_os/workspace/cognitive_workspace.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nDigital Todd Cognitive Workspace\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 5,
+          "snippet": "Represents the temporary internal workspace\nof one cognitive cycle.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 26,
+          "snippet": "@dataclass\nclass CognitiveWorkspace:\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 18,
+          "snippet": "uncertainty\nreflection\n\"\"\""
+        },
+        {
+          "pattern": "reflection",
+          "line": 66,
+          "snippet": "\n    reflection: Dict[str, Any] = field(\n        default_factory=dict"
+        },
+        {
+          "pattern": "reflection",
+          "line": 157,
+          "snippet": "\n            \"reflection\":\n                self.reflection"
+        },
+        {
+          "pattern": "reflection",
+          "line": 158,
+          "snippet": "            \"reflection\":\n                self.reflection\n        }"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_state/__init__.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 1,
+          "snippet": "from .state import CognitiveState\nfrom .store import CognitiveStateStore"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "from .state import CognitiveState\nfrom .store import CognitiveStateStore\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 5,
+          "snippet": "__all__ = [\n    \"CognitiveState\",\n    \"CognitiveStateStore\","
+        },
+        {
+          "pattern": "cognitive",
+          "line": 6,
+          "snippet": "    \"CognitiveState\",\n    \"CognitiveStateStore\",\n]"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_state/manager.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nPersistent cognitive state manager.\n\"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 9,
+          "snippet": "\nclass CognitiveStateManager:\n"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_state/state.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 14,
+          "snippet": "@dataclass\nclass CognitiveState:\n"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_state/store.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 9,
+          "snippet": "\nfrom .state import CognitiveState\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 12,
+          "snippet": "\nclass CognitiveStateStore:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 18,
+          "snippet": "        storage_path: str =\n        \"data/cognitive_state/states.jsonl\"\n    ):"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 33,
+          "snippet": "        self,\n        state: CognitiveState\n    ):"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 54,
+          "snippet": "        self\n    ) -> List[CognitiveState]:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 80,
+          "snippet": "                results.append(\n                    CognitiveState(\n                        **data"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 91,
+          "snippet": "        subject: str\n    ) -> Optional[CognitiveState]:\n"
+        }
+      ]
+    },
+    {
+      "file": "core/cognitive_trace/trace.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nCognitive trace primitives.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 4,
+          "snippet": "\nA trace records the observable path of a cognitive cycle.\n\"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 16,
+          "snippet": "@dataclass\nclass CognitiveTrace:\n    trigger: str"
+        }
+      ]
+    },
+    {
+      "file": "core/communication/explanation_engine.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 22,
+          "snippet": "                    \"observations, knowledge, \"\n                    \"capabilities and previous learning.\"\n                )"
+        }
+      ]
+    },
+    {
+      "file": "core/conversation/conversation_manager.py",
+      "matches": [
+        {
+          "pattern": "conversation",
+          "line": 1,
+          "snippet": "from core.conversation.dialogue_memory import DialogueMemory\nfrom core.conversation.response_formatter import ResponseFormatter"
+        },
+        {
+          "pattern": "conversation",
+          "line": 2,
+          "snippet": "from core.conversation.dialogue_memory import DialogueMemory\nfrom core.conversation.response_formatter import ResponseFormatter\nfrom core.cognition.human_signal_extractor import HumanSignalExtractor"
+        },
+        {
+          "pattern": "conversation",
+          "line": 6,
+          "snippet": "\nclass ConversationManager:\n"
+        }
+      ]
+    },
+    {
+      "file": "core/data/priority_filter.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 15,
+          "snippet": "            \"error\",\n            \"learning\"\n"
+        }
+      ]
+    },
+    {
+      "file": "core/epistemic/__init__.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 2,
+          "snippet": "\"\"\"\nEpistemic Learning Loop for Digital Todd Genesis.\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 14,
+          "snippet": "- contradiction detection\n- learning updates\n- learning verification"
+        },
+        {
+          "pattern": "learning",
+          "line": 15,
+          "snippet": "- learning updates\n- learning verification\n"
+        }
+      ]
+    },
+    {
+      "file": "core/epistemic/learning.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 259,
+          "snippet": "\nclass LearningVerifier:\n    \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 261,
+          "snippet": "    \"\"\"\n    Verifies whether a learning event represents\n    meaningful epistemic improvement."
+        },
+        {
+          "pattern": "learning",
+          "line": 279,
+          "snippet": "@dataclass\nclass LearningEvent:\n    \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 291,
+          "snippet": "\n    learning_id: str = field(\n        default_factory=lambda: str(uuid.uuid4())"
+        },
+        {
+          "pattern": "learning",
+          "line": 315,
+          "snippet": "        Returns the change in confidence produced by\n        this learning event.\n        \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 322,
+          "snippet": "        \"\"\"\n        Mark this learning event as verified.\n        \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 329,
+          "snippet": "        return {\n            \"learning_id\": self.learning_id,\n            \"subject\": self.subject,"
+        },
+        {
+          "pattern": "learning",
+          "line": 329,
+          "snippet": "        return {\n            \"learning_id\": self.learning_id,\n            \"subject\": self.subject,"
+        },
+        {
+          "pattern": "learning",
+          "line": 346,
+          "snippet": "    Tracks assessments, gaps, inquiries,\n    evidence, and learning events.\n    \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 365,
+          "snippet": "\n    learning_events: list[LearningEvent] = field(\n        default_factory=list"
+        },
+        {
+          "pattern": "learning",
+          "line": 365,
+          "snippet": "\n    learning_events: list[LearningEvent] = field(\n        default_factory=list"
+        },
+        {
+          "pattern": "learning",
+          "line": 393,
+          "snippet": "\n    def add_learning_event(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 395,
+          "snippet": "        self,\n        event: LearningEvent,\n    ) -> None:"
+        },
+        {
+          "pattern": "learning",
+          "line": 397,
+          "snippet": "    ) -> None:\n        self.learning_events.append(event)\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 417,
+          "snippet": "            ],\n            \"learning_events\": [\n                item.to_dict()"
+        },
+        {
+          "pattern": "learning",
+          "line": 419,
+          "snippet": "                item.to_dict()\n                for item in self.learning_events\n            ],"
+        },
+        {
+          "pattern": "learning",
+          "line": 424,
+          "snippet": "\nclass EpistemicLearningLoop:\n    \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 445,
+          "snippet": "        self.contradiction_engine = ContradictionEngine()\n        self.verifier = LearningVerifier()\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 470,
+          "snippet": "        # arrived, the system must still process that evidence\n        # and create a new learning event.\n        #"
+        },
+        {
+          "pattern": "learning",
+          "line": 472,
+          "snippet": "        #\n        # Only return \"no_learning_required\" when BOTH:\n        #"
+        },
+        {
+          "pattern": "learning",
+          "line": 488,
+          "snippet": "            return {\n                \"status\": \"no_learning_required\",\n                \"assessment\": assessment.to_dict(),"
+        },
+        {
+          "pattern": "learning",
+          "line": 632,
+          "snippet": "\n        learning_event = LearningEvent(\n            subject=assessment.subject,"
+        },
+        {
+          "pattern": "learning",
+          "line": 632,
+          "snippet": "\n        learning_event = LearningEvent(\n            subject=assessment.subject,"
+        },
+        {
+          "pattern": "learning",
+          "line": 640,
+          "snippet": "\n        epistemic_state.add_learning_event(\n            learning_event"
+        },
+        {
+          "pattern": "learning",
+          "line": 641,
+          "snippet": "        epistemic_state.add_learning_event(\n            learning_event\n        )"
+        },
+        {
+          "pattern": "learning",
+          "line": 651,
+          "snippet": "        return {\n            \"status\": \"learning_cycle_complete\",\n            \"assessment\": assessment.to_dict(),"
+        },
+        {
+          "pattern": "learning",
+          "line": 660,
+          "snippet": "            ),\n            \"learning_event\": (\n                learning_event.to_dict()"
+        },
+        {
+          "pattern": "learning",
+          "line": 661,
+          "snippet": "            \"learning_event\": (\n                learning_event.to_dict()\n            ),"
+        }
+      ]
+    },
+    {
+      "file": "core/epistemic/loop.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 2,
+          "snippet": "\"\"\"\nGenesis Epistemic Learning Loop.\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 25,
+          "snippet": "    \u2193\nVERIFY LEARNING\n    \u2193"
+        },
+        {
+          "pattern": "learning",
+          "line": 59,
+          "snippet": "\nfrom core.epistemic.learning import (\n    LearningEvent,"
+        },
+        {
+          "pattern": "learning",
+          "line": 60,
+          "snippet": "from core.epistemic.learning import (\n    LearningEvent,\n)"
+        },
+        {
+          "pattern": "learning",
+          "line": 64,
+          "snippet": "from core.epistemic.verification import (\n    LearningVerifier,\n)"
+        },
+        {
+          "pattern": "learning",
+          "line": 69,
+          "snippet": "@dataclass\nclass EpistemicLearningLoop:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 78,
+          "snippet": "        self.prioritiser = InquiryPrioritiser()\n        self.verifier = LearningVerifier()\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 111,
+          "snippet": "\n        if assessment.requires_learning():\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 151,
+          "snippet": "        evidence: list[Evidence],\n    ) -> LearningEvent:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 153,
+          "snippet": "\n        return LearningEvent(\n            subject=subject,"
+        },
+        {
+          "pattern": "learning",
+          "line": 160,
+          "snippet": "\n    def verify_learning(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 163,
+          "snippet": "        baseline_error: float,\n        post_learning_error: float,\n        minimum_improvement: float = 0.05,"
+        },
+        {
+          "pattern": "learning",
+          "line": 169,
+          "snippet": "            baseline_error=baseline_error,\n            post_learning_error=post_learning_error,\n            minimum_improvement=minimum_improvement,"
+        },
+        {
+          "pattern": "learning",
+          "line": 169,
+          "snippet": "            baseline_error=baseline_error,\n            post_learning_error=post_learning_error,\n            minimum_improvement=minimum_improvement,"
+        }
+      ]
+    },
+    {
+      "file": "core/epistemic/state.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 51,
+          "snippet": "\n    def requires_learning(self) -> bool:\n        return self.state != EpistemicState.SUFFICIENT"
+        },
+        {
+          "pattern": "learning",
+          "line": 66,
+          "snippet": "            \"performance_error\": self.performance_error,\n            \"requires_learning\": self.requires_learning(),\n        }"
+        },
+        {
+          "pattern": "learning",
+          "line": 66,
+          "snippet": "            \"performance_error\": self.performance_error,\n            \"requires_learning\": self.requires_learning(),\n        }"
+        }
+      ]
+    },
+    {
+      "file": "core/epistemic/verification.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 2,
+          "snippet": "\"\"\"\nLearning verification.\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 4,
+          "snippet": "\nThe system does not consider learning successful merely because\nnew information was stored."
+        },
+        {
+          "pattern": "learning",
+          "line": 7,
+          "snippet": "\nLearning is successful when:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 12,
+          "snippet": "\nThe verifier compares baseline and post-learning error.\n\"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 22,
+          "snippet": "@dataclass\nclass LearningVerification:\n    baseline_error: float"
+        },
+        {
+          "pattern": "learning",
+          "line": 24,
+          "snippet": "    baseline_error: float\n    post_learning_error: float\n    improvement: float"
+        },
+        {
+          "pattern": "learning",
+          "line": 32,
+          "snippet": "            \"baseline_error\": self.baseline_error,\n            \"post_learning_error\": self.post_learning_error,\n            \"improvement\": self.improvement,"
+        },
+        {
+          "pattern": "learning",
+          "line": 32,
+          "snippet": "            \"baseline_error\": self.baseline_error,\n            \"post_learning_error\": self.post_learning_error,\n            \"improvement\": self.improvement,"
+        },
+        {
+          "pattern": "learning",
+          "line": 39,
+          "snippet": "\nclass LearningVerifier:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 44,
+          "snippet": "        baseline_error: float,\n        post_learning_error: float,\n        minimum_improvement: float = 0.05,"
+        },
+        {
+          "pattern": "learning",
+          "line": 46,
+          "snippet": "        minimum_improvement: float = 0.05,\n    ) -> LearningVerification:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 49,
+          "snippet": "        baseline = abs(baseline_error)\n        post = abs(post_learning_error)\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 60,
+          "snippet": "\n        return LearningVerification(\n            baseline_error=baseline,"
+        },
+        {
+          "pattern": "learning",
+          "line": 62,
+          "snippet": "            baseline_error=baseline,\n            post_learning_error=post,\n            improvement=improvement,"
+        }
+      ]
+    },
+    {
+      "file": "core/executive/planner.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 26,
+          "snippet": "\n                    \"store learning\"\n"
+        }
+      ]
+    },
+    {
+      "file": "core/genesis_state/__init__.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 8,
+          "snippet": "        ->\n    Cognitive State\n        ->"
+        },
+        {
+          "pattern": "learning",
+          "line": 12,
+          "snippet": "        ->\n    Learning Events\n        ->"
+        }
+      ]
+    },
+    {
+      "file": "core/genesis_state/genesis_state.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 24,
+          "snippet": "        instance identity\n        cognitive state\n        epistemic state"
+        },
+        {
+          "pattern": "learning",
+          "line": 26,
+          "snippet": "        epistemic state\n        learning history\n        state lineage"
+        },
+        {
+          "pattern": "learning",
+          "line": 37,
+          "snippet": "                            |\n                            +-- learning events\n    \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 73,
+          "snippet": "\n    learning_events: list[dict[str, Any]] = field(\n        default_factory=list"
+        },
+        {
+          "pattern": "learning",
+          "line": 125,
+          "snippet": "\n    def add_learning_event(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 130,
+          "snippet": "\n        self.learning_events.append(\n            dict(event)"
+        },
+        {
+          "pattern": "learning",
+          "line": 160,
+          "snippet": "            ),\n            \"learning_events\": [\n                dict(event)"
+        },
+        {
+          "pattern": "learning",
+          "line": 162,
+          "snippet": "                dict(event)\n                for event in self.learning_events\n            ],"
+        },
+        {
+          "pattern": "learning",
+          "line": 267,
+          "snippet": "            ),\n            learning_events=[\n                dict(event)"
+        },
+        {
+          "pattern": "learning",
+          "line": 270,
+          "snippet": "                for event in data.get(\n                    \"learning_events\",\n                    [],"
+        }
+      ]
+    },
+    {
+      "file": "core/genesis_state/transition.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 25,
+          "snippet": "        What caused the transition?\n        Was learning involved?\n    \"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 36,
+          "snippet": "\n    learning_ids: list[str] = field(\n        default_factory=list"
+        },
+        {
+          "pattern": "learning",
+          "line": 70,
+          "snippet": "\n            \"learning_ids\":\n                list(self.learning_ids),"
+        },
+        {
+          "pattern": "learning",
+          "line": 71,
+          "snippet": "            \"learning_ids\":\n                list(self.learning_ids),\n"
+        }
+      ]
+    },
+    {
+      "file": "core/identity/genesis_identity.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 65,
+          "snippet": "                \"Preserve knowledge, evidence, uncertainty, \"\n                \"identity and cognitive continuity.\",\n"
+        }
+      ]
+    },
+    {
+      "file": "core/knowledge_learning/learning_processor.py",
+      "matches": [
+        {
+          "pattern": "autonomous",
+          "line": 7,
+          "snippet": "\n    AUTONOMOUS EVOLUTION\n        ->"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 426,
+          "snippet": "        \"\"\"\n        Build a structured learning record from an autonomous\n        learning input and its retrieved evidence."
+        },
+        {
+          "pattern": "autonomous",
+          "line": 429,
+          "snippet": "\n        Knowledge gaps are supplied by the autonomous evolution\n        engine and preserved without regeneration."
+        },
+        {
+          "pattern": "autonomous",
+          "line": 515,
+          "snippet": "            \"source\":\n                \"autonomous_evolution\",\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 29,
+          "snippet": "\nThis layer prepares evidence for later cognitive reasoning,\nverification, contradiction detection, and knowledge-state updates."
+        },
+        {
+          "pattern": "cognitive",
+          "line": 488,
+          "snippet": "\n            else \"requires_cognitive_evaluation\"\n        )"
+        },
+        {
+          "pattern": "learning",
+          "line": 3,
+          "snippet": "Digital Todd Genesis\nKnowledge Learning Processor v1.0\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 9,
+          "snippet": "        ->\n    LEARNING INPUT\n        ->"
+        },
+        {
+          "pattern": "learning",
+          "line": 15,
+          "snippet": "        ->\n    LEARNING RECORD\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 27,
+          "snippet": "- Evaluation status\n- Learning trace\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 39,
+          "snippet": "\nclass KnowledgeLearningProcessor:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 43,
+          "snippet": "        self,\n        learning_log_path: str = (\n            \"data/knowledge_learning/\""
+        },
+        {
+          "pattern": "learning",
+          "line": 44,
+          "snippet": "        learning_log_path: str = (\n            \"data/knowledge_learning/\"\n            \"learning_records.jsonl\""
+        },
+        {
+          "pattern": "learning",
+          "line": 45,
+          "snippet": "            \"data/knowledge_learning/\"\n            \"learning_records.jsonl\"\n        )"
+        },
+        {
+          "pattern": "learning",
+          "line": 49,
+          "snippet": "\n        self.learning_log_path = Path(\n            learning_log_path"
+        },
+        {
+          "pattern": "learning",
+          "line": 50,
+          "snippet": "        self.learning_log_path = Path(\n            learning_log_path\n        )"
+        },
+        {
+          "pattern": "learning",
+          "line": 53,
+          "snippet": "\n        self.learning_log_path.parent.mkdir(\n            parents=True,"
+        },
+        {
+          "pattern": "learning",
+          "line": 58,
+          "snippet": "\n        self.total_learning_records = 0\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 79,
+          "snippet": "\n        with self.learning_log_path.open(\n            \"a\","
+        },
+        {
+          "pattern": "learning",
+          "line": 420,
+          "snippet": "\n    def build_learning_record(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 422,
+          "snippet": "        self,\n        learning_input: Dict[str, Any],\n        evidence_items: List[Dict[str, Any]]"
+        },
+        {
+          "pattern": "learning",
+          "line": 426,
+          "snippet": "        \"\"\"\n        Build a structured learning record from an autonomous\n        learning input and its retrieved evidence."
+        },
+        {
+          "pattern": "learning",
+          "line": 427,
+          "snippet": "        Build a structured learning record from an autonomous\n        learning input and its retrieved evidence.\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 443,
+          "snippet": "        knowledge_gaps = (\n            learning_input.get(\n                \"knowledge_gaps\","
+        },
+        {
+          "pattern": "learning",
+          "line": 491,
+          "snippet": "\n        learning_state = (\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 493,
+          "snippet": "\n            \"verified_learning\"\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 505,
+          "snippet": "\n            \"learning_record_id\":\n                ("
+        },
+        {
+          "pattern": "learning",
+          "line": 507,
+          "snippet": "                (\n                    \"learning-\"\n                    f\"{datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S%f')}\""
+        },
+        {
+          "pattern": "learning",
+          "line": 518,
+          "snippet": "            \"document_id\":\n                learning_input.get(\n                    \"document_id\""
+        },
+        {
+          "pattern": "learning",
+          "line": 523,
+          "snippet": "            \"filename\":\n                learning_input.get(\n                    \"filename\""
+        },
+        {
+          "pattern": "learning",
+          "line": 528,
+          "snippet": "            \"concepts\":\n                learning_input.get(\n                    \"concepts\","
+        },
+        {
+          "pattern": "learning",
+          "line": 534,
+          "snippet": "            \"content_length\":\n                learning_input.get(\n                    \"content_length\","
+        },
+        {
+          "pattern": "learning",
+          "line": 590,
+          "snippet": "\n            \"learning_state\":\n                learning_state"
+        },
+        {
+          "pattern": "learning",
+          "line": 591,
+          "snippet": "            \"learning_state\":\n                learning_state\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 598,
+          "snippet": "\n    def process_learning_input(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 600,
+          "snippet": "        self,\n        learning_input: Dict[str, Any],\n        evidence_items: List[Dict[str, Any]]"
+        },
+        {
+          "pattern": "learning",
+          "line": 605,
+          "snippet": "        record = (\n            self.build_learning_record(\n                learning_input,"
+        },
+        {
+          "pattern": "learning",
+          "line": 606,
+          "snippet": "            self.build_learning_record(\n                learning_input,\n                evidence_items"
+        },
+        {
+          "pattern": "learning",
+          "line": 615,
+          "snippet": "\n        self.total_learning_records += 1\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 652,
+          "snippet": "\n            \"total_learning_records\":\n                self.total_learning_records,"
+        },
+        {
+          "pattern": "learning",
+          "line": 653,
+          "snippet": "            \"total_learning_records\":\n                self.total_learning_records,\n"
+        }
+      ]
+    },
+    {
+      "file": "core/knowledge_learning/verification_engine.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 7,
+          "snippet": "\n    LEARNING RECORD\n        ->"
+        },
+        {
+          "pattern": "learning",
+          "line": 23,
+          "snippet": "It produces a separate verification record so the original\nlearning record remains immutable and auditable.\n\"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 40,
+          "snippet": "        verification_log_path: str = (\n            \"data/knowledge_learning/\"\n            \"verification_records.jsonl\""
+        },
+        {
+          "pattern": "learning",
+          "line": 290,
+          "snippet": "                    \"explicitly contradict the \"\n                    \"learning material.\"\n                )"
+        },
+        {
+          "pattern": "learning",
+          "line": 367,
+          "snippet": "\n    def verify_learning_record(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 369,
+          "snippet": "        self,\n        learning_record: Dict[str, Any]\n    ):"
+        },
+        {
+          "pattern": "learning",
+          "line": 373,
+          "snippet": "        knowledge_gaps = (\n            learning_record.get(\n                \"knowledge_gaps\","
+        },
+        {
+          "pattern": "learning",
+          "line": 380,
+          "snippet": "        evidence_items = (\n            learning_record.get(\n                \"evidence\","
+        },
+        {
+          "pattern": "learning",
+          "line": 425,
+          "snippet": "\n            \"learning_record_id\":\n                learning_record.get("
+        },
+        {
+          "pattern": "learning",
+          "line": 426,
+          "snippet": "            \"learning_record_id\":\n                learning_record.get(\n                    \"learning_record_id\""
+        },
+        {
+          "pattern": "learning",
+          "line": 427,
+          "snippet": "                learning_record.get(\n                    \"learning_record_id\"\n                ),"
+        },
+        {
+          "pattern": "learning",
+          "line": 431,
+          "snippet": "            \"document_id\":\n                learning_record.get(\n                    \"document_id\""
+        },
+        {
+          "pattern": "learning",
+          "line": 436,
+          "snippet": "            \"filename\":\n                learning_record.get(\n                    \"filename\""
+        },
+        {
+          "pattern": "learning",
+          "line": 441,
+          "snippet": "            \"previous_knowledge_state\":\n                learning_record.get(\n                    \"knowledge_state\""
+        }
+      ]
+    },
+    {
+      "file": "core/knowledge_library/document_ingestor.py",
+      "matches": [
+        {
+          "pattern": "autonomous",
+          "line": 17,
+          "snippet": "It prepares trustworthy source material for the\nautonomous evolution system.\n\"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 15,
+          "snippet": "\nThis layer does not yet perform semantic learning.\nIt prepares trustworthy source material for the"
+        }
+      ]
+    },
+    {
+      "file": "core/knowledge_library/library_index.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 17,
+          "snippet": "It provides source material and provenance for later\nreasoning, grounding, learning, and self-correction.\n\"\"\""
+        }
+      ]
+    },
+    {
+      "file": "core/knowledge_library/library_runtime.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 25,
+          "snippet": "This layer does not treat retrieved information as automatically true.\nRetrieved information becomes evidence for the cognitive system to evaluate.\n\"\"\""
+        },
+        {
+          "pattern": "learning",
+          "line": 13,
+          "snippet": "        ->\n    LEARNING INPUT\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 21,
+          "snippet": "- Preserve provenance\n- Track learning cycles\n- Provide runtime statistics"
+        },
+        {
+          "pattern": "learning",
+          "line": 81,
+          "snippet": "\n        self.learning_cycles = 0\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 200,
+          "snippet": "\n        self.learning_cycles += 1\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 205,
+          "snippet": "            \"cycle\":\n                self.learning_cycles,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 279,
+          "snippet": "\n    def retrieve_for_learning(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 292,
+          "snippet": "\n        learning_inputs = []\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 296,
+          "snippet": "\n            learning_inputs.append({\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 339,
+          "snippet": "\n        return learning_inputs\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 375,
+          "snippet": "\n            \"learning_cycles\":\n                self.learning_cycles,"
+        },
+        {
+          "pattern": "learning",
+          "line": 376,
+          "snippet": "            \"learning_cycles\":\n                self.learning_cycles,\n"
+        }
+      ]
+    },
+    {
+      "file": "core/learning/adaptive_learning.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 6,
+          "snippet": "\n- learning from cognitive cycles\n- updating concept confidence"
+        },
+        {
+          "pattern": "learning",
+          "line": 2,
+          "snippet": "\"\"\"\nDigital Todd Adaptive Learning Engine v1.0\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 6,
+          "snippet": "\n- learning from cognitive cycles\n- updating concept confidence"
+        },
+        {
+          "pattern": "learning",
+          "line": 12,
+          "snippet": "- detecting knowledge improvement\n- preserving learning history\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 24,
+          "snippet": "\nclass AdaptiveLearningEngine:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 28,
+          "snippet": "        self,\n        path: str = \"data/learning/learning_state.json\"\n    ):"
+        },
+        {
+          "pattern": "learning",
+          "line": 28,
+          "snippet": "        self,\n        path: str = \"data/learning/learning_state.json\"\n    ):"
+        },
+        {
+          "pattern": "learning",
+          "line": 50,
+          "snippet": "\n            \"learning_cycles\": 0,\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 62,
+          "snippet": "\n            \"learning_history\": [],\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 68,
+          "snippet": "\n            \"concept_learning\": {}\n        }"
+        },
+        {
+          "pattern": "learning",
+          "line": 125,
+          "snippet": "\n    def record_learning_cycle(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 134,
+          "snippet": "        self.state[\n            \"learning_cycles\"\n        ] += 1"
+        },
+        {
+          "pattern": "learning",
+          "line": 156,
+          "snippet": "        self.state[\n            \"learning_history\"\n        ].append("
+        },
+        {
+          "pattern": "learning",
+          "line": 165,
+          "snippet": "        self.state[\n            \"learning_history\"\n        ] = self.state["
+        },
+        {
+          "pattern": "learning",
+          "line": 167,
+          "snippet": "        ] = self.state[\n            \"learning_history\"\n        ][-1000:]"
+        },
+        {
+          "pattern": "learning",
+          "line": 199,
+          "snippet": "            self.state[\n                \"concept_learning\"\n            ]"
+        },
+        {
+          "pattern": "learning",
+          "line": 463,
+          "snippet": "\n    def get_learning_accuracy(self):\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 495,
+          "snippet": "\n            \"learning_cycles\":\n                self.state["
+        },
+        {
+          "pattern": "learning",
+          "line": 497,
+          "snippet": "                self.state[\n                    \"learning_cycles\"\n                ],"
+        },
+        {
+          "pattern": "learning",
+          "line": 526,
+          "snippet": "            \"prediction_accuracy\":\n                self.get_learning_accuracy(),\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 547,
+          "snippet": "                    self.state[\n                        \"concept_learning\"\n                    ]"
+        }
+      ]
+    },
+    {
+      "file": "core/memory/persistent_memory.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 7,
+          "snippet": "- semantic knowledge\n- cognitive traces\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 44,
+          "snippet": "            self.base_path\n            / \"cognitive_traces.jsonl\"\n        )"
+        }
+      ]
+    },
+    {
+      "file": "core/metacognition/monitor.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 2,
+          "snippet": "\"\"\"\nDigital Todd Metacognitive Monitor\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 16,
+          "snippet": "- epistemic state\n- cognitive state\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 22,
+          "snippet": "\n1. A CognitiveWorkspace object\n2. A serialized workspace dictionary"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 31,
+          "snippet": "\n    cognitive_state\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 33,
+          "snippet": "\nThis prevents newer metacognitive capabilities from\nbreaking existing cognitive subsystems."
+        },
+        {
+          "pattern": "cognitive",
+          "line": 34,
+          "snippet": "This prevents newer metacognitive capabilities from\nbreaking existing cognitive subsystems.\n\"\"\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 40,
+          "snippet": "\nclass MetacognitiveMonitor:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 97,
+          "snippet": "\n    def _determine_cognitive_state(\n        self,"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 107,
+          "snippet": "        \"\"\"\n        Determine the broader cognitive state.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 116,
+          "snippet": "\n        cognitive_state answers:\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 119,
+          "snippet": "            What is the system's current\n            cognitive condition?\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 273,
+          "snippet": "\n        cognitive_state = (\n            self._determine_cognitive_state("
+        },
+        {
+          "pattern": "cognitive",
+          "line": 274,
+          "snippet": "        cognitive_state = (\n            self._determine_cognitive_state(\n                confidence,"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 326,
+          "snippet": "\n            \"cognitive_state\":\n                cognitive_state,"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 327,
+          "snippet": "            \"cognitive_state\":\n                cognitive_state,\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 347,
+          "snippet": "            # This is intentionally derived from the\n            # cognitive state rather than stored separately,\n            # preventing duplicate state from drifting."
+        },
+        {
+          "pattern": "cognitive",
+          "line": 352,
+          "snippet": "                (\n                    cognitive_state\n                    in ["
+        },
+        {
+          "pattern": "learning",
+          "line": 14,
+          "snippet": "- unresolved questions\n- learning state\n- epistemic state"
+        },
+        {
+          "pattern": "learning",
+          "line": 29,
+          "snippet": "\nand the historical adaptive-learning API:\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 172,
+          "snippet": "        workspace,\n        learning_statistics=None\n    ):"
+        },
+        {
+          "pattern": "learning",
+          "line": 324,
+          "snippet": "            # Backward-compatible adaptive\n            # learning classification.\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 335,
+          "snippet": "\n            # Backward-compatible adaptive-learning\n            # signal."
+        },
+        {
+          "pattern": "learning",
+          "line": 338,
+          "snippet": "            #\n            # Learning is required when the system:\n            #"
+        },
+        {
+          "pattern": "learning",
+          "line": 350,
+          "snippet": "\n            \"requires_learning\":\n                ("
+        },
+        {
+          "pattern": "learning",
+          "line": 362,
+          "snippet": "\n            \"learning_statistics\":\n                learning_statistics"
+        },
+        {
+          "pattern": "learning",
+          "line": 363,
+          "snippet": "            \"learning_statistics\":\n                learning_statistics\n                or {}"
+        }
+      ]
+    },
+    {
+      "file": "core/reality/confidence_calibrator.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 19,
+          "snippet": "        ledger,\n        learning_rate=0.5\n    ):"
+        },
+        {
+          "pattern": "learning",
+          "line": 23,
+          "snippet": "        self.ledger = ledger\n        self.learning_rate = learning_rate\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 23,
+          "snippet": "        self.ledger = ledger\n        self.learning_rate = learning_rate\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 39,
+          "snippet": "            gap\n            * self.learning_rate\n        )"
+        }
+      ]
+    },
+    {
+      "file": "core/reality/prediction_evaluator.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 30,
+          "snippet": "            \"accuracy\",\n            \"learning\"\n        ]"
+        }
+      ]
+    },
+    {
+      "file": "core/reasoning/grounded_reasoning.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 4,
+          "snippet": "\nAnswers the core metacognitive questions:\n"
+        }
+      ]
+    },
+    {
+      "file": "core/reflection/adaptation_engine.py",
+      "matches": [
+        {
+          "pattern": "reflection",
+          "line": 12,
+          "snippet": "        self,\n        reflection\n    ):"
+        },
+        {
+          "pattern": "reflection",
+          "line": 16,
+          "snippet": "        self.adaptations.append(\n            reflection\n        )"
+        }
+      ]
+    },
+    {
+      "file": "core/reflection/reflection_engine.py",
+      "matches": [
+        {
+          "pattern": "reflection",
+          "line": 1,
+          "snippet": "class ReflectionEngine:\n"
+        }
+      ]
+    },
+    {
+      "file": "core/reflection/reflection_manager.py",
+      "matches": [
+        {
+          "pattern": "reflection",
+          "line": 1,
+          "snippet": "from core.reflection.error_detector import ErrorDetector\nfrom core.reflection.reflection_engine import ReflectionEngine"
+        },
+        {
+          "pattern": "reflection",
+          "line": 2,
+          "snippet": "from core.reflection.error_detector import ErrorDetector\nfrom core.reflection.reflection_engine import ReflectionEngine\nfrom core.reflection.adaptation_engine import AdaptationEngine"
+        },
+        {
+          "pattern": "reflection",
+          "line": 2,
+          "snippet": "from core.reflection.error_detector import ErrorDetector\nfrom core.reflection.reflection_engine import ReflectionEngine\nfrom core.reflection.adaptation_engine import AdaptationEngine"
+        },
+        {
+          "pattern": "reflection",
+          "line": 2,
+          "snippet": "from core.reflection.error_detector import ErrorDetector\nfrom core.reflection.reflection_engine import ReflectionEngine\nfrom core.reflection.adaptation_engine import AdaptationEngine"
+        },
+        {
+          "pattern": "reflection",
+          "line": 3,
+          "snippet": "from core.reflection.reflection_engine import ReflectionEngine\nfrom core.reflection.adaptation_engine import AdaptationEngine\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 7,
+          "snippet": "\nclass ReflectionManager:\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 14,
+          "snippet": "\n        self.reflector = ReflectionEngine()\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 32,
+          "snippet": "\n        reflection = self.reflector.reflect(\n            error"
+        },
+        {
+          "pattern": "reflection",
+          "line": 38,
+          "snippet": "        adaptation = self.adapter.update(\n            reflection\n        )"
+        },
+        {
+          "pattern": "reflection",
+          "line": 44,
+          "snippet": "\n            \"reflection\":\n                reflection,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 45,
+          "snippet": "            \"reflection\":\n                reflection,\n"
+        }
+      ]
+    },
+    {
+      "file": "core/runtime/autonomous_loop.py",
+      "matches": [
+        {
+          "pattern": "autonomous",
+          "line": 6,
+          "snippet": "\nclass AutonomousLoop:\n"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 1,
+          "snippet": "from core.runtime.heartbeat import Heartbeat\nfrom core.runtime.cycle_manager import CycleManager"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 1,
+          "snippet": "from core.runtime.heartbeat import Heartbeat\nfrom core.runtime.cycle_manager import CycleManager"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 14,
+          "snippet": "\n        self.heartbeat = Heartbeat()\n"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 14,
+          "snippet": "\n        self.heartbeat = Heartbeat()\n"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 33,
+          "snippet": "\n            pulse = self.heartbeat.pulse()\n"
+        },
+        {
+          "pattern": "heartbeat",
+          "line": 44,
+          "snippet": "                {\n                    \"heartbeat\":\n                        pulse,"
+        }
+      ]
+    },
+    {
+      "file": "core/runtime/heartbeat.py",
+      "matches": [
+        {
+          "pattern": "heartbeat",
+          "line": 4,
+          "snippet": "\nclass Heartbeat:\n"
+        }
+      ]
+    },
+    {
+      "file": "core/self_correction/correction_engine.py",
+      "matches": [
+        {
+          "pattern": "learning",
+          "line": 12,
+          "snippet": "The engine does not erase history.\nCorrections become part of the learning history.\n\"\"\""
+        }
+      ]
+    },
+    {
+      "file": "core/self_model/identity.py",
+      "matches": [
+        {
+          "pattern": "autonomous",
+          "line": 15,
+          "snippet": "            \"purpose\":\n                \"Build autonomous intelligence\",\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 18,
+          "snippet": "            \"role\":\n                \"Cognitive architecture\"\n"
+        }
+      ]
+    },
+    {
+      "file": "core/self_model/persistent_self_model.py",
+      "matches": [
+        {
+          "pattern": "reflection",
+          "line": 56,
+          "snippet": "                    \"reasoning\",\n                    \"reflection\",\n                    \"learning\","
+        },
+        {
+          "pattern": "learning",
+          "line": 57,
+          "snippet": "                    \"reflection\",\n                    \"learning\",\n                    \"self_monitoring\","
+        }
+      ]
+    },
+    {
+      "file": "core/system/system_manager.py",
+      "matches": [
+        {
+          "pattern": "EventBus\\s*\\(",
+          "line": 15,
+          "snippet": "\n        self.events = EventBus()\n"
+        },
+        {
+          "pattern": "ModuleRegistry\\s*\\(",
+          "line": 13,
+          "snippet": "\n        self.registry = ModuleRegistry()\n"
+        },
+        {
+          "pattern": "event_bus",
+          "line": 4,
+          "snippet": "from core.system.module_registry import ModuleRegistry\nfrom core.system.event_bus import EventBus\n"
+        },
+        {
+          "pattern": "module_registry",
+          "line": 3,
+          "snippet": "\nfrom core.system.module_registry import ModuleRegistry\nfrom core.system.event_bus import EventBus"
+        }
+      ]
+    },
+    {
+      "file": "core/todd/todd_core.py",
+      "matches": [
+        {
+          "pattern": "CapabilityRouter\\s*\\(",
+          "line": 37,
+          "snippet": "\n        self.router = CapabilityRouter()\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 18,
+          "snippet": "from core.agents.coordinator import Coordinator\nfrom core.runtime.autonomous_loop import AutonomousLoop\nfrom core.cognition.cognitive_loop import CognitiveLoop"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 18,
+          "snippet": "from core.agents.coordinator import Coordinator\nfrom core.runtime.autonomous_loop import AutonomousLoop\nfrom core.cognition.cognitive_loop import CognitiveLoop"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 59,
+          "snippet": "\n        self.runtime = AutonomousLoop(self)\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 361,
+          "snippet": "\n    def run_autonomous(\n        self,"
+        },
+        {
+          "pattern": "capability_router",
+          "line": 7,
+          "snippet": "from core.system.system_manager import SystemManager\nfrom core.router.capability_router import CapabilityRouter\nfrom core.executive.executive_engine import ExecutiveEngine"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 19,
+          "snippet": "from core.runtime.autonomous_loop import AutonomousLoop\nfrom core.cognition.cognitive_loop import CognitiveLoop\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 19,
+          "snippet": "from core.runtime.autonomous_loop import AutonomousLoop\nfrom core.cognition.cognitive_loop import CognitiveLoop\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 61,
+          "snippet": "\n        self.cognition = CognitiveLoop(\n            self.memory,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 15,
+          "snippet": "from core.world_model.world_model import WorldModel\nfrom core.reflection.reflection_manager import ReflectionManager\nfrom core.communication.communication_manager import CommunicationManager"
+        },
+        {
+          "pattern": "reflection",
+          "line": 15,
+          "snippet": "from core.world_model.world_model import WorldModel\nfrom core.reflection.reflection_manager import ReflectionManager\nfrom core.communication.communication_manager import CommunicationManager"
+        },
+        {
+          "pattern": "reflection",
+          "line": 15,
+          "snippet": "from core.world_model.world_model import WorldModel\nfrom core.reflection.reflection_manager import ReflectionManager\nfrom core.communication.communication_manager import CommunicationManager"
+        },
+        {
+          "pattern": "reflection",
+          "line": 53,
+          "snippet": "\n        self.reflection = ReflectionManager()\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 53,
+          "snippet": "\n        self.reflection = ReflectionManager()\n"
+        },
+        {
+          "pattern": "reflection",
+          "line": 307,
+          "snippet": "\n        return self.reflection.process(\n            prediction,"
+        },
+        {
+          "pattern": "learning",
+          "line": 9,
+          "snippet": "from core.executive.executive_engine import ExecutiveEngine\nfrom core.learning.action_engine import ActionEngine\nfrom core.learning.evaluator import Evaluator"
+        },
+        {
+          "pattern": "learning",
+          "line": 10,
+          "snippet": "from core.learning.action_engine import ActionEngine\nfrom core.learning.evaluator import Evaluator\nfrom core.learning.improvement_engine import ImprovementEngine"
+        },
+        {
+          "pattern": "learning",
+          "line": 11,
+          "snippet": "from core.learning.evaluator import Evaluator\nfrom core.learning.improvement_engine import ImprovementEngine\nfrom core.self_model.self_model import SelfModel"
+        },
+        {
+          "pattern": "learning",
+          "line": 239,
+          "snippet": "\n            learning = self.improvement.learn(\n                evaluation"
+        },
+        {
+          "pattern": "learning",
+          "line": 253,
+          "snippet": "\n                    \"learning\":\n                        learning"
+        },
+        {
+          "pattern": "learning",
+          "line": 254,
+          "snippet": "                    \"learning\":\n                        learning\n"
+        }
+      ]
+    },
+    {
+      "file": "digital_todd/__main__.py",
+      "matches": [
+        {
+          "pattern": "DigitalTodd\\s*\\(",
+          "line": 6,
+          "snippet": "\n    digital_todd = DigitalTodd(\n        ticker=\"GC=F\","
+        },
+        {
+          "pattern": "learning",
+          "line": 39,
+          "snippet": "    print()\n    print(\"TEST 3 \u2014 LEARNING\")\n    print("
+        }
+      ]
+    },
+    {
+      "file": "digital_todd/core/conversation_engine.py",
+      "matches": [
+        {
+          "pattern": "conversation",
+          "line": 10,
+          "snippet": "\nclass ConversationEngine:\n    \"\"\""
+        },
+        {
+          "pattern": "conversation",
+          "line": 12,
+          "snippet": "    \"\"\"\n    Conversation orchestration layer.\n"
+        },
+        {
+          "pattern": "conversation",
+          "line": 17,
+          "snippet": "        - retrieve relevant memory\n        - preserve conversation history\n        - identify missing information"
+        },
+        {
+          "pattern": "conversation",
+          "line": 110,
+          "snippet": "        return {\n            \"recent_conversations\": (\n                self.memory.recent_conversations("
+        },
+        {
+          "pattern": "conversation",
+          "line": 111,
+          "snippet": "            \"recent_conversations\": (\n                self.memory.recent_conversations(\n                    limit"
+        },
+        {
+          "pattern": "conversation",
+          "line": 139,
+          "snippet": "\n        return self.memory.remember_conversation(\n            user_message=user_message,"
+        },
+        {
+          "pattern": "learning",
+          "line": 70,
+          "snippet": "\n        learning_terms = (\n            \"learn\","
+        },
+        {
+          "pattern": "learning",
+          "line": 72,
+          "snippet": "            \"learn\",\n            \"learning\",\n            \"improve\","
+        },
+        {
+          "pattern": "learning",
+          "line": 92,
+          "snippet": "            term in text\n            for term in learning_terms\n        ):"
+        },
+        {
+          "pattern": "learning",
+          "line": 94,
+          "snippet": "        ):\n            intent = \"learning\"\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 123,
+          "snippet": "            ),\n            \"recent_learning\": (\n                self.memory.recent_learning("
+        },
+        {
+          "pattern": "learning",
+          "line": 124,
+          "snippet": "            \"recent_learning\": (\n                self.memory.recent_learning(\n                    limit"
+        }
+      ]
+    },
+    {
+      "file": "digital_todd/core/digital_todd.py",
+      "matches": [
+        {
+          "pattern": "ConversationEngine\\s*\\(",
+          "line": 66,
+          "snippet": "\n        self.conversation = ConversationEngine(\n            memory=self.memory,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 6,
+          "snippet": "\nfrom digital_todd.core.conversation_engine import (\n    ConversationEngine,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 7,
+          "snippet": "from digital_todd.core.conversation_engine import (\n    ConversationEngine,\n)"
+        },
+        {
+          "pattern": "conversation",
+          "line": 25,
+          "snippet": "    Digital Todd owns:\n        - conversation\n        - memory"
+        },
+        {
+          "pattern": "conversation",
+          "line": 66,
+          "snippet": "\n        self.conversation = ConversationEngine(\n            memory=self.memory,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 66,
+          "snippet": "\n        self.conversation = ConversationEngine(\n            memory=self.memory,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 92,
+          "snippet": "\n        self.conversation_count = 0\n"
+        },
+        {
+          "pattern": "conversation",
+          "line": 141,
+          "snippet": "\n        self.conversation_count += 1\n"
+        },
+        {
+          "pattern": "conversation",
+          "line": 268,
+          "snippet": "\n        self.conversation_count += 1\n"
+        },
+        {
+          "pattern": "conversation",
+          "line": 271,
+          "snippet": "        classification = (\n            self.conversation.classify(\n                message"
+        },
+        {
+          "pattern": "conversation",
+          "line": 277,
+          "snippet": "        context = (\n            self.conversation.context()\n        )"
+        },
+        {
+          "pattern": "conversation",
+          "line": 324,
+          "snippet": "\n            self.conversation.remember(\n                user_message=message,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 356,
+          "snippet": "                f\"I currently have recorded \"\n                f\"{summary['conversation_count']} \"\n                \"conversation memories, \""
+        },
+        {
+          "pattern": "conversation",
+          "line": 357,
+          "snippet": "                f\"{summary['conversation_count']} \"\n                \"conversation memories, \"\n                f\"{summary['decision_count']} \""
+        },
+        {
+          "pattern": "conversation",
+          "line": 364,
+          "snippet": "\n            self.conversation.remember(\n                user_message=message,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 393,
+          "snippet": "                \"I currently record learning observations \"\n                \"separately from conversation history.\"\n            )"
+        },
+        {
+          "pattern": "conversation",
+          "line": 400,
+          "snippet": "                evidence={\n                    \"source\": \"conversation\",\n                },"
+        },
+        {
+          "pattern": "conversation",
+          "line": 404,
+          "snippet": "\n            self.conversation.remember(\n                user_message=message,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 434,
+          "snippet": "\n        self.conversation.remember(\n            user_message=message,"
+        },
+        {
+          "pattern": "learning",
+          "line": 360,
+          "snippet": "                \"decision memories, and \"\n                f\"{summary['learning_count']} \"\n                \"learning observations.\""
+        },
+        {
+          "pattern": "learning",
+          "line": 361,
+          "snippet": "                f\"{summary['learning_count']} \"\n                \"learning observations.\"\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 382,
+          "snippet": "        # ---------------------------------------------------------\n        # LEARNING\n        # ---------------------------------------------------------"
+        },
+        {
+          "pattern": "learning",
+          "line": 385,
+          "snippet": "\n        if intent == \"learning\":\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 388,
+          "snippet": "            response = (\n                \"I'm building a persistent learning layer \"\n                \"so I can improve my understanding of your \""
+        },
+        {
+          "pattern": "learning",
+          "line": 392,
+          "snippet": "                \"and project history over time. \"\n                \"I currently record learning observations \"\n                \"separately from conversation history.\""
+        },
+        {
+          "pattern": "learning",
+          "line": 396,
+          "snippet": "\n            self.memory.remember_learning(\n                observation=message,"
+        },
+        {
+          "pattern": "learning",
+          "line": 398,
+          "snippet": "                observation=message,\n                category=\"user_learning_request\",\n                evidence={"
+        }
+      ]
+    },
+    {
+      "file": "digital_todd/memory/memory_manager.py",
+      "matches": [
+        {
+          "pattern": "conversation",
+          "line": 16,
+          "snippet": "    Memory is deliberately separated by type so that:\n        - conversation history\n        - decisions"
+        },
+        {
+          "pattern": "conversation",
+          "line": 40,
+          "snippet": "    # ---------------------------------------------------------\n    # CONVERSATION MEMORY\n    # ---------------------------------------------------------"
+        },
+        {
+          "pattern": "conversation",
+          "line": 43,
+          "snippet": "\n    def remember_conversation(\n        self,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 58,
+          "snippet": "        self.storage.append(\n            \"conversation_memory\",\n            record,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 64,
+          "snippet": "\n    def recent_conversations(\n        self,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 70,
+          "snippet": "        records = self.storage.load(\n            \"conversation_memory\",\n            default=[],"
+        },
+        {
+          "pattern": "conversation",
+          "line": 125,
+          "snippet": "        value: Any,\n        source: str = \"conversation\",\n    ) -> Dict[str, Any]:"
+        },
+        {
+          "pattern": "conversation",
+          "line": 262,
+          "snippet": "\n        conversations = self.storage.load(\n            \"conversation_memory\","
+        },
+        {
+          "pattern": "conversation",
+          "line": 263,
+          "snippet": "        conversations = self.storage.load(\n            \"conversation_memory\",\n            default=[],"
+        },
+        {
+          "pattern": "conversation",
+          "line": 288,
+          "snippet": "        return {\n            \"conversation_count\": len(\n                conversations"
+        },
+        {
+          "pattern": "conversation",
+          "line": 289,
+          "snippet": "            \"conversation_count\": len(\n                conversations\n            ) if isinstance("
+        },
+        {
+          "pattern": "conversation",
+          "line": 291,
+          "snippet": "            ) if isinstance(\n                conversations,\n                list,"
+        },
+        {
+          "pattern": "learning",
+          "line": 20,
+          "snippet": "        - communication style\n        - learning observations\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 217,
+          "snippet": "    # ---------------------------------------------------------\n    # LEARNING MEMORY\n    # ---------------------------------------------------------"
+        },
+        {
+          "pattern": "learning",
+          "line": 220,
+          "snippet": "\n    def remember_learning(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 235,
+          "snippet": "        self.storage.append(\n            \"learning_memory\",\n            record,"
+        },
+        {
+          "pattern": "learning",
+          "line": 241,
+          "snippet": "\n    def recent_learning(\n        self,"
+        },
+        {
+          "pattern": "learning",
+          "line": 247,
+          "snippet": "        records = self.storage.load(\n            \"learning_memory\",\n            default=[],"
+        },
+        {
+          "pattern": "learning",
+          "line": 277,
+          "snippet": "\n        learning = self.storage.load(\n            \"learning_memory\","
+        },
+        {
+          "pattern": "learning",
+          "line": 278,
+          "snippet": "        learning = self.storage.load(\n            \"learning_memory\",\n            default=[],"
+        },
+        {
+          "pattern": "learning",
+          "line": 309,
+          "snippet": "\n            \"learning_count\": len(\n                learning"
+        },
+        {
+          "pattern": "learning",
+          "line": 310,
+          "snippet": "            \"learning_count\": len(\n                learning\n            ) if isinstance("
+        },
+        {
+          "pattern": "learning",
+          "line": 312,
+          "snippet": "            ) if isinstance(\n                learning,\n                list,"
+        }
+      ]
+    },
+    {
+      "file": "digital_todd/trading/bstm_adapter.py",
+      "matches": [
+        {
+          "pattern": "DigitalToddTradingEngine\\s*\\(",
+          "line": 27,
+          "snippet": "    ):\n        self.engine = DigitalToddTradingEngine(\n            ticker=ticker,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 14,
+          "snippet": "\n    Digital Todd owns the conversation.\n    BSTM-X owns specialist trading intelligence."
+        }
+      ]
+    },
+    {
+      "file": "engines/bstm_x/core/digital_todd_trading.py",
+      "matches": [
+        {
+          "pattern": "BSTM.*Engine\\s*\\(",
+          "line": 44,
+          "snippet": "\n        self.bstm = BSTMEngine()\n"
+        }
+      ]
+    },
+    {
+      "file": "interfaces/cli/autonomous_cycle.py",
+      "matches": [
+        {
+          "pattern": "autonomous",
+          "line": 1,
+          "snippet": "from runtime.autonomous_cycle.cycle import (\n    AutonomousCycle"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 2,
+          "snippet": "from runtime.autonomous_cycle.cycle import (\n    AutonomousCycle\n)"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 8,
+          "snippet": "\n    cycle = AutonomousCycle()\n"
+        }
+      ]
+    },
+    {
+      "file": "interfaces/cli/digital_todd.py",
+      "matches": [
+        {
+          "pattern": "ConversationEngine\\s*\\(",
+          "line": 8,
+          "snippet": "\n    engine = ConversationEngine()\n"
+        },
+        {
+          "pattern": "conversation",
+          "line": 1,
+          "snippet": "from runtime.conversation.engine import (\n    ConversationEngine"
+        },
+        {
+          "pattern": "conversation",
+          "line": 2,
+          "snippet": "from runtime.conversation.engine import (\n    ConversationEngine\n)"
+        },
+        {
+          "pattern": "conversation",
+          "line": 8,
+          "snippet": "\n    engine = ConversationEngine()\n"
+        },
+        {
+          "pattern": "conversation",
+          "line": 20,
+          "snippet": "    print(\n        \"\u2551         COGNITIVE CONVERSATION CORE         \u2551\"\n    )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 20,
+          "snippet": "    print(\n        \"\u2551         COGNITIVE CONVERSATION CORE         \u2551\"\n    )"
+        }
+      ]
+    },
+    {
+      "file": "interfaces/cli/research_mode.py",
+      "matches": [
+        {
+          "pattern": "autonomous",
+          "line": 20,
+          "snippet": "    print(\n        \"\u2551       AUTONOMOUS RESEARCH MODE                   \u2551\"\n    )"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 34,
+          "snippet": "    print(\n        \"  cycle      Run autonomous research cycle\"\n    )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 42,
+          "snippet": "    print(\n        \"  status     Show cognitive statistics\"\n    )"
+        },
+        {
+          "pattern": "research_loop",
+          "line": 1,
+          "snippet": "from runtime.research.research_loop import (\n    ResearchLoop"
+        }
+      ]
+    },
+    {
+      "file": "runtime/autonomous_cycle/cycle.py",
+      "matches": [
+        {
+          "pattern": "autonomous",
+          "line": 24,
+          "snippet": "\nclass AutonomousCycle:\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 58,
+          "snippet": "        print(\n            \"DIGITAL TODD AUTONOMOUS COGNITIVE CYCLE\"\n        )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 58,
+          "snippet": "        print(\n            \"DIGITAL TODD AUTONOMOUS COGNITIVE CYCLE\"\n        )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 319,
+          "snippet": "        print(\n            \"COGNITIVE CYCLE COMPLETE\"\n        )"
+        },
+        {
+          "pattern": "learning",
+          "line": 36,
+          "snippet": "        self.cycle_dir = Path(\n            \"data/learning_cycles\"\n        )"
+        }
+      ]
+    },
+    {
+      "file": "runtime/conversation/engine.py",
+      "matches": [
+        {
+          "pattern": "conversation",
+          "line": 10,
+          "snippet": "\nclass ConversationEngine:\n"
+        },
+        {
+          "pattern": "conversation",
+          "line": 25,
+          "snippet": "\n    def remember_conversation(\n        self,"
+        },
+        {
+          "pattern": "conversation",
+          "line": 157,
+          "snippet": "\n        self.remember_conversation(\n            message"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 6,
+          "snippet": "\nfrom core.cognitive_ledger import CognitiveLedger\nfrom core.cognitive_state import CognitiveStateStore"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 6,
+          "snippet": "\nfrom core.cognitive_ledger import CognitiveLedger\nfrom core.cognitive_state import CognitiveStateStore"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 7,
+          "snippet": "from core.cognitive_ledger import CognitiveLedger\nfrom core.cognitive_state import CognitiveStateStore\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 7,
+          "snippet": "from core.cognitive_ledger import CognitiveLedger\nfrom core.cognitive_state import CognitiveStateStore\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 14,
+          "snippet": "\n        self.ledger = CognitiveLedger(\n            \"data/cognitive_ledger/runtime_ledger.jsonl\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 15,
+          "snippet": "        self.ledger = CognitiveLedger(\n            \"data/cognitive_ledger/runtime_ledger.jsonl\"\n        )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 18,
+          "snippet": "\n        self.states = CognitiveStateStore(\n            \"data/cognitive_state/states.jsonl\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 19,
+          "snippet": "        self.states = CognitiveStateStore(\n            \"data/cognitive_state/states.jsonl\"\n        )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 206,
+          "snippet": "                response = (\n                    f\"Based on my current cognitive state \"\n                    f\"for {state.subject}, I understand that:\\n\\n\""
+        }
+      ]
+    },
+    {
+      "file": "runtime/digital_todd_runtime.py",
+      "matches": [
+        {
+          "pattern": "cognitive",
+          "line": 7,
+          "snippet": "\nfrom core.cognitive_ledger import CognitiveEntry, CognitiveLedger\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 7,
+          "snippet": "\nfrom core.cognitive_ledger import CognitiveEntry, CognitiveLedger\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 7,
+          "snippet": "\nfrom core.cognitive_ledger import CognitiveEntry, CognitiveLedger\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 12,
+          "snippet": "    \"\"\"\n    Digital Todd Genesis local cognitive runtime.\n"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 34,
+          "snippet": "    def __init__(self):\n        self.ledger = CognitiveLedger(\n            \"data/cognitive_ledger/runtime_ledger.jsonl\""
+        },
+        {
+          "pattern": "cognitive",
+          "line": 35,
+          "snippet": "        self.ledger = CognitiveLedger(\n            \"data/cognitive_ledger/runtime_ledger.jsonl\"\n        )"
+        },
+        {
+          "pattern": "cognitive",
+          "line": 68,
+          "snippet": "\n        entry = CognitiveEntry(\n            entry_type=\"observation\","
+        },
+        {
+          "pattern": "cognitive",
+          "line": 214,
+          "snippet": "        print(\"[REFLECT]\")\n        print(\"Current cognitive state:\")\n        print()"
+        },
+        {
+          "pattern": "reflection",
+          "line": 42,
+          "snippet": "\n        self.reflection_file = Path(\n            \"data/self_reflections/reflections.jsonl\""
+        },
+        {
+          "pattern": "reflection",
+          "line": 43,
+          "snippet": "        self.reflection_file = Path(\n            \"data/self_reflections/reflections.jsonl\"\n        )"
+        },
+        {
+          "pattern": "reflection",
+          "line": 43,
+          "snippet": "        self.reflection_file = Path(\n            \"data/self_reflections/reflections.jsonl\"\n        )"
+        },
+        {
+          "pattern": "reflection",
+          "line": 55,
+          "snippet": "\n        self.reflection_file.parent.mkdir(\n            parents=True,"
+        },
+        {
+          "pattern": "reflection",
+          "line": 185,
+          "snippet": "\n        reflection = {\n            \"memory_count\": len(entries),"
+        },
+        {
+          "pattern": "reflection",
+          "line": 199,
+          "snippet": "\n        with self.reflection_file.open(\n            \"a\","
+        },
+        {
+          "pattern": "reflection",
+          "line": 206,
+          "snippet": "                json.dumps(\n                    reflection,\n                    ensure_ascii=False"
+        },
+        {
+          "pattern": "reflection",
+          "line": 217,
+          "snippet": "\n        for key, value in reflection.items():\n            print(f\"{key}: {value}\")"
+        },
+        {
+          "pattern": "reflection",
+          "line": 220,
+          "snippet": "\n        return reflection"
+        }
+      ]
+    },
+    {
+      "file": "runtime/research/research_loop.py",
+      "matches": [
+        {
+          "pattern": "BSTM.*Engine\\s*\\(",
+          "line": 115,
+          "snippet": "\n        self.bstm_engine = BSTMEngine()\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 236,
+          "snippet": "        print(\n            \"AUTONOMOUS RESEARCH CYCLE\"\n        )"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 336,
+          "snippet": "                \"source\":\n                    \"autonomous_repository_scan\",\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 565,
+          "snippet": "\n            \"Autonomous learning\",\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 569,
+          "snippet": "\n                \"Does repeated autonomous \"\n                \"processing produce measurable \""
+        },
+        {
+          "pattern": "autonomous",
+          "line": 700,
+          "snippet": "\n            \"Autonomous learning\",\n"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 733,
+          "snippet": "                \"domain\":\n                    \"Autonomous learning\",\n                \"priority\":"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 747,
+          "snippet": "                \"domain\":\n                    \"Autonomous learning\",\n                \"priority\":"
+        },
+        {
+          "pattern": "autonomous",
+          "line": 755,
+          "snippet": "\n        # Autonomous learning has an uncertainty.\n        self.graph.add_relationship("
+        },
+        {
+          "pattern": "autonomous",
+          "line": 757,
+          "snippet": "        self.graph.add_relationship(\n            \"Autonomous learning\",\n            \"has_uncertainty\","
+        },
+        {
+          "pattern": "autonomous",
+          "line": 764,
+          "snippet": "\n        # Autonomous learning generates a curiosity question.\n        self.graph.add_relationship("
+        },
+        {
+          "pattern": "autonomous",
+          "line": 766,
+          "snippet": "        self.graph.add_relationship(\n            \"Autonomous learning\",\n            \"generates_question\","
+        },
+        {
+          "pattern": "conversation",
+          "line": 51,
+          "snippet": "from core.decision.trading_brain import TradingBrain\nfrom core.conversation.dialogue_memory import DialogueMemory\nfrom core.decision.decision_registry import DecisionRegistry"
+        },
+        {
+          "pattern": "conversation",
+          "line": 123,
+          "snippet": "\n        self.conversation_memory = DialogueMemory()\n"
+        },
+        {
+          "pattern": "conversation",
+          "line": 128,
+          "snippet": "                self.graph,\n                self.conversation_memory\n            )"
+        },
+        {
+          "pattern": "learning",
+          "line": 147,
+          "snippet": "        self.cycle_dir = Path(\n            \"data/learning_cycles\"\n        )"
+        },
+        {
+          "pattern": "learning",
+          "line": 565,
+          "snippet": "\n            \"Autonomous learning\",\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 600,
+          "snippet": "\n                \"After multiple learning cycles, \"\n                \"the system should accumulate \""
+        },
+        {
+          "pattern": "learning",
+          "line": 700,
+          "snippet": "\n            \"Autonomous learning\",\n"
+        },
+        {
+          "pattern": "learning",
+          "line": 704,
+          "snippet": "\n                \"Which learning cycle produced \"\n                \"the greatest measurable improvement \""
+        },
+        {
+          "pattern": "learning",
+          "line": 733,
+          "snippet": "                \"domain\":\n                    \"Autonomous learning\",\n                \"priority\":"
+        },
+        {
+          "pattern": "learning",
+          "line": 747,
+          "snippet": "                \"domain\":\n                    \"Autonomous learning\",\n                \"priority\":"
+        },
+        {
+          "pattern": "learning",
+          "line": 755,
+          "snippet": "\n        # Autonomous learning has an uncertainty.\n        self.graph.add_relationship("
+        },
+        {
+          "pattern": "learning",
+          "line": 757,
+          "snippet": "        self.graph.add_relationship(\n            \"Autonomous learning\",\n            \"has_uncertainty\","
+        },
+        {
+          "pattern": "learning",
+          "line": 764,
+          "snippet": "\n        # Autonomous learning generates a curiosity question.\n        self.graph.add_relationship("
+        },
+        {
+          "pattern": "learning",
+          "line": 766,
+          "snippet": "        self.graph.add_relationship(\n            \"Autonomous learning\",\n            \"generates_question\","
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "orchestration_candidates": [
+    "core/absence/absence_engine.py",
+    "core/autonomous_evolution/evolution_engine.py",
+    "core/autonomy/autonomy_manager.py",
+    "core/autonomy/curiosity_engine.py",
+    "core/autonomy/motivation_engine.py",
+    "core/cognition/contradiction_engine.py",
+    "core/cognition/curiosity_engine.py",
+    "core/cognition/hypothesis_engine.py",
+    "core/cognition/uncertainty_engine.py",
+    "core/cognitive_os/adaptive_orchestrator.py",
+    "core/cognitive_os/cycle.py",
+    "core/cognitive_os/event_bus.py",
+    "core/cognitive_os/grounded_orchestrator.py",
+    "core/cognitive_os/kernel.py",
+    "core/cognitive_os/orchestrator.py",
+    "core/cognitive_os/semantic_orchestrator.py",
+    "core/cognitive_state/manager.py",
+    "core/communication/communication_manager.py",
+    "core/communication/explanation_engine.py",
+    "core/communication/language_engine.py",
+    "core/communication/report_engine.py",
+    "core/contradiction/contradiction_engine.py",
+    "core/conversation/conversation_manager.py",
+    "core/data/ingestion_manager.py",
+    "core/evidence/evidence_engine.py",
+    "core/executive/executive_engine.py",
+    "core/executive/goal_manager.py",
+    "core/knowledge/knowledge_engine.py",
+    "core/knowledge_learning/verification_engine.py",
+    "core/knowledge_library/library_runtime.py",
+    "core/learning/action_engine.py",
+    "core/learning/improvement_engine.py",
+    "core/memory/context_manager.py",
+    "core/memory/memory_engine.py",
+    "core/reality/error_engine.py",
+    "core/reality/improvement_engine.py",
+    "core/reality/prediction_engine.py",
+    "core/reflection/adaptation_engine.py",
+    "core/reflection/reflection_engine.py",
+    "core/reflection/reflection_manager.py",
+    "core/router/capability_router.py",
+    "core/runtime/cycle_manager.py",
+    "core/self_correction/correction_engine.py",
+    "core/self_model/priority_engine.py",
+    "core/system/event_bus.py",
+    "core/system/system_manager.py",
+    "core/world_model/observation_engine.py",
+    "core/world_model/prediction_engine.py",
+    "digital_todd/core/conversation_engine.py",
+    "digital_todd/memory/memory_manager.py",
+    "digital_todd/storage/storage_manager.py",
+    "engines/bstm_x/bstm_engine.py",
+    "engines/bstm_x/bstm_x_engine.py",
+    "engines/bstm_x/core/bstm_engine.py",
+    "engines/bstm_x/core/data_engine.py",
+    "engines/bstm_x/core/decision_engine.py",
+    "engines/bstm_x/core/risk_engine.py",
+    "engines/bstm_x/core/timeframe_engine.py",
+    "engines/bstm_x/core/validation_engine.py",
+    "engines/bstm_x_phase2_backup/bstm_engine.py",
+    "engines/bstm_x_phase2_backup/bstm_x_engine.py",
+    "engines/bstm_x_phase2_backup/core/data_engine.py",
+    "engines/bstm_x_phase2_backup/core/risk_engine.py",
+    "interfaces/cli/autonomous_cycle.py",
+    "runtime/autonomous_cycle/cycle.py",
+    "runtime/conversation/engine.py",
+    "runtime/digital_todd_runtime.py"
+  ]
+}

@@ -12,3 +12,5 @@ data/processed/*
 *.db
 .DS_Store
 *.bak
+*.backup
+audit_tmp/

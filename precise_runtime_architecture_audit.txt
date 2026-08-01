@@ -1,0 +1,1469 @@
+
+==========================================================================================
+1. MODULE LOADABILITY
+==========================================================================================
+
+LOCAL TARGET MODULES : 54
+SUCCESSFULLY LOADED  : 54
+FAILED TO LOAD       : 0
+
+==========================================================================================
+2. LIVE CLASS AND FUNCTION INVENTORY
+==========================================================================================
+
+[MODULE] core.todd.todd_core
+  CLASS: DigitalTodd
+    METHODS: __init__, add_capability, boot, communicate, deliberate, diagnostics, execute_plan, explain_decision, generate_report, introspect, observe, observe_world, plan, process, reflect, register, route, run_autonomous, self_improve, status, think
+
+[MODULE] core.cognitive_os.adaptive_orchestrator
+  CLASS: AdaptiveGroundedOrchestrator
+    METHODS: __init__, attach_library_evidence, cycle, detect_self_correction, heartbeat, learn_adaptively, retrieve_library_knowledge, synchronize_knowledge_library, timestamp
+
+[MODULE] core.cognitive_os.orchestrator
+  CLASS: CognitiveOrchestrator
+    METHODS: __init__, calculate_confidence, cycle, extract_concepts, heartbeat, interpret, learn, perceive, predict, reason, recall, reflect, respond, timestamp
+
+[MODULE] core.cognitive_os.semantic_orchestrator
+  CLASS: SemanticCognitiveOrchestrator
+    METHODS: __init__, build_workspace, cycle, detect_intent, extract_concepts, heartbeat, identify_entities, infer_relationships, learn, perceive, reason, reflect, respond, retrieve_relevant_knowledge, synthesize_knowledge, timestamp
+
+[MODULE] core.cognitive_os.grounded_orchestrator
+  CLASS: GroundedSemanticOrchestrator
+    METHODS: __init__, build_workspace, cycle, detect_intent, extract_concepts, goal_response, heartbeat, identify_entities, knowledge_response, learn, process_goal, provenance_response, reason, reflect, respond, retrieve_claims, timestamp
+
+[MODULE] core.cognition.cognitive_loop
+  CLASS: CognitiveLoop
+    METHODS: __init__, process
+
+[MODULE] core.conversation.conversation_manager
+  CLASS: ConversationManager
+    METHODS: __init__, receive, respond
+
+[MODULE] core.conversation.dialogue_memory
+  CLASS: DialogueMemory
+    METHODS: __init__, remember_turn, store_insight
+
+[MODULE] core.conversation.response_formatter
+  CLASS: ResponseFormatter
+    METHODS: format
+
+[MODULE] core.conversation.response_synthesizer
+  CLASS: ResponseSynthesizer
+    METHODS: synthesize
+
+[MODULE] core.communication.communication_manager
+  CLASS: CommunicationManager
+    METHODS: __init__, explain, report, speak
+
+[MODULE] core.communication.language_engine
+  CLASS: LanguageEngine
+    METHODS: format
+
+[MODULE] core.communication.response_intelligence
+  CLASS: ResponseIntelligence
+    METHODS: generate
+
+[MODULE] core.intelligence.cognitive_router
+  CLASS: CognitiveRouter
+    METHODS: __init__, classify
+
+[MODULE] core.intelligence.model_bridge
+  CLASS: ModelBridge
+    METHODS: __init__, _clean_output, _runtime_system_prompt, connect, generate
+
+[MODULE] core.intelligence.todd_brain
+  CLASS: ToddBrain
+    METHODS: __init__, observe, register_module, think
+
+[MODULE] core.intelligence.trading_intelligence
+  CLASS: TradingIntelligence
+    METHODS: __init__, detect, respond
+
+[MODULE] core.memory.memory_engine
+  CLASS: MemoryEngine
+    METHODS: __init__, load, search, store
+
+[MODULE] core.memory.persistent_memory
+  CLASS: PersistentMemory
+    METHODS: __init__, _append_jsonl, _load_semantic, _read_jsonl, _save_semantic, _timestamp, add_concept, add_relationship, get_statistics, load_episodes, save_episode, save_trace, search_episodes
+
+[MODULE] core.memory.context_manager
+  CLASS: ContextManager
+    METHODS: __init__, _load, _save, add, retrieve
+
+[MODULE] core.self_model.self_model
+  CLASS: SelfModel
+    METHODS: __init__, describe
+
+[MODULE] core.self_model.persistent_self_model
+  CLASS: PersistentSelfModel
+    METHODS: __init__, _default, _load, increment_cycles, save, update
+
+[MODULE] core.self_model.identity
+  CLASS: Identity
+    METHODS: __init__, get
+
+[MODULE] core.self_model.capability_state
+  CLASS: CapabilityState
+    METHODS: __init__, get, update
+
+[MODULE] core.cognitive_state.manager
+  CLASS: CognitiveStateManager
+    METHODS: __init__, load, save, update
+
+[MODULE] core.cognitive_state.state
+  CLASS: CognitiveState
+    METHODS: __eq__, __init__, __repr__, revise, to_dict
+  FUNCTIONS: utc_now
+
+[MODULE] core.cognitive_state.store
+  CLASS: CognitiveStateStore
+    METHODS: __init__, all_states, latest_for, save
+
+[MODULE] core.metacognition.monitor
+  CLASS: MetacognitiveMonitor
+    METHODS: __init__, _determine_cognitive_state, _determine_epistemic_state, _get, detect_uncertainty, evaluate, statistics
+
+[MODULE] core.reflection.reflection_manager
+  CLASS: ReflectionManager
+    METHODS: __init__, process
+
+[MODULE] core.decision.trading_brain
+  CLASS: TradingBrain
+    METHODS: __init__, _get_gold_candles, analyze_gold, evaluate
+
+[MODULE] core.trading.analysis_types
+  CLASS: ModuleFinding
+    METHODS: __eq__, __init__, __repr__, to_dict
+  CLASS: TradingAnalysisContext
+    METHODS: __eq__, __init__, __repr__, add_finding, get_finding, to_dict
+
+[MODULE] core.trading.bstm_module_adapter
+  CLASS: BSTMModuleAdapter
+    METHODS: __init__, _normalize_result, analyze
+
+[MODULE] core.trading.digital_todd_trading_intelligence
+  CLASS: DigitalToddTradingIntelligence
+    METHODS: analyze, debate
+  CLASS: TradingDecision
+    METHODS: __eq__, __init__, __repr__, to_dict
+
+[MODULE] core.trading.trading_conversation
+  CLASS: ConversationTurn
+    METHODS: __eq__, __init__, __repr__
+  CLASS: TradingConversation
+    METHODS: __init__, _finding, _record, challenge, explain_bearish_case, explain_bullish_case, explain_confirmation, explain_contradictions, explain_wait, opening_brief, reassess, snapshot, thesis
+  CLASS: TradingConversationState
+    METHODS: __eq__, __init__, __repr__
+
+[MODULE] core.trading.trading_conversation_engine
+  CLASS: ConversationIntent
+    METHODS: __eq__, __init__, __repr__
+  CLASS: ConversationMemory
+    METHODS: __eq__, __init__, __repr__
+  CLASS: DecisionAuditEvent
+    METHODS: __eq__, __init__, __repr__
+  CLASS: DigitalToddConversationEngine
+    METHODS: __init__, _module_summary, decision_boundary, defend_thesis, reassess, recognize_intent, respond, risk_analysis, scenario_analysis, snapshot
+
+[MODULE] engines.bstm_x.bstm_engine
+  CLASS: BSTMEngine
+    METHODS: __init__, analyse
+
+[MODULE] engines.bstm_x.core.bstm_engine
+  CLASS: BSTMEngine
+    METHODS: __init__, analyze
+  FUNCTIONS: build_narrative, compute_global, m1_confirmation, run_round_one
+
+[MODULE] engines.bstm_x.core.analysis_modules
+  FUNCTIONS: find_swings, insight, module_fvg, module_liquidity, module_order_flow, module_psych, module_quarterly, module_structure, module_true_open
+
+[MODULE] engines.bstm_x.core.data_engine
+  CLASS: MarketDataEngine
+    METHODS: __init__, _cache_name, _normalise_columns, _resample_h4, fetch, get_timeframes, load_cache, save_cache, status
+
+[MODULE] engines.bstm_x.core.decision_engine
+  CLASS: DecisionEngine
+    METHODS: __init__, _wait, decide
+  CLASS: TradingDecision
+    METHODS: __eq__, __init__, __repr__, to_dict
+
+[MODULE] engines.bstm_x.core.digital_todd_trading
+  CLASS: DigitalToddTradingEngine
+    METHODS: __init__, _build_view, _get_current_price, _timeframe_summary, analyse, report
+
+[MODULE] engines.bstm_x.core.reasoning
+  CLASS: BSTMReasoning
+    METHODS: analyse
+
+[MODULE] engines.bstm_x.core.risk_engine
+  CLASS: RiskEngine
+    METHODS: calculate
+
+[MODULE] engines.bstm_x.core.validation_engine
+  CLASS: ValidationEngine
+    METHODS: validate
+
+[MODULE] runtime.conversation.engine
+  CLASS: ConversationEngine
+    METHODS: __init__, answer, build_model_prompt, cognitive_response, extract_subject, remember_conversation, search_memory, search_states, trading_response
+
+[MODULE] runtime.digital_todd_runtime
+  CLASS: DigitalToddRuntime
+    METHODS: __init__, correct, learn, reflect, self_critique, think
+
+[MODULE] runtime.autonomous_cycle.cycle
+  CLASS: AutonomousCycle
+    METHODS: __init__, run
+
+[MODULE] runtime.research.research_loop
+  CLASS: ResearchLoop
+    METHODS: __init__, evaluate_prediction, improvement_plan, improvement_priority, market_intelligence, run, system_status, trading_analysis
+
+[MODULE] runtime.self_dialogue.debate
+  CLASS: DialogueTurn
+    METHODS: __eq__, __init__, __repr__
+  CLASS: SelfDialogue
+    METHODS: __init__, critic, evidence_check, export, proposer, synthesize
+  FUNCTIONS: utc_now
+
+[MODULE] digital_todd.core.digital_todd
+  CLASS: DigitalTodd
+    METHODS: __init__, analyse_market, ask, capabilities, explain_market, identity
+
+[MODULE] digital_todd.core.conversation_engine
+  CLASS: ConversationEngine
+    METHODS: __init__, classify, context, remember
+
+[MODULE] digital_todd.memory.memory_manager
+  CLASS: MemoryManager
+    METHODS: __init__, _timestamp, all_preferences, get_preference, recent_conversations, recent_decisions, recent_learning, remember_conversation, remember_decision, remember_learning, set_preference, style_observations, summary, update_style_observation
+
+[MODULE] digital_todd.storage.storage_manager
+  CLASS: StorageManager
+    METHODS: __init__, _path, append, delete, exists, list_files, load, save
+
+[MODULE] digital_todd.trading.bstm_adapter
+  CLASS: BSTMAdapter
+    METHODS: __init__, analyse, capability_info, report
+
+==========================================================================================
+3. INTERNAL DEPENDENCY MAP
+==========================================================================================
+
+core.cognitive_os.adaptive_orchestrator
+    -> core.cognitive_ledger.entries
+    -> core.cognitive_ledger.ledger
+    -> core.cognitive_os.semantic_orchestrator
+    -> core.knowledge_library.library_runtime
+    -> core.learning.adaptive_learning
+    -> core.metacognition.monitor
+    -> core.self_correction.correction_engine
+
+core.cognitive_os.grounded_orchestrator
+    -> core.cognitive_os.workspace.cognitive_workspace
+    -> core.cognitive_state.manager
+    -> core.goals.goal_memory
+    -> core.knowledge.entities.entity_registry
+    -> core.knowledge.graph.knowledge_graph
+    -> core.memory.persistent_memory
+    -> core.reasoning.grounded_reasoning
+    -> core.self_model.persistent_self_model
+
+core.cognitive_os.orchestrator
+    -> core.cognitive_state.manager
+    -> core.memory.persistent_memory
+    -> core.self_model.persistent_self_model
+
+core.cognitive_os.semantic_orchestrator
+    -> core.cognitive_os.workspace.cognitive_workspace
+    -> core.cognitive_state.manager
+    -> core.knowledge.entities.entity_registry
+    -> core.knowledge.graph.knowledge_graph
+    -> core.memory.persistent_memory
+    -> core.self_model.persistent_self_model
+
+core.communication.communication_manager
+    -> core.communication.explanation_engine
+    -> core.communication.language_engine
+    -> core.communication.report_engine
+
+core.conversation.conversation_manager
+    -> core.cognition.human_signal_extractor
+    -> core.conversation.dialogue_memory
+    -> core.conversation.response_formatter
+
+core.conversation.dialogue_memory
+    -> core.memory.context_manager
+
+core.decision.trading_brain
+    -> core.market.market_data
+    -> core.market.signal_engine
+    -> core.market.technical_analysis
+
+core.reflection.reflection_manager
+    -> core.reflection.adaptation_engine
+    -> core.reflection.error_detector
+    -> core.reflection.reflection_engine
+
+core.self_model.self_model
+    -> core.self_model.capability_state
+    -> core.self_model.identity
+    -> core.self_model.priority_engine
+
+core.todd.todd_core
+    -> core.agents.coordinator
+    -> core.autonomy.autonomy_manager
+    -> core.cognition.cognitive_loop
+    -> core.communication.communication_manager
+    -> core.executive.executive_engine
+    -> core.intelligence.todd_brain
+    -> core.knowledge.knowledge_engine
+    -> core.learning.action_engine
+    -> core.learning.evaluator
+    -> core.learning.improvement_engine
+    -> core.memory.memory_engine
+    -> core.reflection.reflection_manager
+    -> core.router.capability_router
+    -> core.runtime.autonomous_loop
+    -> core.self_model.self_model
+    -> core.system.system_manager
+    -> core.world_model.world_model
+
+core.trading.bstm_module_adapter
+    -> core.trading.analysis_types
+    -> engines.bstm_x.core.analysis_modules
+
+core.trading.digital_todd_trading_intelligence
+    -> core.trading.analysis_types
+
+core.trading.trading_conversation
+    -> core.trading.analysis_types
+    -> core.trading.digital_todd_trading_intelligence
+
+core.trading.trading_conversation_engine
+    -> core.trading.analysis_types
+    -> core.trading.digital_todd_trading_intelligence
+    -> core.trading.trading_conversation
+
+digital_todd.core.conversation_engine
+    -> digital_todd.memory.memory_manager
+
+digital_todd.core.digital_todd
+    -> digital_todd.core.conversation_engine
+    -> digital_todd.memory.memory_manager
+    -> digital_todd.storage.storage_manager
+    -> digital_todd.trading.bstm_adapter
+
+digital_todd.memory.memory_manager
+    -> digital_todd.storage.storage_manager
+
+digital_todd.trading.bstm_adapter
+    -> engines.bstm_x.core.digital_todd_trading
+
+engines.bstm_x.bstm_engine
+    -> engines.bstm_x.core.confidence_fusion
+    -> engines.bstm_x.core.decision_object
+    -> engines.bstm_x.core.price_provider
+    -> engines.bstm_x.core.real_analyser
+    -> engines.bstm_x.core.reasoning
+    -> engines.bstm_x.core.risk_engine
+    -> engines.bstm_x.core.scoring
+    -> engines.bstm_x.core.timeframe_engine
+    -> engines.bstm_x.core.trade_decision
+    -> engines.bstm_x.core.validation_engine
+
+engines.bstm_x.core.bstm_engine
+    -> engines.bstm_x.core.analysis_modules
+    -> engines.bstm_x.core.data_engine
+
+engines.bstm_x.core.digital_todd_trading
+    -> engines.bstm_x.core.bstm_engine
+    -> engines.bstm_x.core.decision_engine
+    -> engines.bstm_x.core.trade_plan
+
+runtime.autonomous_cycle.cycle
+    -> core.identity.genesis_identity
+    -> core.identity.identity_integrity
+    -> runtime.portal.data_portal
+    -> runtime.self_dialogue.debate
+
+runtime.conversation.engine
+    -> core.cognition.module_coordinator
+    -> core.cognitive_os.adaptive_orchestrator
+    -> core.communication.language_engine
+    -> core.communication.response_intelligence
+    -> core.conversation.response_synthesizer
+    -> core.decision.trading_brain
+    -> core.intelligence.cognitive_router
+    -> core.intelligence.model_bridge
+    -> core.intelligence.trading_intelligence
+
+runtime.research.research_loop
+    -> core.cognition.contradiction_engine
+    -> core.cognition.curiosity_engine
+    -> core.cognition.hypothesis_engine
+    -> core.cognition.hypothesis_evolution
+    -> core.cognition.knowledge_assimilator
+    -> core.cognition.strategy_memory
+    -> core.cognition.uncertainty_engine
+    -> core.conversation.dialogue_memory
+    -> core.decision.decision_registry
+    -> core.decision.trading_brain
+    -> core.knowledge.graph.knowledge_graph
+    -> core.lineage.genesis_beacon
+    -> core.planning.adaptive_planner
+    -> core.reality.confidence_calibrator
+    -> core.reality.health_history
+    -> core.reality.improvement_engine
+    -> core.reality.meta_controller
+    -> core.reality.prediction_engine
+    -> core.reality.prediction_evaluator
+    -> core.reality.prediction_ledger
+    -> core.reality.prediction_resolver
+    -> core.reality.system_health
+    -> engines.bstm_x.bstm_engine
+    -> runtime.portal.data_portal
+
+==========================================================================================
+4. REVERSE DEPENDENCY MAP
+==========================================================================================
+
+core.agents.coordinator
+    <- core.todd.todd_core
+
+core.autonomy.autonomy_manager
+    <- core.todd.todd_core
+
+core.cognition.cognitive_loop
+    <- core.todd.todd_core
+
+core.cognition.contradiction_engine
+    <- runtime.research.research_loop
+
+core.cognition.curiosity_engine
+    <- runtime.research.research_loop
+
+core.cognition.human_signal_extractor
+    <- core.conversation.conversation_manager
+
+core.cognition.hypothesis_engine
+    <- runtime.research.research_loop
+
+core.cognition.hypothesis_evolution
+    <- runtime.research.research_loop
+
+core.cognition.knowledge_assimilator
+    <- runtime.research.research_loop
+
+core.cognition.module_coordinator
+    <- runtime.conversation.engine
+
+core.cognition.strategy_memory
+    <- runtime.research.research_loop
+
+core.cognition.uncertainty_engine
+    <- runtime.research.research_loop
+
+core.cognitive_ledger.entries
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.cognitive_ledger.ledger
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.cognitive_os.adaptive_orchestrator
+    <- runtime.conversation.engine
+
+core.cognitive_os.semantic_orchestrator
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.cognitive_os.workspace.cognitive_workspace
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+
+core.cognitive_state.manager
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+
+core.communication.communication_manager
+    <- core.todd.todd_core
+
+core.communication.explanation_engine
+    <- core.communication.communication_manager
+
+core.communication.language_engine
+    <- core.communication.communication_manager
+    <- runtime.conversation.engine
+
+core.communication.report_engine
+    <- core.communication.communication_manager
+
+core.communication.response_intelligence
+    <- runtime.conversation.engine
+
+core.conversation.dialogue_memory
+    <- core.conversation.conversation_manager
+    <- runtime.research.research_loop
+
+core.conversation.response_formatter
+    <- core.conversation.conversation_manager
+
+core.conversation.response_synthesizer
+    <- runtime.conversation.engine
+
+core.decision.decision_registry
+    <- runtime.research.research_loop
+
+core.decision.trading_brain
+    <- runtime.conversation.engine
+    <- runtime.research.research_loop
+
+core.executive.executive_engine
+    <- core.todd.todd_core
+
+core.goals.goal_memory
+    <- core.cognitive_os.grounded_orchestrator
+
+core.identity.genesis_identity
+    <- runtime.autonomous_cycle.cycle
+
+core.identity.identity_integrity
+    <- runtime.autonomous_cycle.cycle
+
+core.intelligence.cognitive_router
+    <- runtime.conversation.engine
+
+core.intelligence.model_bridge
+    <- runtime.conversation.engine
+
+core.intelligence.todd_brain
+    <- core.todd.todd_core
+
+core.intelligence.trading_intelligence
+    <- runtime.conversation.engine
+
+core.knowledge.entities.entity_registry
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+
+core.knowledge.graph.knowledge_graph
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+    <- runtime.research.research_loop
+
+core.knowledge.knowledge_engine
+    <- core.todd.todd_core
+
+core.knowledge_library.library_runtime
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.learning.action_engine
+    <- core.todd.todd_core
+
+core.learning.adaptive_learning
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.learning.evaluator
+    <- core.todd.todd_core
+
+core.learning.improvement_engine
+    <- core.todd.todd_core
+
+core.lineage.genesis_beacon
+    <- runtime.research.research_loop
+
+core.market.market_data
+    <- core.decision.trading_brain
+
+core.market.signal_engine
+    <- core.decision.trading_brain
+
+core.market.technical_analysis
+    <- core.decision.trading_brain
+
+core.memory.context_manager
+    <- core.conversation.dialogue_memory
+
+core.memory.memory_engine
+    <- core.todd.todd_core
+
+core.memory.persistent_memory
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+
+core.metacognition.monitor
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.planning.adaptive_planner
+    <- runtime.research.research_loop
+
+core.reality.confidence_calibrator
+    <- runtime.research.research_loop
+
+core.reality.health_history
+    <- runtime.research.research_loop
+
+core.reality.improvement_engine
+    <- runtime.research.research_loop
+
+core.reality.meta_controller
+    <- runtime.research.research_loop
+
+core.reality.prediction_engine
+    <- runtime.research.research_loop
+
+core.reality.prediction_evaluator
+    <- runtime.research.research_loop
+
+core.reality.prediction_ledger
+    <- runtime.research.research_loop
+
+core.reality.prediction_resolver
+    <- runtime.research.research_loop
+
+core.reality.system_health
+    <- runtime.research.research_loop
+
+core.reasoning.grounded_reasoning
+    <- core.cognitive_os.grounded_orchestrator
+
+core.reflection.adaptation_engine
+    <- core.reflection.reflection_manager
+
+core.reflection.error_detector
+    <- core.reflection.reflection_manager
+
+core.reflection.reflection_engine
+    <- core.reflection.reflection_manager
+
+core.reflection.reflection_manager
+    <- core.todd.todd_core
+
+core.router.capability_router
+    <- core.todd.todd_core
+
+core.runtime.autonomous_loop
+    <- core.todd.todd_core
+
+core.self_correction.correction_engine
+    <- core.cognitive_os.adaptive_orchestrator
+
+core.self_model.capability_state
+    <- core.self_model.self_model
+
+core.self_model.identity
+    <- core.self_model.self_model
+
+core.self_model.persistent_self_model
+    <- core.cognitive_os.grounded_orchestrator
+    <- core.cognitive_os.orchestrator
+    <- core.cognitive_os.semantic_orchestrator
+
+core.self_model.priority_engine
+    <- core.self_model.self_model
+
+core.self_model.self_model
+    <- core.todd.todd_core
+
+core.system.system_manager
+    <- core.todd.todd_core
+
+core.trading.analysis_types
+    <- core.trading.bstm_module_adapter
+    <- core.trading.digital_todd_trading_intelligence
+    <- core.trading.trading_conversation
+    <- core.trading.trading_conversation_engine
+
+core.trading.digital_todd_trading_intelligence
+    <- core.trading.trading_conversation
+    <- core.trading.trading_conversation_engine
+
+core.trading.trading_conversation
+    <- core.trading.trading_conversation_engine
+
+core.world_model.world_model
+    <- core.todd.todd_core
+
+digital_todd.core.conversation_engine
+    <- digital_todd.core.digital_todd
+
+digital_todd.memory.memory_manager
+    <- digital_todd.core.conversation_engine
+    <- digital_todd.core.digital_todd
+
+digital_todd.storage.storage_manager
+    <- digital_todd.core.digital_todd
+    <- digital_todd.memory.memory_manager
+
+digital_todd.trading.bstm_adapter
+    <- digital_todd.core.digital_todd
+
+engines.bstm_x.bstm_engine
+    <- runtime.research.research_loop
+
+engines.bstm_x.core.analysis_modules
+    <- core.trading.bstm_module_adapter
+    <- engines.bstm_x.core.bstm_engine
+
+engines.bstm_x.core.bstm_engine
+    <- engines.bstm_x.core.digital_todd_trading
+
+engines.bstm_x.core.confidence_fusion
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.data_engine
+    <- engines.bstm_x.core.bstm_engine
+
+engines.bstm_x.core.decision_engine
+    <- engines.bstm_x.core.digital_todd_trading
+
+engines.bstm_x.core.decision_object
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.digital_todd_trading
+    <- digital_todd.trading.bstm_adapter
+
+engines.bstm_x.core.price_provider
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.real_analyser
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.reasoning
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.risk_engine
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.scoring
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.timeframe_engine
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.trade_decision
+    <- engines.bstm_x.bstm_engine
+
+engines.bstm_x.core.trade_plan
+    <- engines.bstm_x.core.digital_todd_trading
+
+engines.bstm_x.core.validation_engine
+    <- engines.bstm_x.bstm_engine
+
+runtime.portal.data_portal
+    <- runtime.autonomous_cycle.cycle
+    <- runtime.research.research_loop
+
+runtime.self_dialogue.debate
+    <- runtime.autonomous_cycle.cycle
+
+==========================================================================================
+5. POSSIBLE DIGITAL TODD ENTRY POINTS
+==========================================================================================
+
+[ENTRY CANDIDATE] activate_digital_todd
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: DigitalToddConversation
+  CALL: boot
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: main
+  CALL: print
+  CALL: DigitalTodd
+  CALL: print
+  CALL: ConversationManager
+  CALL: print
+  CALL: AdaptiveGroundedOrchestrator
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: lower
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: any
+  CALL: any
+  CALL: any
+  CALL: any
+  CALL: any
+  CALL: any
+  CALL: any
+  CALL: any
+  CALL: strip
+  CALL: strip
+  CALL: get
+  CALL: lower
+  CALL: strip
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: any
+  CALL: isinstance
+  CALL: get
+  CALL: receive
+  CALL: resolve_contextual_input
+  CALL: cycle
+  CALL: resolve_contextual_followup
+  CALL: get
+  CALL: respond
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: lower
+  CALL: strip
+  CALL: any
+  CALL: get
+  CALL: list
+  CALL: update
+  CALL: lower
+  CALL: get
+  CALL: get
+  CALL: heartbeat
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: load
+  CALL: load
+  CALL: get
+  CALL: get
+  CALL: build_conversational_response
+  CALL: get
+  CALL: isinstance
+  CALL: get
+  CALL: append
+  CALL: diagnostics
+  CALL: heartbeat
+  CALL: len
+  CALL: len
+  CALL: strip
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: load
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: load
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: process
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: strip
+  CALL: get
+  CALL: isinstance
+  CALL: rstrip
+  CALL: strip
+  CALL: rstrip
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: lower
+  CALL: get
+  CALL: strip
+  CALL: rstrip
+  CALL: str
+  CALL: str
+  CALL: get
+  CALL: load
+  CALL: load
+  CALL: get
+  CALL: len
+  CALL: len
+  CALL: get
+  CALL: len
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: print
+  CALL: print
+  CALL: diagnostics
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print_trace_summary
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: startswith
+  CALL: startswith
+  CALL: get
+  CALL: append
+  CALL: join
+  CALL: len
+  CALL: len
+  CALL: len
+  CALL: len
+  CALL: startswith
+  CALL: isinstance
+  CALL: isinstance
+  CALL: lower
+  CALL: lower
+  CALL: append
+  CALL: append
+  CALL: lower
+  CALL: append
+  CALL: join
+  CALL: get
+  CALL: startswith
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: input
+  CALL: print
+  CALL: print
+  CALL: append
+  CALL: str
+  CALL: lower
+  CALL: append
+  CALL: strip
+  CALL: len
+  CALL: len
+  CALL: len
+  CALL: str
+  CALL: str
+  CALL: strip
+  CALL: rstrip
+  CALL: type
+  CALL: rstrip
+
+[ENTRY CANDIDATE] run_digital_todd
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: AdaptiveGroundedOrchestrator
+  CALL: heartbeat
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: main
+  CALL: print
+  CALL: len
+  CALL: print
+  CALL: print
+  CALL: input
+  CALL: strip
+  CALL: cycle
+  CALL: print_trace
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: all
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: load_corrections
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: values
+  CALL: lower
+  CALL: heartbeat
+  CALL: print
+  CALL: print
+  CALL: print
+
+[ENTRY CANDIDATE] interfaces.cli.digital_todd
+  CALL: ConversationEngine
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: main
+  CALL: answer
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: strip
+  CALL: lower
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: print
+  CALL: input
+
+[ENTRY CANDIDATE] runtime.conversation.engine
+  CALL: ResponseSynthesizer
+  CALL: CognitiveRouter
+  CALL: TradingIntelligence
+  CALL: ModelBridge
+  CALL: connect
+  CALL: TradingBrain
+  CALL: LanguageEngine
+  CALL: ResponseIntelligence
+  CALL: AdaptiveGroundedOrchestrator
+  CALL: CognitiveModuleCoordinator
+  CALL: CognitiveLedger
+  CALL: CognitiveStateStore
+  CALL: append
+  CALL: lower
+  CALL: all_entries
+  CALL: all_states
+  CALL: set
+  CALL: all_entries
+  CALL: sort
+  CALL: extract_subject
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: cycle
+  CALL: build_model_prompt
+  CALL: generate
+  CALL: synthesize
+  CALL: format
+  CALL: get
+  CALL: get
+  CALL: remember_conversation
+  CALL: strip
+  CALL: any
+  CALL: strip
+  CALL: startswith
+  CALL: search_memory
+  CALL: len
+  CALL: findall
+  CALL: set
+  CALL: intersection
+  CALL: latest_for
+  CALL: get
+  CALL: str
+  CALL: generate
+  CALL: evaluate
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: trading_response
+  CALL: cognitive_response
+  CALL: search_states
+  CALL: search_memory
+  CALL: search_memory
+  CALL: search_states
+  CALL: append
+  CALL: append
+  CALL: lower
+  CALL: lower
+  CALL: findall
+  CALL: append
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: lower
+  CALL: lower
+  CALL: lower
+  CALL: lower
+  CALL: str
+  CALL: str
+  CALL: str
+  CALL: join
+  CALL: len
+  CALL: get
+  CALL: str
+
+[ENTRY CANDIDATE] digital_todd.core.digital_todd
+  CALL: StorageManager
+  CALL: MemoryManager
+  CALL: ConversationEngine
+  CALL: BSTMAdapter
+  CALL: isoformat
+  CALL: analyse
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: join
+  CALL: classify
+  CALL: context
+  CALL: remember
+  CALL: list
+  CALL: summary
+  CALL: capability_info
+  CALL: isoformat
+  CALL: analyse_market
+  CALL: get
+  CALL: analyse_market
+  CALL: explain_market
+  CALL: remember_decision
+  CALL: remember
+  CALL: summary
+  CALL: remember
+  CALL: remember_learning
+  CALL: remember
+  CALL: now
+  CALL: keys
+  CALL: items
+  CALL: now
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+  CALL: get
+
+[ENTRY CANDIDATE] core.todd.todd_core
+  CALL: MemoryEngine
+  CALL: KnowledgeEngine
+  CALL: ToddBrain
+  CALL: SystemManager
+  CALL: CapabilityRouter
+  CALL: ExecutiveEngine
+  CALL: ActionEngine
+  CALL: Evaluator
+  CALL: ImprovementEngine
+  CALL: SelfModel
+  CALL: AutonomyManager
+  CALL: WorldModel
+  CALL: ReflectionManager
+  CALL: CommunicationManager
+  CALL: Coordinator
+  CALL: AutonomousLoop
+  CALL: CognitiveLoop
+  CALL: store
+  CALL: assimilate
+  CALL: observe
+  CALL: register
+  CALL: execute
+  CALL: boot
+  CALL: register_module
+  CALL: diagnostics
+  CALL: process
+  CALL: execute
+  CALL: describe
+  CALL: evaluate
+  CALL: process
+  CALL: process
+  CALL: speak
+  CALL: explain
+  CALL: report
+  CALL: deliberate
+  CALL: run
+  CALL: isoformat
+  CALL: load
+  CALL: load
+  CALL: think
+  CALL: execute
+  CALL: evaluate
+  CALL: learn
+  CALL: append
+  CALL: load
+  CALL: get
+  CALL: now
+
+==========================================================================================
+6. DIGITAL TODD CLASS OWNERSHIP
+==========================================================================================
+core.todd.todd_core.DigitalTodd
+core.cognitive_os.adaptive_orchestrator.AdaptiveGroundedOrchestrator
+core.cognitive_os.orchestrator.CognitiveOrchestrator
+core.cognitive_os.semantic_orchestrator.SemanticCognitiveOrchestrator
+core.cognitive_os.grounded_orchestrator.GroundedSemanticOrchestrator
+core.conversation.conversation_manager.ConversationManager
+core.intelligence.todd_brain.ToddBrain
+core.self_model.self_model.SelfModel
+core.self_model.persistent_self_model.PersistentSelfModel
+core.decision.trading_brain.TradingBrain
+core.trading.digital_todd_trading_intelligence.DigitalToddTradingIntelligence
+core.trading.trading_conversation.ConversationTurn
+core.trading.trading_conversation.TradingConversation
+core.trading.trading_conversation.TradingConversationState
+core.trading.trading_conversation_engine.ConversationIntent
+core.trading.trading_conversation_engine.ConversationMemory
+core.trading.trading_conversation_engine.DigitalToddConversationEngine
+engines.bstm_x.core.digital_todd_trading.DigitalToddTradingEngine
+runtime.conversation.engine.ConversationEngine
+runtime.digital_todd_runtime.DigitalToddRuntime
+digital_todd.core.digital_todd.DigitalTodd
+digital_todd.core.conversation_engine.ConversationEngine
+
+==========================================================================================
+7. MEMORY ARCHITECTURE
+==========================================================================================
+  core.conversation.dialogue_memory
+  core.memory.memory_engine
+  core.memory.persistent_memory
+  core.memory.context_manager
+  runtime.self_dialogue.debate
+  digital_todd.memory.memory_manager
+
+==========================================================================================
+8. SELF / IDENTITY ARCHITECTURE
+==========================================================================================
+  core.self_model.self_model
+  core.self_model.persistent_self_model
+  core.self_model.identity
+  core.self_model.capability_state
+  core.cognitive_state.manager
+  core.cognitive_state.state
+  core.cognitive_state.store
+
+==========================================================================================
+9. TRADING ARCHITECTURE
+==========================================================================================
+  core.intelligence.trading_intelligence
+  core.decision.trading_brain
+  core.trading.analysis_types
+  core.trading.bstm_module_adapter
+  core.trading.digital_todd_trading_intelligence
+  core.trading.trading_conversation
+  core.trading.trading_conversation_engine
+  engines.bstm_x.bstm_engine
+  engines.bstm_x.core.bstm_engine
+  engines.bstm_x.core.analysis_modules
+  engines.bstm_x.core.data_engine
+  engines.bstm_x.core.decision_engine
+  engines.bstm_x.core.digital_todd_trading
+  engines.bstm_x.core.reasoning
+  engines.bstm_x.core.risk_engine
+  engines.bstm_x.core.validation_engine
+  digital_todd.trading.bstm_adapter
+
+==========================================================================================
+10. DUPLICATE / OVERLAPPING CONCEPTS
+==========================================================================================
+
+[Digital Todd]
+  - core.todd.todd_core
+  - digital_todd.core.digital_todd
+
+[Conversation]
+  - runtime.conversation.engine
+  - core.conversation.conversation_manager
+  - core.trading.trading_conversation
+  - core.trading.trading_conversation_engine
+  - digital_todd.core.conversation_engine
+
+[Orchestration]
+  - core.cognitive_os.adaptive_orchestrator
+  - core.cognitive_os.orchestrator
+  - core.cognitive_os.semantic_orchestrator
+  - core.cognitive_os.grounded_orchestrator
+
+[Trading Intelligence]
+  - core.decision.trading_brain
+  - core.intelligence.trading_intelligence
+  - core.trading.digital_todd_trading_intelligence
+  - engines.bstm_x.core.decision_engine
+  - engines.bstm_x.core.digital_todd_trading
+
+[Memory]
+  - core.memory.memory_engine
+  - core.memory.persistent_memory
+  - core.memory.context_manager
+  - core.conversation.dialogue_memory
+  - digital_todd.memory.memory_manager
+  - core.cognitive_ledger.ledger
+
+[Self Model]
+  - core.self_model.self_model
+  - core.self_model.model
+  - core.self_model.persistent_self_model
+  - core.self_model.identity
+  - core.identity.identity
+  - core.identity.genesis_identity
+
+==========================================================================================
+11. PRECISE ARCHITECTURE AUDIT SUMMARY
+==========================================================================================
+
+This audit is intentionally descriptive.
+No files were modified.
+
+The next stage is to trace actual runtime calls.
+Static imports show connectivity.
+Runtime tracing will show real execution.
+
+IMPORTANT:
+A module being imported does NOT prove that its logic participates in the live Digital Todd pipeline.
+The next audit must therefore instrument the actual conversation and trading execution paths.
+
+AUDIT COMPLETE
