@@ -14,3 +14,6 @@ data/processed/*
 *.bak
 *.backup
 audit_tmp/
+*.backup.*
+*.broadcast_backup
+*.bak2
