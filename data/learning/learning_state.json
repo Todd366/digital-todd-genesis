@@ -1,8 +1,8 @@
 {
-  "learning_cycles": 203,
+  "learning_cycles": 209,
   "successful_predictions": 0,
   "failed_predictions": 0,
-  "concept_updates": 544,
+  "concept_updates": 568,
   "question_updates": 116,
   "correction_events": 0,
   "learning_history": [
@@ -2147,6 +2147,76 @@
       ],
       "confidence": 0.95,
       "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "74b56b1e-2bf7-4ba5-909b-fe5f9c3c00ff",
+      "timestamp": "2026-08-01T12:51:42.044137+00:00",
+      "concepts": [
+        "hello",
+        "know",
+        "digital",
+        "todd",
+        "human",
+        "asking",
+        "question"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "92225957-fa1c-4e3e-88c2-adbb8798029b",
+      "timestamp": "2026-08-01T12:51:42.268186+00:00",
+      "concepts": [
+        "hello",
+        "know",
+        "digital",
+        "todd",
+        "human",
+        "asking",
+        "question"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "e16a048d-cc3f-4fbb-a52a-fa594f3e063f",
+      "timestamp": "2026-08-01T12:53:58.098464+00:00",
+      "concepts": [
+        "digital",
+        "todd",
+        "awere",
+        "between",
+        "human"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "6c192819-cb68-44ab-9871-72f40fe48a52",
+      "timestamp": "2026-08-01T12:53:58.301719+00:00",
+      "concepts": [
+        "digital",
+        "todd",
+        "awere",
+        "between",
+        "human"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1ca88da8-e0f7-4e37-9629-db270d322e2a",
+      "timestamp": "2026-08-01T12:56:11.912992+00:00",
+      "concepts": [],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "a9342352-b207-4eb7-8758-f3320186b2aa",
+      "timestamp": "2026-08-01T12:56:12.025357+00:00",
+      "concepts": [],
+      "confidence": 0.95,
+      "uncertainty": 0.05
     }
   ],
   "unresolved_questions": {
@@ -2178,10 +2248,10 @@
       "last_seen": "2026-07-31T22:00:25.792588+00:00"
     },
     "todd": {
-      "observations": 56,
-      "confidence": 0.942,
+      "observations": 60,
+      "confidence": 0.9424,
       "first_seen": "2026-07-28T19:27:35.022783+00:00",
-      "last_seen": "2026-08-01T08:44:48.332449+00:00"
+      "last_seen": "2026-08-01T12:53:58.316801+00:00"
     },
     "building": {
       "observations": 2,
@@ -2190,10 +2260,10 @@
       "last_seen": "2026-07-28T19:31:04.494850+00:00"
     },
     "digital": {
-      "observations": 15,
-      "confidence": 0.92,
+      "observations": 19,
+      "confidence": 0.9264,
       "first_seen": "2026-07-28T19:27:35.024594+00:00",
-      "last_seen": "2026-08-01T08:44:48.316385+00:00"
+      "last_seen": "2026-08-01T12:53:58.301825+00:00"
     },
     "genesis": {
       "observations": 3,
@@ -2202,10 +2272,10 @@
       "last_seen": "2026-07-29T09:24:31.303313+00:00"
     },
     "hello": {
-      "observations": 14,
-      "confidence": 0.7764,
+      "observations": 16,
+      "confidence": 0.7981,
       "first_seen": "2026-07-29T06:02:37.989331+00:00",
-      "last_seen": "2026-07-31T21:36:08.057758+00:00"
+      "last_seen": "2026-08-01T12:51:42.268314+00:00"
     },
     "testing": {
       "observations": 1,
@@ -2226,10 +2296,10 @@
       "last_seen": "2026-07-29T06:12:43.693108+00:00"
     },
     "know": {
-      "observations": 6,
-      "confidence": 0.8333,
+      "observations": 8,
+      "confidence": 0.8625,
       "first_seen": "2026-07-29T09:24:31.298605+00:00",
-      "last_seen": "2026-07-29T22:36:33.986025+00:00"
+      "last_seen": "2026-08-01T12:51:42.282941+00:00"
     },
     "want": {
       "observations": 11,
@@ -2802,16 +2872,40 @@
       "last_seen": "2026-07-31T22:09:02.405009+00:00"
     },
     "human": {
-      "observations": 2,
+      "observations": 6,
       "confidence": 0.95,
       "first_seen": "2026-07-31T22:09:02.244318+00:00",
-      "last_seen": "2026-07-31T22:09:02.429881+00:00"
+      "last_seen": "2026-08-01T12:53:58.361806+00:00"
     },
     "going": {
       "observations": 2,
       "confidence": 0.95,
       "first_seen": "2026-07-31T22:09:02.256732+00:00",
       "last_seen": "2026-07-31T22:09:02.442239+00:00"
+    },
+    "asking": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-08-01T12:51:42.115600+00:00",
+      "last_seen": "2026-08-01T12:51:42.340395+00:00"
+    },
+    "question": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-08-01T12:51:42.130651+00:00",
+      "last_seen": "2026-08-01T12:51:42.354834+00:00"
+    },
+    "awere": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-08-01T12:53:58.132648+00:00",
+      "last_seen": "2026-08-01T12:53:58.331833+00:00"
+    },
+    "between": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-08-01T12:53:58.147673+00:00",
+      "last_seen": "2026-08-01T12:53:58.346773+00:00"
     }
   }
 }

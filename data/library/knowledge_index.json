@@ -7,7 +7,7 @@
       "extension": ".txt",
       "content_hash": "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
       "ingested_at": "2026-07-29T09:51:41.918486+00:00",
-      "indexed_at": "2026-08-01T08:44:48.177708+00:00",
+      "indexed_at": "2026-08-01T12:56:11.938936+00:00",
       "status": "indexed"
     },
     "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827": {
@@ -17,7 +17,7 @@
       "extension": ".md",
       "content_hash": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
       "ingested_at": "2026-07-31T21:52:39.777243+00:00",
-      "indexed_at": "2026-08-01T08:44:48.179422+00:00",
+      "indexed_at": "2026-08-01T12:56:11.939513+00:00",
       "status": "indexed"
     },
     "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07": {
@@ -27,7 +27,7 @@
       "extension": ".md",
       "content_hash": "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
       "ingested_at": "2026-08-01T08:43:03.797867+00:00",
-      "indexed_at": "2026-08-01T08:44:48.247526+00:00",
+      "indexed_at": "2026-08-01T12:56:11.974592+00:00",
       "status": "indexed"
     },
     "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da": {
@@ -37,7 +37,7 @@
       "extension": ".md",
       "content_hash": "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da",
       "ingested_at": "2026-08-01T08:43:53.140706+00:00",
-      "indexed_at": "2026-08-01T08:44:48.247775+00:00",
+      "indexed_at": "2026-08-01T12:56:11.974787+00:00",
       "status": "indexed"
     }
   },
@@ -6713,7 +6713,7 @@
       ]
     }
   },
-  "last_rebuild": "2026-08-01T08:44:48.247895+00:00",
+  "last_rebuild": "2026-08-01T12:56:11.974873+00:00",
   "total_chunks": 17,
   "total_concepts": 745
 }
