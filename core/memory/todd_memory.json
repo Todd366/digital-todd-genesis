@@ -1,0 +1,94 @@
+[
+  {
+    "timestamp": "2026-07-29T14:06:50.822734+00:00",
+    "event": {
+      "timestamp": "2026-07-29T14:06:50.822311+00:00",
+      "signal": {
+        "source": "physical_todd",
+        "observation": "BTC liquidity conditions require confirmation."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-29T14:08:19.486842+00:00",
+    "event": {
+      "timestamp": "2026-07-29T14:08:19.486417+00:00",
+      "signal": {
+        "source": "physical_todd",
+        "observation": "Weak liquidity conditions require stronger confirmation before risk decisions."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-29T14:09:17.384444+00:00",
+    "event": {
+      "event": "system_boot",
+      "message": "Digital Todd Genesis intelligence layer initialized."
+    }
+  },
+  {
+    "timestamp": "2026-07-29T14:09:17.385844+00:00",
+    "event": {
+      "timestamp": "2026-07-29T14:09:17.385627+00:00",
+      "signal": {
+        "event": "system_boot",
+        "message": "Digital Todd Genesis intelligence layer initialized."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-29T14:13:32.636961+00:00",
+    "event": {
+      "timestamp": "2026-07-29T14:13:32.635760+00:00",
+      "input": {
+        "domain": "market",
+        "observation": "Liquidity conditions changed and require analysis."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-29T14:15:08.961530+00:00",
+    "event": {
+      "timestamp": "2026-07-29T14:15:08.961081+00:00",
+      "input": {
+        "domain": "market",
+        "observation": "Liquidity conditions changed and require analysis."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-29T15:38:53.681620+00:00",
+    "event": {
+      "timestamp": "2026-07-29T15:38:53.676908+00:00",
+      "input": "Hello Digital Todd. Identify yourself and tell me what you currently know about your purpose."
+    }
+  },
+  {
+    "timestamp": "2026-07-29T15:47:26.551260+00:00",
+    "event": {
+      "timestamp": "2026-07-29T15:47:26.549512+00:00",
+      "input": "hi buddy how u doing?"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T15:47:56.208068+00:00",
+    "event": {
+      "timestamp": "2026-07-29T15:47:56.207265+00:00",
+      "input": "ok i want u to know that Todd loves you"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T15:49:55.525669+00:00",
+    "event": {
+      "timestamp": "2026-07-29T15:49:55.524923+00:00",
+      "input": "hello whos this?"
+    }
+  },
+  {
+    "timestamp": "2026-07-29T15:50:40.468780+00:00",
+    "event": {
+      "timestamp": "2026-07-29T15:50:40.467718+00:00",
+      "input": "ok thats nice so what does that mean?"
+    }
+  }
+]
