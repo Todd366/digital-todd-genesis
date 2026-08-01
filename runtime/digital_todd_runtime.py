@@ -1,36 +1,56 @@
 from __future__ import annotations
 
 import json
+from datetime import datetime, timezone
 from pathlib import Path
-from typing import List, Dict
+from typing import Any, Dict, Optional
 
-from core.cognitive_ledger import CognitiveEntry, CognitiveLedger
+from core.cognitive_ledger import (
+    CognitiveEntry,
+    CognitiveLedger,
+)
+
+from runtime.self_dialogue.debate import (
+    SelfDialogue,
+)
+
+from runtime.research.research_loop import (
+    ResearchLoop,
+)
 
 
 class DigitalToddRuntime:
     """
-    Digital Todd Genesis local cognitive runtime.
+    Digital Todd Genesis autonomous cognitive runtime.
 
-    Current loop:
+    Execution pipeline:
 
+        OBSERVE
+          ↓
         LEARN
           ↓
         THINK
           ↓
         SELF-CRITIQUE
           ↓
+        RESEARCH
+          ↓
+        SELF-DIALOGUE
+          ↓
         CORRECT
           ↓
         REMEMBER
           ↓
         REFLECT
+          ↓
+        RECORD
 
     This is a transparent research prototype.
-    It does not claim consciousness.
+    It does not claim consciousness or independent agency.
     """
 
-
     def __init__(self):
+
         self.ledger = CognitiveLedger(
             "data/cognitive_ledger/runtime_ledger.jsonl"
         )
@@ -47,23 +67,35 @@ class DigitalToddRuntime:
             "data/corrections/corrections.jsonl"
         )
 
-        self.hypothesis_file.parent.mkdir(
-            parents=True,
-            exist_ok=True
+        self.cycle_file = Path(
+            "data/autonomous_runtime/cycles.jsonl"
         )
 
-        self.reflection_file.parent.mkdir(
-            parents=True,
-            exist_ok=True
-        )
+        for path in (
+            self.hypothesis_file,
+            self.reflection_file,
+            self.correction_file,
+            self.cycle_file,
+        ):
+            path.parent.mkdir(
+                parents=True,
+                exist_ok=True,
+            )
 
-        self.correction_file.parent.mkdir(
-            parents=True,
-            exist_ok=True
-        )
+        # The important integration:
+        # DigitalToddRuntime now owns the research engine.
+        self.research = ResearchLoop()
 
 
-    def learn(self, content: str, source: str = "Todd"):
+    # ========================================================
+    # LEARN
+    # ========================================================
+
+    def learn(
+        self,
+        content: str,
+        source: str = "Todd",
+    ):
 
         entry = CognitiveEntry(
             entry_type="observation",
@@ -87,7 +119,14 @@ class DigitalToddRuntime:
         return entry
 
 
-    def think(self, content: str):
+    # ========================================================
+    # THINK
+    # ========================================================
+
+    def think(
+        self,
+        content: str,
+    ):
 
         print()
         print("[THINK]")
@@ -101,17 +140,20 @@ class DigitalToddRuntime:
             "content": content,
             "status": "unverified",
             "confidence": None,
+            "created_at": datetime.now(
+                timezone.utc
+            ).isoformat(),
         }
 
         with self.hypothesis_file.open(
             "a",
-            encoding="utf-8"
+            encoding="utf-8",
         ) as f:
 
             f.write(
                 json.dumps(
                     hypothesis,
-                    ensure_ascii=False
+                    ensure_ascii=False,
                 )
                 + "\n"
             )
@@ -123,7 +165,14 @@ class DigitalToddRuntime:
         return hypothesis
 
 
-    def self_critique(self, content: str):
+    # ========================================================
+    # SELF CRITIQUE
+    # ========================================================
+
+    def self_critique(
+        self,
+        content: str,
+    ):
 
         print()
         print("[SELF-CRITIQUE]")
@@ -140,43 +189,72 @@ class DigitalToddRuntime:
         }
 
         for question in critique["questions"]:
-            print("- " + question)
+
+            print(
+                "- " + question
+            )
 
         return critique
 
 
-    def correct(self, original: str, correction: str):
+    # ========================================================
+    # CORRECT
+    # ========================================================
+
+    def correct(
+        self,
+        original: str,
+        correction: str,
+    ):
 
         record = {
             "original": original,
             "correction": correction,
-            "source": "Todd",
+            "source": "runtime",
+            "created_at": datetime.now(
+                timezone.utc
+            ).isoformat(),
         }
 
         with self.correction_file.open(
             "a",
-            encoding="utf-8"
+            encoding="utf-8",
         ) as f:
 
             f.write(
                 json.dumps(
                     record,
-                    ensure_ascii=False
+                    ensure_ascii=False,
                 )
                 + "\n"
             )
 
         print()
         print("[CORRECTION]")
-        print("Previous understanding:")
-        print(original)
+
+        print(
+            "Previous understanding:"
+        )
+
+        print(
+            original
+        )
 
         print()
-        print("Updated understanding:")
-        print(correction)
+        print(
+            "Updated understanding:"
+        )
+
+        print(
+            correction
+        )
 
         return record
 
+
+    # ========================================================
+    # REFLECT
+    # ========================================================
 
     def reflect(self):
 
@@ -194,17 +272,20 @@ class DigitalToddRuntime:
                 for e in entries
                 if e.entry_type == "belief"
             ),
+            "timestamp": datetime.now(
+                timezone.utc
+            ).isoformat(),
         }
 
         with self.reflection_file.open(
             "a",
-            encoding="utf-8"
+            encoding="utf-8",
         ) as f:
 
             f.write(
                 json.dumps(
                     reflection,
-                    ensure_ascii=False
+                    ensure_ascii=False,
                 )
                 + "\n"
             )
@@ -215,6 +296,201 @@ class DigitalToddRuntime:
         print()
 
         for key, value in reflection.items():
-            print(f"{key}: {value}")
+
+            print(
+                f"{key}: {value}"
+            )
 
         return reflection
+
+
+    # ========================================================
+    # AUTONOMOUS THINKING PIPELINE
+    # ========================================================
+
+    def autonomous_think(
+        self,
+        content: str,
+        run_research: bool = True,
+    ) -> Dict[str, Any]:
+
+        timestamp = datetime.now(
+            timezone.utc
+        ).isoformat()
+
+        print()
+        print("=" * 80)
+        print("DIGITAL TODD — AUTONOMOUS THINKING PIPELINE")
+        print("=" * 80)
+
+        # ----------------------------------------------------
+        # 1. LEARN
+        # ----------------------------------------------------
+
+        memory = self.learn(
+            content,
+            source="autonomous_runtime",
+        )
+
+        # ----------------------------------------------------
+        # 2. THINK
+        # ----------------------------------------------------
+
+        hypothesis = self.think(
+            content
+        )
+
+        # ----------------------------------------------------
+        # 3. SELF-CRITIQUE
+        # ----------------------------------------------------
+
+        critique = self.self_critique(
+            content
+        )
+
+        # ----------------------------------------------------
+        # 4. RESEARCH
+        # ----------------------------------------------------
+
+        research_result: Optional[
+            Dict[str, Any]
+        ] = None
+
+        if run_research:
+
+            print()
+            print("[RESEARCH]")
+
+            try:
+
+                research_result = (
+                    self.research.run(
+                        observation=content
+                    )
+                )
+
+            except Exception as exc:
+
+                print()
+                print(
+                    "[RESEARCH ERROR]",
+                    type(exc).__name__,
+                    str(exc),
+                )
+
+                research_result = {
+                    "status": "error",
+                    "error_type":
+                        type(exc).__name__,
+                    "error":
+                        str(exc),
+                }
+
+        # ----------------------------------------------------
+        # 5. SELF-DIALOGUE
+        # ----------------------------------------------------
+
+        print()
+        print("[SELF-DIALOGUE]")
+
+        dialogue = SelfDialogue()
+
+        proposer = dialogue.proposer(
+            content
+        )
+
+        critic = dialogue.critic(
+            content
+        )
+
+        evidence_count = 0
+
+        if research_result:
+
+            if isinstance(
+                research_result,
+                dict,
+            ):
+
+                evidence_count = len(
+                    research_result.get(
+                        "evidence",
+                        []
+                    )
+                )
+
+        evidence = dialogue.evidence_check(
+            evidence_count
+        )
+
+        synthesis = dialogue.synthesize(
+            content,
+            evidence_count,
+        )
+
+        dialogue_result = {
+            "proposer": proposer.content,
+            "critic": critic.content,
+            "evidence": evidence.content,
+            "synthesis": synthesis.content,
+        }
+
+        # ----------------------------------------------------
+        # 6. CORRECTION
+        # ----------------------------------------------------
+
+        correction = self.correct(
+            original=content,
+            correction=(
+                "The original hypothesis remains "
+                "provisional until evidence and "
+                "research results validate it."
+            ),
+        )
+
+        # ----------------------------------------------------
+        # 7. REFLECTION
+        # ----------------------------------------------------
+
+        reflection = self.reflect()
+
+        # ----------------------------------------------------
+        # 8. RECORD
+        # ----------------------------------------------------
+
+        result = {
+            "timestamp": timestamp,
+            "memory_id":
+                getattr(
+                    memory,
+                    "entry_id",
+                    None,
+                ),
+            "hypothesis": hypothesis,
+            "critique": critique,
+            "research": research_result,
+            "self_dialogue": dialogue_result,
+            "correction": correction,
+            "reflection": reflection,
+        }
+
+        with self.cycle_file.open(
+            "a",
+            encoding="utf-8",
+        ) as f:
+
+            f.write(
+                json.dumps(
+                    result,
+                    ensure_ascii=False,
+                    default=str,
+                )
+                + "\n"
+            )
+
+        print()
+        print("=" * 80)
+        print("AUTONOMOUS THINKING PIPELINE COMPLETE")
+        print("=" * 80)
+
+        return result
