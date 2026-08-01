@@ -1,0 +1,431 @@
+"""
+Digital Todd Knowledge Library
+Document Ingestion Layer v1.0
+
+Responsibilities:
+
+- Scan library directories
+- Discover supported files
+- Read documents safely
+- Calculate content hashes
+- Detect duplicate documents
+- Extract basic metadata
+- Persist ingestion records
+
+This layer does not yet perform semantic learning.
+It prepares trustworthy source material for the
+autonomous evolution system.
+"""
+
+import hashlib
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional
+
+
+class DocumentIngestor:
+
+    SUPPORTED_EXTENSIONS = {
+        ".txt",
+        ".md",
+        ".json",
+        ".jsonl",
+        ".csv",
+        ".py",
+        ".yaml",
+        ".yml",
+    }
+
+    def __init__(
+        self,
+        incoming_path: str = "data/library/incoming",
+        processed_path: str = "data/library/processed",
+        failed_path: str = "data/library/failed",
+        index_path: str = "data/library/library_index.json",
+    ):
+
+        self.incoming_path = Path(
+            incoming_path
+        )
+
+        self.processed_path = Path(
+            processed_path
+        )
+
+        self.failed_path = Path(
+            failed_path
+        )
+
+        self.index_path = Path(
+            index_path
+        )
+
+        self.incoming_path.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        self.processed_path.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        self.failed_path.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        self.index_path.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        self.index = self._load_index()
+
+    def _timestamp(self):
+
+        return datetime.now(
+            timezone.utc
+        ).isoformat()
+
+    def _default_index(self):
+
+        return {
+
+            "documents": {},
+
+            "total_ingested": 0,
+
+            "total_duplicates": 0,
+
+            "total_failed": 0,
+
+            "last_scan": None
+        }
+
+    def _load_index(self):
+
+        if not self.index_path.exists():
+
+            return self._default_index()
+
+        try:
+
+            with self.index_path.open(
+                "r",
+                encoding="utf-8"
+            ) as file:
+
+                data = json.load(
+                    file
+                )
+
+                default = (
+                    self._default_index()
+                )
+
+                default.update(
+                    data
+                )
+
+                return default
+
+        except (
+            json.JSONDecodeError,
+            OSError
+        ):
+
+            return self._default_index()
+
+    def _save_index(self):
+
+        temporary = (
+            self.index_path.with_suffix(
+                ".tmp"
+            )
+        )
+
+        with temporary.open(
+            "w",
+            encoding="utf-8"
+        ) as file:
+
+            json.dump(
+                self.index,
+                file,
+                indent=2,
+                ensure_ascii=False
+            )
+
+        temporary.replace(
+            self.index_path
+        )
+
+    def _hash_content(
+        self,
+        content: str
+    ):
+
+        return hashlib.sha256(
+            content.encode(
+                "utf-8"
+            )
+        ).hexdigest()
+
+    def _read_file(
+        self,
+        path: Path
+    ):
+
+        with path.open(
+            "r",
+            encoding="utf-8",
+            errors="replace"
+        ) as file:
+
+            return file.read()
+
+    def _build_document_record(
+        self,
+        path: Path,
+        content: str,
+        content_hash: str
+    ):
+
+        return {
+
+            "document_id":
+                content_hash,
+
+            "filename":
+                path.name,
+
+            "relative_path":
+                str(
+                    path.relative_to(
+                        self.incoming_path
+                    )
+                ),
+
+            "extension":
+                path.suffix.lower(),
+
+            "size_bytes":
+                path.stat().st_size,
+
+            "characters":
+                len(
+                    content
+                ),
+
+            "lines":
+                len(
+                    content.splitlines()
+                ),
+
+            "content_hash":
+                content_hash,
+
+            "ingested_at":
+                self._timestamp(),
+
+            "status":
+                "ingested"
+        }
+
+    def scan(self):
+
+        self.index[
+            "last_scan"
+        ] = self._timestamp()
+
+        discovered = []
+
+        for path in self.incoming_path.rglob(
+            "*"
+        ):
+
+            if not path.is_file():
+
+                continue
+
+            if (
+                path.suffix.lower()
+                not in self.SUPPORTED_EXTENSIONS
+            ):
+
+                continue
+
+            discovered.append(
+                path
+            )
+
+        self._save_index()
+
+        return discovered
+
+    def ingest_file(
+        self,
+        path: Path
+    ):
+
+        try:
+
+            content = self._read_file(
+                path
+            )
+
+            content_hash = (
+                self._hash_content(
+                    content
+                )
+            )
+
+            if content_hash in (
+                self.index[
+                    "documents"
+                ]
+            ):
+
+                self.index[
+                    "total_duplicates"
+                ] += 1
+
+                self._save_index()
+
+                return {
+
+                    "status":
+                        "duplicate",
+
+                    "document_id":
+                        content_hash,
+
+                    "filename":
+                        path.name
+                }
+
+            record = (
+                self._build_document_record(
+                    path,
+                    content,
+                    content_hash
+                )
+            )
+
+            record[
+                "content"
+            ] = content
+
+            self.index[
+                "documents"
+            ][
+                content_hash
+            ] = record
+
+            self.index[
+                "total_ingested"
+            ] += 1
+
+            self._save_index()
+
+            return {
+
+                "status":
+                    "ingested",
+
+                "document":
+                    record
+            }
+
+        except Exception as error:
+
+            self.index[
+                "total_failed"
+            ] += 1
+
+            self._save_index()
+
+            return {
+
+                "status":
+                    "failed",
+
+                "filename":
+                    path.name,
+
+                "error":
+                    str(error)
+            }
+
+    def ingest_all(self):
+
+        results = []
+
+        for path in self.scan():
+
+            result = (
+                self.ingest_file(
+                    path
+                )
+            )
+
+            results.append(
+                result
+            )
+
+        return results
+
+    def get_document(
+        self,
+        document_id: str
+    ):
+
+        return (
+            self.index[
+                "documents"
+            ].get(
+                document_id
+            )
+        )
+
+    def get_documents(self):
+
+        return list(
+            self.index[
+                "documents"
+            ].values()
+        )
+
+    def statistics(self):
+
+        return {
+
+            "total_ingested":
+                self.index[
+                    "total_ingested"
+                ],
+
+            "total_duplicates":
+                self.index[
+                    "total_duplicates"
+                ],
+
+            "total_failed":
+                self.index[
+                    "total_failed"
+                ],
+
+            "indexed_documents":
+                len(
+                    self.index[
+                        "documents"
+                    ]
+                ),
+
+            "last_scan":
+                self.index[
+                    "last_scan"
+                ]
+        }

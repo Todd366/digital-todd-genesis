@@ -1,0 +1,6719 @@
+{
+  "documents": {
+    "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01": {
+      "document_id": "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+      "filename": "autonomous_evolution_test.txt",
+      "relative_path": "autonomous_evolution_test.txt",
+      "extension": ".txt",
+      "content_hash": "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+      "ingested_at": "2026-07-29T09:51:41.918486+00:00",
+      "indexed_at": "2026-08-01T08:44:48.177708+00:00",
+      "status": "indexed"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827": {
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "relative_path": "todd_autobiography_v1.md",
+      "extension": ".md",
+      "content_hash": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "ingested_at": "2026-07-31T21:52:39.777243+00:00",
+      "indexed_at": "2026-08-01T08:44:48.179422+00:00",
+      "status": "indexed"
+    },
+    "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07": {
+      "document_id": "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
+      "filename": "teach_20260801_084303.md",
+      "relative_path": "teach_20260801_084303.md",
+      "extension": ".md",
+      "content_hash": "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
+      "ingested_at": "2026-08-01T08:43:03.797867+00:00",
+      "indexed_at": "2026-08-01T08:44:48.247526+00:00",
+      "status": "indexed"
+    },
+    "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da": {
+      "document_id": "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da",
+      "filename": "teach_20260801_084353.md",
+      "relative_path": "teach_20260801_084353.md",
+      "extension": ".md",
+      "content_hash": "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da",
+      "ingested_at": "2026-08-01T08:43:53.140706+00:00",
+      "indexed_at": "2026-08-01T08:44:48.247775+00:00",
+      "status": "indexed"
+    }
+  },
+  "chunks": {
+    "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01:0": {
+      "chunk_id": "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01:0",
+      "document_id": "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+      "filename": "autonomous_evolution_test.txt",
+      "chunk_number": 0,
+      "content": "Digital Todd Genesis Autonomous Evolution Test\n\nThe knowledge library stores source material for retrieval,\nlearning, grounding, and future reasoning.\n\nA knowledge document should be ingested, assigned a document ID,\nsplit into searchable chunks, and associated with extracted concepts.\n\nThe autonomous evolution engine should discover this document,\nrecord it as a learning input, identify concepts that require\nvalidation, preserve provenance, and write an evolution cycle\nto the persistent evolution log.\n\nThis document is intentionally unverified test material.",
+      "concepts": [
+        "digital",
+        "todd",
+        "genesis",
+        "autonomous",
+        "evolution",
+        "test",
+        "knowledge",
+        "library",
+        "stores",
+        "source",
+        "material",
+        "retrieval",
+        "learning",
+        "grounding",
+        "future",
+        "reasoning",
+        "document",
+        "ingested",
+        "assigned",
+        "split",
+        "searchable",
+        "chunks",
+        "associated",
+        "extracted",
+        "concepts",
+        "engine",
+        "discover",
+        "record",
+        "input",
+        "identify",
+        "require",
+        "validation",
+        "preserve",
+        "provenance",
+        "write",
+        "cycle",
+        "persistent",
+        "log",
+        "intentionally",
+        "unverified"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:0": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:0",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 0,
+      "content": "THE BSTM ECOSYSTEM\nBuilding the Impossible\nA Systems Autobiography\nBy Thobo Atlang Mosanako (“Todd”)\nFounder, BSTM Ecosystem\nGitHub: Todd366\nGaborone, Botswana · Version 1.0 — June 2026\nVolume One: Front Matter & System I — Formation\n\nStatus of the Ecosystem\nThis page exists so the book is never mistaken for a retrospective written after success. It is a snapshot, taken while the work is still underway.\nBuilder\nThobo Atlang Mosanako (“Todd”)\nLocation\nGaborone, Botswana\nOperating Entity\nBSTM (Botswana Smart Tech Makers) — CIPA-registered\nCurrent Stage\nBuilding — multiple active, in-progress projects\nCapital at Start\nP0\nFormal Technical Training at Start\nNone\nPrimary Device\nSmartphone\nMission\nAn interconnected ecosystem of technology, entrepreneurship, and practical systems built for Botswana, designed to create long-term value.\nStatus of This Book\nVersion 1.0 — a living document, revised as the ecosystem evolves\n\n\nAuthor’s Note\nThis book does not claim to be finished, because the work it describes is not finished.",
+      "concepts": [
+        "bstm",
+        "ecosystem",
+        "building",
+        "impossible",
+        "systems",
+        "autobiography",
+        "thobo",
+        "atlang",
+        "mosanako",
+        "todd",
+        "founder",
+        "github",
+        "todd366",
+        "gaborone",
+        "botswana",
+        "version",
+        "june",
+        "2026",
+        "volume",
+        "one",
+        "front",
+        "matter",
+        "system",
+        "formation",
+        "status",
+        "page",
+        "exists",
+        "book",
+        "never",
+        "mistaken",
+        "retrospective",
+        "written",
+        "after",
+        "success",
+        "snapshot",
+        "taken",
+        "work",
+        "still",
+        "underway",
+        "builder",
+        "location",
+        "operating",
+        "entity",
+        "smart",
+        "tech",
+        "makers",
+        "cipa-registered",
+        "current",
+        "stage",
+        "multiple",
+        "active",
+        "in-progress",
+        "projects",
+        "capital",
+        "start",
+        "formal",
+        "technical",
+        "training",
+        "none",
+        "primary",
+        "device",
+        "smartphone",
+        "mission",
+        "interconnected",
+        "technology",
+        "entrepreneurship",
+        "practical",
+        "built",
+        "designed",
+        "create",
+        "long-term",
+        "value",
+        "living",
+        "document",
+        "revised",
+        "evolves",
+        "author",
+        "note",
+        "does",
+        "claim",
+        "finished",
+        "because",
+        "describes"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:1": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:1",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 1,
+      "content": "I am writing this from the middle of the work, not from the other side of it. I have not “made it.” I am not writing with the benefit of hindsight or the comfort of a settled outcome. What follows is a factual account of how I got from a childhood in Gaborone to building and operating the BSTM Ecosystem — a connected set of real, working projects in trading, software, and business — largely self-taught, starting with no capital and no formal technical training.\nThis book has two foundations, and I try to keep them clearly separated throughout.\nThe first is my life: a factual timeline of where I grew up, how I was educated, the first money I made, how I learned to trade, and how I taught myself to build software. The second is the BSTM Ecosystem itself: the actual projects — CabLink, the BSTM Marketplace, FlowLedger, THoBoCoin, trading systems, and others — that came out of that life and now serve as evidence for the lessons I describe.\nWithin these pages, I try to keep four things distinct, and I label them as such where it matters:\n•  Documented events — things that happened, with dates and outcomes where I have them.",
+      "concepts": [
+        "writing",
+        "middle",
+        "work",
+        "other",
+        "side",
+        "made",
+        "benefit",
+        "hindsight",
+        "comfort",
+        "settled",
+        "outcome",
+        "follows",
+        "factual",
+        "account",
+        "how",
+        "got",
+        "childhood",
+        "gaborone",
+        "building",
+        "operating",
+        "bstm",
+        "ecosystem",
+        "connected",
+        "set",
+        "real",
+        "working",
+        "projects",
+        "trading",
+        "software",
+        "business",
+        "largely",
+        "self-taught",
+        "starting",
+        "capital",
+        "formal",
+        "technical",
+        "training",
+        "book",
+        "two",
+        "foundations",
+        "try",
+        "keep",
+        "them",
+        "clearly",
+        "separated",
+        "throughout",
+        "first",
+        "life",
+        "timeline",
+        "grew",
+        "educated",
+        "money",
+        "learned",
+        "trade",
+        "taught",
+        "myself",
+        "build",
+        "second",
+        "itself",
+        "actual",
+        "cablink",
+        "marketplace",
+        "flowledger",
+        "thobocoin",
+        "systems",
+        "others",
+        "came",
+        "out",
+        "now",
+        "serve",
+        "evidence",
+        "lessons",
+        "describe",
+        "within",
+        "these",
+        "pages",
+        "four",
+        "things",
+        "distinct",
+        "label",
+        "matters",
+        "documented",
+        "events",
+        "happened",
+        "dates",
+        "outcomes"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:2": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:2",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 2,
+      "content": "•  My interpretation of those events — clearly marked as my view, not as settled fact.\n•  Systems I have actually built — real, working, or in-progress projects, not concepts.\n•  Open questions — things I am still working out, presented as questions rather than conclusions.\nEarlier drafts of this project leaned into bigger, more mythologized language — framing the work as a kind of cosmic system, and framing myself in grander terms than the facts support. I’ve deliberately moved away from that. What’s here now is meant to be checkable: real dates, real projects, real links, real outcomes — including the ones that didn’t work.\nThis is Version 1.0. Some chronology is still being confirmed, and I’ve marked the places where a future revision should fill in more specific detail rather than inventing it. Growth requires revision — of systems, and of the record of how they were built.\nThobo Atlang Mosanako (“Todd”)Founder, BSTM EcosystemGaborone, Botswana — June 2026\n\nReader’s Agreement\nThis book does not ask you to believe me. It asks you to observe.",
+      "concepts": [
+        "interpretation",
+        "those",
+        "events",
+        "clearly",
+        "marked",
+        "view",
+        "settled",
+        "fact",
+        "systems",
+        "actually",
+        "built",
+        "real",
+        "working",
+        "in-progress",
+        "projects",
+        "concepts",
+        "open",
+        "questions",
+        "things",
+        "still",
+        "out",
+        "presented",
+        "rather",
+        "conclusions",
+        "earlier",
+        "drafts",
+        "project",
+        "leaned",
+        "bigger",
+        "mythologized",
+        "language",
+        "framing",
+        "work",
+        "kind",
+        "cosmic",
+        "system",
+        "myself",
+        "grander",
+        "terms",
+        "facts",
+        "support",
+        "deliberately",
+        "moved",
+        "away",
+        "here",
+        "now",
+        "meant",
+        "checkable",
+        "dates",
+        "links",
+        "outcomes",
+        "including",
+        "ones",
+        "didn",
+        "version",
+        "chronology",
+        "being",
+        "confirmed",
+        "places",
+        "future",
+        "revision",
+        "fill",
+        "specific",
+        "detail",
+        "inventing",
+        "growth",
+        "requires",
+        "record",
+        "how",
+        "thobo",
+        "atlang",
+        "mosanako",
+        "todd",
+        "founder",
+        "bstm",
+        "ecosystemgaborone",
+        "botswana",
+        "june",
+        "2026",
+        "reader",
+        "agreement",
+        "book",
+        "does",
+        "ask",
+        "believe",
+        "asks",
+        "observe"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:3": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:3",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 3,
+      "content": "As you read, you will come across four kinds of pages: pages that describe documented events from my life; pages that explain how I interpreted those events at the time; pages that describe a system or project I actually built, with evidence; and pages that raise a question I have not fully answered.\nNone of these are presented as more authoritative than they are. If something here is useful to you, take it and adapt it. If something doesn’t hold up when you test it against your own experience, set it aside. The BSTM Ecosystem itself was built the same way — through ideas colliding with real conditions, not through ideas being protected from scrutiny.\nRead with an open mind, question what doesn’t add up, and treat this as one documented process of learning and building — not a template to copy without thinking.\n\nHow This Book Is Structured\nThe book is organized into seven Systems rather than traditional parts, because the work itself developed as an interconnected ecosystem rather than a straight line. Each System covers a defined period and a defined shift in how I was thinking and working.\nThe Seven Systems\nSystem I — Formation: childhood, family, and environment in Gaborone.",
+      "concepts": [
+        "read",
+        "come",
+        "across",
+        "four",
+        "kinds",
+        "pages",
+        "describe",
+        "documented",
+        "events",
+        "life",
+        "explain",
+        "how",
+        "interpreted",
+        "those",
+        "time",
+        "system",
+        "project",
+        "actually",
+        "built",
+        "evidence",
+        "raise",
+        "question",
+        "fully",
+        "answered",
+        "none",
+        "these",
+        "presented",
+        "authoritative",
+        "something",
+        "here",
+        "useful",
+        "take",
+        "adapt",
+        "doesn",
+        "hold",
+        "test",
+        "against",
+        "own",
+        "experience",
+        "set",
+        "aside",
+        "bstm",
+        "ecosystem",
+        "itself",
+        "same",
+        "way",
+        "through",
+        "ideas",
+        "colliding",
+        "real",
+        "conditions",
+        "being",
+        "protected",
+        "scrutiny",
+        "open",
+        "mind",
+        "add",
+        "treat",
+        "one",
+        "process",
+        "learning",
+        "building",
+        "template",
+        "copy",
+        "without",
+        "thinking",
+        "book",
+        "structured",
+        "organized",
+        "seven",
+        "systems",
+        "rather",
+        "traditional",
+        "parts",
+        "because",
+        "work",
+        "developed",
+        "interconnected",
+        "straight",
+        "line",
+        "each",
+        "covers",
+        "defined",
+        "period",
+        "shift",
+        "working",
+        "formation",
+        "childhood",
+        "family",
+        "environment",
+        "gaborone"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:4": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:4",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 4,
+      "content": "System II — First Attempts: first income, first business, the start of trading (2019).\nSystem III — Immersion: the deep trading-study phase and mentorship period.\nSystem IV — Transition: the naming of BSTM and the shift from trader to builder.\nSystem V — Engineering: self-taught software development, FreeCodeCamp, and technical architecture.\nSystem VI — Ecosystem Building: CabLink, the Marketplace, FlowLedger, and the other connected projects.\nSystem VII — Evolution: where the ecosystem stands now, and where it is going.\nThe Five-Layer Structure\nEach chapter inside a System follows the same five layers, so that every story is treated as evidence rather than anecdote:\nOrigin — what actually happened, without interpretation.\nEvidence — the real project or outcome that came out of it.\nArchitecture — the underlying pattern, stated plainly, not philosophically.\nReflection — an open question the experience raises, left open rather than resolved.\nApplication — a practical takeaway a reader could use.",
+      "concepts": [
+        "system",
+        "first",
+        "attempts",
+        "income",
+        "business",
+        "start",
+        "trading",
+        "2019",
+        "iii",
+        "immersion",
+        "deep",
+        "trading-study",
+        "phase",
+        "mentorship",
+        "period",
+        "transition",
+        "naming",
+        "bstm",
+        "shift",
+        "trader",
+        "builder",
+        "engineering",
+        "self-taught",
+        "software",
+        "development",
+        "freecodecamp",
+        "technical",
+        "architecture",
+        "ecosystem",
+        "building",
+        "cablink",
+        "marketplace",
+        "flowledger",
+        "other",
+        "connected",
+        "projects",
+        "vii",
+        "evolution",
+        "stands",
+        "now",
+        "going",
+        "five-layer",
+        "structure",
+        "each",
+        "chapter",
+        "inside",
+        "follows",
+        "same",
+        "five",
+        "layers",
+        "every",
+        "story",
+        "treated",
+        "evidence",
+        "rather",
+        "anecdote",
+        "origin",
+        "actually",
+        "happened",
+        "without",
+        "interpretation",
+        "real",
+        "project",
+        "outcome",
+        "came",
+        "out",
+        "underlying",
+        "pattern",
+        "stated",
+        "plainly",
+        "philosophically",
+        "reflection",
+        "open",
+        "question",
+        "experience",
+        "raises",
+        "left",
+        "resolved",
+        "application",
+        "practical",
+        "takeaway",
+        "reader",
+        "use"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:5": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:5",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 5,
+      "content": "This volume covers the Front Matter and System I in full. Systems II through VII will be added in the next revisions, following the same structure, once the remaining factual chronology (exact BSTM founding date, CabLink launch date, and the full turning-point list) is confirmed.\n\nTable of Contents\nStatus of the Ecosystem\nAuthor’s Note\nReader’s Agreement\nHow This Book Is Structured\nSYSTEM I — FORMATION\nChapter 1 — Gaborone, Mopane, Block 1\nChapter 2 — My Father’s Routes, My Mother’s House\nChapter 3 — The School Years\nChapter 4 — The Relocation\nAPPENDIX B — PROJECT ARCHIVE\nThe BSTM Ecosystem: 15 Active Projects & Live Links\nIN PROGRESS — FUTURE REVISIONS\nSystem II — First Attempts\nSystem III — Immersion\nSystem IV — Transition\nSystem V — Engineering\nSystem VI — Ecosystem Building\nSystem VII — Evolution\nAppendix A — Knowledge Vault (Timeline & Glossary)\nAppendix C — The 100 Trials\nAppendix D — Reader Toolkit\n\nSYSTEM I\nFORMATION\nReality is first observed, not understood.\nCovers: childhood, family environment, and early schooling in Gaborone, Botswana.\n\nChapter 1 — Gaborone, Mopane, Block 1\nOrigin",
+      "concepts": [
+        "volume",
+        "covers",
+        "front",
+        "matter",
+        "system",
+        "full",
+        "systems",
+        "through",
+        "vii",
+        "added",
+        "next",
+        "revisions",
+        "following",
+        "same",
+        "structure",
+        "once",
+        "remaining",
+        "factual",
+        "chronology",
+        "exact",
+        "bstm",
+        "founding",
+        "date",
+        "cablink",
+        "launch",
+        "turning-point",
+        "list",
+        "confirmed",
+        "table",
+        "contents",
+        "status",
+        "ecosystem",
+        "author",
+        "note",
+        "reader",
+        "agreement",
+        "how",
+        "book",
+        "structured",
+        "formation",
+        "chapter",
+        "gaborone",
+        "mopane",
+        "block",
+        "father",
+        "routes",
+        "mother",
+        "house",
+        "school",
+        "years",
+        "relocation",
+        "appendix",
+        "project",
+        "archive",
+        "active",
+        "projects",
+        "live",
+        "links",
+        "progress",
+        "future",
+        "first",
+        "attempts",
+        "iii",
+        "immersion",
+        "transition",
+        "engineering",
+        "building",
+        "evolution",
+        "knowledge",
+        "vault",
+        "timeline",
+        "glossary",
+        "100",
+        "trials",
+        "toolkit",
+        "reality",
+        "observed",
+        "understood",
+        "childhood",
+        "family",
+        "environment",
+        "early",
+        "schooling",
+        "botswana",
+        "origin"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:6": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:6",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 6,
+      "content": "I grew up in Gaborone, in the Mopane area, Block 1. This was the fixed point of my childhood — the place I returned to between my father’s long-haul trucking trips and the place my mother ran day to day as primary caregiver.\nBotswana in this period was, like most places, a mix of stability and constraint: a functioning city, but not one offering an obvious or guaranteed path into entrepreneurship or technology for someone without capital or connections.\nEvidence\nThere is no single BSTM project that traces directly back to this period — the environment itself is the evidence. Everything documented later in this book (the trading, the self-taught programming, the decision to build rather than wait for opportunity) happened inside the constraints set by this starting point: no capital, no industry connections, and a household where stability had to be actively maintained rather than assumed.\nArchitecture\nEnvironment sets the starting conditions for what later looks like “choice.” Before any system can be built, a person first absorbs what is normal, what is scarce, and what is possible in their immediate surroundings. That absorption happens long before it can be put into words.",
+      "concepts": [
+        "grew",
+        "gaborone",
+        "mopane",
+        "area",
+        "block",
+        "fixed",
+        "point",
+        "childhood",
+        "place",
+        "returned",
+        "between",
+        "father",
+        "long-haul",
+        "trucking",
+        "trips",
+        "mother",
+        "ran",
+        "day",
+        "primary",
+        "caregiver",
+        "botswana",
+        "period",
+        "like",
+        "most",
+        "places",
+        "mix",
+        "stability",
+        "constraint",
+        "functioning",
+        "city",
+        "one",
+        "offering",
+        "obvious",
+        "guaranteed",
+        "path",
+        "entrepreneurship",
+        "technology",
+        "someone",
+        "without",
+        "capital",
+        "connections",
+        "evidence",
+        "single",
+        "bstm",
+        "project",
+        "traces",
+        "directly",
+        "back",
+        "environment",
+        "itself",
+        "everything",
+        "documented",
+        "later",
+        "book",
+        "trading",
+        "self-taught",
+        "programming",
+        "decision",
+        "build",
+        "rather",
+        "wait",
+        "opportunity",
+        "happened",
+        "inside",
+        "constraints",
+        "set",
+        "starting",
+        "industry",
+        "household",
+        "actively",
+        "maintained",
+        "assumed",
+        "architecture",
+        "sets",
+        "conditions",
+        "looks",
+        "choice",
+        "before",
+        "any",
+        "system",
+        "built",
+        "person",
+        "first",
+        "absorbs",
+        "normal",
+        "scarce",
+        "possible",
+        "immediate",
+        "surroundings",
+        "absorption",
+        "happens",
+        "long",
+        "put",
+        "words"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:7": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:7",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 7,
+      "content": "Reflection\nWhat specific habits, expectations, or assumptions from this early environment am I still operating from today — and which of those are still useful, and which ones quietly limit how I plan?\nApplication\nIf you are mapping your own starting conditions: write down, plainly, what resources you did and did not have growing up — not to explain away outcomes, but to be honest about the baseline you are actually building from.\nBuilder's Note (to fill in next revision): This chapter needs more specific detail to carry real weight — a particular memory, a specific year, a concrete scene from Mopane Block 1 — rather than a general description of the environment. Add the most vivid, accurate memory you have of this place.\n\nChapter 2 — My Father’s Routes, My Mother’s House\nOrigin\nMy father served in the military for roughly the 1990s through approximately 2010–2013, and afterward worked as a long-haul truck driver for about eighteen years, which kept him traveling frequently. My mother was my primary caregiver and ran the household during those periods of his absence.\nEvidence",
+      "concepts": [
+        "reflection",
+        "specific",
+        "habits",
+        "expectations",
+        "assumptions",
+        "early",
+        "environment",
+        "still",
+        "operating",
+        "today",
+        "those",
+        "useful",
+        "ones",
+        "quietly",
+        "limit",
+        "how",
+        "plan",
+        "application",
+        "mapping",
+        "own",
+        "starting",
+        "conditions",
+        "write",
+        "down",
+        "plainly",
+        "resources",
+        "did",
+        "growing",
+        "explain",
+        "away",
+        "outcomes",
+        "honest",
+        "baseline",
+        "actually",
+        "building",
+        "builder's",
+        "note",
+        "fill",
+        "next",
+        "revision",
+        "chapter",
+        "needs",
+        "detail",
+        "carry",
+        "real",
+        "weight",
+        "particular",
+        "memory",
+        "year",
+        "concrete",
+        "scene",
+        "mopane",
+        "block",
+        "rather",
+        "general",
+        "description",
+        "add",
+        "most",
+        "vivid",
+        "accurate",
+        "place",
+        "father",
+        "routes",
+        "mother",
+        "house",
+        "origin",
+        "served",
+        "military",
+        "roughly",
+        "1990s",
+        "through",
+        "approximately",
+        "2010",
+        "2013",
+        "afterward",
+        "worked",
+        "long-haul",
+        "truck",
+        "driver",
+        "eighteen",
+        "years",
+        "kept",
+        "him",
+        "traveling",
+        "frequently",
+        "primary",
+        "caregiver",
+        "ran",
+        "household",
+        "during",
+        "periods",
+        "his",
+        "absence",
+        "evidence"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:8": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:8",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 8,
+      "content": "The clearest line from this period to current BSTM work is FlowLedger — a supply-chain accountability tool built around photo and GPS proof of delivery. The choice to build a logistics-accountability product, specifically, out of all the things I could have built, is not a coincidence given how much of my early life was structured around trucking routes and movement.\nArchitecture\nRepeated childhood exposure to a particular domain — in this case, logistics and movement — creates a kind of intuitive fluency with that domain’s problems later in life, even when the exposure wasn’t intentional or educational at the time.\nReflection\nHow much of what I now call “instinct” for systems and logistics is actually pattern recognition built from childhood exposure, versus something I developed independently later? I don’t have a clean way to separate the two.\nApplication\nLook at one skill or interest you have that feels “natural.” Trace it back. It is very often connected to something you were repeatedly exposed to early on, even indirectly.",
+      "concepts": [
+        "clearest",
+        "line",
+        "period",
+        "current",
+        "bstm",
+        "work",
+        "flowledger",
+        "supply-chain",
+        "accountability",
+        "tool",
+        "built",
+        "around",
+        "photo",
+        "gps",
+        "proof",
+        "delivery",
+        "choice",
+        "build",
+        "logistics-accountability",
+        "product",
+        "specifically",
+        "out",
+        "all",
+        "things",
+        "coincidence",
+        "given",
+        "how",
+        "much",
+        "early",
+        "life",
+        "structured",
+        "trucking",
+        "routes",
+        "movement",
+        "architecture",
+        "repeated",
+        "childhood",
+        "exposure",
+        "particular",
+        "domain",
+        "case",
+        "logistics",
+        "creates",
+        "kind",
+        "intuitive",
+        "fluency",
+        "problems",
+        "later",
+        "even",
+        "wasn",
+        "intentional",
+        "educational",
+        "time",
+        "reflection",
+        "now",
+        "call",
+        "instinct",
+        "systems",
+        "actually",
+        "pattern",
+        "recognition",
+        "versus",
+        "something",
+        "developed",
+        "independently",
+        "don",
+        "clean",
+        "way",
+        "separate",
+        "two",
+        "application",
+        "look",
+        "one",
+        "skill",
+        "interest",
+        "feels",
+        "natural",
+        "trace",
+        "back",
+        "very",
+        "often",
+        "connected",
+        "repeatedly",
+        "exposed",
+        "indirectly"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:9": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:9",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 9,
+      "content": "Builder's Note (to fill in next revision): Confirm the exact years for your father’s military service and trucking career, and add one or two concrete memories of the trucking exposure itself — a specific trip, a specific lesson, a specific moment — to replace the general statement currently here.\n\nChapter 3 — The School Years\nOrigin\nMy schooling followed the standard structure: roughly seven years of primary school, three years of junior secondary, and two years of senior secondary, finishing around 2021. The COVID-19 lockdown period occurred while I was still in secondary school, which disrupted that stretch of my education.\nAfter finishing school, I continued learning independently rather than through further formal institutions — completing multiple self-directed online courses and applying a learning method I had picked up from school itself: theory, then revision, then testing, then application.\nEvidence",
+      "concepts": [
+        "builder's",
+        "note",
+        "fill",
+        "next",
+        "revision",
+        "confirm",
+        "exact",
+        "years",
+        "father",
+        "military",
+        "service",
+        "trucking",
+        "career",
+        "add",
+        "one",
+        "two",
+        "concrete",
+        "memories",
+        "exposure",
+        "itself",
+        "specific",
+        "trip",
+        "lesson",
+        "moment",
+        "replace",
+        "general",
+        "statement",
+        "currently",
+        "here",
+        "chapter",
+        "school",
+        "origin",
+        "schooling",
+        "followed",
+        "standard",
+        "structure",
+        "roughly",
+        "seven",
+        "primary",
+        "three",
+        "junior",
+        "secondary",
+        "senior",
+        "finishing",
+        "around",
+        "2021",
+        "covid-19",
+        "lockdown",
+        "period",
+        "occurred",
+        "still",
+        "disrupted",
+        "stretch",
+        "education",
+        "after",
+        "continued",
+        "learning",
+        "independently",
+        "rather",
+        "through",
+        "further",
+        "formal",
+        "institutions",
+        "completing",
+        "multiple",
+        "self-directed",
+        "online",
+        "courses",
+        "applying",
+        "method",
+        "picked",
+        "theory",
+        "testing",
+        "application",
+        "evidence"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:10": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:10",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 10,
+      "content": "That theory-revision-testing-application method became the way I taught myself both trading and software development later on. It shows up directly in how BSTM projects get built: a concept is researched, then tested in a low-stakes way, then applied to a real, working system, then refined based on what the real system reveals.\nArchitecture\nA learning method picked up inside a formal system can outlast the system itself and become the operating method for everything learned afterward outside of it — even when the subject matter changes completely.\nReflection\nDid I keep this method because it genuinely works best for me, or because it was the only structured learning process I was ever explicitly taught? I don’t know yet whether I’ve tested alternatives seriously enough to say.\nApplication\nIdentify the specific learning process you were trained in formally — school, a job, a sport — and check whether you are still unconsciously applying it to unrelated areas of your life. If it’s working, name it and use it on purpose.",
+      "concepts": [
+        "theory-revision-testing-application",
+        "method",
+        "became",
+        "way",
+        "taught",
+        "myself",
+        "both",
+        "trading",
+        "software",
+        "development",
+        "later",
+        "shows",
+        "directly",
+        "how",
+        "bstm",
+        "projects",
+        "get",
+        "built",
+        "concept",
+        "researched",
+        "tested",
+        "low-stakes",
+        "applied",
+        "real",
+        "working",
+        "system",
+        "refined",
+        "based",
+        "reveals",
+        "architecture",
+        "learning",
+        "picked",
+        "inside",
+        "formal",
+        "outlast",
+        "itself",
+        "become",
+        "operating",
+        "everything",
+        "learned",
+        "afterward",
+        "outside",
+        "even",
+        "subject",
+        "matter",
+        "changes",
+        "completely",
+        "reflection",
+        "did",
+        "keep",
+        "because",
+        "genuinely",
+        "works",
+        "best",
+        "only",
+        "structured",
+        "process",
+        "ever",
+        "explicitly",
+        "don",
+        "know",
+        "yet",
+        "whether",
+        "alternatives",
+        "seriously",
+        "enough",
+        "say",
+        "application",
+        "identify",
+        "specific",
+        "trained",
+        "formally",
+        "school",
+        "job",
+        "sport",
+        "check",
+        "still",
+        "unconsciously",
+        "applying",
+        "unrelated",
+        "areas",
+        "life",
+        "name",
+        "use",
+        "purpose"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:11": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:11",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 11,
+      "content": "Builder's Note (to fill in next revision): Confirm the exact secondary school name and the precise year ranges, and note specifically how the lockdown period changed your routine or learning — right now this chapter states that it was disruptive without saying how.\n\nChapter 4 — The Relocation\nOrigin\nAt a certain point I relocated, staying at a friend’s place in the Warapa/Litrakani area (exact spelling still to be confirmed). This move shifted me out of a less stable environment into one with fewer disruptions, and it directly preceded a measurable increase in focus — specifically, an acceleration in both my trading development and my technical learning.\nEvidence\nThe clearest evidence is timing: the period of heaviest, most consistent trading study and the start of serious technical learning both line up with the period after this relocation, not before it.\nArchitecture\nEnvironment is not a minor factor in skill development — it is frequently the limiting factor. The same person, with the same effort and the same intelligence, can produce very different results depending on how much instability they are managing day to day.\nReflection",
+      "concepts": [
+        "builder's",
+        "note",
+        "fill",
+        "next",
+        "revision",
+        "confirm",
+        "exact",
+        "secondary",
+        "school",
+        "name",
+        "precise",
+        "year",
+        "ranges",
+        "specifically",
+        "how",
+        "lockdown",
+        "period",
+        "changed",
+        "routine",
+        "learning",
+        "right",
+        "now",
+        "chapter",
+        "states",
+        "disruptive",
+        "without",
+        "saying",
+        "relocation",
+        "origin",
+        "certain",
+        "point",
+        "relocated",
+        "staying",
+        "friend",
+        "place",
+        "warapa",
+        "litrakani",
+        "area",
+        "spelling",
+        "still",
+        "confirmed",
+        "move",
+        "shifted",
+        "out",
+        "less",
+        "stable",
+        "environment",
+        "one",
+        "fewer",
+        "disruptions",
+        "directly",
+        "preceded",
+        "measurable",
+        "increase",
+        "focus",
+        "acceleration",
+        "both",
+        "trading",
+        "development",
+        "technical",
+        "evidence",
+        "clearest",
+        "timing",
+        "heaviest",
+        "most",
+        "consistent",
+        "study",
+        "start",
+        "serious",
+        "line",
+        "after",
+        "before",
+        "architecture",
+        "minor",
+        "factor",
+        "skill",
+        "frequently",
+        "limiting",
+        "same",
+        "person",
+        "effort",
+        "intelligence",
+        "produce",
+        "very",
+        "different",
+        "results",
+        "depending",
+        "much",
+        "instability",
+        "managing",
+        "day",
+        "reflection"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:12": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:12",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 12,
+      "content": "How much of my pre-relocation “slow progress” was actually a focus problem rather than a skill or motivation problem? If environment was the real bottleneck the whole time, what does that say about how I should evaluate other periods where progress felt slow?\nApplication\nIf your own progress on something feels stalled, audit your environment before you audit your effort or your talent. Sometimes the fix is not “try harder” — it’s “change where and how you are working.”\nBuilder's Note (to fill in next revision): This is the most important turning point in System I and currently has the least detail. Add the actual date or approximate timeframe of the relocation, and be specific about what was unstable before it — right now the chapter describes the effect without describing the cause.\n\nAppendix B — Project Archive\nThese are the active and in-progress components of the BSTM Ecosystem as of this edition. Each will receive its own full chapter, with origin, problem, technical approach, and current status, in System VI — Ecosystem Building.\nThe 15-Project List\n1. Farm project\n2. 31 BSTM songs\n3. BSTM clothing/merchandise designs\n4. BSTM-X trading platform\n5. BSTM FlowLedger",
+      "concepts": [
+        "how",
+        "much",
+        "pre-relocation",
+        "slow",
+        "progress",
+        "actually",
+        "focus",
+        "problem",
+        "rather",
+        "skill",
+        "motivation",
+        "environment",
+        "real",
+        "bottleneck",
+        "whole",
+        "time",
+        "does",
+        "say",
+        "evaluate",
+        "other",
+        "periods",
+        "felt",
+        "application",
+        "own",
+        "something",
+        "feels",
+        "stalled",
+        "audit",
+        "before",
+        "effort",
+        "talent",
+        "sometimes",
+        "fix",
+        "try",
+        "harder",
+        "change",
+        "working",
+        "builder's",
+        "note",
+        "fill",
+        "next",
+        "revision",
+        "most",
+        "important",
+        "turning",
+        "point",
+        "system",
+        "currently",
+        "least",
+        "detail",
+        "add",
+        "actual",
+        "date",
+        "approximate",
+        "timeframe",
+        "relocation",
+        "specific",
+        "unstable",
+        "right",
+        "now",
+        "chapter",
+        "describes",
+        "effect",
+        "without",
+        "describing",
+        "cause",
+        "appendix",
+        "project",
+        "archive",
+        "these",
+        "active",
+        "in-progress",
+        "components",
+        "bstm",
+        "ecosystem",
+        "edition",
+        "each",
+        "receive",
+        "full",
+        "origin",
+        "technical",
+        "approach",
+        "current",
+        "status",
+        "building",
+        "15-project",
+        "list",
+        "farm",
+        "songs",
+        "clothing",
+        "merchandise",
+        "designs",
+        "bstm-x",
+        "trading",
+        "platform",
+        "flowledger"
+      ],
+      "source": "knowledge_library"
+    },
+    "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:13": {
+      "chunk_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827:13",
+      "document_id": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+      "filename": "todd_autobiography_v1.md",
+      "chunk_number": 13,
+      "content": "6. THoBoCoin (THB)\n7. (Reserved — not yet specified)\n8. CabLink (PWA)\n9. Offline AI / Agent Zero\n10. BSTM System Map & Operating Doctrine\n11. BSTM clothing branding\n12. BSTM social media management\n13. BSTM Ecosystem Network\n14. BSTM Marketplace App\n15. Portfolio (todd366.github.io)\nPlus: BSTM Trading Indicators, BSTM Trading Bot, BSTM TSS Strategy, BSTM TSS Book, BSTM Signals\nLive Links\nProject\nLink\nFlowLedger\nhttps://bstm-flowledger.vercel.app/\nTHoBoCoin\nhttps://thobocoin-project-frontend.vercel.app/\nBSTM Marketplace\nhttps://todd366.github.io/bstm-marketplace-app/index.html\nBSTM Ecosystem Network\nhttps://todd366.github.io/bstm-ecosystem-network/\nBusiness Hub\nhttps://business-hub-eight.vercel.app\nORCID\nhttps://orcid.org/0009-0001-3442-7649\nLinkedIn\nhttps://www.linkedin.com/in/bstm-dept\nBSTM System Map\nhttps://todd366.github.io/bstm-system-map/\nFacebook\nhttps://www.facebook.com/BotswanaonlineNew\nGitHub — BSTM-X\nhttps://github.com/Todd366/bstm-x\n\n \nNote: CabLink is referenced throughout earlier planning material but is not yet listed with a public link here — add it once a stable deployment URL exists.",
+      "concepts": [
+        "thobocoin",
+        "thb",
+        "reserved",
+        "yet",
+        "specified",
+        "cablink",
+        "pwa",
+        "offline",
+        "agent",
+        "zero",
+        "bstm",
+        "system",
+        "map",
+        "operating",
+        "doctrine",
+        "clothing",
+        "branding",
+        "social",
+        "media",
+        "management",
+        "ecosystem",
+        "network",
+        "marketplace",
+        "app",
+        "portfolio",
+        "todd366",
+        "github",
+        "plus",
+        "trading",
+        "indicators",
+        "bot",
+        "tss",
+        "strategy",
+        "book",
+        "signals",
+        "live",
+        "links",
+        "project",
+        "link",
+        "flowledger",
+        "https",
+        "bstm-flowledger",
+        "vercel",
+        "thobocoin-project-frontend",
+        "bstm-marketplace-app",
+        "index",
+        "html",
+        "bstm-ecosystem-network",
+        "business",
+        "hub",
+        "business-hub-eight",
+        "orcid",
+        "org",
+        "0009-0001-3442-7649",
+        "linkedin",
+        "www",
+        "com",
+        "bstm-dept",
+        "bstm-system-map",
+        "facebook",
+        "botswanaonlinenew",
+        "bstm-x",
+        "note",
+        "referenced",
+        "throughout",
+        "earlier",
+        "planning",
+        "material",
+        "listed",
+        "public",
+        "here",
+        "add",
+        "once",
+        "stable",
+        "deployment",
+        "url",
+        "exists"
+      ],
+      "source": "knowledge_library"
+    },
+    "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07:0": {
+      "chunk_id": "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07:0",
+      "document_id": "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
+      "filename": "teach_20260801_084303.md",
+      "chunk_number": 0,
+      "content": "digital todd the human Todd is your powerhouse END",
+      "concepts": [
+        "digital",
+        "todd",
+        "human",
+        "powerhouse",
+        "end"
+      ],
+      "source": "knowledge_library"
+    },
+    "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da:0": {
+      "chunk_id": "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da:0",
+      "document_id": "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da",
+      "filename": "teach_20260801_084353.md",
+      "chunk_number": 0,
+      "content": "Todd uses spirituality knowledge to ground him END",
+      "concepts": [
+        "todd",
+        "uses",
+        "spirituality",
+        "knowledge",
+        "ground",
+        "him",
+        "end"
+      ],
+      "source": "knowledge_library"
+    }
+  },
+  "concepts": {
+    "digital": {
+      "concept": "digital",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07"
+      ]
+    },
+    "todd": {
+      "concept": "todd",
+      "document_count": 4,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+      ]
+    },
+    "genesis": {
+      "concept": "genesis",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "autonomous": {
+      "concept": "autonomous",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "evolution": {
+      "concept": "evolution",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "test": {
+      "concept": "test",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "knowledge": {
+      "concept": "knowledge",
+      "document_count": 3,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+      ]
+    },
+    "library": {
+      "concept": "library",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "stores": {
+      "concept": "stores",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "source": {
+      "concept": "source",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "material": {
+      "concept": "material",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "retrieval": {
+      "concept": "retrieval",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "learning": {
+      "concept": "learning",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "grounding": {
+      "concept": "grounding",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "future": {
+      "concept": "future",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "reasoning": {
+      "concept": "reasoning",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "document": {
+      "concept": "document",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ingested": {
+      "concept": "ingested",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "assigned": {
+      "concept": "assigned",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "split": {
+      "concept": "split",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "searchable": {
+      "concept": "searchable",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "chunks": {
+      "concept": "chunks",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "associated": {
+      "concept": "associated",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "extracted": {
+      "concept": "extracted",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "concepts": {
+      "concept": "concepts",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "engine": {
+      "concept": "engine",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "discover": {
+      "concept": "discover",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "record": {
+      "concept": "record",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "input": {
+      "concept": "input",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "identify": {
+      "concept": "identify",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "require": {
+      "concept": "require",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "validation": {
+      "concept": "validation",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "preserve": {
+      "concept": "preserve",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "provenance": {
+      "concept": "provenance",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "write": {
+      "concept": "write",
+      "document_count": 2,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "cycle": {
+      "concept": "cycle",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "persistent": {
+      "concept": "persistent",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "log": {
+      "concept": "log",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "intentionally": {
+      "concept": "intentionally",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "unverified": {
+      "concept": "unverified",
+      "document_count": 1,
+      "documents": [
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+      ]
+    },
+    "bstm": {
+      "concept": "bstm",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ecosystem": {
+      "concept": "ecosystem",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "building": {
+      "concept": "building",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "impossible": {
+      "concept": "impossible",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "systems": {
+      "concept": "systems",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "autobiography": {
+      "concept": "autobiography",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "thobo": {
+      "concept": "thobo",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "atlang": {
+      "concept": "atlang",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mosanako": {
+      "concept": "mosanako",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "founder": {
+      "concept": "founder",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "github": {
+      "concept": "github",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "todd366": {
+      "concept": "todd366",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "gaborone": {
+      "concept": "gaborone",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "botswana": {
+      "concept": "botswana",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "version": {
+      "concept": "version",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "june": {
+      "concept": "june",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "2026": {
+      "concept": "2026",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "volume": {
+      "concept": "volume",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "one": {
+      "concept": "one",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "front": {
+      "concept": "front",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "matter": {
+      "concept": "matter",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "system": {
+      "concept": "system",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "formation": {
+      "concept": "formation",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "status": {
+      "concept": "status",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "page": {
+      "concept": "page",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "exists": {
+      "concept": "exists",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "book": {
+      "concept": "book",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "never": {
+      "concept": "never",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mistaken": {
+      "concept": "mistaken",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "retrospective": {
+      "concept": "retrospective",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "written": {
+      "concept": "written",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "after": {
+      "concept": "after",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "success": {
+      "concept": "success",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "snapshot": {
+      "concept": "snapshot",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "taken": {
+      "concept": "taken",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "work": {
+      "concept": "work",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "still": {
+      "concept": "still",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "underway": {
+      "concept": "underway",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "builder": {
+      "concept": "builder",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "location": {
+      "concept": "location",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "operating": {
+      "concept": "operating",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "entity": {
+      "concept": "entity",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "smart": {
+      "concept": "smart",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "tech": {
+      "concept": "tech",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "makers": {
+      "concept": "makers",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "cipa-registered": {
+      "concept": "cipa-registered",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "current": {
+      "concept": "current",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "stage": {
+      "concept": "stage",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "multiple": {
+      "concept": "multiple",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "active": {
+      "concept": "active",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "in-progress": {
+      "concept": "in-progress",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "projects": {
+      "concept": "projects",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "capital": {
+      "concept": "capital",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "start": {
+      "concept": "start",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "formal": {
+      "concept": "formal",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "technical": {
+      "concept": "technical",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "training": {
+      "concept": "training",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "none": {
+      "concept": "none",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "primary": {
+      "concept": "primary",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "device": {
+      "concept": "device",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "smartphone": {
+      "concept": "smartphone",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mission": {
+      "concept": "mission",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "interconnected": {
+      "concept": "interconnected",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "technology": {
+      "concept": "technology",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "entrepreneurship": {
+      "concept": "entrepreneurship",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "practical": {
+      "concept": "practical",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "built": {
+      "concept": "built",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "designed": {
+      "concept": "designed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "create": {
+      "concept": "create",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "long-term": {
+      "concept": "long-term",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "value": {
+      "concept": "value",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "living": {
+      "concept": "living",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "revised": {
+      "concept": "revised",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "evolves": {
+      "concept": "evolves",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "author": {
+      "concept": "author",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "note": {
+      "concept": "note",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "does": {
+      "concept": "does",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "claim": {
+      "concept": "claim",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "finished": {
+      "concept": "finished",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "because": {
+      "concept": "because",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "describes": {
+      "concept": "describes",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "writing": {
+      "concept": "writing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "middle": {
+      "concept": "middle",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "other": {
+      "concept": "other",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "side": {
+      "concept": "side",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "made": {
+      "concept": "made",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "benefit": {
+      "concept": "benefit",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "hindsight": {
+      "concept": "hindsight",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "comfort": {
+      "concept": "comfort",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "settled": {
+      "concept": "settled",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "outcome": {
+      "concept": "outcome",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "follows": {
+      "concept": "follows",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "factual": {
+      "concept": "factual",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "account": {
+      "concept": "account",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "how": {
+      "concept": "how",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "got": {
+      "concept": "got",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "childhood": {
+      "concept": "childhood",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "connected": {
+      "concept": "connected",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "set": {
+      "concept": "set",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "real": {
+      "concept": "real",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "working": {
+      "concept": "working",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trading": {
+      "concept": "trading",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "software": {
+      "concept": "software",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "business": {
+      "concept": "business",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "largely": {
+      "concept": "largely",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "self-taught": {
+      "concept": "self-taught",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "starting": {
+      "concept": "starting",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "two": {
+      "concept": "two",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "foundations": {
+      "concept": "foundations",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "try": {
+      "concept": "try",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "keep": {
+      "concept": "keep",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "them": {
+      "concept": "them",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "clearly": {
+      "concept": "clearly",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "separated": {
+      "concept": "separated",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "throughout": {
+      "concept": "throughout",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "first": {
+      "concept": "first",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "life": {
+      "concept": "life",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "timeline": {
+      "concept": "timeline",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "grew": {
+      "concept": "grew",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "educated": {
+      "concept": "educated",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "money": {
+      "concept": "money",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "learned": {
+      "concept": "learned",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trade": {
+      "concept": "trade",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "taught": {
+      "concept": "taught",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "myself": {
+      "concept": "myself",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "build": {
+      "concept": "build",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "second": {
+      "concept": "second",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "itself": {
+      "concept": "itself",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "actual": {
+      "concept": "actual",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "cablink": {
+      "concept": "cablink",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "marketplace": {
+      "concept": "marketplace",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "flowledger": {
+      "concept": "flowledger",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "thobocoin": {
+      "concept": "thobocoin",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "others": {
+      "concept": "others",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "came": {
+      "concept": "came",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "out": {
+      "concept": "out",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "now": {
+      "concept": "now",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "serve": {
+      "concept": "serve",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "evidence": {
+      "concept": "evidence",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "lessons": {
+      "concept": "lessons",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "describe": {
+      "concept": "describe",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "within": {
+      "concept": "within",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "these": {
+      "concept": "these",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "pages": {
+      "concept": "pages",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "four": {
+      "concept": "four",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "things": {
+      "concept": "things",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "distinct": {
+      "concept": "distinct",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "label": {
+      "concept": "label",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "matters": {
+      "concept": "matters",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "documented": {
+      "concept": "documented",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "events": {
+      "concept": "events",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "happened": {
+      "concept": "happened",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "dates": {
+      "concept": "dates",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "outcomes": {
+      "concept": "outcomes",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "interpretation": {
+      "concept": "interpretation",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "those": {
+      "concept": "those",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "marked": {
+      "concept": "marked",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "view": {
+      "concept": "view",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "fact": {
+      "concept": "fact",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "actually": {
+      "concept": "actually",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "open": {
+      "concept": "open",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "questions": {
+      "concept": "questions",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "presented": {
+      "concept": "presented",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "rather": {
+      "concept": "rather",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "conclusions": {
+      "concept": "conclusions",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "earlier": {
+      "concept": "earlier",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "drafts": {
+      "concept": "drafts",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "project": {
+      "concept": "project",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "leaned": {
+      "concept": "leaned",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bigger": {
+      "concept": "bigger",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mythologized": {
+      "concept": "mythologized",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "language": {
+      "concept": "language",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "framing": {
+      "concept": "framing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "kind": {
+      "concept": "kind",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "cosmic": {
+      "concept": "cosmic",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "grander": {
+      "concept": "grander",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "terms": {
+      "concept": "terms",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "facts": {
+      "concept": "facts",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "support": {
+      "concept": "support",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "deliberately": {
+      "concept": "deliberately",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "moved": {
+      "concept": "moved",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "away": {
+      "concept": "away",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "here": {
+      "concept": "here",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "meant": {
+      "concept": "meant",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "checkable": {
+      "concept": "checkable",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "links": {
+      "concept": "links",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "including": {
+      "concept": "including",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ones": {
+      "concept": "ones",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "didn": {
+      "concept": "didn",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "chronology": {
+      "concept": "chronology",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "being": {
+      "concept": "being",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "confirmed": {
+      "concept": "confirmed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "places": {
+      "concept": "places",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "revision": {
+      "concept": "revision",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "fill": {
+      "concept": "fill",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "specific": {
+      "concept": "specific",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "detail": {
+      "concept": "detail",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "inventing": {
+      "concept": "inventing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "growth": {
+      "concept": "growth",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "requires": {
+      "concept": "requires",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ecosystemgaborone": {
+      "concept": "ecosystemgaborone",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "reader": {
+      "concept": "reader",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "agreement": {
+      "concept": "agreement",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ask": {
+      "concept": "ask",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "believe": {
+      "concept": "believe",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "asks": {
+      "concept": "asks",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "observe": {
+      "concept": "observe",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "read": {
+      "concept": "read",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "come": {
+      "concept": "come",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "across": {
+      "concept": "across",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "kinds": {
+      "concept": "kinds",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "explain": {
+      "concept": "explain",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "interpreted": {
+      "concept": "interpreted",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "time": {
+      "concept": "time",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "raise": {
+      "concept": "raise",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "question": {
+      "concept": "question",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "fully": {
+      "concept": "fully",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "answered": {
+      "concept": "answered",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "authoritative": {
+      "concept": "authoritative",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "something": {
+      "concept": "something",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "useful": {
+      "concept": "useful",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "take": {
+      "concept": "take",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "adapt": {
+      "concept": "adapt",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "doesn": {
+      "concept": "doesn",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "hold": {
+      "concept": "hold",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "against": {
+      "concept": "against",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "own": {
+      "concept": "own",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "experience": {
+      "concept": "experience",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "aside": {
+      "concept": "aside",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "same": {
+      "concept": "same",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "way": {
+      "concept": "way",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "through": {
+      "concept": "through",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ideas": {
+      "concept": "ideas",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "colliding": {
+      "concept": "colliding",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "conditions": {
+      "concept": "conditions",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "protected": {
+      "concept": "protected",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "scrutiny": {
+      "concept": "scrutiny",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mind": {
+      "concept": "mind",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "add": {
+      "concept": "add",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "treat": {
+      "concept": "treat",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "process": {
+      "concept": "process",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "template": {
+      "concept": "template",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "copy": {
+      "concept": "copy",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "without": {
+      "concept": "without",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "thinking": {
+      "concept": "thinking",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "structured": {
+      "concept": "structured",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "organized": {
+      "concept": "organized",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "seven": {
+      "concept": "seven",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "traditional": {
+      "concept": "traditional",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "parts": {
+      "concept": "parts",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "developed": {
+      "concept": "developed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "straight": {
+      "concept": "straight",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "line": {
+      "concept": "line",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "each": {
+      "concept": "each",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "covers": {
+      "concept": "covers",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "defined": {
+      "concept": "defined",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "period": {
+      "concept": "period",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "shift": {
+      "concept": "shift",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "family": {
+      "concept": "family",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "environment": {
+      "concept": "environment",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "attempts": {
+      "concept": "attempts",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "income": {
+      "concept": "income",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "2019": {
+      "concept": "2019",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "iii": {
+      "concept": "iii",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "immersion": {
+      "concept": "immersion",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "deep": {
+      "concept": "deep",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trading-study": {
+      "concept": "trading-study",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "phase": {
+      "concept": "phase",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mentorship": {
+      "concept": "mentorship",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "transition": {
+      "concept": "transition",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "naming": {
+      "concept": "naming",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trader": {
+      "concept": "trader",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "engineering": {
+      "concept": "engineering",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "development": {
+      "concept": "development",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "freecodecamp": {
+      "concept": "freecodecamp",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "architecture": {
+      "concept": "architecture",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "vii": {
+      "concept": "vii",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "stands": {
+      "concept": "stands",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "going": {
+      "concept": "going",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "five-layer": {
+      "concept": "five-layer",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "structure": {
+      "concept": "structure",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "chapter": {
+      "concept": "chapter",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "inside": {
+      "concept": "inside",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "five": {
+      "concept": "five",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "layers": {
+      "concept": "layers",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "every": {
+      "concept": "every",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "story": {
+      "concept": "story",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "treated": {
+      "concept": "treated",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "anecdote": {
+      "concept": "anecdote",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "origin": {
+      "concept": "origin",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "underlying": {
+      "concept": "underlying",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "pattern": {
+      "concept": "pattern",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "stated": {
+      "concept": "stated",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "plainly": {
+      "concept": "plainly",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "philosophically": {
+      "concept": "philosophically",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "reflection": {
+      "concept": "reflection",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "raises": {
+      "concept": "raises",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "left": {
+      "concept": "left",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "resolved": {
+      "concept": "resolved",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "application": {
+      "concept": "application",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "takeaway": {
+      "concept": "takeaway",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "use": {
+      "concept": "use",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "full": {
+      "concept": "full",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "added": {
+      "concept": "added",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "next": {
+      "concept": "next",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "revisions": {
+      "concept": "revisions",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "following": {
+      "concept": "following",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "once": {
+      "concept": "once",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "remaining": {
+      "concept": "remaining",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "exact": {
+      "concept": "exact",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "founding": {
+      "concept": "founding",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "date": {
+      "concept": "date",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "launch": {
+      "concept": "launch",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "turning-point": {
+      "concept": "turning-point",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "list": {
+      "concept": "list",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "table": {
+      "concept": "table",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "contents": {
+      "concept": "contents",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mopane": {
+      "concept": "mopane",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "block": {
+      "concept": "block",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "father": {
+      "concept": "father",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "routes": {
+      "concept": "routes",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mother": {
+      "concept": "mother",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "house": {
+      "concept": "house",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "school": {
+      "concept": "school",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "years": {
+      "concept": "years",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "relocation": {
+      "concept": "relocation",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "appendix": {
+      "concept": "appendix",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "archive": {
+      "concept": "archive",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "live": {
+      "concept": "live",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "progress": {
+      "concept": "progress",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "vault": {
+      "concept": "vault",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "glossary": {
+      "concept": "glossary",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "100": {
+      "concept": "100",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trials": {
+      "concept": "trials",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "toolkit": {
+      "concept": "toolkit",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "reality": {
+      "concept": "reality",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "observed": {
+      "concept": "observed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "understood": {
+      "concept": "understood",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "early": {
+      "concept": "early",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "schooling": {
+      "concept": "schooling",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "area": {
+      "concept": "area",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "fixed": {
+      "concept": "fixed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "point": {
+      "concept": "point",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "place": {
+      "concept": "place",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "returned": {
+      "concept": "returned",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "between": {
+      "concept": "between",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "long-haul": {
+      "concept": "long-haul",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trucking": {
+      "concept": "trucking",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trips": {
+      "concept": "trips",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ran": {
+      "concept": "ran",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "day": {
+      "concept": "day",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "caregiver": {
+      "concept": "caregiver",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "like": {
+      "concept": "like",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "most": {
+      "concept": "most",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mix": {
+      "concept": "mix",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "stability": {
+      "concept": "stability",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "constraint": {
+      "concept": "constraint",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "functioning": {
+      "concept": "functioning",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "city": {
+      "concept": "city",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "offering": {
+      "concept": "offering",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "obvious": {
+      "concept": "obvious",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "guaranteed": {
+      "concept": "guaranteed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "path": {
+      "concept": "path",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "someone": {
+      "concept": "someone",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "connections": {
+      "concept": "connections",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "single": {
+      "concept": "single",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "traces": {
+      "concept": "traces",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "directly": {
+      "concept": "directly",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "back": {
+      "concept": "back",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "everything": {
+      "concept": "everything",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "later": {
+      "concept": "later",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "programming": {
+      "concept": "programming",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "decision": {
+      "concept": "decision",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "wait": {
+      "concept": "wait",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "opportunity": {
+      "concept": "opportunity",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "constraints": {
+      "concept": "constraints",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "industry": {
+      "concept": "industry",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "household": {
+      "concept": "household",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "actively": {
+      "concept": "actively",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "maintained": {
+      "concept": "maintained",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "assumed": {
+      "concept": "assumed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "sets": {
+      "concept": "sets",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "looks": {
+      "concept": "looks",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "choice": {
+      "concept": "choice",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "before": {
+      "concept": "before",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "any": {
+      "concept": "any",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "person": {
+      "concept": "person",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "absorbs": {
+      "concept": "absorbs",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "normal": {
+      "concept": "normal",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "scarce": {
+      "concept": "scarce",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "possible": {
+      "concept": "possible",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "immediate": {
+      "concept": "immediate",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "surroundings": {
+      "concept": "surroundings",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "absorption": {
+      "concept": "absorption",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "happens": {
+      "concept": "happens",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "long": {
+      "concept": "long",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "put": {
+      "concept": "put",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "words": {
+      "concept": "words",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "habits": {
+      "concept": "habits",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "expectations": {
+      "concept": "expectations",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "assumptions": {
+      "concept": "assumptions",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "today": {
+      "concept": "today",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "quietly": {
+      "concept": "quietly",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "limit": {
+      "concept": "limit",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "plan": {
+      "concept": "plan",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "mapping": {
+      "concept": "mapping",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "down": {
+      "concept": "down",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "resources": {
+      "concept": "resources",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "did": {
+      "concept": "did",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "growing": {
+      "concept": "growing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "honest": {
+      "concept": "honest",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "baseline": {
+      "concept": "baseline",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "builder's": {
+      "concept": "builder's",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "needs": {
+      "concept": "needs",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "carry": {
+      "concept": "carry",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "weight": {
+      "concept": "weight",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "particular": {
+      "concept": "particular",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "memory": {
+      "concept": "memory",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "year": {
+      "concept": "year",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "concrete": {
+      "concept": "concrete",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "scene": {
+      "concept": "scene",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "general": {
+      "concept": "general",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "description": {
+      "concept": "description",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "vivid": {
+      "concept": "vivid",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "accurate": {
+      "concept": "accurate",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "served": {
+      "concept": "served",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "military": {
+      "concept": "military",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "roughly": {
+      "concept": "roughly",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "1990s": {
+      "concept": "1990s",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "approximately": {
+      "concept": "approximately",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "2010": {
+      "concept": "2010",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "2013": {
+      "concept": "2013",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "afterward": {
+      "concept": "afterward",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "worked": {
+      "concept": "worked",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "truck": {
+      "concept": "truck",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "driver": {
+      "concept": "driver",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "eighteen": {
+      "concept": "eighteen",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "kept": {
+      "concept": "kept",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "him": {
+      "concept": "him",
+      "document_count": 2,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+      ]
+    },
+    "traveling": {
+      "concept": "traveling",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "frequently": {
+      "concept": "frequently",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "during": {
+      "concept": "during",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "periods": {
+      "concept": "periods",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "his": {
+      "concept": "his",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "absence": {
+      "concept": "absence",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "clearest": {
+      "concept": "clearest",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "supply-chain": {
+      "concept": "supply-chain",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "accountability": {
+      "concept": "accountability",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "tool": {
+      "concept": "tool",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "around": {
+      "concept": "around",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "photo": {
+      "concept": "photo",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "gps": {
+      "concept": "gps",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "proof": {
+      "concept": "proof",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "delivery": {
+      "concept": "delivery",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "logistics-accountability": {
+      "concept": "logistics-accountability",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "product": {
+      "concept": "product",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "specifically": {
+      "concept": "specifically",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "all": {
+      "concept": "all",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "coincidence": {
+      "concept": "coincidence",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "given": {
+      "concept": "given",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "much": {
+      "concept": "much",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "movement": {
+      "concept": "movement",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "repeated": {
+      "concept": "repeated",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "exposure": {
+      "concept": "exposure",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "domain": {
+      "concept": "domain",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "case": {
+      "concept": "case",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "logistics": {
+      "concept": "logistics",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "creates": {
+      "concept": "creates",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "intuitive": {
+      "concept": "intuitive",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "fluency": {
+      "concept": "fluency",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "problems": {
+      "concept": "problems",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "even": {
+      "concept": "even",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "wasn": {
+      "concept": "wasn",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "intentional": {
+      "concept": "intentional",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "educational": {
+      "concept": "educational",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "call": {
+      "concept": "call",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "instinct": {
+      "concept": "instinct",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "recognition": {
+      "concept": "recognition",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "versus": {
+      "concept": "versus",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "independently": {
+      "concept": "independently",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "don": {
+      "concept": "don",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "clean": {
+      "concept": "clean",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "separate": {
+      "concept": "separate",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "look": {
+      "concept": "look",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "skill": {
+      "concept": "skill",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "interest": {
+      "concept": "interest",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "feels": {
+      "concept": "feels",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "natural": {
+      "concept": "natural",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trace": {
+      "concept": "trace",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "very": {
+      "concept": "very",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "often": {
+      "concept": "often",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "repeatedly": {
+      "concept": "repeatedly",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "exposed": {
+      "concept": "exposed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "indirectly": {
+      "concept": "indirectly",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "confirm": {
+      "concept": "confirm",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "service": {
+      "concept": "service",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "career": {
+      "concept": "career",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "memories": {
+      "concept": "memories",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trip": {
+      "concept": "trip",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "lesson": {
+      "concept": "lesson",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "moment": {
+      "concept": "moment",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "replace": {
+      "concept": "replace",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "statement": {
+      "concept": "statement",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "currently": {
+      "concept": "currently",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "followed": {
+      "concept": "followed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "standard": {
+      "concept": "standard",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "three": {
+      "concept": "three",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "junior": {
+      "concept": "junior",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "secondary": {
+      "concept": "secondary",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "senior": {
+      "concept": "senior",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "finishing": {
+      "concept": "finishing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "2021": {
+      "concept": "2021",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "covid-19": {
+      "concept": "covid-19",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "lockdown": {
+      "concept": "lockdown",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "occurred": {
+      "concept": "occurred",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "disrupted": {
+      "concept": "disrupted",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "stretch": {
+      "concept": "stretch",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "education": {
+      "concept": "education",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "continued": {
+      "concept": "continued",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "further": {
+      "concept": "further",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "institutions": {
+      "concept": "institutions",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "completing": {
+      "concept": "completing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "self-directed": {
+      "concept": "self-directed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "online": {
+      "concept": "online",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "courses": {
+      "concept": "courses",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "applying": {
+      "concept": "applying",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "method": {
+      "concept": "method",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "picked": {
+      "concept": "picked",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "theory": {
+      "concept": "theory",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "testing": {
+      "concept": "testing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "theory-revision-testing-application": {
+      "concept": "theory-revision-testing-application",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "became": {
+      "concept": "became",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "both": {
+      "concept": "both",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "shows": {
+      "concept": "shows",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "get": {
+      "concept": "get",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "concept": {
+      "concept": "concept",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "researched": {
+      "concept": "researched",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "tested": {
+      "concept": "tested",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "low-stakes": {
+      "concept": "low-stakes",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "applied": {
+      "concept": "applied",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "refined": {
+      "concept": "refined",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "based": {
+      "concept": "based",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "reveals": {
+      "concept": "reveals",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "outlast": {
+      "concept": "outlast",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "become": {
+      "concept": "become",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "outside": {
+      "concept": "outside",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "subject": {
+      "concept": "subject",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "changes": {
+      "concept": "changes",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "completely": {
+      "concept": "completely",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "genuinely": {
+      "concept": "genuinely",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "works": {
+      "concept": "works",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "best": {
+      "concept": "best",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "only": {
+      "concept": "only",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ever": {
+      "concept": "ever",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "explicitly": {
+      "concept": "explicitly",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "know": {
+      "concept": "know",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "yet": {
+      "concept": "yet",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "whether": {
+      "concept": "whether",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "alternatives": {
+      "concept": "alternatives",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "seriously": {
+      "concept": "seriously",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "enough": {
+      "concept": "enough",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "say": {
+      "concept": "say",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "trained": {
+      "concept": "trained",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "formally": {
+      "concept": "formally",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "job": {
+      "concept": "job",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "sport": {
+      "concept": "sport",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "check": {
+      "concept": "check",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "unconsciously": {
+      "concept": "unconsciously",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "unrelated": {
+      "concept": "unrelated",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "areas": {
+      "concept": "areas",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "name": {
+      "concept": "name",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "purpose": {
+      "concept": "purpose",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "precise": {
+      "concept": "precise",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "ranges": {
+      "concept": "ranges",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "changed": {
+      "concept": "changed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "routine": {
+      "concept": "routine",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "right": {
+      "concept": "right",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "states": {
+      "concept": "states",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "disruptive": {
+      "concept": "disruptive",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "saying": {
+      "concept": "saying",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "certain": {
+      "concept": "certain",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "relocated": {
+      "concept": "relocated",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "staying": {
+      "concept": "staying",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "friend": {
+      "concept": "friend",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "warapa": {
+      "concept": "warapa",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "litrakani": {
+      "concept": "litrakani",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "spelling": {
+      "concept": "spelling",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "move": {
+      "concept": "move",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "shifted": {
+      "concept": "shifted",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "less": {
+      "concept": "less",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "stable": {
+      "concept": "stable",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "fewer": {
+      "concept": "fewer",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "disruptions": {
+      "concept": "disruptions",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "preceded": {
+      "concept": "preceded",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "measurable": {
+      "concept": "measurable",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "increase": {
+      "concept": "increase",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "focus": {
+      "concept": "focus",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "acceleration": {
+      "concept": "acceleration",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "timing": {
+      "concept": "timing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "heaviest": {
+      "concept": "heaviest",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "consistent": {
+      "concept": "consistent",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "study": {
+      "concept": "study",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "serious": {
+      "concept": "serious",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "minor": {
+      "concept": "minor",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "factor": {
+      "concept": "factor",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "limiting": {
+      "concept": "limiting",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "effort": {
+      "concept": "effort",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "intelligence": {
+      "concept": "intelligence",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "produce": {
+      "concept": "produce",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "different": {
+      "concept": "different",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "results": {
+      "concept": "results",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "depending": {
+      "concept": "depending",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "instability": {
+      "concept": "instability",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "managing": {
+      "concept": "managing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "pre-relocation": {
+      "concept": "pre-relocation",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "slow": {
+      "concept": "slow",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "problem": {
+      "concept": "problem",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "motivation": {
+      "concept": "motivation",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bottleneck": {
+      "concept": "bottleneck",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "whole": {
+      "concept": "whole",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "evaluate": {
+      "concept": "evaluate",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "felt": {
+      "concept": "felt",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "stalled": {
+      "concept": "stalled",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "audit": {
+      "concept": "audit",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "talent": {
+      "concept": "talent",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "sometimes": {
+      "concept": "sometimes",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "fix": {
+      "concept": "fix",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "harder": {
+      "concept": "harder",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "change": {
+      "concept": "change",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "important": {
+      "concept": "important",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "turning": {
+      "concept": "turning",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "least": {
+      "concept": "least",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "approximate": {
+      "concept": "approximate",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "timeframe": {
+      "concept": "timeframe",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "unstable": {
+      "concept": "unstable",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "effect": {
+      "concept": "effect",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "describing": {
+      "concept": "describing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "cause": {
+      "concept": "cause",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "components": {
+      "concept": "components",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "edition": {
+      "concept": "edition",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "receive": {
+      "concept": "receive",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "approach": {
+      "concept": "approach",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "15-project": {
+      "concept": "15-project",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "farm": {
+      "concept": "farm",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "songs": {
+      "concept": "songs",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "clothing": {
+      "concept": "clothing",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "merchandise": {
+      "concept": "merchandise",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "designs": {
+      "concept": "designs",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bstm-x": {
+      "concept": "bstm-x",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "platform": {
+      "concept": "platform",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "thb": {
+      "concept": "thb",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "reserved": {
+      "concept": "reserved",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "specified": {
+      "concept": "specified",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "pwa": {
+      "concept": "pwa",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "offline": {
+      "concept": "offline",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "agent": {
+      "concept": "agent",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "zero": {
+      "concept": "zero",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "map": {
+      "concept": "map",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "doctrine": {
+      "concept": "doctrine",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "branding": {
+      "concept": "branding",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "social": {
+      "concept": "social",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "media": {
+      "concept": "media",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "management": {
+      "concept": "management",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "network": {
+      "concept": "network",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "app": {
+      "concept": "app",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "portfolio": {
+      "concept": "portfolio",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "plus": {
+      "concept": "plus",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "indicators": {
+      "concept": "indicators",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bot": {
+      "concept": "bot",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "tss": {
+      "concept": "tss",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "strategy": {
+      "concept": "strategy",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "signals": {
+      "concept": "signals",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "link": {
+      "concept": "link",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "https": {
+      "concept": "https",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bstm-flowledger": {
+      "concept": "bstm-flowledger",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "vercel": {
+      "concept": "vercel",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "thobocoin-project-frontend": {
+      "concept": "thobocoin-project-frontend",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bstm-marketplace-app": {
+      "concept": "bstm-marketplace-app",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "index": {
+      "concept": "index",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "html": {
+      "concept": "html",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bstm-ecosystem-network": {
+      "concept": "bstm-ecosystem-network",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "hub": {
+      "concept": "hub",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "business-hub-eight": {
+      "concept": "business-hub-eight",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "orcid": {
+      "concept": "orcid",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "org": {
+      "concept": "org",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "0009-0001-3442-7649": {
+      "concept": "0009-0001-3442-7649",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "linkedin": {
+      "concept": "linkedin",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "www": {
+      "concept": "www",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "com": {
+      "concept": "com",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bstm-dept": {
+      "concept": "bstm-dept",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "bstm-system-map": {
+      "concept": "bstm-system-map",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "facebook": {
+      "concept": "facebook",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "botswanaonlinenew": {
+      "concept": "botswanaonlinenew",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "referenced": {
+      "concept": "referenced",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "planning": {
+      "concept": "planning",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "listed": {
+      "concept": "listed",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "public": {
+      "concept": "public",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "deployment": {
+      "concept": "deployment",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "url": {
+      "concept": "url",
+      "document_count": 1,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+      ]
+    },
+    "human": {
+      "concept": "human",
+      "document_count": 1,
+      "documents": [
+        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07"
+      ]
+    },
+    "powerhouse": {
+      "concept": "powerhouse",
+      "document_count": 1,
+      "documents": [
+        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07"
+      ]
+    },
+    "end": {
+      "concept": "end",
+      "document_count": 2,
+      "documents": [
+        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+      ]
+    },
+    "uses": {
+      "concept": "uses",
+      "document_count": 1,
+      "documents": [
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+      ]
+    },
+    "spirituality": {
+      "concept": "spirituality",
+      "document_count": 1,
+      "documents": [
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+      ]
+    },
+    "ground": {
+      "concept": "ground",
+      "document_count": 1,
+      "documents": [
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+      ]
+    }
+  },
+  "last_rebuild": "2026-08-01T08:44:48.247895+00:00",
+  "total_chunks": 17,
+  "total_concepts": 745
+}

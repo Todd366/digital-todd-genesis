@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-07-29T11:28:32.610858+00:00",
+  "observation": "TEST: active semantic memory retrieval",
+  "knowledge_node": {
+    "id": "observation:5c7bf148cfffe0776de079c9",
+    "type": "observation",
+    "name": "TEST: active semantic memory retrieval",
+    "properties": {
+      "source": "autonomous_repository_scan",
+      "file_count": 382
+    },
+    "confidence": 0.5,
+    "source": "internal",
+    "timestamp": "2026-07-29T11:28:32.570398+00:00"
+  },
+  "hypothesis": {
+    "id": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+    "statement": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+    "status": "unverified",
+    "confidence": 0.65,
+    "evidence_ids": [
+      "observation:5c7bf148cfffe0776de079c9"
+    ],
+    "created_at": "2026-07-29T11:28:32.581378+00:00",
+    "revision": 0
+  },
+  "uncertainty": {
+    "id": "1b1d1bd3-1afb-426b-a676-f9e4f64da8f4",
+    "subject": "Autonomous learning",
+    "question": "Does repeated autonomous processing produce measurable improvement over time?",
+    "importance": "high",
+    "status": "open",
+    "created_at": "2026-07-29T11:28:32.583563+00:00"
+  },
+  "prediction": {
+    "id": "3c708f19-045a-45f9-ba90-3e878e138aa0",
+    "hypothesis_id": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+    "prediction": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+    "confidence": 0.6,
+    "status": "pending",
+    "created_at": "2026-07-29T11:28:32.585827+00:00"
+  },
+  "question": {
+    "id": "e154daad-219e-48e6-8afa-c5209e6d4ff1",
+    "subject": "Autonomous learning",
+    "question": "Which learning cycle produced the greatest measurable improvement in prediction accuracy?",
+    "reason": "Prediction accuracy is currently not yet measured across cycles.",
+    "priority": "high",
+    "status": "open",
+    "created_at": "2026-07-29T11:28:32.601441+00:00"
+  },
+  "genesis_beacon": {
+    "canonical_identity": "DIGITAL-TODD-GENESIS",
+    "genesis_id": "481db97f-1c87-43e3-9f00-948d735ff897",
+    "instance_id": "8d21fd60-5874-4ecf-9790-f18aa80ce513",
+    "parent_instance_id": null,
+    "origin_repository": "digital-todd-genesis",
+    "lineage_depth": 0,
+    "identity_fingerprint": "214989505ac875d0dd59a00c7c5bbed9ccb04e6a2e8aacdb26e58c6f8a927a48",
+    "created_at": "2026-07-29T11:28:31.574698+00:00"
+  }
+}

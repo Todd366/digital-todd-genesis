@@ -1,9 +1,9 @@
 {
-  "learning_cycles": 7,
+  "learning_cycles": 203,
   "successful_predictions": 0,
   "failed_predictions": 0,
-  "concept_updates": 17,
-  "question_updates": 8,
+  "concept_updates": 544,
+  "question_updates": 116,
   "correction_events": 0,
   "learning_history": [
     {
@@ -78,41 +78,2110 @@
       ],
       "confidence": 0.5,
       "uncertainty": 0.5
+    },
+    {
+      "cycle_id": "03a8a55e-1513-4d30-aa98-e4d15123829a",
+      "timestamp": "2026-07-29T09:24:31.298557+00:00",
+      "concepts": [
+        "know",
+        "digital",
+        "todd",
+        "genesis"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "4a9488b9-307f-464f-9ec8-210e90588d74",
+      "timestamp": "2026-07-29T15:54:01.079827+00:00",
+      "concepts": [
+        "hello",
+        "digital",
+        "todd",
+        "want",
+        "understand",
+        "your",
+        "current",
+        "purpose"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "e07920a3-ae63-41a6-a618-c25c9e05e849",
+      "timestamp": "2026-07-29T15:55:56.462735+00:00",
+      "concepts": [
+        "hello",
+        "whos"
+      ],
+      "confidence": 0.72,
+      "uncertainty": 0.28
+    },
+    {
+      "cycle_id": "cbaeeb1c-cdcb-494b-b28c-35401d89eacb",
+      "timestamp": "2026-07-29T15:56:14.666834+00:00",
+      "concepts": [
+        "status"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "65992f46-4ae8-4848-a763-4c72544d554d",
+      "timestamp": "2026-07-29T15:56:24.138972+00:00",
+      "concepts": [
+        "memory"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "35947a73-6f76-45fa-b9e6-93ebe0676132",
+      "timestamp": "2026-07-29T15:56:29.969187+00:00",
+      "concepts": [
+        "trace"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "fddf8eec-6cc7-4e89-a879-332543d32a47",
+      "timestamp": "2026-07-29T15:58:11.224548+00:00",
+      "concepts": [
+        "buddy",
+        "love"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "b38f9d55-0ac7-4dc9-9341-eaf91ec0bc07",
+      "timestamp": "2026-07-29T16:04:07.360639+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "c61bd787-3ada-4d61-9430-50500e4c95c0",
+      "timestamp": "2026-07-29T16:04:33.388732+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "be0f9374-702c-47b8-aba4-f40ebe70b823",
+      "timestamp": "2026-07-29T16:04:57.576431+00:00",
+      "concepts": [
+        "oohh",
+        "else"
+      ],
+      "confidence": 0.74,
+      "uncertainty": 0.26
+    },
+    {
+      "cycle_id": "635c64b8-a4f7-42c4-a57d-41521b226c96",
+      "timestamp": "2026-07-29T16:05:47.551791+00:00",
+      "concepts": [
+        "memor"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "8c00e645-ceb5-4542-ac09-22568a020470",
+      "timestamp": "2026-07-29T16:07:26.650629+00:00",
+      "concepts": [
+        "good"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "a3401da0-b302-46b7-adac-9ba887a73bab",
+      "timestamp": "2026-07-29T16:39:22.847937+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "3084eb4c-741d-49b6-8b43-03494a698da0",
+      "timestamp": "2026-07-29T16:43:56.589551+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "bb6b1718-af10-4ab4-9551-6194440833b4",
+      "timestamp": "2026-07-29T16:43:56.613928+00:00",
+      "concepts": [
+        "else"
+      ],
+      "confidence": 0.91,
+      "uncertainty": 0.09
+    },
+    {
+      "cycle_id": "2f205a49-1969-41bd-8095-8f70216004cc",
+      "timestamp": "2026-07-29T16:47:52.193377+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b8c58b4c-0514-4d65-b437-d3ead94d45d5",
+      "timestamp": "2026-07-29T16:47:52.215292+00:00",
+      "concepts": [
+        "else"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "3c0fb747-654d-4d92-b51a-f6c2fd73710e",
+      "timestamp": "2026-07-29T16:47:52.256581+00:00",
+      "concepts": [
+        "tell",
+        "more"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "fe79b2b9-2817-48b8-a5ea-4162e37dd644",
+      "timestamp": "2026-07-29T16:50:00.257176+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "93a7f94b-8825-4b73-bffb-740cc5af0257",
+      "timestamp": "2026-07-29T16:50:00.286124+00:00",
+      "concepts": [
+        "else"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "429cbeb6-11b5-4239-86ee-75d679bea4b7",
+      "timestamp": "2026-07-29T16:50:00.340041+00:00",
+      "concepts": [
+        "tell",
+        "more"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "e340e942-cd91-4c65-a759-0ec8041ee04d",
+      "timestamp": "2026-07-29T16:51:20.331127+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "40ab5f42-0050-4103-a9be-94313bb6ba4d",
+      "timestamp": "2026-07-29T16:52:40.596533+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "da0bb348-83fa-4f7e-a1d1-8506ae7939fe",
+      "timestamp": "2026-07-29T16:52:40.628244+00:00",
+      "concepts": [
+        "else"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "ffc96abd-c723-4fdb-92cf-8424f2f4bb44",
+      "timestamp": "2026-07-29T16:52:40.684772+00:00",
+      "concepts": [
+        "tell",
+        "more"
+      ],
+      "confidence": 0.45,
+      "uncertainty": 0.55
+    },
+    {
+      "cycle_id": "3952688e-d081-43a1-87d1-c93a49f16b91",
+      "timestamp": "2026-07-29T16:54:25.837617+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "377b4943-6dfa-4416-862f-c2e57d7c6bf7",
+      "timestamp": "2026-07-29T16:54:25.870127+00:00",
+      "concepts": [
+        "else"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "77a8c827-8101-4931-baf8-13d9ee55da08",
+      "timestamp": "2026-07-29T16:54:25.927091+00:00",
+      "concepts": [
+        "tell",
+        "more"
+      ],
+      "confidence": 0.5,
+      "uncertainty": 0.5
+    },
+    {
+      "cycle_id": "1768a742-05a3-4be2-b02f-3b1643149db4",
+      "timestamp": "2026-07-29T16:55:32.778131+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "2ea19164-6853-419e-97ac-c14c0ccf82d8",
+      "timestamp": "2026-07-29T16:55:32.811662+00:00",
+      "concepts": [
+        "else"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1feb85a2-549c-4b52-8862-2bd5ca3af810",
+      "timestamp": "2026-07-29T16:55:32.870959+00:00",
+      "concepts": [
+        "tell",
+        "more"
+      ],
+      "confidence": 0.55,
+      "uncertainty": 0.45
+    },
+    {
+      "cycle_id": "1b48027e-6c42-4705-8b3b-ac47cec41518",
+      "timestamp": "2026-07-29T16:56:24.798326+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "8acee5e7-5097-45a8-ae3c-824b68b39bb7",
+      "timestamp": "2026-07-29T17:01:34.926606+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "555d4eb3-9c0e-4fc3-a073-2d4b1c00a452",
+      "timestamp": "2026-07-29T17:01:51.230661+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "3df52904-5b90-499b-a2c0-b2e2e5bfb257",
+      "timestamp": "2026-07-29T17:01:51.258561+00:00",
+      "concepts": [
+        "else"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "2ad2d381-2e6b-4544-8db9-423d27cb79b6",
+      "timestamp": "2026-07-29T17:01:51.306506+00:00",
+      "concepts": [
+        "tell",
+        "more"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "87b8d49a-3bef-48a7-a797-fa6eccb1a605",
+      "timestamp": "2026-07-29T17:45:04.892493+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "f6d6c6bc-e0cd-408a-be9f-281fc253b25c",
+      "timestamp": "2026-07-29T17:45:17.332911+00:00",
+      "concepts": [
+        "else",
+        "tell",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "97799642-51e0-4ee2-9462-be08b2ee6897",
+      "timestamp": "2026-07-29T17:46:24.222240+00:00",
+      "concepts": [
+        "think",
+        "todd",
+        "thinking"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "09a96e9a-9388-4ef4-a910-8aeae7108298",
+      "timestamp": "2026-07-29T17:46:56.529026+00:00",
+      "concepts": [
+        "share",
+        "trading",
+        "signal",
+        "gold"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "7a6910d8-9fce-4152-bc83-a2a3b054dd16",
+      "timestamp": "2026-07-29T17:47:05.308194+00:00",
+      "concepts": [
+        "your",
+        "trading",
+        "engine"
+      ],
+      "confidence": 0.57,
+      "uncertainty": 0.43
+    },
+    {
+      "cycle_id": "75d50976-cc5f-4843-8dcc-2f50eb24573a",
+      "timestamp": "2026-07-29T17:47:12.580272+00:00",
+      "concepts": [
+        "come",
+        "buddy"
+      ],
+      "confidence": 0.45,
+      "uncertainty": 0.55
+    },
+    {
+      "cycle_id": "35efc2f6-9c00-4812-894f-626627b35a75",
+      "timestamp": "2026-07-29T17:47:17.988176+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "59595365-527f-4014-a606-bca5572b36a8",
+      "timestamp": "2026-07-29T17:47:50.057169+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "41b3ddb8-d2ad-43e5-ac21-c72316d3ed56",
+      "timestamp": "2026-07-29T17:47:50.087600+00:00",
+      "concepts": [
+        "else",
+        "tell",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "eaa0c3e6-97ad-4179-b830-bf62a5a06467",
+      "timestamp": "2026-07-29T21:13:46.436625+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.5,
+      "uncertainty": 0.5
+    },
+    {
+      "cycle_id": "4fe65e94-120a-4370-b285-1dd4e828ad3d",
+      "timestamp": "2026-07-29T21:14:04.565757+00:00",
+      "concepts": [
+        "tell"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "41cb0d7f-519c-40cb-89b7-74ec332e2228",
+      "timestamp": "2026-07-29T21:14:14.714814+00:00",
+      "concepts": [
+        "nice"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "baad9682-fba5-446b-b1bf-b19c00d4fd78",
+      "timestamp": "2026-07-29T21:14:19.822540+00:00",
+      "concepts": [
+        "true",
+        "nice"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d01e3022-1b85-4323-88d4-a172838bfbec",
+      "timestamp": "2026-07-29T21:20:47.879580+00:00",
+      "concepts": [
+        "hello",
+        "digital",
+        "todd",
+        "want",
+        "understand",
+        "your",
+        "current",
+        "purpose"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "ef42242f-6187-47e7-84cb-45a68987678b",
+      "timestamp": "2026-07-29T21:26:46.045149+00:00",
+      "concepts": [
+        "buddy",
+        "missed"
+      ],
+      "confidence": 0.55,
+      "uncertainty": 0.45
+    },
+    {
+      "cycle_id": "97732d60-1dfa-4c74-8526-ec7a6a9b3375",
+      "timestamp": "2026-07-29T21:27:00.972293+00:00",
+      "concepts": [
+        "real"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "6449f814-b6f8-4cad-9429-996154da6b2d",
+      "timestamp": "2026-07-29T21:27:06.107943+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "77adc9ee-7c85-46e3-82c9-19cee6470cfd",
+      "timestamp": "2026-07-29T21:28:20.683358+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "ad7b09b6-f5c0-4bba-b2f8-654ed81f5fc2",
+      "timestamp": "2026-07-29T21:28:33.867930+00:00",
+      "concepts": [
+        "thats"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "078fb9b1-04b9-4ab8-b29a-fab0d3b61d21",
+      "timestamp": "2026-07-29T21:29:11.259072+00:00",
+      "concepts": [
+        "know",
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "55977e57-3225-4ccb-a40f-0c06fa0fc71b",
+      "timestamp": "2026-07-29T21:30:48.263279+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "3d51f25a-30ff-464b-b365-07d71fb59373",
+      "timestamp": "2026-07-29T21:31:05.180487+00:00",
+      "concepts": [
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "051dd99b-c8af-43aa-a2c8-d6f9c8a7bfcd",
+      "timestamp": "2026-07-29T21:31:11.811784+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "7d157727-06f1-4957-8e0d-b51b36e1b88a",
+      "timestamp": "2026-07-29T21:31:27.080360+00:00",
+      "concepts": [
+        "come"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "a6585269-d3b2-4e62-b5ce-c4ed317dff1b",
+      "timestamp": "2026-07-29T21:31:32.047275+00:00",
+      "concepts": [
+        "status"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "8e25393d-d3ba-4207-9206-c0c622d71c2f",
+      "timestamp": "2026-07-29T21:34:03.245769+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "9ea5c3a0-6ff4-4aff-8ade-ce3eb9687815",
+      "timestamp": "2026-07-29T21:34:16.366520+00:00",
+      "concepts": [],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "0cbcf328-661b-4885-af13-860107cf805b",
+      "timestamp": "2026-07-29T21:34:27.870880+00:00",
+      "concepts": [
+        "nice"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "41a91bff-b112-425a-a47c-86d7ee2b0696",
+      "timestamp": "2026-07-29T21:34:39.359773+00:00",
+      "concepts": [
+        "intresting"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "6d12f910-b0f7-4cd5-ac51-6d2c10f0b148",
+      "timestamp": "2026-07-29T21:37:51.638910+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "d3c297dd-985d-4a98-8690-29455cdbb2e5",
+      "timestamp": "2026-07-29T21:38:14.836992+00:00",
+      "concepts": [
+        "todd",
+        "suprised"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b996677b-1695-4b7a-ad35-804e7b57b5ad",
+      "timestamp": "2026-07-29T21:38:25.209640+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "91e78ff8-bf29-4748-aed9-ce6d109428dd",
+      "timestamp": "2026-07-29T21:38:52.394783+00:00",
+      "concepts": [
+        "todd's",
+        "history"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "688ced63-87e6-4585-a873-f31e2f5b9860",
+      "timestamp": "2026-07-29T21:39:08.774934+00:00",
+      "concepts": [
+        "know"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "5e9a4d62-5cc1-42f9-8a61-3159567f1301",
+      "timestamp": "2026-07-29T21:39:49.512129+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "99da11d0-6235-400f-bd5a-bdc703651822",
+      "timestamp": "2026-07-29T21:39:58.888586+00:00",
+      "concepts": [
+        "status",
+        "please"
+      ],
+      "confidence": 0.45,
+      "uncertainty": 0.55
+    },
+    {
+      "cycle_id": "d26e3ff7-1ad1-4dbd-bc7d-c6d694aed792",
+      "timestamp": "2026-07-29T21:40:39.460860+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "af5525eb-2a55-4c38-85f5-c927c63459fe",
+      "timestamp": "2026-07-29T21:40:56.992922+00:00",
+      "concepts": [
+        "whats",
+        "your",
+        "perpose"
+      ],
+      "confidence": 0.74,
+      "uncertainty": 0.26
+    },
+    {
+      "cycle_id": "89908f78-aa31-49f6-80d3-ac17e405625c",
+      "timestamp": "2026-07-29T21:41:11.513761+00:00",
+      "concepts": [
+        "dont",
+        "know"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "b0b41b31-957c-4476-b9a0-e22970e3ee50",
+      "timestamp": "2026-07-29T21:41:46.259380+00:00",
+      "concepts": [
+        "behaving"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "d6cb4804-2989-485c-a6db-b0a0ecdd87aa",
+      "timestamp": "2026-07-29T21:41:56.185495+00:00",
+      "concepts": [
+        "khfuh"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "66e3789c-4248-4354-97e3-20b41ffd3238",
+      "timestamp": "2026-07-29T21:41:58.153572+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "9ea9e5c0-c342-48bd-ae1e-7b92508b7f25",
+      "timestamp": "2026-07-29T21:41:59.996116+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "a3d6002d-a61e-4532-85c7-6e37c8ec6cc6",
+      "timestamp": "2026-07-29T21:42:04.138280+00:00",
+      "concepts": [
+        "hihi"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "e95b44b0-1779-4118-bffd-0b33388c84ca",
+      "timestamp": "2026-07-29T21:42:16.372472+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "7a48976d-e827-49d7-ac75-941bf5d69209",
+      "timestamp": "2026-07-29T21:49:07.318759+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "78b9728d-d120-47c9-9d55-2d987577ef44",
+      "timestamp": "2026-07-29T21:49:26.207509+00:00",
+      "concepts": [
+        "like"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "dcaa5b01-b87b-4ebc-90ea-a69529d70820",
+      "timestamp": "2026-07-29T21:54:30.727550+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "d9ae5d15-871b-498c-8c55-99cb102b6dfb",
+      "timestamp": "2026-07-29T21:54:56.966084+00:00",
+      "concepts": [
+        "trade",
+        "gold"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "35610313-5379-4552-8206-a1a25f63acda",
+      "timestamp": "2026-07-29T21:55:12.681642+00:00",
+      "concepts": [
+        "update",
+        "gold"
+      ],
+      "confidence": 0.45,
+      "uncertainty": 0.55
+    },
+    {
+      "cycle_id": "cfd7cf75-acbe-4801-8a53-e52bdca2bea5",
+      "timestamp": "2026-07-29T21:55:41.798487+00:00",
+      "concepts": [
+        "think",
+        "gold"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b22bc416-6c5a-4332-b13a-68d02c1274ef",
+      "timestamp": "2026-07-29T21:56:11.308489+00:00",
+      "concepts": [
+        "have",
+        "trading",
+        "engine"
+      ],
+      "confidence": 0.45,
+      "uncertainty": 0.55
+    },
+    {
+      "cycle_id": "aab43377-ba41-48df-a233-0a5067b34379",
+      "timestamp": "2026-07-29T22:08:53.525691+00:00",
+      "concepts": [
+        "yoohh",
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "d5405581-219d-4714-90b8-86a5089afd5c",
+      "timestamp": "2026-07-29T22:09:35.422327+00:00",
+      "concepts": [
+        "yoohh",
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "49b858be-67b2-4808-a75d-be5b48c924f8",
+      "timestamp": "2026-07-29T22:09:52.437674+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "ae49b6e6-e218-4ceb-a0e7-f09c2c4eb666",
+      "timestamp": "2026-07-29T22:10:03.968188+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "b6310593-346e-4833-83c7-3e492e0f4881",
+      "timestamp": "2026-07-29T22:10:09.751120+00:00",
+      "concepts": [
+        "please"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "30dc0b0c-43f8-4cca-9131-5e3d0973370b",
+      "timestamp": "2026-07-29T22:10:18.593258+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "5357f20a-abd3-47e5-9101-9f7fbf8a780c",
+      "timestamp": "2026-07-29T22:11:58.976754+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "f8f0c978-91e0-4ee8-ab4c-549d24cf6fc9",
+      "timestamp": "2026-07-29T22:20:15.950675+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "3bcf0dd8-30c3-4313-9b4e-d7b4047702b3",
+      "timestamp": "2026-07-29T22:20:30.367046+00:00",
+      "concepts": [
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "4631a874-9b96-409a-b697-6b079158f75d",
+      "timestamp": "2026-07-29T22:20:45.731327+00:00",
+      "concepts": [
+        "teach"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "f48c96f1-8a87-42ad-a1e1-6236556ccfff",
+      "timestamp": "2026-07-29T22:21:15.155413+00:00",
+      "concepts": [
+        "todd",
+        "thobo",
+        "atlang",
+        "mosanako"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "39453b75-f84b-4c01-8274-1cda56437156",
+      "timestamp": "2026-07-29T22:21:22.616727+00:00",
+      "concepts": [
+        "nice"
+      ],
+      "confidence": 0.45,
+      "uncertainty": 0.55
+    },
+    {
+      "cycle_id": "7fb1e6b4-9d2e-4d9e-a166-c42d2dc3d050",
+      "timestamp": "2026-07-29T22:21:35.173867+00:00",
+      "concepts": [
+        "meaning"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "b08e0cf3-7d15-4d74-89d5-55ee9956afd8",
+      "timestamp": "2026-07-29T22:21:39.004748+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "2e58b51e-1ccf-49ea-8d0f-77c3b6b2c3a0",
+      "timestamp": "2026-07-29T22:21:42.360473+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "e426debc-db0a-4704-b140-5b77df73c139",
+      "timestamp": "2026-07-29T22:21:44.289340+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "80f1fe4c-20e7-40f4-bbb9-8b8da87946a9",
+      "timestamp": "2026-07-29T22:25:34.251137+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "67e49a79-86ba-49d0-b16c-be3c6ff6250c",
+      "timestamp": "2026-07-29T22:25:34.294927+00:00",
+      "concepts": [
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "9f0bfd0d-8bbe-4337-9ca0-12347012d3a0",
+      "timestamp": "2026-07-29T22:25:34.338774+00:00",
+      "concepts": [
+        "todd",
+        "thobo",
+        "atlang",
+        "mosanako"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "ee863212-f1de-4af3-845f-383aab9c0d2b",
+      "timestamp": "2026-07-29T22:26:01.056538+00:00",
+      "concepts": [
+        "know",
+        "toddwho"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "21d9f3bc-11a8-478d-9201-960a8fae3441",
+      "timestamp": "2026-07-29T22:26:30.317879+00:00",
+      "concepts": [
+        "share",
+        "gold",
+        "signals",
+        "insights"
+      ],
+      "confidence": 0.5,
+      "uncertainty": 0.5
+    },
+    {
+      "cycle_id": "8cd83a85-a40d-423d-ad25-852039a84406",
+      "timestamp": "2026-07-29T22:36:33.838277+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "1834c409-fc48-482e-8c4e-8fa7807ad819",
+      "timestamp": "2026-07-29T22:36:33.878564+00:00",
+      "concepts": [
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "19c9955e-119b-4303-b3ae-698c28f997ec",
+      "timestamp": "2026-07-29T22:36:33.924148+00:00",
+      "concepts": [
+        "todd",
+        "thobo",
+        "atlang",
+        "mosanako"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "ca477cc5-fc50-4c58-9a3c-e7e626aa156f",
+      "timestamp": "2026-07-29T22:36:33.985954+00:00",
+      "concepts": [
+        "know",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b1d32533-5f84-41f9-a19d-afeb264aac43",
+      "timestamp": "2026-07-29T22:36:34.027563+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "trading"
+      ],
+      "confidence": 0.55,
+      "uncertainty": 0.45
+    },
+    {
+      "cycle_id": "d4bc8388-4741-4297-a8dd-51cc7e414e3f",
+      "timestamp": "2026-07-30T06:46:28.494096+00:00",
+      "concepts": [
+        "trade",
+        "gold"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "ce671529-096c-43fa-8209-42e20a238c60",
+      "timestamp": "2026-07-30T06:53:38.637138+00:00",
+      "concepts": [
+        "hello",
+        "digital",
+        "todd",
+        "want",
+        "understand",
+        "your",
+        "current",
+        "purpose"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "6d17bf09-fc75-4581-a53a-cbbbc60f9c1b",
+      "timestamp": "2026-07-30T06:54:32.296679+00:00",
+      "concepts": [
+        "hello",
+        "digital",
+        "todd",
+        "want",
+        "understand",
+        "your",
+        "current",
+        "purpose"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "fe74d1c6-e547-44c0-89a8-7c705638150a",
+      "timestamp": "2026-07-30T06:58:01.086147+00:00",
+      "concepts": [
+        "hello",
+        "digital",
+        "todd",
+        "want",
+        "understand",
+        "your",
+        "current",
+        "purpose"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "647b3cf2-928c-47a0-b7ad-69ee294e3c18",
+      "timestamp": "2026-07-30T07:04:32.802130+00:00",
+      "concepts": [
+        "trade",
+        "gold"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "0d7f8610-0fa5-4526-a2d9-736395b54412",
+      "timestamp": "2026-07-30T07:07:10.474846+00:00",
+      "concepts": [
+        "trade",
+        "gold"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "1171c576-9c18-4070-94e0-36c04afb7586",
+      "timestamp": "2026-07-30T07:07:58.916348+00:00",
+      "concepts": [
+        "trade",
+        "gold"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "870bfffb-b6a0-4e86-a9cb-133e0efbd846",
+      "timestamp": "2026-07-30T07:11:29.475752+00:00",
+      "concepts": [
+        "trade",
+        "gold"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "e28ad8a1-224d-4a68-811d-dc4937933251",
+      "timestamp": "2026-07-30T08:15:59.745118+00:00",
+      "concepts": [
+        "explain",
+        "whether",
+        "running",
+        "locally"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "aab122dc-3acc-4afc-836f-a54c04819199",
+      "timestamp": "2026-07-30T08:18:24.570489+00:00",
+      "concepts": [
+        "explain",
+        "whether",
+        "running",
+        "locally"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "692ba58c-bf43-45ba-9994-516df6ee3dee",
+      "timestamp": "2026-07-30T08:39:39.524213+00:00",
+      "concepts": [
+        "explain",
+        "whether",
+        "running",
+        "locally"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1d5e2658-7599-469a-8a39-d2ca0ddfdcca",
+      "timestamp": "2026-07-30T09:06:46.505974+00:00",
+      "concepts": [
+        "entry",
+        "stop",
+        "loss",
+        "targets"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1d04af82-e4f6-4c98-a54c-70cc66d7cae5",
+      "timestamp": "2026-07-30T09:16:23.930823+00:00",
+      "concepts": [
+        "what's",
+        "current",
+        "gold",
+        "signal"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "bfd01907-ac5c-47a9-87e1-f4f904878c0d",
+      "timestamp": "2026-07-30T10:17:47.595369+00:00",
+      "concepts": [
+        "hello",
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "65ce81c7-3f2e-4107-b6b4-bc44a41b902c",
+      "timestamp": "2026-07-30T11:37:26.445117+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "a62e4ee2-e20a-4015-a56b-1f9de81f22cd",
+      "timestamp": "2026-07-30T11:38:54.459259+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d6ff2420-d3c3-4dbb-a4dd-3a7a6a73e379",
+      "timestamp": "2026-07-30T11:41:43.706858+00:00",
+      "concepts": [
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "30f1f7aa-70b1-40fb-ab16-12c0ea54d072",
+      "timestamp": "2026-07-30T13:04:44.127012+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "1c09ed5d-bb37-480b-9f59-6c49126e9442",
+      "timestamp": "2026-07-30T13:05:16.867437+00:00",
+      "concepts": [
+        "whats",
+        "gold"
+      ],
+      "confidence": 0.69,
+      "uncertainty": 0.31
+    },
+    {
+      "cycle_id": "d25f1971-f92a-4272-a694-af699ed38abe",
+      "timestamp": "2026-07-30T13:05:31.288888+00:00",
+      "concepts": [
+        "signal"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "ee8da9f0-c907-4f27-b4e9-1e3cee62550c",
+      "timestamp": "2026-07-30T14:20:11.162132+00:00",
+      "concepts": [
+        "buddy"
+      ],
+      "confidence": 0.6,
+      "uncertainty": 0.4
+    },
+    {
+      "cycle_id": "0ffb6443-1022-4869-89d3-f4363206fde1",
+      "timestamp": "2026-07-30T14:20:28.692942+00:00",
+      "concepts": [
+        "learn",
+        "from"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "3dd66879-6f4a-4c5f-a096-e7387bdc33d8",
+      "timestamp": "2026-07-30T15:01:16.993410+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "your",
+        "reasoning"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "98493a96-8b1b-43a0-8e2e-5dc03fa2c385",
+      "timestamp": "2026-07-30T15:04:44.908399+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "342c1c1b-efab-4021-9d3b-d6c1aad7614a",
+      "timestamp": "2026-07-30T15:09:33.143192+00:00",
+      "concepts": [
+        "want",
+        "understand",
+        "gold",
+        "movement",
+        "analyse",
+        "explain",
+        "your",
+        "reasoning"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "c13f1f5c-bae0-4599-882e-8ca14bd04770",
+      "timestamp": "2026-07-30T15:09:33.235812+00:00",
+      "concepts": [
+        "want",
+        "understand",
+        "gold",
+        "movement",
+        "analyse",
+        "explain",
+        "your",
+        "reasoning"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "97ae6c6c-296d-464f-bc64-a0f2d0d404bf",
+      "timestamp": "2026-07-30T15:14:57.248420+00:00",
+      "concepts": [
+        "want",
+        "understand",
+        "gold",
+        "movement",
+        "analyse",
+        "explain",
+        "your",
+        "reasoning"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "8bafaeec-8578-4a74-8a3a-ba84945a36ca",
+      "timestamp": "2026-07-30T15:14:57.352847+00:00",
+      "concepts": [
+        "want",
+        "understand",
+        "gold",
+        "movement",
+        "analyse",
+        "explain",
+        "your",
+        "reasoning"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "061a41b6-2faa-4be8-a8f5-8fcccacbabcb",
+      "timestamp": "2026-07-30T15:17:56.571372+00:00",
+      "concepts": [
+        "want",
+        "understand",
+        "gold",
+        "movement",
+        "analyse",
+        "explain",
+        "your",
+        "reasoning"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "541ecc4e-9170-4917-aa5a-9ae95f55e329",
+      "timestamp": "2026-07-30T15:17:56.702713+00:00",
+      "concepts": [
+        "want",
+        "understand",
+        "gold",
+        "movement",
+        "analyse",
+        "explain",
+        "your",
+        "reasoning"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "9d58e39d-de3e-4ec7-8d17-ddc050d914af",
+      "timestamp": "2026-07-30T15:24:00.842591+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "6cff887a-d7e5-40e0-bbec-d49cca17b665",
+      "timestamp": "2026-07-30T15:24:00.962870+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "162f8f3d-4c12-463d-8fba-f41c3c968ffc",
+      "timestamp": "2026-07-30T15:26:59.935187+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d99f71e9-5071-4a80-8690-fa29b871dd62",
+      "timestamp": "2026-07-30T15:27:00.055633+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d466872b-7058-4d2b-a318-788dc3554f98",
+      "timestamp": "2026-07-30T15:31:22.373912+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "8fc7d9f1-0470-4bb3-9af7-59f444634800",
+      "timestamp": "2026-07-30T15:31:22.510854+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "71d6e347-e015-4d5a-b501-a1b25cfa7a2f",
+      "timestamp": "2026-07-30T15:33:14.376388+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "f828f304-3422-4b8c-abf9-3179350f213a",
+      "timestamp": "2026-07-30T15:33:14.502853+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "708af4d9-7a16-4fda-bb49-fefa280347c0",
+      "timestamp": "2026-07-30T15:37:53.149744+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "2dd79d6b-e235-43b7-ab70-446c2d271f6c",
+      "timestamp": "2026-07-30T15:37:53.291769+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "ecee1f73-2409-4f24-bbed-bd45c53cae8c",
+      "timestamp": "2026-07-30T15:42:32.096496+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d81c6e8b-41bc-4a23-a497-d200e424aafe",
+      "timestamp": "2026-07-30T15:42:32.221732+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "79d1dad9-88e8-4501-bfb9-1105c64b387c",
+      "timestamp": "2026-07-30T15:53:40.204379+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "your",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "02a78df2-6a59-41af-90e8-80d250293206",
+      "timestamp": "2026-07-30T15:53:40.341460+00:00",
+      "concepts": [
+        "analyse",
+        "gold",
+        "movement",
+        "explain",
+        "your",
+        "reasoning",
+        "using",
+        "available",
+        "intelligence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1e7bfa3a-a56d-49e4-a5ef-fe93287c0a1a",
+      "timestamp": "2026-07-30T15:55:08.325270+00:00",
+      "concepts": [
+        "your",
+        "confidence",
+        "level"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "3db150ff-8f21-4f57-8e6b-c0a7ed6ada5d",
+      "timestamp": "2026-07-30T15:55:08.427667+00:00",
+      "concepts": [
+        "your",
+        "confidence",
+        "level"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "4670570c-a659-41b1-81ec-fcfaab7809cf",
+      "timestamp": "2026-07-30T15:56:38.418084+00:00",
+      "concepts": [
+        "explain",
+        "risks",
+        "market",
+        "situation"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "09900a51-1282-4d59-a48e-a7008f3880f6",
+      "timestamp": "2026-07-30T15:56:38.531441+00:00",
+      "concepts": [
+        "explain",
+        "risks",
+        "market",
+        "situation"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b435a6c8-9426-4e79-b474-1135a18512ca",
+      "timestamp": "2026-07-30T15:58:04.499513+00:00",
+      "concepts": [
+        "summarise",
+        "your",
+        "current",
+        "internal",
+        "analysis"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "0be40cef-ebd9-4043-be41-b1db783b165a",
+      "timestamp": "2026-07-30T15:58:04.628173+00:00",
+      "concepts": [
+        "summarise",
+        "your",
+        "current",
+        "internal",
+        "analysis"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "83e2ae62-bb61-4388-89a5-df751cf06220",
+      "timestamp": "2026-07-31T20:55:06.258453+00:00",
+      "concepts": [
+        "hello"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b8e552ae-2118-4030-a49b-8116393470b7",
+      "timestamp": "2026-07-31T21:18:15.924552+00:00",
+      "concepts": [
+        "buddy",
+        "think",
+        "your",
+        "have",
+        "duplicate",
+        "brain"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "5b128dfd-84c3-49d1-904f-05f046b2a198",
+      "timestamp": "2026-07-31T21:18:16.050815+00:00",
+      "concepts": [
+        "buddy",
+        "think",
+        "your",
+        "have",
+        "duplicate",
+        "brain"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "759cc1cd-1e01-4770-8026-dbbb883fb036",
+      "timestamp": "2026-07-31T21:22:30.491670+00:00",
+      "concepts": [
+        "think",
+        "todd",
+        "kind",
+        "person"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "37d59c86-c6e4-4908-a9dc-e79b5e32d4ea",
+      "timestamp": "2026-07-31T21:22:30.626601+00:00",
+      "concepts": [
+        "think",
+        "todd",
+        "kind",
+        "person"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b49f4572-33d4-4968-8f47-2f69ca3851f5",
+      "timestamp": "2026-07-31T21:24:58.173635+00:00",
+      "concepts": [
+        "talking",
+        "trading"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b9fff0b9-97a0-4ddc-8dd4-aaa6d6d26475",
+      "timestamp": "2026-07-31T21:24:58.249757+00:00",
+      "concepts": [
+        "talking",
+        "trading"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "ce4ac1a5-37a2-4a8b-a700-14fe7fe45376",
+      "timestamp": "2026-07-31T21:26:56.164654+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "b62ddfc2-feba-4857-ade1-29a2cffef749",
+      "timestamp": "2026-07-31T21:26:56.238421+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "819e2233-b7bb-4044-9cc8-2b6c3d0e880e",
+      "timestamp": "2026-07-31T21:32:36.007224+00:00",
+      "concepts": [
+        "buddy",
+        "whats",
+        "time",
+        "right",
+        "think"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1e1f8d82-39e7-4825-847c-a06f7f081491",
+      "timestamp": "2026-07-31T21:32:36.128178+00:00",
+      "concepts": [
+        "buddy",
+        "whats",
+        "time",
+        "right",
+        "think"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "152b46fa-9ea2-4d0e-8c7b-e27a2c055609",
+      "timestamp": "2026-07-31T21:36:07.915929+00:00",
+      "concepts": [
+        "hello",
+        "todd",
+        "doing",
+        "hows",
+        "current",
+        "emosions"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "2726d245-cc11-4c62-8325-aefc3972eca5",
+      "timestamp": "2026-07-31T21:36:08.057692+00:00",
+      "concepts": [
+        "hello",
+        "todd",
+        "doing",
+        "hows",
+        "current",
+        "emosions"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "3cda7668-8ec4-4cd9-8428-e0ea955147b2",
+      "timestamp": "2026-07-31T21:37:52.404244+00:00",
+      "concepts": [
+        "todd",
+        "amazing"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "9e36b159-ebc8-470d-8206-7bd89f429189",
+      "timestamp": "2026-07-31T21:37:52.488508+00:00",
+      "concepts": [
+        "todd",
+        "amazing"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "c24ea25f-c44e-4db2-a123-07a5c5e43ac4",
+      "timestamp": "2026-07-31T21:39:04.432063+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "ecf30c3d-381e-4f5d-b7ee-fa9ae0ff00c7",
+      "timestamp": "2026-07-31T21:39:04.520561+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "f19c82aa-f4b3-413a-8bab-476ec18b8162",
+      "timestamp": "2026-07-31T22:00:08.958885+00:00",
+      "concepts": [],
+      "confidence": 0.79,
+      "uncertainty": 0.21
+    },
+    {
+      "cycle_id": "ce5c484f-c702-43c1-8e07-dfefbcb6d309",
+      "timestamp": "2026-07-31T22:00:25.780582+00:00",
+      "concepts": [
+        "your",
+        "name",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "95600084-464e-4af1-8f1f-de3611429816",
+      "timestamp": "2026-07-31T22:00:38.769643+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "3122b8a6-78e3-4819-8c4c-19c629861cee",
+      "timestamp": "2026-07-31T22:00:47.757602+00:00",
+      "concepts": [
+        "like"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "dccb4614-9554-476d-af84-c05bfe7d70d6",
+      "timestamp": "2026-07-31T22:00:52.092512+00:00",
+      "concepts": [
+        "bstm"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "648c87b9-3c85-4def-82b7-4fe5f175aa52",
+      "timestamp": "2026-07-31T22:03:20.200002+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "a11472ed-7e03-4efe-bdd3-58104780e2e2",
+      "timestamp": "2026-07-31T22:03:20.314011+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "d84df8a6-d064-495d-99b7-cffd55b49053",
+      "timestamp": "2026-07-31T22:05:10.888093+00:00",
+      "concepts": [
+        "thats",
+        "really",
+        "todd",
+        "would"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "5a5acd03-3dc1-49a2-9a9a-83946e683e14",
+      "timestamp": "2026-07-31T22:05:11.044529+00:00",
+      "concepts": [
+        "thats",
+        "really",
+        "todd",
+        "would"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "4f922fa6-f5b9-4205-a3a9-ddfa895c9e9a",
+      "timestamp": "2026-07-31T22:07:29.286505+00:00",
+      "concepts": [
+        "time",
+        "right",
+        "should",
+        "todd",
+        "sleep"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "f06b5f9b-d83d-432a-b679-acf7c5d7957d",
+      "timestamp": "2026-07-31T22:07:29.447968+00:00",
+      "concepts": [
+        "time",
+        "right",
+        "should",
+        "todd",
+        "sleep"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "99f534f6-dde7-4510-825a-356a8cc76706",
+      "timestamp": "2026-07-31T22:09:02.203374+00:00",
+      "concepts": [
+        "good",
+        "night",
+        "todd",
+        "human",
+        "going",
+        "sleep",
+        "buddy"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "83b697e4-5f5b-4bd4-aa27-c5b623c42d39",
+      "timestamp": "2026-07-31T22:09:02.392694+00:00",
+      "concepts": [
+        "good",
+        "night",
+        "todd",
+        "human",
+        "going",
+        "sleep",
+        "buddy"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "e3904d16-2573-4620-ba85-1e5b9846e470",
+      "timestamp": "2026-08-01T08:08:40.513496+00:00",
+      "concepts": [
+        "todd",
+        "person"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "211f3340-b23c-428a-923f-22ee67a01f0d",
+      "timestamp": "2026-08-01T08:44:48.316281+00:00",
+      "concepts": [
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
     }
   ],
   "unresolved_questions": {
     "which parts of my interpretation are uncertain?": {
       "question": "Which parts of my interpretation are uncertain?",
       "first_seen": "2026-07-28T19:27:35.026925+00:00",
-      "last_seen": "2026-07-29T06:33:11.057312+00:00",
-      "occurrences": 6,
+      "last_seen": "2026-07-31T22:03:20.337202+00:00",
+      "occurrences": 71,
       "resolved": false,
       "resolution": null,
-      "last_cycle_id": "226be137-e3e6-43b2-8db8-985fc306dc1d"
+      "last_cycle_id": "a11472ed-7e03-4efe-bdd3-58104780e2e2"
     },
     "what additional information is required to answer this?": {
       "question": "What additional information is required to answer this?",
       "first_seen": "2026-07-29T06:02:37.991119+00:00",
-      "last_seen": "2026-07-29T06:12:43.695048+00:00",
-      "occurrences": 2,
+      "last_seen": "2026-07-31T22:03:20.325480+00:00",
+      "occurrences": 45,
       "resolved": false,
       "resolution": null,
-      "last_cycle_id": "7f4246b1-9b37-443f-b94f-798bbf03f17b"
+      "last_cycle_id": "a11472ed-7e03-4efe-bdd3-58104780e2e2"
     }
   },
   "prediction_history": {},
   "concept_learning": {
     "name": {
-      "observations": 2,
-      "confidence": 0.725,
+      "observations": 3,
+      "confidence": 0.8,
       "first_seen": "2026-07-28T19:27:35.022067+00:00",
-      "last_seen": "2026-07-28T19:31:04.493356+00:00"
+      "last_seen": "2026-07-31T22:00:25.792588+00:00"
     },
     "todd": {
-      "observations": 2,
-      "confidence": 0.725,
+      "observations": 56,
+      "confidence": 0.942,
       "first_seen": "2026-07-28T19:27:35.022783+00:00",
-      "last_seen": "2026-07-28T19:31:04.494157+00:00"
+      "last_seen": "2026-08-01T08:44:48.332449+00:00"
     },
     "building": {
       "observations": 2,
@@ -121,22 +2190,22 @@
       "last_seen": "2026-07-28T19:31:04.494850+00:00"
     },
     "digital": {
-      "observations": 2,
-      "confidence": 0.725,
+      "observations": 15,
+      "confidence": 0.92,
       "first_seen": "2026-07-28T19:27:35.024594+00:00",
-      "last_seen": "2026-07-28T19:31:04.495579+00:00"
+      "last_seen": "2026-08-01T08:44:48.316385+00:00"
     },
     "genesis": {
-      "observations": 2,
-      "confidence": 0.725,
+      "observations": 3,
+      "confidence": 0.8,
       "first_seen": "2026-07-28T19:27:35.025416+00:00",
-      "last_seen": "2026-07-28T19:31:04.496266+00:00"
+      "last_seen": "2026-07-29T09:24:31.303313+00:00"
     },
     "hello": {
-      "observations": 4,
-      "confidence": 0.4,
+      "observations": 14,
+      "confidence": 0.7764,
       "first_seen": "2026-07-29T06:02:37.989331+00:00",
-      "last_seen": "2026-07-29T06:33:11.053934+00:00"
+      "last_seen": "2026-07-31T21:36:08.057758+00:00"
     },
     "testing": {
       "observations": 1,
@@ -145,16 +2214,604 @@
       "last_seen": "2026-07-29T06:12:43.691017+00:00"
     },
     "entry": {
-      "observations": 1,
-      "confidence": 0.25,
+      "observations": 2,
+      "confidence": 0.6,
       "first_seen": "2026-07-29T06:12:43.692037+00:00",
-      "last_seen": "2026-07-29T06:12:43.692077+00:00"
+      "last_seen": "2026-07-30T09:06:46.506111+00:00"
     },
     "only": {
       "observations": 1,
       "confidence": 0.25,
       "first_seen": "2026-07-29T06:12:43.693073+00:00",
       "last_seen": "2026-07-29T06:12:43.693108+00:00"
+    },
+    "know": {
+      "observations": 6,
+      "confidence": 0.8333,
+      "first_seen": "2026-07-29T09:24:31.298605+00:00",
+      "last_seen": "2026-07-29T22:36:33.986025+00:00"
+    },
+    "want": {
+      "observations": 11,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T15:54:01.086661+00:00",
+      "last_seen": "2026-07-30T15:17:56.702792+00:00"
+    },
+    "understand": {
+      "observations": 11,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T15:54:01.088849+00:00",
+      "last_seen": "2026-07-30T15:17:56.713788+00:00"
+    },
+    "your": {
+      "observations": 23,
+      "confidence": 0.9245,
+      "first_seen": "2026-07-29T15:54:01.091017+00:00",
+      "last_seen": "2026-07-31T22:00:25.780681+00:00"
+    },
+    "current": {
+      "observations": 10,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T15:54:01.093029+00:00",
+      "last_seen": "2026-07-31T21:36:08.102979+00:00"
+    },
+    "purpose": {
+      "observations": 5,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T15:54:01.095046+00:00",
+      "last_seen": "2026-07-30T06:58:01.166058+00:00"
+    },
+    "whos": {
+      "observations": 1,
+      "confidence": 0.72,
+      "first_seen": "2026-07-29T15:55:56.468544+00:00",
+      "last_seen": "2026-07-29T15:55:56.468751+00:00"
+    },
+    "status": {
+      "observations": 3,
+      "confidence": 0.3667,
+      "first_seen": "2026-07-29T15:56:14.666902+00:00",
+      "last_seen": "2026-07-29T21:39:58.888671+00:00"
+    },
+    "memory": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T15:56:24.139019+00:00",
+      "last_seen": "2026-07-29T15:56:24.139071+00:00"
+    },
+    "trace": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T15:56:29.969230+00:00",
+      "last_seen": "2026-07-29T15:56:29.969279+00:00"
+    },
+    "buddy": {
+      "observations": 21,
+      "confidence": 0.6594,
+      "first_seen": "2026-07-29T15:58:11.224711+00:00",
+      "last_seen": "2026-07-31T22:09:02.466974+00:00"
+    },
+    "love": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T15:58:11.231069+00:00",
+      "last_seen": "2026-07-29T15:58:11.231249+00:00"
+    },
+    "oohh": {
+      "observations": 1,
+      "confidence": 0.74,
+      "first_seen": "2026-07-29T16:04:57.576489+00:00",
+      "last_seen": "2026-07-29T16:04:57.576546+00:00"
+    },
+    "else": {
+      "observations": 10,
+      "confidence": 0.9251,
+      "first_seen": "2026-07-29T16:04:57.580104+00:00",
+      "last_seen": "2026-07-29T17:47:50.087650+00:00"
+    },
+    "memor": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T16:05:47.551905+00:00",
+      "last_seen": "2026-07-29T16:05:47.551977+00:00"
+    },
+    "good": {
+      "observations": 3,
+      "confidence": 0.7167,
+      "first_seen": "2026-07-29T16:07:26.650810+00:00",
+      "last_seen": "2026-07-31T22:09:02.392788+00:00"
+    },
+    "tell": {
+      "observations": 9,
+      "confidence": 0.6222,
+      "first_seen": "2026-07-29T16:47:52.256622+00:00",
+      "last_seen": "2026-07-29T21:14:04.565844+00:00"
+    },
+    "more": {
+      "observations": 6,
+      "confidence": 0.4583,
+      "first_seen": "2026-07-29T16:47:52.259722+00:00",
+      "last_seen": "2026-07-29T17:01:51.310172+00:00"
+    },
+    "think": {
+      "observations": 8,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T17:46:24.222344+00:00",
+      "last_seen": "2026-07-31T21:32:36.176301+00:00"
+    },
+    "thinking": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T17:46:24.234926+00:00",
+      "last_seen": "2026-07-29T17:46:24.235055+00:00"
+    },
+    "share": {
+      "observations": 2,
+      "confidence": 0.375,
+      "first_seen": "2026-07-29T17:46:56.529066+00:00",
+      "last_seen": "2026-07-29T22:26:30.317950+00:00"
+    },
+    "trading": {
+      "observations": 6,
+      "confidence": 0.62,
+      "first_seen": "2026-07-29T17:46:56.534801+00:00",
+      "last_seen": "2026-07-31T21:24:58.262136+00:00"
+    },
+    "signal": {
+      "observations": 3,
+      "confidence": 0.5333,
+      "first_seen": "2026-07-29T17:46:56.540502+00:00",
+      "last_seen": "2026-07-30T13:05:31.288965+00:00"
+    },
+    "gold": {
+      "observations": 35,
+      "confidence": 0.8185,
+      "first_seen": "2026-07-29T17:46:56.546187+00:00",
+      "last_seen": "2026-07-30T15:53:40.352714+00:00"
+    },
+    "engine": {
+      "observations": 2,
+      "confidence": 0.51,
+      "first_seen": "2026-07-29T17:47:05.319953+00:00",
+      "last_seen": "2026-07-29T21:56:11.328640+00:00"
+    },
+    "come": {
+      "observations": 2,
+      "confidence": 0.425,
+      "first_seen": "2026-07-29T17:47:12.580309+00:00",
+      "last_seen": "2026-07-29T21:31:27.080571+00:00"
+    },
+    "nice": {
+      "observations": 4,
+      "confidence": 0.5125,
+      "first_seen": "2026-07-29T21:14:14.714864+00:00",
+      "last_seen": "2026-07-29T22:21:22.616805+00:00"
+    },
+    "true": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T21:14:19.822589+00:00",
+      "last_seen": "2026-07-29T21:14:19.822636+00:00"
+    },
+    "missed": {
+      "observations": 1,
+      "confidence": 0.55,
+      "first_seen": "2026-07-29T21:26:46.061068+00:00",
+      "last_seen": "2026-07-29T21:26:46.061654+00:00"
+    },
+    "real": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T21:27:00.972338+00:00",
+      "last_seen": "2026-07-29T21:27:00.972387+00:00"
+    },
+    "thats": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T21:28:33.867987+00:00",
+      "last_seen": "2026-07-31T22:05:11.044635+00:00"
+    },
+    "intresting": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T21:34:39.359917+00:00",
+      "last_seen": "2026-07-29T21:34:39.359997+00:00"
+    },
+    "suprised": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T21:38:14.850880+00:00",
+      "last_seen": "2026-07-29T21:38:14.851018+00:00"
+    },
+    "todd's": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T21:38:52.394980+00:00",
+      "last_seen": "2026-07-29T21:38:52.395077+00:00"
+    },
+    "history": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T21:38:52.411326+00:00",
+      "last_seen": "2026-07-29T21:38:52.411527+00:00"
+    },
+    "please": {
+      "observations": 2,
+      "confidence": 0.425,
+      "first_seen": "2026-07-29T21:39:58.896859+00:00",
+      "last_seen": "2026-07-29T22:10:09.751188+00:00"
+    },
+    "whats": {
+      "observations": 4,
+      "confidence": 0.8325,
+      "first_seen": "2026-07-29T21:40:56.992980+00:00",
+      "last_seen": "2026-07-31T21:32:36.140970+00:00"
+    },
+    "perpose": {
+      "observations": 1,
+      "confidence": 0.74,
+      "first_seen": "2026-07-29T21:40:57.010712+00:00",
+      "last_seen": "2026-07-29T21:40:57.010801+00:00"
+    },
+    "dont": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T21:41:11.513802+00:00",
+      "last_seen": "2026-07-29T21:41:11.513844+00:00"
+    },
+    "behaving": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T21:41:46.259431+00:00",
+      "last_seen": "2026-07-29T21:41:46.259485+00:00"
+    },
+    "khfuh": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T21:41:56.185529+00:00",
+      "last_seen": "2026-07-29T21:41:56.185565+00:00"
+    },
+    "hihi": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T21:42:04.138330+00:00",
+      "last_seen": "2026-07-29T21:42:04.138388+00:00"
+    },
+    "like": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T21:49:26.207575+00:00",
+      "last_seen": "2026-07-31T22:00:47.757649+00:00"
+    },
+    "trade": {
+      "observations": 6,
+      "confidence": 0.5667,
+      "first_seen": "2026-07-29T21:54:56.966143+00:00",
+      "last_seen": "2026-07-30T07:11:29.475820+00:00"
+    },
+    "update": {
+      "observations": 1,
+      "confidence": 0.45,
+      "first_seen": "2026-07-29T21:55:12.681694+00:00",
+      "last_seen": "2026-07-29T21:55:12.681745+00:00"
+    },
+    "have": {
+      "observations": 3,
+      "confidence": 0.7833,
+      "first_seen": "2026-07-29T21:56:11.308536+00:00",
+      "last_seen": "2026-07-31T21:18:16.086195+00:00"
+    },
+    "yoohh": {
+      "observations": 2,
+      "confidence": 0.6,
+      "first_seen": "2026-07-29T22:08:53.525889+00:00",
+      "last_seen": "2026-07-29T22:09:35.422394+00:00"
+    },
+    "teach": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T22:20:45.731376+00:00",
+      "last_seen": "2026-07-29T22:20:45.731419+00:00"
+    },
+    "thobo": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T22:21:15.168318+00:00",
+      "last_seen": "2026-07-29T22:36:33.932375+00:00"
+    },
+    "atlang": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T22:21:15.179165+00:00",
+      "last_seen": "2026-07-29T22:36:33.940576+00:00"
+    },
+    "mosanako": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T22:21:15.189999+00:00",
+      "last_seen": "2026-07-29T22:36:33.948983+00:00"
+    },
+    "meaning": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-29T22:21:35.173961+00:00",
+      "last_seen": "2026-07-29T22:21:35.174038+00:00"
+    },
+    "toddwho": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-29T22:26:01.071041+00:00",
+      "last_seen": "2026-07-29T22:26:01.071179+00:00"
+    },
+    "signals": {
+      "observations": 1,
+      "confidence": 0.5,
+      "first_seen": "2026-07-29T22:26:30.341162+00:00",
+      "last_seen": "2026-07-29T22:26:30.341268+00:00"
+    },
+    "insights": {
+      "observations": 1,
+      "confidence": 0.5,
+      "first_seen": "2026-07-29T22:26:30.350308+00:00",
+      "last_seen": "2026-07-29T22:26:30.350398+00:00"
+    },
+    "analyse": {
+      "observations": 23,
+      "confidence": 0.9327,
+      "first_seen": "2026-07-29T22:36:34.027602+00:00",
+      "last_seen": "2026-07-30T15:53:40.341525+00:00"
+    },
+    "explain": {
+      "observations": 27,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T08:15:59.745232+00:00",
+      "last_seen": "2026-07-30T15:56:38.531535+00:00"
+    },
+    "whether": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T08:15:59.760100+00:00",
+      "last_seen": "2026-07-30T08:39:39.537990+00:00"
+    },
+    "running": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T08:15:59.773088+00:00",
+      "last_seen": "2026-07-30T08:39:39.551676+00:00"
+    },
+    "locally": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T08:15:59.786274+00:00",
+      "last_seen": "2026-07-30T08:39:39.565336+00:00"
+    },
+    "stop": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T09:06:46.518088+00:00",
+      "last_seen": "2026-07-30T09:06:46.518227+00:00"
+    },
+    "loss": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T09:06:46.530916+00:00",
+      "last_seen": "2026-07-30T09:06:46.531042+00:00"
+    },
+    "targets": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T09:06:46.543622+00:00",
+      "last_seen": "2026-07-30T09:06:46.543751+00:00"
+    },
+    "what's": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T09:16:23.930916+00:00",
+      "last_seen": "2026-07-30T09:16:23.930971+00:00"
+    },
+    "learn": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-30T14:20:28.693000+00:00",
+      "last_seen": "2026-07-30T14:20:28.693053+00:00"
+    },
+    "from": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-30T14:20:28.706862+00:00",
+      "last_seen": "2026-07-30T14:20:28.706964+00:00"
+    },
+    "movement": {
+      "observations": 22,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:01:17.012815+00:00",
+      "last_seen": "2026-07-30T15:53:40.364085+00:00"
+    },
+    "reasoning": {
+      "observations": 22,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:01:17.040611+00:00",
+      "last_seen": "2026-07-30T15:53:40.398844+00:00"
+    },
+    "using": {
+      "observations": 14,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:24:00.897919+00:00",
+      "last_seen": "2026-07-30T15:53:40.410462+00:00"
+    },
+    "available": {
+      "observations": 14,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:24:00.908716+00:00",
+      "last_seen": "2026-07-30T15:53:40.421958+00:00"
+    },
+    "intelligence": {
+      "observations": 14,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:24:00.919620+00:00",
+      "last_seen": "2026-07-30T15:53:40.433379+00:00"
+    },
+    "confidence": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:55:08.344778+00:00",
+      "last_seen": "2026-07-30T15:55:08.444345+00:00"
+    },
+    "level": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:55:08.361574+00:00",
+      "last_seen": "2026-07-30T15:55:08.461217+00:00"
+    },
+    "risks": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:56:38.436906+00:00",
+      "last_seen": "2026-07-30T15:56:38.548071+00:00"
+    },
+    "market": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:56:38.454090+00:00",
+      "last_seen": "2026-07-30T15:56:38.564879+00:00"
+    },
+    "situation": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:56:38.471073+00:00",
+      "last_seen": "2026-07-30T15:56:38.581566+00:00"
+    },
+    "summarise": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:58:04.499642+00:00",
+      "last_seen": "2026-07-30T15:58:04.628287+00:00"
+    },
+    "internal": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:58:04.551744+00:00",
+      "last_seen": "2026-07-30T15:58:04.680257+00:00"
+    },
+    "analysis": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-30T15:58:04.568715+00:00",
+      "last_seen": "2026-07-30T15:58:04.697969+00:00"
+    },
+    "duplicate": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:18:15.985146+00:00",
+      "last_seen": "2026-07-31T21:18:16.097224+00:00"
+    },
+    "brain": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:18:16.000175+00:00",
+      "last_seen": "2026-07-31T21:18:16.107935+00:00"
+    },
+    "kind": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:22:30.519245+00:00",
+      "last_seen": "2026-07-31T21:22:30.648447+00:00"
+    },
+    "person": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:22:30.533093+00:00",
+      "last_seen": "2026-08-01T08:08:40.525497+00:00"
+    },
+    "talking": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:24:58.173920+00:00",
+      "last_seen": "2026-07-31T21:24:58.249822+00:00"
+    },
+    "time": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:32:36.039967+00:00",
+      "last_seen": "2026-07-31T22:07:29.448169+00:00"
+    },
+    "right": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:32:36.055609+00:00",
+      "last_seen": "2026-07-31T22:07:29.460466+00:00"
+    },
+    "doing": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:36:07.961068+00:00",
+      "last_seen": "2026-07-31T21:36:08.080499+00:00"
+    },
+    "hows": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:36:07.979145+00:00",
+      "last_seen": "2026-07-31T21:36:08.091736+00:00"
+    },
+    "emosions": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:36:08.009635+00:00",
+      "last_seen": "2026-07-31T21:36:08.114437+00:00"
+    },
+    "amazing": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T21:37:52.426373+00:00",
+      "last_seen": "2026-07-31T21:37:52.501665+00:00"
+    },
+    "bstm": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-07-31T22:00:52.092559+00:00",
+      "last_seen": "2026-07-31T22:00:52.092597+00:00"
+    },
+    "really": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T22:05:10.904230+00:00",
+      "last_seen": "2026-07-31T22:05:11.056486+00:00"
+    },
+    "would": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T22:05:10.930951+00:00",
+      "last_seen": "2026-07-31T22:05:11.079356+00:00"
+    },
+    "should": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T22:07:29.311363+00:00",
+      "last_seen": "2026-07-31T22:07:29.472707+00:00"
+    },
+    "sleep": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T22:07:29.335372+00:00",
+      "last_seen": "2026-07-31T22:09:02.454625+00:00"
+    },
+    "night": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T22:09:02.219547+00:00",
+      "last_seen": "2026-07-31T22:09:02.405009+00:00"
+    },
+    "human": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T22:09:02.244318+00:00",
+      "last_seen": "2026-07-31T22:09:02.429881+00:00"
+    },
+    "going": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-07-31T22:09:02.256732+00:00",
+      "last_seen": "2026-07-31T22:09:02.442239+00:00"
     }
   }
 }

@@ -1,0 +1,77 @@
+[
+  {
+    "timestamp": "2026-07-29T14:08:19.487443+00:00",
+    "observation": {
+      "source": "physical_todd",
+      "observation": "Weak liquidity conditions require stronger confirmation before risk decisions."
+    },
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T14:09:17.385292+00:00",
+    "observation": {
+      "event": "system_boot",
+      "message": "Digital Todd Genesis intelligence layer initialized."
+    },
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T14:09:17.386330+00:00",
+    "observation": {
+      "event": "system_boot",
+      "message": "Digital Todd Genesis intelligence layer initialized."
+    },
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T14:13:32.638962+00:00",
+    "observation": {
+      "domain": "market",
+      "observation": "Liquidity conditions changed and require analysis."
+    },
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T14:15:08.962484+00:00",
+    "observation": {
+      "domain": "market",
+      "observation": "Liquidity conditions changed and require analysis."
+    },
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T15:38:53.683343+00:00",
+    "observation": "Hello Digital Todd. Identify yourself and tell me what you currently know about your purpose.",
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T15:47:26.554020+00:00",
+    "observation": "hi buddy how u doing?",
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T15:47:56.210073+00:00",
+    "observation": "ok i want u to know that Todd loves you",
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T15:49:55.526889+00:00",
+    "observation": "hello whos this?",
+    "confidence": 50,
+    "status": "learned"
+  },
+  {
+    "timestamp": "2026-07-29T15:50:40.472624+00:00",
+    "observation": "ok thats nice so what does that mean?",
+    "confidence": 50,
+    "status": "learned"
+  }
+]

@@ -31,8 +31,9 @@ SELF-CORRECT
     ->
 PERSIST
 
-This layer introduces adaptive learning
-without requiring a foundation model.
+This layer introduces adaptive learning,
+self-correction, metacognition, cognitive
+ledger persistence, and trace persistence.
 """
 
 from datetime import datetime, timezone
@@ -53,11 +54,18 @@ from core.metacognition.monitor import (
     MetacognitiveMonitor
 )
 
-from core.cognitive_ledger.ledger import CognitiveLedger
-from core.cognitive_ledger.entries import CognitiveEntry
+from core.cognitive_ledger.ledger import (
+    CognitiveLedger
+)
 
-from core.cognitive_ledger.ledger import CognitiveLedger
-from core.cognitive_ledger.entries import CognitiveEntry
+from core.cognitive_ledger.entries import (
+    CognitiveEntry
+)
+
+
+from core.knowledge_library.library_runtime import (
+    KnowledgeLibraryRuntime
+)
 
 
 class AdaptiveGroundedOrchestrator(
@@ -82,25 +90,134 @@ class AdaptiveGroundedOrchestrator(
 
         self.ledger = (
             CognitiveLedger(
-                storage_path="data/cognitive_ledger/runtime_ledger.jsonl"
+                storage_path=(
+                    "data/cognitive_ledger/"
+                    "runtime_ledger.jsonl"
+                )
             )
         )
 
         self.last_entry_id = None
 
-        self.ledger = (
-            CognitiveLedger(
-                storage_path="data/cognitive_ledger/runtime_ledger.jsonl"
-            )
+        self.knowledge_library = (
+            KnowledgeLibraryRuntime()
         )
-
-        self.last_entry_id = None
 
     def timestamp(self):
 
         return datetime.now(
             timezone.utc
         ).isoformat()
+
+    def synchronize_knowledge_library(
+        self
+    ):
+
+        return (
+            self.knowledge_library
+            .synchronize()
+        )
+
+    def retrieve_library_knowledge(
+        self,
+        text,
+        limit=5
+    ):
+
+        return (
+            self.knowledge_library
+            .retrieve_for_learning(
+                query=text,
+                limit=limit
+            )
+        )
+
+    def attach_library_evidence(
+        self,
+        trace,
+        library_results
+    ):
+
+        workspace = trace[
+            "workspace"
+        ]
+
+        library_evidence = []
+
+        for result in library_results:
+
+            content = result.get(
+                "content",
+                ""
+            )
+
+            if not content:
+
+                continue
+
+            evidence = {
+
+                "source":
+                    "knowledge_library",
+
+                "content":
+                    content,
+
+                "confidence":
+                    min(
+                        0.6,
+                        max(
+                            0.1,
+                            result.get(
+                                "retrieval_score",
+                                0.1
+                            )
+                        )
+                    ),
+
+                "verified":
+                    False,
+
+                "provenance":
+                    result.get(
+                        "provenance",
+                        {
+                            "source_type":
+                                "knowledge_library"
+                        }
+                    ),
+
+                "document_id":
+                    result.get(
+                        "document_id"
+                    ),
+
+                "filename":
+                    result.get(
+                        "filename"
+                    ),
+
+                "chunk_id":
+                    result.get(
+                        "chunk_id"
+                    ),
+
+                "matched_concepts":
+                    result.get(
+                        "matched_concepts",
+                        []
+                    )
+            }
+
+            library_evidence.append(
+                evidence
+            )
+
+        trace[
+            "library_evidence"
+        ] = library_evidence
+
+        return trace
 
     def learn_adaptively(
         self,
@@ -165,7 +282,8 @@ class AdaptiveGroundedOrchestrator(
 
         # A low-confidence conclusion
         # is not automatically a correction.
-        # It becomes a correction candidate
+        #
+        # A correction candidate is created
         # only when contradictory evidence exists.
 
         for contradiction in workspace[
@@ -192,8 +310,10 @@ class AdaptiveGroundedOrchestrator(
                             "unknown"
                         ),
 
-                    reason=
-                        "Contradictory evidence detected.",
+                    reason=(
+                        "Contradictory evidence "
+                        "detected."
+                    ),
 
                     old_confidence=
                         contradiction.get(
@@ -220,11 +340,33 @@ class AdaptiveGroundedOrchestrator(
         text
     ):
 
+        library_sync = (
+            self.synchronize_knowledge_library()
+        )
+
+        library_results = (
+            self.retrieve_library_knowledge(
+                text
+            )
+        )
+
         trace = (
             super().cycle(
                 text
             )
         )
+
+        trace = (
+            self.attach_library_evidence(
+                trace,
+                library_results
+            )
+        )
+
+        trace[
+            "knowledge_library_sync"
+        ] = library_sync
+
 
         learning_record = (
             self.learn_adaptively(
@@ -264,24 +406,74 @@ class AdaptiveGroundedOrchestrator(
         ] = monitoring
 
         entry = CognitiveEntry(
-            entry_type="cognitive_cycle",
-            content=trace["response"],
-            subject=trace["input"],
-            confidence=trace["workspace"]["confidence"],
-            evidence=[str(e) for e in trace["workspace"]["evidence"]],
-            previous_entry_id=self.last_entry_id,
+            entry_type=(
+                "cognitive_cycle"
+            ),
+
+            content=(
+                trace[
+                    "response"
+                ]
+            ),
+
+            subject=(
+                trace[
+                    "input"
+                ]
+            ),
+
+            confidence=(
+                trace[
+                    "workspace"
+                ][
+                    "confidence"
+                ]
+            ),
+
+            evidence=[
+                str(e)
+
+                for e in trace[
+                    "workspace"
+                ][
+                    "evidence"
+                ]
+            ],
+
+            previous_entry_id=(
+                self.last_entry_id
+            ),
+
             metadata={
-                "cycle_id": trace["cycle_id"],
-                "self_corrections": len(corrections),
-                "unresolved_questions": len(
-                    trace["workspace"]["internal_questions"]
-                ),
-            },
+
+                "cycle_id":
+                    trace[
+                        "cycle_id"
+                    ],
+
+                "self_corrections":
+                    len(
+                        corrections
+                    ),
+
+                "unresolved_questions":
+                    len(
+                        trace[
+                            "workspace"
+                        ][
+                            "internal_questions"
+                        ]
+                    )
+            }
         )
 
-        self.ledger.append(entry)
+        self.ledger.append(
+            entry
+        )
 
-        self.last_entry_id = entry.entry_id
+        self.last_entry_id = (
+            entry.entry_id
+        )
 
         self.memory.save_trace(
             trace
@@ -305,6 +497,19 @@ class AdaptiveGroundedOrchestrator(
             "self_correction"
         ] = (
             self.corrections.statistics()
+        )
+
+        heartbeat[
+            "metacognition"
+        ] = (
+            self.metacognition.statistics()
+        )
+
+        heartbeat[
+            "knowledge_library"
+        ] = (
+            self.knowledge_library
+            .statistics()
         )
 
         return heartbeat

@@ -20,6 +20,7 @@ Digital Todd Genesis
 
 import json
 from datetime import datetime, timezone
+import hashlib
 from pathlib import Path
 
 
@@ -44,6 +45,35 @@ class KnowledgeGraph:
         return datetime.now(
             timezone.utc
         ).isoformat()
+
+
+    def _node_id(
+        self,
+        node_type,
+        name
+    ):
+        """
+        Generate a stable identifier for a semantic node.
+
+        The identifier is deterministic across process restarts
+        and graph reloads, while avoiding raw natural-language
+        text in relationship endpoints.
+        """
+
+        identity = (
+            f"{node_type}:"
+            f"{name.strip().lower()}"
+        )
+
+        digest = hashlib.sha256(
+            identity.encode("utf-8")
+        ).hexdigest()[:24]
+
+        return (
+            f"{node_type}:"
+            f"{digest}"
+        )
+
 
     def _default(self):
 
@@ -111,17 +141,117 @@ class KnowledgeGraph:
             self.path
         )
 
+    def add_node(
+        self,
+        node_type,
+        name,
+        properties=None,
+        confidence=0.5,
+        source="internal"
+    ):
+        """
+        Persist a semantic node and its metadata.
+
+        Nodes are represented as facts using the reserved
+        predicate ``node_type``. Additional metadata is persisted
+        as separate facts using the node name as the subject.
+
+        Identical metadata facts are deduplicated by add_fact().
+        This keeps repeated research cycles idempotent while
+        preserving conflicting values for contradiction detection.
+        """
+
+        properties = properties or {}
+
+        # Persist the node type itself.
+        node_fact = self.add_fact(
+            subject=name,
+            predicate="node_type",
+            value=node_type,
+            confidence=confidence,
+            source=source
+        )
+
+        # Persist node metadata as semantic facts.
+        for key, value in properties.items():
+
+            self.add_fact(
+                subject=name,
+                predicate=str(key),
+                value=value,
+                confidence=confidence,
+                source=source
+            )
+
+        return {
+            "id": self._node_id(
+                node_type,
+                name
+            ),
+            "type": node_type,
+            "name": name,
+            "properties": properties,
+            "confidence": confidence,
+            "source": source,
+            "timestamp": node_fact["timestamp"]
+        }
+
+
     def add_relationship(
         self,
         subject,
         relation,
         object_,
-        confidence=0.5,
-        source="internal"
+        confidence=1.0,
+        source=None
     ):
+        """
+        Add a semantic relationship.
+
+        Relationships are canonical:
+        the same subject/relation/object triple
+        is stored only once.
+
+        Repeated observations update confidence
+        and provenance instead of creating
+        duplicate edges.
+        """
+
+        for existing in self.data[
+            "relationships"
+        ]:
+
+            if (
+                existing["subject"]
+                == subject
+                and existing["relation"].lower()
+                == relation.lower()
+                and existing["object"]
+                == object_
+            ):
+
+                existing["confidence"] = max(
+                    existing.get(
+                        "confidence",
+                        0.0
+                    ),
+                    confidence
+                )
+
+                if source:
+
+                    existing["source"] = source
+
+                existing["timestamp"] = (
+                    self._timestamp()
+                )
+
+                self._save()
+
+                return existing
+
 
         relationship = {
-
             "subject":
                 subject,
 
@@ -141,29 +271,6 @@ class KnowledgeGraph:
                 self._timestamp()
         }
 
-        for existing in self.data[
-            "relationships"
-        ]:
-
-            if (
-                existing[
-                    "subject"
-                ].lower()
-                == subject.lower()
-
-                and existing[
-                    "relation"
-                ].lower()
-                == relation.lower()
-
-                and existing[
-                    "object"
-                ].lower()
-                == object_.lower()
-            ):
-
-                return existing
-
         self.data[
             "relationships"
         ].append(
@@ -174,6 +281,8 @@ class KnowledgeGraph:
 
         return relationship
 
+
+
     def add_fact(
         self,
         subject,
@@ -182,6 +291,42 @@ class KnowledgeGraph:
         confidence=0.5,
         source="internal"
     ):
+
+        # Identical facts are observations of the same
+        # semantic assertion. Preserve the original record
+        # instead of creating duplicates on every cycle.
+
+        for existing in self.data[
+            "facts"
+        ]:
+
+            if (
+                existing[
+                    "subject"
+                ].lower()
+                == subject.lower()
+
+                and existing[
+                    "predicate"
+                ].lower()
+                == predicate.lower()
+
+                and str(
+                    existing[
+                        "value"
+                    ]
+                ).lower()
+                == str(
+                    value
+                ).lower()
+            ):
+
+                return existing
+
+
+        # A different value for the same subject and
+        # predicate is intentionally preserved. The
+        # contradiction detector can then identify it.
 
         fact = {
 
@@ -376,6 +521,503 @@ class KnowledgeGraph:
         self._save()
 
         return contradictions
+
+    def get_node(
+        self,
+        node_id
+    ):
+        """
+        Resolve a stable node ID into a semantic node.
+
+        Node metadata is reconstructed from facts persisted with
+        the node's semantic name.
+        """
+
+        if not isinstance(
+            node_id,
+            str
+        ):
+
+            return None
+
+        if ":" not in node_id:
+
+            return None
+
+        node_type, digest = (
+            node_id.split(
+                ":",
+                1
+            )
+        )
+
+        if not node_type or not digest:
+
+            return None
+
+        for fact in self.data[
+            "facts"
+        ]:
+
+            if (
+                fact[
+                    "predicate"
+                ]
+                != "node_type"
+            ):
+
+                continue
+
+            name = fact[
+                "subject"
+            ]
+
+            expected_id = self._node_id(
+                node_type,
+                name
+            )
+
+            if expected_id != node_id:
+
+                continue
+
+            properties = {}
+
+            for metadata in self.data[
+                "facts"
+            ]:
+
+                if (
+                    metadata[
+                        "subject"
+                    ]
+                    == name
+                ):
+
+                    predicate = metadata[
+                        "predicate"
+                    ]
+
+                    if predicate == "node_type":
+
+                        continue
+
+                    properties[
+                        predicate
+                    ] = metadata[
+                        "value"
+                    ]
+
+            return {
+                "id":
+                    node_id,
+
+                "type":
+                    node_type,
+
+                "name":
+                    name,
+
+                "properties":
+                    properties,
+
+                "confidence":
+                    fact[
+                        "confidence"
+                    ],
+
+                "source":
+                    fact[
+                        "source"
+                    ],
+
+                "timestamp":
+                    fact[
+                        "timestamp"
+                    ]
+            }
+
+        return None
+
+
+    def find_related_context(
+        self,
+        node_id,
+        max_depth=2,
+        relation=None,
+        direction="both"
+    ):
+        """
+        Retrieve resolved semantic context surrounding a node.
+
+        This is the graph's active-memory query layer.
+
+        It traverses the graph from node_id and resolves each
+        relationship endpoint into semantic node objects.
+
+        Results are returned in traversal order and include:
+
+            {
+                "depth": 1,
+                "subject": {...},
+                "relation": "supports",
+                "object": {...},
+                "confidence": 0.8,
+                "source": "research_cycle",
+                "timestamp": "..."
+            }
+
+        The method is intentionally read-only. It does not mutate
+        graph state or create new facts.
+        """
+
+        if max_depth < 1:
+
+            return []
+
+        paths = self.explain_path(
+            node_id,
+            max_depth=max_depth,
+            relation=relation,
+            direction=direction
+        )
+
+        context = []
+
+        for path in paths:
+
+            if (
+                path["subject"] is None
+                or path["object"] is None
+            ):
+
+                continue
+
+            context.append(
+                {
+                    "depth":
+                        path[
+                            "depth"
+                        ],
+
+                    "subject":
+                        path[
+                            "subject"
+                        ],
+
+                    "relation":
+                        path[
+                            "relation"
+                        ],
+
+                    "object":
+                        path[
+                            "object"
+                        ],
+
+                    "confidence":
+                        path[
+                            "confidence"
+                        ],
+
+                    "source":
+                        path[
+                            "source"
+                        ],
+
+                    "timestamp":
+                        path[
+                            "timestamp"
+                        ]
+                }
+            )
+
+        return context
+
+
+    def explain_path(
+        self,
+        node_id,
+        max_depth=1,
+        relation=None,
+        direction="outgoing"
+    ):
+        """
+        Resolve a graph traversal into human-readable semantic paths.
+
+        Each result contains the resolved source node, relationship,
+        resolved target node, and traversal depth.
+        """
+
+        traversal = self.walk(
+            node_id,
+            relation=relation,
+            direction=direction,
+            max_depth=max_depth
+        )
+
+        results = []
+
+        for item in traversal:
+
+            relationship = item[
+                "relationship"
+            ]
+
+            subject = self.get_node(
+                relationship[
+                    "subject"
+                ]
+            )
+
+            object_ = self.get_node(
+                relationship[
+                    "object"
+                ]
+            )
+
+            results.append(
+                {
+                    "depth":
+                        item[
+                            "depth"
+                        ],
+
+                    "subject":
+                        subject,
+
+                    "relation":
+                        relationship[
+                            "relation"
+                        ],
+
+                    "object":
+                        object_,
+
+                    "confidence":
+                        relationship[
+                            "confidence"
+                        ],
+
+                    "source":
+                        relationship[
+                            "source"
+                        ],
+
+                    "timestamp":
+                        relationship[
+                            "timestamp"
+                        ]
+                }
+            )
+
+        return results
+
+
+    def neighbors(
+        self,
+        node_id,
+        relation=None,
+        direction="outgoing"
+    ):
+        """
+        Return relationship records connected to node_id.
+
+        Relationships use stable semantic node IDs as endpoints.
+        The direction can be outgoing, incoming, or both.
+        """
+
+        results = []
+
+        for item in self.data[
+            "relationships"
+        ]:
+
+            if direction == "outgoing":
+
+                if item["subject"] != node_id:
+                    continue
+
+            elif direction == "incoming":
+
+                if item["object"] != node_id:
+                    continue
+
+            elif direction == "both":
+
+                if (
+                    item["subject"] != node_id
+                    and item["object"] != node_id
+                ):
+                    continue
+
+            else:
+
+                raise ValueError(
+                    "direction must be "
+                    "'outgoing', 'incoming', or 'both'"
+                )
+
+            if (
+                relation
+                and item["relation"].lower()
+                != relation.lower()
+            ):
+
+                continue
+
+            results.append(item)
+
+        return results
+
+
+    def walk(
+        self,
+        node_id,
+        relation=None,
+        direction="outgoing",
+        max_depth=1
+    ):
+        """
+        Traverse the semantic graph from node_id.
+
+        Returns relationship records grouped by traversal depth.
+
+        Each relationship is emitted at most once during a walk.
+        This prevents duplicate edges when traversing with
+        direction="both".
+        """
+
+        if max_depth < 1:
+
+            return []
+
+        if direction not in (
+            "outgoing",
+            "incoming",
+            "both"
+        ):
+
+            raise ValueError(
+                "direction must be "
+                "'outgoing', 'incoming', or 'both'"
+            )
+
+        results = []
+
+        visited_nodes = {
+            node_id
+        }
+
+        visited_relationships = set()
+
+        frontier = [
+            node_id
+        ]
+
+        for depth in range(
+            1,
+            max_depth + 1
+        ):
+
+            next_frontier = []
+
+            for current_id in frontier:
+
+                relationships = self.neighbors(
+                    current_id,
+                    relation=relation,
+                    direction=direction
+                )
+
+                for relationship in relationships:
+
+                    relationship_key = (
+                        relationship["subject"],
+                        relationship["relation"],
+                        relationship["object"]
+                    )
+
+                    if relationship_key in (
+                        visited_relationships
+                    ):
+
+                        continue
+
+                    visited_relationships.add(
+                        relationship_key
+                    )
+
+                    if direction == "incoming":
+
+                        next_node = (
+                            relationship[
+                                "subject"
+                            ]
+                        )
+
+                    elif direction == "outgoing":
+
+                        next_node = (
+                            relationship[
+                                "object"
+                            ]
+                        )
+
+                    else:
+
+                        if (
+                            relationship[
+                                "subject"
+                            ]
+                            == current_id
+                        ):
+
+                            next_node = (
+                                relationship[
+                                    "object"
+                                ]
+                            )
+
+                        else:
+
+                            next_node = (
+                                relationship[
+                                    "subject"
+                                ]
+                            )
+
+                    results.append(
+                        {
+                            "depth":
+                                depth,
+
+                            "relationship":
+                                relationship
+                        }
+                    )
+
+                    if next_node not in (
+                        visited_nodes
+                    ):
+
+                        visited_nodes.add(
+                            next_node
+                        )
+
+                        next_frontier.append(
+                            next_node
+                        )
+
+            frontier = next_frontier
+
+            if not frontier:
+
+                break
+
+        return results
+
+
 
     def statistics(self):
 

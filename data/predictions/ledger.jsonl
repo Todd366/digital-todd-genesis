@@ -1,0 +1,2 @@
+{"prediction_id": "2ddbfcce-f4e9-4d56-bfed-54d7f7864b8c", "hypothesis_id": "51e256c5-a573-4838-a130-72dc10d3a532", "confidence_before": 0.7, "outcome": "confirmed", "confidence_after": 0.7, "error": 0.3, "timestamp": "2026-07-29T12:34:56.121952+00:00"}
+{"prediction_id": "29ce62f5-c27c-459d-84f8-253ecd73c6be", "hypothesis_id": "51e256c5-a573-4838-a130-72dc10d3a532", "confidence_before": 0.85, "outcome": "confirmed", "confidence_after": 0.85, "error": 0.15, "timestamp": "2026-07-29T12:39:41.342073+00:00"}

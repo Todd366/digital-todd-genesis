@@ -1,0 +1,14 @@
+Digital Todd Genesis Autonomous Evolution Test
+
+The knowledge library stores source material for retrieval,
+learning, grounding, and future reasoning.
+
+A knowledge document should be ingested, assigned a document ID,
+split into searchable chunks, and associated with extracted concepts.
+
+The autonomous evolution engine should discover this document,
+record it as a learning input, identify concepts that require
+validation, preserve provenance, and write an evolution cycle
+to the persistent evolution log.
+
+This document is intentionally unverified test material.

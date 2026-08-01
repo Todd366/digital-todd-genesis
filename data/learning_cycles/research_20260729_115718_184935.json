@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-07-29T11:57:18.184869+00:00",
+  "observation": "TEST: hypothesis evolution cycle",
+  "knowledge_node": {
+    "id": "observation:dc98242384b64cd1825572fa",
+    "type": "observation",
+    "name": "TEST: hypothesis evolution cycle",
+    "properties": {
+      "source": "autonomous_repository_scan",
+      "file_count": 390
+    },
+    "confidence": 0.5,
+    "source": "internal",
+    "timestamp": "2026-07-29T11:57:17.926076+00:00"
+  },
+  "hypothesis": {
+    "id": "51e256c5-a573-4838-a130-72dc10d3a532",
+    "statement": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+    "status": "unverified",
+    "confidence": 0.7500000000000001,
+    "evidence_ids": [
+      "33662a72-a97c-483f-ab45-2236beea1ac1",
+      "observation:dc98242384b64cd1825572fa",
+      "observation:dc98242384b64cd1825572fa",
+      "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "prediction:baf3ba0d9ac3516509d19ba3",
+      "observation:d35dc2b0bf07c6ec221f47c1",
+      "observation:0806e38489c28d408e8fc785"
+    ],
+    "created_at": "2026-07-28T18:24:04.176689+00:00",
+    "revision": 2,
+    "last_update_reason": "new supporting semantic evidence",
+    "updated_at": "2026-07-29T11:57:18.161328+00:00"
+  },
+  "uncertainty": {
+    "id": "364f7df9-8cdf-4e5a-b2dc-338d436d3ea6",
+    "subject": "Autonomous learning",
+    "question": "Does repeated autonomous processing produce measurable improvement over time?",
+    "importance": "high",
+    "status": "open",
+    "created_at": "2026-07-29T11:57:18.163944+00:00"
+  },
+  "prediction": {
+    "id": "2bcbb74d-9c23-4d21-8090-b15fad053655",
+    "hypothesis_id": "51e256c5-a573-4838-a130-72dc10d3a532",
+    "prediction": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+    "confidence": 0.6,
+    "status": "pending",
+    "created_at": "2026-07-29T11:57:18.164323+00:00"
+  },
+  "question": {
+    "id": "aa0c5aa0-65f1-4be6-b81a-eab72410afc3",
+    "subject": "Autonomous learning",
+    "question": "Which learning cycle produced the greatest measurable improvement in prediction accuracy?",
+    "reason": "Prediction accuracy is currently not yet measured across cycles.",
+    "priority": "high",
+    "status": "open",
+    "created_at": "2026-07-29T11:57:18.176605+00:00"
+  },
+  "genesis_beacon": {
+    "canonical_identity": "DIGITAL-TODD-GENESIS",
+    "genesis_id": "481db97f-1c87-43e3-9f00-948d735ff897",
+    "instance_id": "8d21fd60-5874-4ecf-9790-f18aa80ce513",
+    "parent_instance_id": null,
+    "origin_repository": "digital-todd-genesis",
+    "lineage_depth": 0,
+    "identity_fingerprint": "214989505ac875d0dd59a00c7c5bbed9ccb04e6a2e8aacdb26e58c6f8a927a48",
+    "created_at": "2026-07-29T11:57:17.977009+00:00"
+  }
+}

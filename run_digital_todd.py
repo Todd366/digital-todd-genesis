@@ -347,6 +347,62 @@ def main():
 
             continue
 
+        if command == "teach":
+
+            print()
+            print("Type one line of text, then press Enter.")
+            print()
+
+            content = input().strip()
+
+            if not content:
+                print("No content provided.")
+                continue
+
+            from pathlib import Path
+            from datetime import datetime, timezone
+
+            teach_dir = Path("data/library/incoming")
+            teach_dir.mkdir(parents=True, exist_ok=True)
+
+            filename = (
+                "teach_"
+                + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+                + ".md"
+            )
+
+            (teach_dir / filename).write_text(content, encoding="utf-8")
+
+            sync_result = todd.synchronize_knowledge_library()
+
+            print()
+            print("Saved as:", filename)
+            print("Ingested:", sync_result["ingestion"]["ingested"])
+            print("Chunks indexed:", sync_result["rebuild"]["statistics"]["indexed_chunks"])
+            print("Concepts indexed:", sync_result["rebuild"]["statistics"]["indexed_concepts"])
+
+            continue
+
+        if command == "reflect":
+
+            print()
+            print("===== DIGITAL TODD SELF-REPORT =====")
+            print()
+            print(todd.heartbeat()["identity"])
+            print()
+            stats = todd.learning.statistics()
+            print("Learning cycles:", stats.get("learning_cycles"))
+            print("Concepts learned:", stats.get("learned_concepts"))
+            print("Unresolved questions:", stats.get("unresolved_questions"))
+            print()
+            print(
+                "This is a factual self-report, not a subjective "
+                "experience. Digital Todd cannot verify whether it "
+                "has consciousness, and does not claim to."
+            )
+
+            continue
+
         trace = todd.cycle(
             user_input
         )

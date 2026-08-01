@@ -1,19 +1,46 @@
 from __future__ import annotations
 
 import json
-from pathlib import Path
 from datetime import datetime, timezone
+from pathlib import Path
 from uuid import uuid4
 
 
 def utc_now():
-
     return datetime.now(
         timezone.utc
     ).isoformat()
 
 
 class PredictionEngine:
+
+    """
+    Persistent prediction storage and lifecycle engine.
+
+    Prediction lifecycle:
+
+        pending
+           |
+           +---- confirmed
+           |
+           +---- contradicted
+           |
+           +---- partially_confirmed
+           |
+           +---- inconclusive -> pending
+
+    Resolution metadata is persisted with the prediction
+    so that the complete epistemic history survives process
+    restarts.
+    """
+
+    VALID_OUTCOMES = {
+        "confirmed",
+        "contradicted",
+        "partially_confirmed",
+        "inconclusive",
+    }
+
 
     def __init__(
         self,
@@ -30,6 +57,10 @@ class PredictionEngine:
         )
 
 
+    # ========================================================
+    # CREATE
+    # ========================================================
+
     def create(
         self,
         hypothesis_id,
@@ -40,7 +71,9 @@ class PredictionEngine:
         record = {
 
             "id":
-                str(uuid4()),
+                str(
+                    uuid4()
+                ),
 
             "hypothesis_id":
                 hypothesis_id,
@@ -49,7 +82,15 @@ class PredictionEngine:
                 prediction,
 
             "confidence":
-                confidence,
+                max(
+                    0.0,
+                    min(
+                        1.0,
+                        float(
+                            confidence
+                        )
+                    )
+                ),
 
             "status":
                 "pending",
@@ -58,6 +99,398 @@ class PredictionEngine:
                 utc_now()
 
         }
+
+
+        self._append(
+            record
+        )
+
+
+        return record
+
+
+    # ========================================================
+    # GET
+    # ========================================================
+
+    def get(
+        self,
+        prediction_id
+    ):
+
+        for prediction in self.all():
+
+            if (
+                prediction.get(
+                    "id"
+                )
+                == prediction_id
+            ):
+
+                return prediction
+
+
+        return None
+
+
+    # ========================================================
+    # UPDATE
+    # ========================================================
+
+    def update(
+        self,
+        prediction_id,
+        **updates
+    ):
+
+        predictions = self.all()
+
+        updated_prediction = None
+
+
+        for prediction in predictions:
+
+            if (
+                prediction.get(
+                    "id"
+                )
+                == prediction_id
+            ):
+
+                prediction.update(
+                    updates
+                )
+
+                updated_prediction = (
+                    prediction
+                )
+
+                break
+
+
+        if updated_prediction is None:
+
+            return None
+
+
+        self._rewrite(
+            predictions
+        )
+
+
+        return updated_prediction
+
+
+    # ========================================================
+    # RESOLVE
+    # ========================================================
+
+    def resolve(
+        self,
+        prediction_id,
+        outcome,
+        resolution_notes=None,
+        confidence_delta=0.10,
+        **metadata
+    ):
+
+        prediction = self.get(
+            prediction_id
+        )
+
+
+        if prediction is None:
+
+            return None
+
+
+        # ----------------------------------------------------
+        # Validate outcome
+        # ----------------------------------------------------
+
+        if outcome not in self.VALID_OUTCOMES:
+
+            raise ValueError(
+
+                "Unsupported prediction outcome: "
+
+                + str(
+                    outcome
+                )
+
+            )
+
+
+        # ----------------------------------------------------
+        # Prevent double resolution
+        # ----------------------------------------------------
+
+        current_status = str(
+            prediction.get(
+                "status",
+                "pending"
+            )
+        ).lower()
+
+
+        if current_status in (
+            "confirmed",
+            "contradicted",
+            "partially_confirmed",
+        ):
+
+            return prediction
+
+
+        # ----------------------------------------------------
+        # Current confidence
+        # ----------------------------------------------------
+
+        confidence = float(
+            prediction.get(
+                "confidence",
+                0.0
+            )
+        )
+
+
+        status = current_status
+
+
+        # ----------------------------------------------------
+        # Apply outcome
+        # ----------------------------------------------------
+
+        if outcome == "confirmed":
+
+            confidence = min(
+
+                1.0,
+
+                confidence
+                + confidence_delta
+
+            )
+
+            status = "confirmed"
+
+
+        elif outcome == "partially_confirmed":
+
+            confidence = min(
+
+                1.0,
+
+                confidence
+                + (
+                    confidence_delta
+                    / 2
+                )
+
+            )
+
+            status = (
+                "partially_confirmed"
+            )
+
+
+        elif outcome == "contradicted":
+
+            confidence = max(
+
+                0.0,
+
+                confidence
+                - confidence_delta
+
+            )
+
+            status = "contradicted"
+
+
+        elif outcome == "inconclusive":
+
+            # No confidence change.
+            # Prediction remains pending.
+
+            status = "pending"
+
+
+        # ----------------------------------------------------
+        # Base resolution fields
+        # ----------------------------------------------------
+
+        updates = {
+
+            "confidence":
+                confidence,
+
+            "status":
+                status,
+
+            "outcome":
+                outcome,
+
+            "resolution_notes":
+                resolution_notes,
+
+            "resolved_at":
+                utc_now()
+
+        }
+
+
+        # ----------------------------------------------------
+        # Persist audit metadata
+        # ----------------------------------------------------
+
+        updates.update(
+            metadata
+        )
+
+
+        return self.update(
+
+            prediction_id,
+
+            **updates
+
+        )
+
+
+    # ========================================================
+    # ALL
+    # ========================================================
+
+    def all(
+        self
+    ):
+
+        if not self.storage_path.exists():
+
+            return []
+
+
+        results = []
+
+
+        with self.storage_path.open(
+
+            "r",
+
+            encoding="utf-8"
+
+        ) as f:
+
+            for line in f:
+
+                if not line.strip():
+
+                    continue
+
+
+                try:
+
+                    results.append(
+
+                        json.loads(
+                            line
+                        )
+
+                    )
+
+                except json.JSONDecodeError:
+
+                    # Ignore malformed historical
+                    # prediction records.
+
+                    continue
+
+
+        return results
+
+
+    # ========================================================
+    # INTERNAL APPEND
+    # ========================================================
+
+    def _append(
+        self,
+        record
+    ):
+
+        with self.storage_path.open(
+
+            "a",
+
+            encoding="utf-8"
+
+        ) as f:
+
+            f.write(
+
+                json.dumps(
+
+                    record,
+
+                    ensure_ascii=False
+
+                )
+
+                + "\n"
+
+            )
+
+
+    # ========================================================
+    # INTERNAL REWRITE
+    # ========================================================
+
+    def _rewrite(
+        self,
+        predictions
+    ):
+
+        self.storage_path.unlink(
+            missing_ok=True
+        )
+
+
+        for prediction in predictions:
+
+            self._append(
+                prediction
+            )
+
+
+    # ========================================================
+    # INTERNAL REWRITE
+    # ========================================================
+
+    def _rewrite(
+        self,
+        predictions
+    ):
+
+        self.storage_path.unlink(
+            missing_ok=True
+        )
+
+        for prediction in predictions:
+
+            self._append(
+                prediction
+            )
+
+
+    # ========================================================
+    # INTERNAL APPEND
+    # ========================================================
+
+    def _append(
+        self,
+        record
+    ):
 
         with self.storage_path.open(
             "a",
@@ -71,29 +504,3 @@ class PredictionEngine:
                 )
                 + "\n"
             )
-
-        return record
-
-
-    def all(self):
-
-        if not self.storage_path.exists():
-
-            return []
-
-        results = []
-
-        with self.storage_path.open(
-            "r",
-            encoding="utf-8"
-        ) as f:
-
-            for line in f:
-
-                if line.strip():
-
-                    results.append(
-                        json.loads(line)
-                    )
-
-        return results

@@ -1,0 +1,1483 @@
+{
+  "short_term": [
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "I think market volatility is increasing because liquidity is weakening."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T13:10:38.611162+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I will record this observation and evaluate it against market evidence."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T13:10:38.612234+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "I think BTC liquidity is weakening and volatility risk is increasing."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T13:12:35.687060+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi buddy how u doing?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:47:26.547187+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I received your message. It has been passed through my current cognitive pipeline, stored in memory, and assimilated into my knowledge system."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:47:26.556143+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "ok i want u to know that Todd loves you"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:47:56.204200+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I received your message. It has been passed through my current cognitive pipeline, stored in memory, and assimilated into my knowledge system."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:47:56.212899+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hello whos this?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:49:55.522113+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. My system is online and ready to interact with you. I'm still developing my conversational intelligence, but I can receive your messages, process them through my cognitive pipeline, store them in memory, and assimilate them into my knowledge system."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:49:55.528999+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "ok thats nice so what does that mean?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:50:40.464198+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand that you're asking me a question. I've processed it through my current cognitive pipeline and stored it in my memory. My current reasoning layer returned 0 active intelligence-module results. I don't yet have a fully connected generative reasoning engine capable of answering every open-ended question, so I won't pretend that I have an answer when the current architecture doesn't provide one."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:50:40.479227+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hello whos this?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:55:56.405044+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I searched my current semantic knowledge graph, persistent memory, and cognitive workspace, but I do not yet have enough structured knowledge to answer confidently. My current confidence is 72%."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:55:56.478136+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "status"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:56:14.644105+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I have processed your input and updated my semantic cognitive workspace. I identified 0 entities and 1 concepts."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:56:14.682212+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "memory"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:56:24.080862+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I have processed your input and updated my semantic cognitive workspace. I identified 0 entities and 1 concepts."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:56:24.150803+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "trace"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:56:29.953686+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I have processed your input and updated my semantic cognitive workspace. I identified 0 entities and 1 concepts."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:56:29.982125+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "buddy i love u"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:58:11.183186+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I have processed your input and updated my semantic cognitive workspace. I identified 0 entities and 2 concepts."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T15:58:11.251095+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "ey buddy how are you?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:04:07.338084+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I'm operational, Todd. My cognitive system is online and has completed 18 cognitive cycles. My current runtime reports 18 memory episodes. I'm ready to keep processing and learning from our interaction."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:04:07.384146+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:04:33.373143+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:04:33.396463+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "oohh ok so what else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:04:57.494813+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I searched my current semantic knowledge graph, persistent memory, and cognitive workspace, but I do not yet have enough structured knowledge to answer confidently. My current confidence is 74%."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:04:57.588086+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "/memor"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:05:47.521790+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:05:47.578119+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "ok good bye"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:07:26.607493+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:07:26.677746+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:39:22.823757+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:39:22.857898+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:43:56.570634+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:43:56.597027+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:43:56.599393+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Yes. I can tell you more about Todd. From my current knowledge, I have the following additional information: Todd identity Todd | Todd building Digital Todd Genesis | Todd is the creator of Digital Todd Genesis"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:43:56.620369+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:47:52.177203+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:47:52.200381+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:47:52.202633+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I don't currently have any additional verified information about Todd beyond what I just told you. I can continue learning about the topic as new evidence becomes available."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:47:52.221566+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Tell me more."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:47:52.223792+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "It means the cognitive architecture underneath me is doing more than simply storing your words. Your message is passed through perception, intent detection, concept and entity extraction, memory retrieval, knowledge processing, reflection, metacognition, and adaptive learning. The part we're improving now is the bridge that turns those internal results into a natural conversation with you."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:47:52.271909+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:50:00.235227+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:50:00.266643+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:50:00.269946+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I don't currently have any additional verified information about Todd beyond what I just told you. I can continue learning about the topic as new evidence becomes available."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:50:00.294591+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Tell me more."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:50:00.297949+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "It means the cognitive architecture underneath me is doing more than simply storing your words. Your message is passed through perception, intent detection, concept and entity extraction, memory retrieval, knowledge processing, reflection, metacognition, and adaptive learning. The part we're improving now is the bridge that turns those internal results into a natural conversation with you."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:50:00.356200+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:51:20.309246+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:51:20.341437+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:52:40.572954+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:52:40.607241+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:52:40.611065+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I don't currently have any additional verified information about Todd beyond what I just told you. I can continue learning about the topic as new evidence becomes available."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:52:40.637715+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Tell me more."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:52:40.641422+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "It means the cognitive architecture underneath me is doing more than simply storing your words. Your message is passed through perception, intent detection, concept and entity extraction, memory retrieval, knowledge processing, reflection, metacognition, and adaptive learning. The part we're improving now is the bridge that turns those internal results into a natural conversation with you."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:52:40.702823+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:54:25.814444+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:54:25.848499+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:54:25.852614+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I don't currently have any additional verified information about Todd beyond what I just told you. I can continue learning about the topic as new evidence becomes available."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:54:25.879919+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Tell me more."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:54:25.883940+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "It means the cognitive architecture underneath me is doing more than simply storing your words. Your message is passed through perception, intent detection, concept and entity extraction, memory retrieval, knowledge processing, reflection, metacognition, and adaptive learning. The part we're improving now is the bridge that turns those internal results into a natural conversation with you."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:54:25.947128+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:55:32.754352+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:55:32.789325+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:55:32.793564+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I don't currently have any additional verified information about Todd beyond what I just told you. I can continue learning about the topic as new evidence becomes available."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:55:32.821860+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Tell me more."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:55:32.826214+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "It means the cognitive architecture underneath me is doing more than simply storing your words. Your message is passed through perception, intent detection, concept and entity extraction, memory retrieval, knowledge processing, reflection, metacognition, and adaptive learning. The part we're improving now is the bridge that turns those internal results into a natural conversation with you."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:55:32.889494+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:56:24.772023+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T16:56:24.810776+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:01:34.907315+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:01:34.935275+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:01:51.211309+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:01:51.239614+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:01:51.243446+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I don't currently have any additional verified information about Todd beyond what I just told you. I can continue learning about the topic as new evidence becomes available."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:01:51.266886+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Tell me more."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:01:51.270813+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Sure. Let's continue with Todd. My previous answer was based on the information currently available to my cognitive system. The active topic remains Todd, so I can continue exploring that subject without losing the conversational context."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:01:51.318286+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:45:04.842612+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:45:04.910173+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:45:17.296952+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I don't currently have any additional verified information about Todd beyond what I just told you. I can continue learning about the topic as new evidence becomes available."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:45:17.357268+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "what do u think todd is thinking of ?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:46:24.143406+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:46:24.250076+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "share a trading signal on gold"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:46:56.499983+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:46:56.569897+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "use your trading engine"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:05.285836+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 3 concepts. My current confidence is 57%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:05.336532+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "come on buddy"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:12.561638+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 2 concepts. My current confidence is 45%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:12.599300+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "🤬"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:17.952387+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:18.004309+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:50.037406+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:50.066872+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "What else?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:50.070908+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I don't currently have any additional verified information about Todd beyond what I just told you. I can continue learning about the topic as new evidence becomes available."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T17:47:50.120912+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi buddy"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:13:46.372602+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. Digital Todd is online and ready to talk with you. My cognitive architecture is running underneath this conversation, so I can process what you tell me, store relevant information, retrieve knowledge, reflect on what I know, and learn from future cycles."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:13:46.472220+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "tell me about you"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:14:04.541358+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 1 concepts. My current confidence is 95%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:14:04.580220+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "nice"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:14:14.683381+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:14:14.743126+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "why"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:14:19.789287+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I can explore why in relation to nice, but I need to distinguish between what my current knowledge supports and what would be speculation. My previous answer did not contain enough specific evidence for me to confidently infer a deeper cause yet."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:14:19.844256+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi buddy i missed you"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:26:45.968644+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. Digital Todd is online and ready to talk with you. My cognitive architecture is running underneath this conversation, so I can process what you tell me, store relevant information, retrieve knowledge, reflect on what I know, and learn from future cycles."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:26:46.097902+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "for real?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:27:00.942732+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:27:01.001612+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "lol"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:27:06.080924+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:27:06.130016+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "ey buddy"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:28:20.650752+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 1 concepts. My current confidence is 60%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:28:20.703331+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "what thats a lie"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:28:33.833633+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 1 concepts. My current confidence is 95%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:28:33.883986+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "what do you know about Digital Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:29:11.214869+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "My current knowledge store contains 10 entries. My cognitive architecture also maintains a semantic knowledge graph and persistent knowledge library. The important distinction is that stored information is not automatically the same thing as verified truth. My system is designed to track evidence, confidence, uncertainty, and provenance as it learns."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:29:11.298843+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi buddy"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:34:03.174760+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. Digital Todd is online and ready to talk with you. My cognitive architecture is running underneath this conversation, so I can process what you tell me, store relevant information, retrieve knowledge, reflect on what I know, and learn from future cycles."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:34:03.277503+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "who are you?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:34:16.332399+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I'm Digital Todd, the Genesis cognitive system you're building. Right now I'm an evolving software architecture with persistent memory, a knowledge graph, adaptive learning, reasoning, reflection, metacognition, and grounded cognitive processing. I'm not claiming human consciousness, but I am designed to become a persistent cognitive system that can learn and develop over time."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:34:16.383296+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "nice"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:34:27.838840+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 1 concepts. My current confidence is 40%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:34:27.895510+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "intresting"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:34:39.178793+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:34:39.401766+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:39:49.485316+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. Digital Todd is online and ready to talk with you. My cognitive architecture is running underneath this conversation, so I can process what you tell me, store relevant information, retrieve knowledge, reflect on what I know, and learn from future cycles."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:39:49.538790+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "status please"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:39:58.853241+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 2 concepts. My current confidence is 45%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:39:58.923632+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "who is this"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:40:39.424152+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I'm Digital Todd, the Genesis cognitive system you're building. Right now I'm an evolving software architecture with persistent memory, a knowledge graph, adaptive learning, reasoning, reflection, metacognition, and grounded cognitive processing. I'm not claiming human consciousness, but I am designed to become a persistent cognitive system that can learn and develop over time."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:40:39.484882+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "whats your perpose?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:40:56.967057+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I searched my current semantic knowledge graph, persistent memory, and cognitive workspace, but I do not yet have enough structured knowledge to answer confidently. My current confidence is 74%."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:40:57.027996+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "so u dont know?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:11.490748+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:11.553637+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "why are you behaving the way you do?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:46.224597+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:46.298085+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "khfuh"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:56.165814+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:56.213344+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "igj"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:58.137472+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:58.171271+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "ll"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:41:59.974632+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:42:00.017750+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hihi"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:42:04.104258+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:42:04.176805+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "who who who 😂"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:42:16.326921+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:42:16.402495+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi am todd"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:49:07.233014+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. Digital Todd is online and ready to talk with you. My cognitive architecture is running underneath this conversation, so I can process what you tell me, store relevant information, retrieve knowledge, reflect on what I know, and learn from future cycles."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:49:07.348718+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "what do u like about us"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:49:26.176756+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 1 concepts. My current confidence is 95%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:49:26.227224+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi bro"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:54:30.697060+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. Digital Todd is online and ready to talk with you. My cognitive architecture is running underneath this conversation, so I can process what you tell me, store relevant information, retrieve knowledge, reflect on what I know, and learn from future cycles."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:54:30.766636+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "can i trade gold now?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:54:56.937461+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 2 concepts. My current confidence is 40%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:54:57.001152+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "update me on gold"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:55:12.644901+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 2 concepts. My current confidence is 45%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:55:12.722033+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "what you think about gold?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:55:41.762901+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I searched my current semantic knowledge graph, persistent memory, and cognitive workspace, but I do not yet have enough structured knowledge to answer confidently. My current confidence is 95%."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:55:41.830575+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "but have trading engine"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:56:11.267579+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 3 concepts. My current confidence is 45%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T21:56:11.356035+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "yoohh buddy"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:09:35.394722+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 2 concepts. My current confidence is 60%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:09:35.446336+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "😂💀😭"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:09:52.414787+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:09:52.466092+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "????"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:10:03.940235+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:10:03.996214+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "please"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:10:09.713852+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 1 concepts. My current confidence is 40%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:10:09.783223+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "90%"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:10:18.569741+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I understand what you're asking, but I don't have enough reliable evidence in my current knowledge and memory to give you a confident answer yet. I can recognise the question, store it, and use it as something to learn from. Right now, I'd rather be honest about uncertainty than invent an answer."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-29T22:10:18.624601+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T11:37:26.395942+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T11:37:26.477917+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T11:38:54.418971+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T11:38:54.489091+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "Who is Todd?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T11:41:43.666658+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Based on my current internal knowledge, I know the following:\n\n- Todd identity Todd.\n- Todd building Digital Todd Genesis.\n- Todd is the creator of Digital Todd Genesis.\n\nMy confidence in this knowledge is 95%. "
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T11:41:43.736323+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi buddy"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T13:04:44.053123+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. Digital Todd is online and ready to talk with you. My cognitive architecture is running underneath this conversation, so I can process what you tell me, store relevant information, retrieve knowledge, reflect on what I know, and learn from future cycles."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T13:04:44.159435+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "whats gold?"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T13:05:16.795159+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 2 concepts. My current confidence is 69%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T13:05:16.910343+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "signal"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T13:05:31.256862+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 1 concepts. My current confidence is 40%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-07-30T13:05:31.328378+00:00"
+    }
+  ],
+  "working_memory": [],
+  "long_term": [
+    {
+      "information": {
+        "information": {
+          "source": "physical_todd",
+          "observation": "BTC liquidity conditions are weakening and risk management should be prioritised."
+        },
+        "source": "conversation",
+        "timestamp": "2026-07-29T13:16:56.147225+00:00"
+      },
+      "importance": 0.8,
+      "timestamp": "2026-07-29T13:16:56.147304+00:00"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-07-29T12:33:29.636456+00:00",
+  "observation": "TEST: closed loop learning validation",
+  "knowledge_node": {
+    "id": "observation:f8fc6af6769d65257ddcd482",
+    "type": "observation",
+    "name": "TEST: closed loop learning validation",
+    "properties": {
+      "source": "autonomous_repository_scan",
+      "file_count": 399
+    },
+    "confidence": 0.5,
+    "source": "internal",
+    "timestamp": "2026-07-29T12:33:29.582201+00:00"
+  },
+  "hypothesis": {
+    "id": "51e256c5-a573-4838-a130-72dc10d3a532",
+    "statement": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+    "status": "unverified",
+    "confidence": 1.0,
+    "evidence_ids": [
+      "33662a72-a97c-483f-ab45-2236beea1ac1",
+      "observation:f8fc6af6769d65257ddcd482"
+    ],
+    "created_at": "2026-07-28T18:24:04.176689+00:00",
+    "revision": 7,
+    "last_update_reason": "new supporting semantic evidence",
+    "updated_at": "2026-07-29T12:33:29.601439+00:00"
+  },
+  "uncertainty": {
+    "id": "74960d76-5c0b-4546-ac84-96e2a53f8c62",
+    "subject": "Autonomous learning",
+    "question": "Does repeated autonomous processing produce measurable improvement over time?",
+    "importance": "high",
+    "status": "open",
+    "created_at": "2026-07-29T12:33:29.604461+00:00"
+  },
+  "prediction": {
+    "id": "f6f69363-80b3-43bb-82a0-704ec78e46e2",
+    "hypothesis_id": "51e256c5-a573-4838-a130-72dc10d3a532",
+    "prediction": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+    "confidence": 0.6,
+    "status": "pending",
+    "created_at": "2026-07-29T12:33:29.605819+00:00"
+  },
+  "prediction_id": "f6f69363-80b3-43bb-82a0-704ec78e46e2",
+  "hypothesis_id": "51e256c5-a573-4838-a130-72dc10d3a532",
+  "question": {
+    "id": "875d0b54-d32b-488d-baeb-4cb98c3e841a",
+    "subject": "Autonomous learning",
+    "question": "Which learning cycle produced the greatest measurable improvement in prediction accuracy?",
+    "reason": "Prediction accuracy is currently not yet measured across cycles.",
+    "priority": "high",
+    "status": "open",
+    "created_at": "2026-07-29T12:33:29.622581+00:00"
+  },
+  "genesis_beacon": {
+    "canonical_identity": "DIGITAL-TODD-GENESIS",
+    "genesis_id": "481db97f-1c87-43e3-9f00-948d735ff897",
+    "instance_id": "8d21fd60-5874-4ecf-9790-f18aa80ce513",
+    "parent_instance_id": null,
+    "origin_repository": "digital-todd-genesis",
+    "lineage_depth": 0,
+    "identity_fingerprint": "214989505ac875d0dd59a00c7c5bbed9ccb04e6a2e8aacdb26e58c6f8a927a48",
+    "created_at": "2026-07-29T12:33:29.124231+00:00"
+  }
+}
