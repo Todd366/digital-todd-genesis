@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Todd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --void:#0A0B0D; --panel:#131417; --panel-2:#1A1C20; --line:#26282D;
+    --ink:#F2F1ED; --dim:#8A8D94; --faint:#54575F;
+    --gold:#D4A93A; --gold-glow:rgba(212,169,58,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{height:100%;}
+  body{background:var(--void);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;-webkit-font-smoothing:antialiased;}
+  .app{display:grid;grid-template-columns:280px 1fr;height:100vh;}
+  @media(max-width:760px){.app{grid-template-columns:0 1fr;} .sidebar{display:none;}}
+
+  .sidebar{background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:20px 16px;}
+  .brand{display:flex;align-items:center;gap:10px;padding:6px 8px 24px;}
+  .avatar{width:32px;height:32px;border-radius:8px;background:radial-gradient(circle at 30% 30%,var(--gold),#7A6220);flex-shrink:0;}
+  .brand span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:14.5px;}
+
+  .nav-item{display:flex;align-items:center;gap:10px;padding:10px 10px;border-radius:8px;font-size:13.5px;color:var(--dim);cursor:pointer;}
+  .nav-item.active{background:var(--panel-2);color:var(--ink);}
+  .nav-item .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);}
+
+  .sidebar-section{margin-top:24px;}
+  .sidebar-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);padding:0 10px 8px;}
+  .stat-row{display:flex;justify-content:space-between;padding:7px 10px;font-size:12px;font-family:'IBM Plex Mono',monospace;color:var(--dim);}
+  .stat-row b{color:var(--ink);}
+
+  .sidebar-foot{margin-top:auto;padding:10px;font-size:11px;color:var(--faint);border-top:1px solid var(--line);padding-top:14px;}
+
+  .main{display:flex;flex-direction:column;height:100vh;}
+  .topbar{padding:16px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;}
+  .topbar h1{font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;}
+  .topbar .status{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--gold);display:flex;align-items:center;gap:6px;}
+  .status .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);}
+
+  .messages{flex:1;overflow-y:auto;padding:28px 24px;display:flex;flex-direction:column;gap:20px;max-width:760px;margin:0 auto;width:100%;}
+  .msg{display:flex;gap:12px;max-width:88%;}
+  .msg.user{align-self:flex-end;flex-direction:row-reverse;}
+  .msg .av{width:28px;height:28px;border-radius:7px;flex-shrink:0;}
+  .msg.todd .av{background:radial-gradient(circle at 30% 30%,var(--gold),#7A6220);}
+  .msg.user .av{background:var(--panel-2);border:1px solid var(--line);}
+  .bubble{padding:12px 15px;border-radius:12px;font-size:14px;line-height:1.6;}
+  .msg.todd .bubble{background:var(--panel);border:1px solid var(--line);border-top-left-radius:3px;}
+  .msg.user .bubble{background:var(--gold-glow);border:1px solid rgba(212,169,58,.25);border-top-right-radius:3px;}
+  .bubble pre{font-family:'IBM Plex Mono',monospace;font-size:12.5px;white-space:pre-wrap;color:var(--dim);margin-top:6px;}
+  .bubble .module{color:var(--gold);}
+
+  .composer-wrap{padding:16px 24px 24px;}
+  .composer{max-width:760px;margin:0 auto;display:flex;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px;}
+  .composer input{flex:1;background:transparent;border:none;outline:none;color:var(--ink);font-size:14px;padding:10px 12px;font-family:'IBM Plex Sans',sans-serif;}
+  .composer button{background:var(--gold);color:var(--void);border:none;border-radius:10px;padding:0 20px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;cursor:pointer;}
+
+  .hint{max-width:760px;margin:0 auto;padding:0 24px 10px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--faint);}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <div class="sidebar">
+    <div class="brand"><div class="avatar"></div><span>Digital Todd</span></div>
+
+    <div class="nav-item active"><div class="dot"></div>Chat</div>
+    <div class="nav-item">Trading — BSTM-X</div>
+    <div class="nav-item">Knowledge Library</div>
+    <div class="nav-item">Memory</div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Runtime</div>
+      <div class="stat-row"><span>Model</span><b>Qwen2.5-1.5B</b></div>
+      <div class="stat-row"><span>Location</span><b>on-device</b></div>
+      <div class="stat-row"><span>Cloud calls</span><b>0</b></div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Identity</div>
+      <div class="stat-row"><span>Founder</span><b>Todd</b></div>
+      <div class="stat-row"><span>Entity</span><b>BSTM</b></div>
+      <div class="stat-row"><span>Base</span><b>Gaborone</b></div>
+    </div>
+
+    <div class="sidebar-foot">main · 7141b66<br>digital-todd-genesis</div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <h1>Digital Todd</h1>
+      <div class="status"><div class="dot"></div>local · online</div>
+    </div>
+
+    <div class="messages" id="messages">
+      <div class="msg todd">
+        <div class="av"></div>
+        <div class="bubble">I'm here, Todd. Ask me anything — or ask about gold and I'll route through BSTM-X.</div>
+      </div>
+    </div>
+
+    <div class="hint">UI shell — not yet wired to the Termux backend. Real responses come from run_digital_todd.py / interfaces.cli.digital_todd.</div>
+    <div class="composer-wrap">
+      <div class="composer">
+        <input id="input" placeholder="Message Digital Todd..." onkeydown="if(event.key==='Enter')send()">
+        <button onclick="send()">Send</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const messages = document.getElementById('messages');
+  const input = document.getElementById('input');
+
+  function addMsg(role, html){
+    const div = document.createElement('div');
+    div.className = 'msg ' + role;
+    div.innerHTML = `<div class="av"></div><div class="bubble">${html}</div>`;
+    messages.appendChild(div);
+    messages.scrollTop = messages.scrollHeight;
+  }
+
+  function send(){
+    const text = input.value.trim();
+    if(!text) return;
+    input.value = '';
+    addMsg('user', text);
+
+    const isTrading = /gold|xauusd|trade|market|signal/i.test(text);
+
+    setTimeout(() => {
+      if(isTrading){
+        addMsg('todd',
+          `Gold market analysis — XAU/USD (BSTM-X)` +
+          `<pre><span class="module">structure</span>  bullish, 45%\n` +
+          `<span class="module">liquidity</span>  no event, 20%\n` +
+          `<span class="module">fvg</span>        neutral, 15%\n` +
+          `<span class="module">true_open</span>  bullish, 42%\n\n` +
+          `[UI demo — connect to Termux backend for live data]</pre>`
+        );
+      } else {
+        addMsg('todd', "This UI shell isn't wired to the real reasoning engine yet — that runs in Termux. Once we connect it via an API bridge, responses here will come from Qwen + the cognitive orchestrator, not this placeholder.");
+      }
+    }, 300);
+  }
+</script>
+</body>
+</html>
+
