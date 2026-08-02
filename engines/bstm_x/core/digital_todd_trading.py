@@ -120,6 +120,10 @@ class DigitalToddTradingEngine:
                     "m1_confirmation",
                     {},
                 ),
+                "round_one": analysis.get(
+                    "round_one",
+                    {},
+                ),
             },
 
             "decision": decision.to_dict(),

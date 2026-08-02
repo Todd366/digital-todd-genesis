@@ -37,7 +37,7 @@ from core.cognition.cognitive_broadcast import (
 from core.cognition.module_adapter import (
     CognitiveAdapter
 )
-from core.decision.trading_brain import TradingBrain
+from engines.bstm_x.core.digital_todd_trading import DigitalToddTradingEngine
 
 
 class ConversationEngine:
@@ -67,7 +67,7 @@ class ConversationEngine:
         self.cognitive_broadcast = CognitiveBroadcast()
 
         self.trading_brain = (
-            TradingBrain()
+            DigitalToddTradingEngine()
         )
 
         self.language_engine = (
@@ -642,222 +642,83 @@ Give:
         ):
             """
             Route gold-related requests through the live
-            TradingBrain pipeline and return a conversational
-            market-analysis response.
+            BSTM-X 8-module intelligence pipeline and return
+            a conversational market-analysis response.
             """
 
             try:
 
-                result = self.trading_brain.evaluate(
-                    "XAUUSD"
-                )
+                result = self.trading_brain.analyse()
 
-                if not result.get("success"):
+                self.last_trading_analysis = result
 
-                    return (
-                        "I couldn't complete the live gold "
-                        "analysis. "
-                        + str(
-                            result.get(
-                                "error",
-                                "Unknown trading error."
-                            )
-                        )
-                    )
+                intelligence = result.get("intelligence", {})
+                round_one = intelligence.get("round_one", {})
+                global_data = intelligence.get("global", {})
+                decision = result.get("decision", {})
+                trade_plan = result.get("trade_plan", {})
+                market = result.get("market", {})
 
-                analysis = result.get(
-                    "market_analysis",
-                    {}
-                )
+                signal_name = decision.get("action", "WAIT")
+                confidence = decision.get("confidence", 0)
+                price = market.get("current_price", "unknown")
+                bias = global_data.get("combined_bias", 0)
 
-                # Preserve the latest complete analysis
-                # for conversational follow-up requests.
-                self.last_trading_analysis = analysis
-
-                market = analysis.get(
-                    "market",
-                    {}
-                )
-
-                technical = analysis.get(
-                    "technical",
-                    {}
-                )
-
-                signal = analysis.get(
-                    "signal",
-                    {}
-                )
-
-                signal_name = signal.get(
-                    "signal",
-                    "WAIT"
-                )
-
-                confidence = signal.get(
-                    "confidence",
-                    0
-                )
-
-                price = signal.get(
-                    "price",
-                    market.get(
-                        "price",
-                        "unknown"
-                    )
-                )
-
-                entry = signal.get(
-                    "entry"
-                )
-
-                stop_loss = signal.get(
-                    "stop_loss"
-                )
-
-                take_profit_1 = signal.get(
-                    "take_profit_1"
-                )
-
-                take_profit_2 = signal.get(
-                    "take_profit_2"
-                )
-
-                trend = signal.get(
-                    "bias",
-                    technical.get(
-                        "trend",
-                        "unknown"
-                    )
-                )
-
-                rsi = signal.get(
-                    "rsi14"
-                )
-
-                ema20 = signal.get(
-                    "ema20"
-                )
-
-                ema50 = signal.get(
-                    "ema50"
-                )
-
-                atr = signal.get(
-                    "atr14"
-                )
-
-                momentum = signal.get(
-                    "momentum",
-                    "unknown"
-                )
-
-                volatility = signal.get(
-                    "volatility",
-                    "unknown"
-                )
-
-                reasons = signal.get(
-                    "reasons",
-                    []
-                )
-
-                source = signal.get(
-                    "source",
-                    market.get(
-                        "source",
-                        "unknown"
-                    )
-                )
-
-                timestamp = signal.get(
-                    "timestamp",
-                    market.get(
-                        "timestamp",
-                        "unknown"
-                    )
+                price_str = (
+                    f"{price:.2f}"
+                    if isinstance(price, (int, float))
+                    else str(price)
                 )
 
                 response = (
-                    "Gold market analysis — XAU/USD\n\n"
+                    "Gold market analysis — XAU/USD (BSTM-X, 8-module intelligence)\n\n"
                     f"Signal: {signal_name}\n"
                     f"Confidence: {confidence}%\n"
-                    f"Price: {price:.2f}\n"
-                    f"Trend: {trend}\n"
-                    f"Momentum: {momentum}\n"
-                    f"Volatility: {volatility}\n\n"
+                    f"Price: {price_str}\n"
+                    f"Global bias: {bias}\n\n"
                 )
 
-                if entry is not None:
+                reference_tf = None
+                for tf in ("M15", "H1", "H4", "D1", "M1"):
+                    if tf in round_one:
+                        reference_tf = tf
+                        break
+
+                if reference_tf:
+
+                    modules = round_one[reference_tf]
 
                     response += (
-                        f"Entry: {entry:.2f}\n"
+                        f"Module breakdown ({reference_tf}):\n"
                     )
 
-                if stop_loss is not None:
-
-                    response += (
-                        f"Stop loss: {stop_loss:.2f}\n"
-                    )
-
-                if take_profit_1 is not None:
-
-                    response += (
-                        f"Take profit 1: "
-                        f"{take_profit_1:.2f}\n"
-                    )
-
-                if take_profit_2 is not None:
-
-                    response += (
-                        f"Take profit 2: "
-                        f"{take_profit_2:.2f}\n"
-                    )
-
-                response += "\nTechnical data:\n"
-
-                if rsi is not None:
-
-                    response += (
-                        f"- RSI14: {rsi:.2f}\n"
-                    )
-
-                if ema20 is not None:
-
-                    response += (
-                        f"- EMA20: {ema20:.2f}\n"
-                    )
-
-                if ema50 is not None:
-
-                    response += (
-                        f"- EMA50: {ema50:.2f}\n"
-                    )
-
-                if atr is not None:
-
-                    response += (
-                        f"- ATR14: {atr:.2f}\n"
-                    )
-
-                if reasons:
-
-                    response += "\nReasoning:\n"
-
-                    for reason in reasons:
+                    for module_name, insight in modules.items():
 
                         response += (
-                            f"- {reason}\n"
+                            f"- {module_name}: "
+                            f"{insight.get('conclusion', 'no conclusion')}\n"
                         )
 
+                entry = trade_plan.get("entry")
+                stop_loss = trade_plan.get("stop_loss")
+                take_profit_1 = trade_plan.get("take_profit_1")
+                take_profit_2 = trade_plan.get("take_profit_2")
+
+                if entry is not None:
+                    response += f"\nEntry: {entry}\n"
+                if stop_loss is not None:
+                    response += f"Stop loss: {stop_loss}\n"
+                if take_profit_1 is not None:
+                    response += f"Take profit 1: {take_profit_1}\n"
+                if take_profit_2 is not None:
+                    response += f"Take profit 2: {take_profit_2}\n"
+
+                reason = decision.get("reason")
+                if reason:
+                    response += f"\nReason: {reason}\n"
+
                 response += (
-                    "\nData source: "
-                    + str(source)
-                    + "\n"
-                    "Data timestamp: "
-                    + str(timestamp)
-                    + "\n\n"
-                    "This is algorithmic market analysis, "
+                    "\nThis is algorithmic market analysis, "
                     "not a guaranteed prediction or financial "
                     "advice."
                 )
@@ -867,7 +728,7 @@ Give:
             except Exception as e:
 
                 return (
-                    "I couldn't complete the live gold "
+                    "I couldn\'t complete the live gold "
                     "market analysis because the market "
                     "data or analysis pipeline returned "
                     "an error: "
