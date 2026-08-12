@@ -1,1 +1,0 @@
-.gitignore:5:.env	.env

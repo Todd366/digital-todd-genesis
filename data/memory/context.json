@@ -1463,6 +1463,54 @@
       },
       "importance": 0.3,
       "timestamp": "2026-07-30T13:05:31.328378+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "hi buddy"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-08-08T09:12:03.560090+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "Hey, Todd. I'm here. Digital Todd is online and ready to talk with you. My cognitive architecture is running underneath this conversation, so I can process what you tell me, store relevant information, retrieve knowledge, reflect on what I know, and learn from future cycles."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-08-08T09:12:03.740587+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "ok give me gold signal"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-08-08T09:12:22.608143+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 3 concepts. My current confidence is 95%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-08-08T09:12:22.812566+00:00"
+    },
+    {
+      "information": {
+        "speaker": "physical_todd",
+        "message": "i mean XAUUSD"
+      },
+      "importance": 0.3,
+      "timestamp": "2026-08-08T09:12:48.899546+00:00"
+    },
+    {
+      "information": {
+        "speaker": "digital_todd",
+        "message": "I hear you. I processed what you said through my cognitive architecture and identified 0 relevant entities and 2 concepts. My current confidence is 45%. I've incorporated the interaction into my ongoing memory and learning process."
+      },
+      "importance": 0.3,
+      "timestamp": "2026-08-08T09:12:49.072718+00:00"
     }
   ],
   "working_memory": [],

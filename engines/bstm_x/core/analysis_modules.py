@@ -69,7 +69,7 @@ def insight(
     }
 
 
-def module_structure(df):
+def module_structure_legacy(df):
     if len(df) < 12:
         return insight(
             0,
@@ -173,6 +173,168 @@ def module_structure(df):
         against_pts,
         conclusion,
     )
+
+
+# ============================================================
+# MODULE 1 REBUILD -- major-leg structure with BOS memory
+# and consolidation detection, matching manual analysis rules:
+#   - small opposite candles inside a bigger move = pullback,
+#     not a separate leg
+#   - bias reflects the dominant multi-leg trend, not just the
+#     two most recent micro-swings
+#   - price ranging inside the last major leg without breaking
+#     it = consolidating, not a fresh trend
+# ============================================================
+
+MAJOR_SWING_MIN_PCT = 0.02
+CONSOLIDATION_LOOKBACK = 15
+MAJOR_LEG_MEMORY = 4
+
+
+def _filter_major_swings(df, highs, lows, min_pct=MAJOR_SWING_MIN_PCT):
+    points = []
+    for i in highs:
+        points.append((i, df["high"].iloc[i], "high"))
+    for i in lows:
+        points.append((i, df["low"].iloc[i], "low"))
+    points.sort(key=lambda p: p[0])
+
+    if not points:
+        return [], []
+
+    major = [points[0]]
+    for point in points[1:]:
+        last_idx, last_price, last_kind = major[-1]
+        idx, price, kind = point
+        threshold = last_price * min_pct
+
+        if kind == last_kind:
+            if kind == "high" and price > last_price:
+                major[-1] = point
+            elif kind == "low" and price < last_price:
+                major[-1] = point
+            continue
+
+        if abs(price - last_price) < threshold:
+            continue
+
+        major.append(point)
+
+    major_highs = [p for p in major if p[2] == "high"]
+    major_lows = [p for p in major if p[2] == "low"]
+    return major_highs, major_lows
+
+
+def module_structure_v2(df):
+    highs, lows = find_swings(df)
+
+    major_highs, major_lows = _filter_major_swings(df, highs, lows)
+
+    if len(major_highs) < 2 or len(major_lows) < 2:
+        return module_structure_legacy(df)
+
+    recent_highs = major_highs[-MAJOR_LEG_MEMORY:]
+    recent_lows = major_lows[-MAJOR_LEG_MEMORY:]
+
+    net_high_move = recent_highs[-1][1] - recent_highs[0][1]
+    net_low_move = recent_lows[-1][1] - recent_lows[0][1]
+
+    if net_high_move > 0 and net_low_move > 0:
+        dominant = 1
+    elif net_high_move < 0 and net_low_move < 0:
+        dominant = -1
+    else:
+        dominant = 0
+
+    last_major_high = major_highs[-1][1]
+    last_major_low = major_lows[-1][1]
+    price = df["close"].iloc[-1]
+
+    event = None
+    if price > last_major_high:
+        event = "BOS bullish — price closed beyond last MAJOR swing high"
+    elif price < last_major_low:
+        event = "BOS bearish — price closed beyond last MAJOR swing low"
+
+    bias = dominant
+    if event:
+        bias = 1 if "bullish" in event else -1
+
+    lookback_df = df.iloc[-CONSOLIDATION_LOOKBACK:]
+    inside_range = (
+        lookback_df["high"].max() <= last_major_high
+        and lookback_df["low"].min() >= last_major_low
+    )
+
+    state = "trending"
+    if not event and inside_range and len(df) >= CONSOLIDATION_LOOKBACK:
+        state = "consolidating"
+
+    confidence = 80 if event else (45 if dominant != 0 else 15)
+    if state == "consolidating":
+        confidence = min(confidence, 40)
+
+    label = (
+        "Bullish" if bias == 1
+        else "Bearish" if bias == -1
+        else "Neutral"
+    )
+    conclusion_suffix = " / Consolidating" if state == "consolidating" else ""
+
+    observation = (
+        f"Major legs tracked: {recent_lows[0][1]:.2f}..{recent_highs[-1][1]:.2f} "
+        f"across {len(recent_highs) + len(recent_lows)} major swings. "
+        f"Price now {price:.2f}, last major high {last_major_high:.2f}, "
+        f"last major low {last_major_low:.2f}."
+    )
+
+    for_pts = []
+    against_pts = []
+
+    if bias == 1:
+        for_pts.append(
+            event or "Higher major highs and higher major lows across tracked legs"
+        )
+    if bias == -1:
+        for_pts.append(
+            event or "Lower major highs and lower major lows across tracked legs"
+        )
+    if state == "consolidating":
+        against_pts.append(
+            f"Price has stayed inside the last major leg's range for "
+            f"{CONSOLIDATION_LOOKBACK}+ candles without breaking it"
+        )
+    if confidence < 60 and not against_pts:
+        against_pts.append("No confirmed major break yet — structure could still fail")
+
+    conclusion = f"{label} structure{conclusion_suffix}, confidence {confidence}%."
+
+    return insight(
+        bias,
+        confidence,
+        observation,
+        event or "No major break yet",
+        for_pts,
+        against_pts,
+        conclusion,
+    )
+
+
+def module_structure(df):
+    if len(df) < 12:
+        return insight(
+            0,
+            5,
+            "Not enough candles to map swings yet.",
+            "",
+            [],
+            [],
+            "Insufficient data to read structure.",
+        )
+    try:
+        return module_structure_v2(df)
+    except Exception:
+        return module_structure_legacy(df)
 
 
 def module_liquidity(df, lookback=25):

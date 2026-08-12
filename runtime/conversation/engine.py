@@ -38,11 +38,18 @@ from core.cognition.module_adapter import (
     CognitiveAdapter
 )
 from engines.bstm_x.core.digital_todd_trading import DigitalToddTradingEngine
+from core.trading.context_adapter import build_context_from_bstm
+from core.trading.trading_conversation import TradingConversation
+from core.trading.trading_conversation_engine import DigitalToddConversationEngine
+from core.identity.identity_loader import (
+    load_identity_snapshot,
+    identity_as_prompt_line,
+)
 
 
 class ConversationEngine:
 
-    def __init__(self):
+    def __init__(self, speaker_name: str = "Todd", is_todd: bool = True):
 
         
         
@@ -63,6 +70,7 @@ class ConversationEngine:
         )
 
         self.model_bridge.connect()
+        self.model_bridge.set_speaker(speaker_name, is_todd)
 
         self.cognitive_broadcast = CognitiveBroadcast()
 
@@ -85,12 +93,8 @@ class ConversationEngine:
         )
 
 
-        self.cognitive_broadcast.register(
-            "adaptive_orchestrator",
-            CognitiveAdapter(
-                self.orchestrator
-            )
-        )
+        # NOTE: the orchestrator is deliberately NOT registered
+        # here -- see cognitive_response() below for why.
 
         self.cognitive_broadcast.register(
             "trading_brain",
@@ -147,6 +151,25 @@ class ConversationEngine:
         self.states = CognitiveStateStore(
             "data/cognitive_state/states.jsonl"
         )
+
+        # Real modules that already existed in the codebase but
+        # weren't wired into the live conversation path -- same
+        # pattern as identity/knowledge-library at the start of
+        # this build. Both are additive: they only add sections
+        # to existing deterministic answers, nothing depends on
+        # them, so if either is empty the answers degrade
+        # gracefully rather than breaking.
+        from core.knowledge.graph.knowledge_graph import (
+            KnowledgeGraph
+        )
+        from core.self_correction.correction_engine import (
+            SelfCorrectionEngine
+        )
+
+        self.knowledge_graph = KnowledgeGraph()
+        self.correction_engine = SelfCorrectionEngine()
+
+        self._seed_knowledge_graph()
 
         self.history: List[str] = []
 
@@ -285,6 +308,225 @@ class ConversationEngine:
 
 
 
+    def _seed_knowledge_graph(self):
+        # Idempotent: add_fact() itself de-dupes identical
+        # (subject, predicate, value) triples, so calling this
+        # every startup is safe and just confirms the facts
+        # exist rather than duplicating them.
+        self.knowledge_graph.add_fact(
+            "Todd", "founder_of", "BSTM",
+            confidence=1.0, source="identity"
+        )
+        self.knowledge_graph.add_fact(
+            "Todd", "built", "Digital Todd Genesis",
+            confidence=1.0, source="identity"
+        )
+        self.knowledge_graph.add_fact(
+            "BSTM", "full_name", "Botswana Smart Tech Makers",
+            confidence=1.0, source="identity"
+        )
+
+
+    def _answer_who_is_todd(self):
+
+        from core.identity.todd_profile import ToddProfile
+
+        profile = ToddProfile()
+
+        known = (
+            "Todd (Thobo Mosanako) is the founder of BSTM "
+            "(Botswana Smart Tech Makers) and the person "
+            "building Digital Todd Genesis."
+        )
+
+        states = self.search_states("todd")
+
+        recorded = (
+            states[0].current_understanding
+            if states else None
+        )
+
+        topics = profile.top_topics(top_n=5)
+
+        inferred = (
+            "Recurring topics in recent conversation: "
+            + ", ".join(topics) + "."
+            if topics else None
+        )
+
+        graph_facts = self.knowledge_graph.find_about("Todd")
+
+        graph_text = None
+        if graph_facts:
+            lines = []
+            for item in graph_facts[:6]:
+                if "predicate" in item:
+                    line = (
+                        f"- {item['subject']} {item['predicate']} "
+                        f"{item['value']}"
+                    )
+                    if line not in lines:
+                        lines.append(line)
+            if lines:
+                graph_text = "\n".join(lines)
+
+        contradictions = [
+            c for c in self.knowledge_graph.detect_contradictions()
+            if c["first"]["subject"].lower() == "todd"
+        ]
+
+        response = "KNOWN:\n" + known + "\n\n"
+
+        if recorded:
+            response += "RECORDED:\n" + recorded + "\n\n"
+
+        if graph_text:
+            response += "GRAPH:\n" + graph_text + "\n\n"
+
+        if inferred:
+            response += "INFERRED:\n" + inferred + "\n\n"
+
+        if contradictions:
+            response += (
+                "CONTRADICTED:\n"
+                f"{len(contradictions)} conflicting fact(s) "
+                "found -- flagging rather than picking one "
+                "silently.\n\n"
+            )
+
+        response += (
+            "UNKNOWN:\n"
+            "Anything beyond what's above would be a guess, "
+            "not something I actually have evidence for."
+        )
+
+        return response
+
+
+    def _answer_who_is_digital_todd(self):
+
+        from core.identity.identity_loader import (
+            load_identity_snapshot
+        )
+        from core.identity.todd_profile import ToddProfile
+
+        snapshot = load_identity_snapshot()
+        profile = ToddProfile()
+
+        known = (
+            f"I am {snapshot.get('name', 'Digital Todd Genesis')}, "
+            "a local-first, deterministic personal AI cognitive "
+            "assistant built by Todd (Thobo Mosanako) for BSTM. "
+            "I run entirely on-device via llama.cpp -- no cloud "
+            "API, no external credentials."
+        )
+
+        version = snapshot.get("version")
+        cycles = snapshot.get("total_cycles")
+
+        recorded_parts = []
+
+        if version and version != "unknown":
+            recorded_parts.append(f"Version: {version}.")
+
+        if cycles:
+            recorded_parts.append(
+                f"I have completed {cycles} cognitive cycles."
+            )
+
+        capabilities = snapshot.get("capabilities") or []
+        if capabilities:
+            recorded_parts.append(
+                "Recorded capabilities: "
+                + ", ".join(capabilities[:6]) + "."
+            )
+
+        skills = profile.self_created_skills()
+        if skills:
+            recent = ", ".join(
+                s.get("name", "unnamed") for s in skills[-5:]
+            )
+            recorded_parts.append(
+                f"I have gained {len(skills)} logged "
+                f"capabilities over time. Most recent: {recent}."
+            )
+
+        correction_stats = self.correction_engine.statistics()
+        if correction_stats["total_corrections"] > 0:
+            recorded_parts.append(
+                f"I have recorded "
+                f"{correction_stats['total_corrections']} "
+                "self-corrections over time -- I don't erase "
+                "history when I'm wrong, I record the correction."
+            )
+
+        limitations = snapshot.get("known_limitations") or []
+        if limitations:
+            recorded_parts.append(
+                "Known limitations: "
+                + ", ".join(limitations[:4]) + "."
+            )
+
+        response = "KNOWN:\n" + known + "\n\n"
+
+        if recorded_parts:
+            response += (
+                "RECORDED:\n" + " ".join(recorded_parts) + "\n\n"
+            )
+
+        response += (
+            "UNKNOWN:\n"
+            "Anything beyond what's above would be a guess, "
+            "not something I actually have evidence for."
+        )
+
+        return response
+
+
+    def _answer_ecosystem_terms(self, terms):
+
+        from core.identity.ecosystem_facts import known_fact
+
+        sections = []
+
+        for term in terms:
+
+            known = known_fact(term)
+
+            library_hits = (
+                self.orchestrator
+                .retrieve_library_knowledge(term, limit=2)
+            )
+
+            related = [
+                h.get("content", "")[:200]
+                for h in library_hits
+                if isinstance(h, dict) and h.get("content")
+            ]
+
+            section = f"{term.upper()} — KNOWN:\n{known}\n"
+
+            if related:
+                section += (
+                    "\nRELATED:\n"
+                    + "\n".join(f"- {r}" for r in related[:1])
+                    + "\n"
+                )
+
+            sections.append(section)
+
+        return "\n".join(sections)
+
+
+    def _answer_department(self, number: str):
+
+        from core.identity.ecosystem_facts import (
+            known_department_fact
+        )
+
+        return "KNOWN:\n" + known_department_fact(number)
+
+
     def build_model_prompt(
         self,
         message: str,
@@ -342,7 +584,7 @@ class ConversationEngine:
         cognitive_packet = {
 
             "identity":
-                "Digital Todd Genesis",
+                load_identity_snapshot(),
 
             "user_input":
                 message,
@@ -499,9 +741,21 @@ Give:
             broadcast_trace
         )
 
-        # -------------------------------------------------
-        # MODEL BRIDGE — LIVE RUNTIME INVOCATION
-        # -------------------------------------------------
+        # trace["workspace"] is the REAL cognitive workspace from
+        # AdaptiveGroundedOrchestrator.cycle() -- entities,
+        # concepts, evidence, confidence. broadcast_trace's
+        # workspace_data never carries an "evidence" key at all,
+        # so we use the real one and fold in the knowledge-library
+        # retrieval results alongside it.
+
+        real_workspace = dict(
+            trace.get("workspace", {})
+        )
+
+        real_workspace["evidence"] = (
+            list(real_workspace.get("evidence", []))
+            + list(trace.get("library_evidence", []))
+        )
 
         model_prompt = self.build_model_prompt(
             message,
@@ -512,10 +766,7 @@ Give:
                     broadcast_trace,
 
                 "workspace":
-                    broadcast_trace.get(
-                        "workspace_data",
-                        {}
-                    )
+                    real_workspace
             }
         )
 
@@ -637,6 +888,36 @@ Give:
 
 
     def trading_response(
+            self,
+            message: str
+        ):
+        """
+        Route gold-related requests through the conversational
+        reasoning engine (DigitalToddConversationEngine), which
+        argues and reasons over live BSTM-X findings rather than
+        returning a flat data dump.
+
+        Falls back to the template report if the reasoning engine
+        cannot run for any reason, so behaviour never regresses.
+        """
+
+        try:
+            raw = self.trading_brain.analyse()
+            self.last_trading_analysis = raw
+
+            context = build_context_from_bstm(raw)
+            conversation = TradingConversation(context=context)
+            reasoning_engine = DigitalToddConversationEngine(
+                conversation=conversation
+            )
+
+            return reasoning_engine.respond(message)
+
+        except Exception:
+            return self._trading_response_template(message)
+
+
+    def _trading_response_template(
             self,
             message: str
         ):
@@ -787,18 +1068,6 @@ Give:
                 message
             )
 
-        if text not in {
-            "exit",
-            "quit"
-        }:
-
-            return self.cognitive_response(
-                message
-            )
-
-        text = message.lower().strip()
-
-
         # --------------------------------
         # GREETINGS
         # --------------------------------
@@ -815,6 +1084,75 @@ Give:
                 "Hello Todd. "
                 "I'm here. "
                 "What would you like to explore?"
+            )
+
+
+        # --------------------------------
+        # IDENTITY QUESTIONS ABOUT TODD
+        # --------------------------------
+
+        if (
+            "who is todd" in text
+            or "who's todd" in text
+            or "whos todd" in text
+            or "who is thobo" in text
+            or "who is my creator" in text
+            or "todd trying to" in text
+            or "todd building" in text
+            or "todd working on" in text
+            or "todd interested in" in text
+            or "todd thinking" in text
+            or "what is todd" in text
+            or "what todd" in text
+        ):
+
+            return self._answer_who_is_todd()
+
+
+        # --------------------------------
+        # QUESTIONS ABOUT DIGITAL TODD ITSELF
+        # --------------------------------
+
+        if (
+            "what is digital todd" in text
+            or "what's digital todd" in text
+            or "who are you" in text
+            or "what are you" in text
+            or "tell me about yourself" in text
+            or "describe yourself" in text
+            or "what can you do" in text
+        ):
+
+            return self._answer_who_is_digital_todd()
+
+
+        # --------------------------------
+        # ECOSYSTEM TERM QUESTIONS
+        # --------------------------------
+
+        from core.identity.ecosystem_facts import (
+            match_ecosystem_terms,
+            match_department,
+        )
+
+        ecosystem_terms = match_ecosystem_terms(text)
+        department = match_department(text)
+
+        is_question = (
+            "what is" in text
+            or "what's" in text
+            or "tell me about" in text
+            or "explain" in text
+        )
+
+        if department and is_question:
+
+            return self._answer_department(department)
+
+        if ecosystem_terms and is_question:
+
+            return self._answer_ecosystem_terms(
+                ecosystem_terms
             )
 
 
@@ -887,11 +1225,8 @@ Give:
 
                 return response
 
-
-            return (
-                "I don't currently have enough "
-                "memory to answer that confidently."
-            )
+            # No ledger state or matching memory found --
+            # fall through to the live cognitive engine below.
 
 
         # --------------------------------
@@ -958,41 +1293,15 @@ Give:
                 "I should say so."
             )
 
-
         # --------------------------------
-        # FALLBACK MEMORY SEARCH
+        # GENERAL FALLBACK — LIVE COGNITIVE ENGINE
         # --------------------------------
+        # Nothing above matched a deterministic fast path.
+        # Route to the full cognitive cycle + local model
+        # (orchestrator trace, knowledge-library evidence,
+        # identity/speaker-aware system prompt) instead of a
+        # canned "not enough information" reply.
 
-        memories = self.search_memory(
+        return self.cognitive_response(
             message
-        )
-
-        if memories:
-
-            response = (
-                "I found related information "
-                "in my memory.\n\n"
-            )
-
-            for entry in memories[:3]:
-
-                response += (
-                    f"- {entry.content}\n"
-                )
-
-            response += (
-                "\nI don't yet have a full "
-                "language reasoning model, so "
-                "I cannot reliably synthesize "
-                "a deeper answer yet."
-            )
-
-            return response
-
-
-        return (
-            "I don't have enough information "
-            "in my current memory to answer that.\n\n"
-            "You can teach me about it, and "
-            "I'll record the information."
         )

@@ -1,3 +1,5 @@
+import argparse
+
 from runtime.conversation.engine import (
     ConversationEngine
 )
@@ -5,7 +7,28 @@ from runtime.conversation.engine import (
 
 def main():
 
-    engine = ConversationEngine()
+    parser = argparse.ArgumentParser(
+        description="Digital Todd Genesis conversation core"
+    )
+
+    parser.add_argument(
+        "--user",
+        default="Todd",
+        help=(
+            "Name of the person talking to Digital Todd. "
+            "Defaults to Todd. Pass a different name for a "
+            "non-Todd session, e.g. --user Guest"
+        ),
+    )
+
+    args = parser.parse_args()
+
+    is_todd = args.user.strip().lower() == "todd"
+
+    engine = ConversationEngine(
+        speaker_name=args.user,
+        is_todd=is_todd,
+    )
 
     print()
     print(

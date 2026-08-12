@@ -18,10 +18,24 @@ reasoning, grounding, learning, and self-correction.
 """
 
 import json
+import math
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List
+
+
+_QUERY_STOPWORDS = {
+    "what", "who", "when", "where", "why", "how", "which", "that",
+    "this", "the", "and", "for", "are", "was", "were", "been",
+    "being", "have", "has", "had", "does", "did", "doing", "can",
+    "could", "will", "would", "should", "about", "with", "from",
+    "your", "you", "tell", "explain", "know", "think", "want",
+    "like", "just", "really", "much", "also", "some", "any",
+    "let", "lets", "yeah", "yep", "okay", "hey", "hello", "please",
+    "get", "got", "make", "made", "see", "look", "right", "now",
+    "here", "there", "well", "good", "yes", "not", "but", "its",
+}
 
 
 class KnowledgeLibraryIndex:
@@ -524,31 +538,55 @@ class KnowledgeLibraryIndex:
         limit: int = 10
     ):
 
-        query_tokens = set(
-            self._tokenize(
-                query
-            )
+        raw_query_tokens = set(
+            self._tokenize(query)
         )
+
+        query_tokens = {
+            t for t in raw_query_tokens
+            if t not in _QUERY_STOPWORDS
+        } or raw_query_tokens
 
         if not query_tokens:
 
             return []
 
+        chunks = list(
+            self.index["chunks"].values()
+        )
+
+        total_chunks = len(chunks) or 1
+
+        chunk_token_lists = [
+            self._tokenize(chunk["content"])
+            for chunk in chunks
+        ]
+
+        chunk_token_sets = [
+            set(tokens) for tokens in chunk_token_lists
+        ]
+
+        doc_freq: Dict[str, int] = {}
+
+        for tokens in chunk_token_sets:
+            for token in tokens:
+                doc_freq[token] = doc_freq.get(token, 0) + 1
+
+        def idf(token: str) -> float:
+            df = doc_freq.get(token, 0)
+            return math.log(
+                (total_chunks + 1) / (df + 1)
+            ) + 1
+
+        query_weight_total = (
+            sum(idf(t) for t in query_tokens) or 1.0
+        )
+
         results = []
 
-        for chunk in (
-            self.index[
-                "chunks"
-            ].values()
+        for chunk, chunk_tokens, token_list in zip(
+            chunks, chunk_token_sets, chunk_token_lists
         ):
-
-            chunk_tokens = set(
-                self._tokenize(
-                    chunk[
-                        "content"
-                    ]
-                )
-            )
 
             overlap = (
                 query_tokens
@@ -559,17 +597,22 @@ class KnowledgeLibraryIndex:
 
                 continue
 
-            score = (
+            chunk_length = len(token_list) or 1
 
-                len(
-                    overlap
+            score = 0.0
+
+            for token in overlap:
+
+                term_freq = token_list.count(token)
+
+                score += (
+                    idf(token)
+                    * (1 + math.log(term_freq))
                 )
 
-                / len(
-                    query_tokens
-                )
+            score = score / math.log(chunk_length + 2)
 
-            )
+            score = score / query_weight_total
 
             result = dict(
                 chunk

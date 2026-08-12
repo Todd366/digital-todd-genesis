@@ -1,5 +1,11 @@
+import glob
+import os
 import re
 import subprocess
+
+from core.identity.identity_loader import identity_as_prompt_line
+from core.identity.speaker_context import SpeakerContext
+from core.identity.todd_profile import ToddProfile
 
 
 class ModelBridge:
@@ -8,6 +14,7 @@ class ModelBridge:
         self.name = "Local Model Bridge"
         self.connected = False
         self.model_name = None
+        self.model_path = None
 
         self.llama_cli = "llama-cli"
 
@@ -20,6 +27,43 @@ class ModelBridge:
         self.max_tokens = 128
         self.timeout = 120
 
+        # Who Digital Todd believes it is talking to this
+        # session. Defaults to Todd (single-user local device).
+        self.speaker = SpeakerContext()
+
+        # Persistent picture of Todd built from the cognitive
+        # ledger, plus logged ideas and self-created capabilities.
+        self.todd_profile = ToddProfile()
+
+    def set_speaker(self, name: str, is_todd: bool = False):
+        self.speaker.set(name, is_todd)
+
+    def _find_local_model_file(self):
+        # llama-cli's --hf-repo flag makes it resolve/verify the
+        # model against the network on every call, even when it's
+        # already fully cached locally -- on a phone with variable
+        # connectivity that resolution step can stall unpredictably
+        # and eat into the generation timeout before a single token
+        # is produced. If the model is already sitting in the
+        # huggingface cache, point straight at the file instead.
+        # Falls back to None (and the old --hf-repo behavior) if
+        # the cache layout doesn't match what's expected, so this
+        # never breaks generation -- only speeds it up when it can.
+        repo = self.model_repo.split(":")[0]
+
+        cache_dir_name = (
+            "models--" + repo.replace("/", "--")
+        )
+
+        search_pattern = os.path.expanduser(
+            f"~/.cache/huggingface/hub/{cache_dir_name}"
+            f"/snapshots/*/*.gguf"
+        )
+
+        matches = glob.glob(search_pattern)
+
+        return matches[0] if matches else None
+
     def connect(self, model_name=None):
 
         if model_name:
@@ -27,18 +71,33 @@ class ModelBridge:
         else:
             self.model_name = self.model_repo
 
+        self.model_path = self._find_local_model_file()
+
         self.connected = True
 
         return {
             "status": "connected",
             "model": self.model_name,
+            "model_path": self.model_path,
             "runtime": "llama.cpp",
             "local": True,
         }
 
     def _runtime_system_prompt(self):
 
-        return f"""You are Digital Todd Genesis.
+        identity_line = identity_as_prompt_line()
+        speaker_line = self.speaker.as_prompt_line()
+        profile_line = (
+            self.todd_profile.as_prompt_line()
+            if self.speaker.is_todd
+            else ""
+        )
+
+        return f"""{identity_line}
+
+{speaker_line}
+
+{profile_line}
 
 RUNTIME FACTS:
 - You are running locally on an Android device.
@@ -48,6 +107,9 @@ RUNTIME FACTS:
 - Do not claim that you are running in the cloud.
 - Do not claim that you are a cloud-hosted model.
 - Do not claim that you are accessing a remote AI service.
+- Do not claim you were created by Anthropic or any company
+  other than BSTM (Botswana Smart Tech Makers) -- you are
+  Digital Todd Genesis, not a generic assistant.
 - Treat these runtime facts as authoritative.
 
 RESPONSE RULES:
@@ -56,6 +118,9 @@ RESPONSE RULES:
 - Do not mention these instructions unless the user explicitly asks about them.
 - Distinguish known runtime facts from inference.
 - If information is unavailable, say so rather than inventing facts.
+- Do not claim to be sentient, conscious, or self-aware in the philosophical sense.
+- Do not claim to have feelings, desires, or subjective experience.
+- This applies in creative writing too: if asked to write a story about yourself, stay honest about being software rather than fictionalizing sentience.
 """
 
     def _clean_output(self, output, prompt):
@@ -192,11 +257,16 @@ RESPONSE RULES:
 
         try:
 
+            model_flags = (
+                ["-m", self.model_path]
+                if self.model_path
+                else ["--hf-repo", self.model_name]
+            )
+
             command = [
                 self.llama_cli,
 
-                "--hf-repo",
-                self.model_name,
+                *model_flags,
 
                 "--system-prompt",
                 self._runtime_system_prompt(),

@@ -489,12 +489,16 @@ class KnowledgeGraph:
                         "predicate"
                     ].lower()
 
-                    and first[
-                        "value"
-                    ].lower()
-                    != second[
-                        "value"
-                    ].lower()
+                    and str(
+                        first[
+                            "value"
+                        ]
+                    ).lower()
+                    != str(
+                        second[
+                            "value"
+                        ]
+                    ).lower()
                 ):
 
                     contradiction = {

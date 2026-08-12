@@ -7,7 +7,7 @@
       "extension": ".txt",
       "content_hash": "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
       "ingested_at": "2026-07-29T09:51:41.918486+00:00",
-      "indexed_at": "2026-08-01T12:56:11.938936+00:00",
+      "indexed_at": "2026-08-10T05:55:03.256304+00:00",
       "status": "indexed"
     },
     "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827": {
@@ -17,7 +17,7 @@
       "extension": ".md",
       "content_hash": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
       "ingested_at": "2026-07-31T21:52:39.777243+00:00",
-      "indexed_at": "2026-08-01T12:56:11.939513+00:00",
+      "indexed_at": "2026-08-10T05:55:03.259033+00:00",
       "status": "indexed"
     },
     "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07": {
@@ -27,7 +27,7 @@
       "extension": ".md",
       "content_hash": "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
       "ingested_at": "2026-08-01T08:43:03.797867+00:00",
-      "indexed_at": "2026-08-01T12:56:11.974592+00:00",
+      "indexed_at": "2026-08-10T05:55:03.366799+00:00",
       "status": "indexed"
     },
     "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da": {
@@ -37,7 +37,37 @@
       "extension": ".md",
       "content_hash": "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da",
       "ingested_at": "2026-08-01T08:43:53.140706+00:00",
-      "indexed_at": "2026-08-01T12:56:11.974787+00:00",
+      "indexed_at": "2026-08-10T05:55:03.367324+00:00",
+      "status": "indexed"
+    },
+    "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca": {
+      "document_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+      "filename": "bstm_ecosystem_blueprint_v1.md",
+      "relative_path": "bstm_ecosystem_blueprint_v1.md",
+      "extension": ".md",
+      "content_hash": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+      "ingested_at": "2026-08-08T14:01:04.785339+00:00",
+      "indexed_at": "2026-08-10T05:55:03.367567+00:00",
+      "status": "indexed"
+    },
+    "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74": {
+      "document_id": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+      "filename": "bos_ux_blueprint_v1.md",
+      "relative_path": "bos_ux_blueprint_v1.md",
+      "extension": ".md",
+      "content_hash": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+      "ingested_at": "2026-08-08T23:47:15.395544+00:00",
+      "indexed_at": "2026-08-10T05:55:03.383967+00:00",
+      "status": "indexed"
+    },
+    "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055": {
+      "document_id": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055",
+      "filename": "bos_technical_blueprint_v1.md",
+      "relative_path": "bos_technical_blueprint_v1.md",
+      "extension": ".md",
+      "content_hash": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055",
+      "ingested_at": "2026-08-08T23:47:15.398073+00:00",
+      "indexed_at": "2026-08-10T05:55:03.391454+00:00",
       "status": "indexed"
     }
   },
@@ -1476,25 +1506,883 @@
         "end"
       ],
       "source": "knowledge_library"
+    },
+    "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:0": {
+      "chunk_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:0",
+      "document_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+      "filename": "bstm_ecosystem_blueprint_v1.md",
+      "chunk_number": 0,
+      "content": "# BSTM Ecosystem — Layer 6 Master Blueprint\n\nBotswana Smart Tech Makers (BSTM) is a technology ecosystem founded by Todd\n(Thobo Mosanako), consisting of 30 independent departments, each operating as\nits own business unit while remaining interconnected through the ELOS\nIntelligence Engine, a System Integration Layer, and the BSTM Operational\nFramework.\n\nEvery department is designed to operate independently, generate value and\nrevenue, share intelligence with ELOS, support other departments, and\ncontinuously evolve through data, research, and real-world implementation.\n\n## Ecosystem Core Systems\n\n**ELOS (Evolutionary Learning Operating System)** — the intelligence engine.\nPurpose: capture reality, detect patterns, generate intelligence, and improve\necosystem decisions.\n\n**BSTM System Integration & API** — the integration engine. Purpose: connect\nall BSTM platforms, departments, applications, and data systems.\n\n**Business Health Diagnosis System** — business intelligence. Purpose:\nmeasure business conditions and generate improvement pathways. Status: in\ndevelopment.\n\n**THoBoCoin (THB)** — the digital economy layer. Purpose: digital economic",
+      "concepts": [
+        "bstm",
+        "ecosystem",
+        "layer",
+        "master",
+        "blueprint",
+        "botswana",
+        "smart",
+        "tech",
+        "makers",
+        "technology",
+        "founded",
+        "todd",
+        "thobo",
+        "mosanako",
+        "consisting",
+        "independent",
+        "departments",
+        "each",
+        "operating",
+        "own",
+        "business",
+        "unit",
+        "remaining",
+        "interconnected",
+        "through",
+        "elos",
+        "intelligence",
+        "engine",
+        "system",
+        "integration",
+        "operational",
+        "framework",
+        "every",
+        "department",
+        "designed",
+        "operate",
+        "independently",
+        "generate",
+        "value",
+        "revenue",
+        "share",
+        "support",
+        "other",
+        "continuously",
+        "evolve",
+        "data",
+        "research",
+        "real-world",
+        "implementation",
+        "core",
+        "systems",
+        "evolutionary",
+        "learning",
+        "purpose",
+        "capture",
+        "reality",
+        "detect",
+        "patterns",
+        "improve",
+        "decisions",
+        "api",
+        "connect",
+        "all",
+        "platforms",
+        "applications",
+        "health",
+        "diagnosis",
+        "measure",
+        "conditions",
+        "improvement",
+        "pathways",
+        "status",
+        "development",
+        "thobocoin",
+        "thb",
+        "digital",
+        "economy",
+        "economic"
+      ],
+      "source": "knowledge_library"
+    },
+    "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:1": {
+      "chunk_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:1",
+      "document_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+      "filename": "bstm_ecosystem_blueprint_v1.md",
+      "chunk_number": 1,
+      "content": "infrastructure connecting ecosystem value exchange.\n\n**BSTM 100 Trials** — project intelligence. Purpose: real-world\nexperimentation, evidence collection, and ecosystem learning.\n\n## The 30 Departments\n\n01. AI & Machine Learning — develops intelligent systems powering the\n    ecosystem, including the ELOS Intelligence Engine, offline AI, and\n    agent architectures.\n02. Trading Automation — professional algorithmic trading technology,\n    including the BSTM-X platform, trading indicators, and trading bots.\n03. VPN & Network Security — digital privacy and cybersecurity.\n04. Web Development — professional website development for BSTM and client\n    businesses.\n05. Mobile Application Development — cross-platform mobile applications.\n06. System Integration & API — connects every BSTM platform via APIs,\n    authentication, and data synchronization.\n07. Data Science & Analytics — business intelligence, dashboards, and\n    decision support.\n08. Blockchain & Cryptocurrency — digital economy infrastructure, including\n    THoBoCoin and wallet infrastructure.\n09. Graphic Design & Branding — visual identity, logos, and brand assets.",
+      "concepts": [
+        "infrastructure",
+        "connecting",
+        "ecosystem",
+        "value",
+        "exchange",
+        "bstm",
+        "100",
+        "trials",
+        "project",
+        "intelligence",
+        "purpose",
+        "real-world",
+        "experimentation",
+        "evidence",
+        "collection",
+        "learning",
+        "departments",
+        "machine",
+        "develops",
+        "intelligent",
+        "systems",
+        "powering",
+        "including",
+        "elos",
+        "engine",
+        "offline",
+        "agent",
+        "architectures",
+        "trading",
+        "automation",
+        "professional",
+        "algorithmic",
+        "technology",
+        "bstm-x",
+        "platform",
+        "indicators",
+        "bots",
+        "vpn",
+        "network",
+        "security",
+        "digital",
+        "privacy",
+        "cybersecurity",
+        "web",
+        "development",
+        "website",
+        "client",
+        "businesses",
+        "mobile",
+        "application",
+        "cross-platform",
+        "applications",
+        "system",
+        "integration",
+        "api",
+        "connects",
+        "every",
+        "via",
+        "apis",
+        "authentication",
+        "data",
+        "synchronization",
+        "science",
+        "analytics",
+        "business",
+        "dashboards",
+        "decision",
+        "support",
+        "blockchain",
+        "cryptocurrency",
+        "economy",
+        "thobocoin",
+        "wallet",
+        "graphic",
+        "design",
+        "branding",
+        "visual",
+        "identity",
+        "logos",
+        "brand",
+        "assets"
+      ],
+      "source": "knowledge_library"
+    },
+    "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:2": {
+      "chunk_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:2",
+      "document_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+      "filename": "bstm_ecosystem_blueprint_v1.md",
+      "chunk_number": 2,
+      "content": "10. Content Creation & Copywriting — knowledge production, including books\n    and documentation.\n11. Social Media Management — audience growth and community building across\n    Facebook, LinkedIn, WhatsApp, and TikTok.\n12. Digital Marketing & Advertising — business growth through marketing\n    campaigns and advertising systems.\n13. BSTM Tutorial Center — education technology.\n14. Private Security — security technology and applications.\n15. Music Department — music production and publishing.\n16. CabLink Transportation — smart transportation, including a taxi platform\n    with THoBoCoin rewards.\n17. Finance & Accounting — financial intelligence, including the FlowLedger\n    platform.\n18. Marketplace & E-Commerce — digital commerce and vendor platforms.\n19. Research & Development — innovation and experiments.\n20. Healthcare Information & Wellness — digital healthcare.\n21. Nutrition & Health Products — health innovation.\n22. Micro Farming & Urban Agriculture — agricultural innovation.\n23. Sustainability & Environment — green technology.\n24. Human Resources & Talent Development — people development.\n25. Project Management Office — execution and coordination, including the",
+      "concepts": [
+        "content",
+        "creation",
+        "copywriting",
+        "knowledge",
+        "production",
+        "including",
+        "books",
+        "documentation",
+        "social",
+        "media",
+        "management",
+        "audience",
+        "growth",
+        "community",
+        "building",
+        "across",
+        "facebook",
+        "linkedin",
+        "whatsapp",
+        "tiktok",
+        "digital",
+        "marketing",
+        "advertising",
+        "business",
+        "through",
+        "campaigns",
+        "systems",
+        "bstm",
+        "tutorial",
+        "center",
+        "education",
+        "technology",
+        "private",
+        "security",
+        "applications",
+        "music",
+        "department",
+        "publishing",
+        "cablink",
+        "transportation",
+        "smart",
+        "taxi",
+        "platform",
+        "thobocoin",
+        "rewards",
+        "finance",
+        "accounting",
+        "financial",
+        "intelligence",
+        "flowledger",
+        "marketplace",
+        "e-commerce",
+        "commerce",
+        "vendor",
+        "platforms",
+        "research",
+        "development",
+        "innovation",
+        "experiments",
+        "healthcare",
+        "information",
+        "wellness",
+        "nutrition",
+        "health",
+        "products",
+        "micro",
+        "farming",
+        "urban",
+        "agriculture",
+        "agricultural",
+        "sustainability",
+        "environment",
+        "green",
+        "human",
+        "resources",
+        "talent",
+        "people",
+        "project",
+        "office",
+        "execution",
+        "coordination"
+      ],
+      "source": "knowledge_library"
+    },
+    "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:3": {
+      "chunk_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:3",
+      "document_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+      "filename": "bstm_ecosystem_blueprint_v1.md",
+      "chunk_number": 3,
+      "content": "BSTM 100 Trials program.\n26. Legal & Compliance — governance and protection; BSTM is CIPA-registered.\n27. G.I.N — Global Intelligence Network — strategic intelligence.\n28. BSTM Clothing Brand — fashion and merchandise.\n29. Spiritual Guidance & Consciousness — human development.\n30. BHD — Black Hole Drive — advanced technology research.\n\n## Ecosystem Connectivity\n\nEvery department is connected through the ELOS Intelligence Engine, the\nBusiness Health Diagnosis System, System Integration & API, THoBoCoin Wallet\nInfrastructure, FlowLedger Financial Systems, Data Science & Analytics, the\nProject Management Office, and BSTM 100 Trials.\n\n## Long-Term Vision\n\nThe BSTM Ecosystem is designed to become a self-improving technology and\nbusiness operating system. Every customer interaction, software platform,\nbusiness assessment, research project, and operational activity generates\ndata that flows into ELOS, where it is analyzed to identify patterns,\nproduce intelligence, and recommend actions. The 30 independent departments\ntransform this intelligence into products, services, research, business\nsolutions, and technology platforms.\n\n## BSTM Operating System (BOS) — Future Vision",
+      "concepts": [
+        "bstm",
+        "100",
+        "trials",
+        "program",
+        "legal",
+        "compliance",
+        "governance",
+        "protection",
+        "cipa-registered",
+        "global",
+        "intelligence",
+        "network",
+        "strategic",
+        "clothing",
+        "brand",
+        "fashion",
+        "merchandise",
+        "spiritual",
+        "guidance",
+        "consciousness",
+        "human",
+        "development",
+        "bhd",
+        "black",
+        "hole",
+        "drive",
+        "advanced",
+        "technology",
+        "research",
+        "ecosystem",
+        "connectivity",
+        "every",
+        "department",
+        "connected",
+        "through",
+        "elos",
+        "engine",
+        "business",
+        "health",
+        "diagnosis",
+        "system",
+        "integration",
+        "api",
+        "thobocoin",
+        "wallet",
+        "infrastructure",
+        "flowledger",
+        "financial",
+        "systems",
+        "data",
+        "science",
+        "analytics",
+        "project",
+        "management",
+        "office",
+        "long-term",
+        "vision",
+        "designed",
+        "become",
+        "self-improving",
+        "operating",
+        "customer",
+        "interaction",
+        "software",
+        "platform",
+        "assessment",
+        "operational",
+        "activity",
+        "generates",
+        "flows",
+        "analyzed",
+        "identify",
+        "patterns",
+        "produce",
+        "recommend",
+        "actions",
+        "independent",
+        "departments",
+        "transform",
+        "products",
+        "services",
+        "solutions",
+        "platforms",
+        "bos",
+        "future"
+      ],
+      "source": "knowledge_library"
+    },
+    "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:4": {
+      "chunk_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca:4",
+      "document_id": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+      "filename": "bstm_ecosystem_blueprint_v1.md",
+      "chunk_number": 4,
+      "content": "BOS is a planned future operating and user-facing layer intended to\ncoordinate ecosystem activity, rooms, missions, identity, progression,\nachievements, reputation, and interaction with BSTM intelligence. As of\nthis writing, BOS is a design blueprint, not a built or deployed system —\nit is future-state vision, not current operational reality.",
+      "concepts": [
+        "bos",
+        "planned",
+        "future",
+        "operating",
+        "user-facing",
+        "layer",
+        "intended",
+        "coordinate",
+        "ecosystem",
+        "activity",
+        "rooms",
+        "missions",
+        "identity",
+        "progression",
+        "achievements",
+        "reputation",
+        "interaction",
+        "bstm",
+        "intelligence",
+        "writing",
+        "design",
+        "blueprint",
+        "built",
+        "deployed",
+        "system",
+        "future-state",
+        "vision",
+        "current",
+        "operational",
+        "reality"
+      ],
+      "source": "knowledge_library"
+    },
+    "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74:0": {
+      "chunk_id": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74:0",
+      "document_id": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+      "filename": "bos_ux_blueprint_v1.md",
+      "chunk_number": 0,
+      "content": "# BOS (BSTM Operating System) — User Experience & Environment Design\n\nSTATUS: [PLANNED / FUTURE STATE]. This document is a design blueprint for a\nfuture document (the \"BOS Experience Bible\"), not a built or deployed\nsystem. It defines what BOS is meant to become, not what currently exists.\n\n## What BOS Is Meant To Be\n\nBOS is envisioned as a living operating environment where entrepreneurs\ninteract with the BSTM civilization -- not an app, dashboard, game, or\nchatbot, but an experience layer connecting entrepreneurs to BSTM's\ndepartments, intelligence, and missions.\n\nThe intended experience arc: Arrival -> Identity -> Discovery ->\nUnderstanding -> Mission -> Execution -> Growth -> Contribution -> Legacy.\n\n## Reality Classification (BOS's own framework for itself)\n\nBOS's own design blueprint distinguishes three states for any feature:\n- OPERATIONAL: already exists (e.g. ELOS intelligence, Business Health\n  Audit, 100 Trials knowledge base).\n- DEVELOPMENT: currently being built (e.g. Mission Engine, Department\n  Workspaces, Execution Tracking).\n- VISION: future civilization concepts (e.g. full BOS virtual environment,\n  advanced sovereign AI, autonomous coordination).",
+      "concepts": [
+        "bos",
+        "bstm",
+        "operating",
+        "system",
+        "user",
+        "experience",
+        "environment",
+        "design",
+        "status",
+        "planned",
+        "future",
+        "state",
+        "document",
+        "blueprint",
+        "bible",
+        "built",
+        "deployed",
+        "defines",
+        "meant",
+        "become",
+        "currently",
+        "exists",
+        "envisioned",
+        "living",
+        "entrepreneurs",
+        "interact",
+        "civilization",
+        "app",
+        "dashboard",
+        "game",
+        "chatbot",
+        "layer",
+        "connecting",
+        "bstm's",
+        "departments",
+        "intelligence",
+        "missions",
+        "intended",
+        "arc",
+        "arrival",
+        "identity",
+        "discovery",
+        "understanding",
+        "mission",
+        "execution",
+        "growth",
+        "contribution",
+        "legacy",
+        "reality",
+        "classification",
+        "bos's",
+        "own",
+        "framework",
+        "itself",
+        "distinguishes",
+        "three",
+        "states",
+        "any",
+        "feature",
+        "operational",
+        "already",
+        "elos",
+        "business",
+        "health",
+        "audit",
+        "100",
+        "trials",
+        "knowledge",
+        "base",
+        "development",
+        "being",
+        "engine",
+        "department",
+        "workspaces",
+        "tracking",
+        "vision",
+        "concepts",
+        "full",
+        "virtual",
+        "advanced",
+        "sovereign",
+        "autonomous",
+        "coordination"
+      ],
+      "source": "knowledge_library"
+    },
+    "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74:1": {
+      "chunk_id": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74:1",
+      "document_id": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+      "filename": "bos_ux_blueprint_v1.md",
+      "chunk_number": 1,
+      "content": "## Core Design Principles\n\n1. Reality First -- BOS begins with the entrepreneur's actual skills,\n   business, customers, revenue, and market conditions.\n2. Transformation Over Activity -- success is measured by better\n   decisions, better businesses, better skills, not engagement metrics.\n3. Story Creates Meaning -- narrative structure explains \"where am I,\n   what happened, what happens next.\"\n4. Complexity Behind Simplicity -- departments, AI, data, and APIs stay\n   hidden; the entrepreneur experiences rooms, missions, guidance, growth.\n\n## Structure (Planned)\n\nThree worlds: Reality (the physical world), BOS (the experience layer),\nCivilization (the hidden infrastructure: ELOS, departments, companies,\nknowledge, infrastructure).\n\nPlanned scale: 300-500 pages across 26+ chapters covering user journeys,\nroom designs, mission systems, department experiences, case studies, and\na 63-room blueprint appendix.\n\nHero journey stages (planned): Arrival -> Identity -> Reality Discovery ->\nDiagnosis -> Mission -> Execution -> Growth -> Contribution -> Legacy.\n\nCapability progression (planned, non-gamified -- requires real evidence,",
+      "concepts": [
+        "core",
+        "design",
+        "principles",
+        "reality",
+        "first",
+        "bos",
+        "begins",
+        "entrepreneur's",
+        "actual",
+        "skills",
+        "business",
+        "customers",
+        "revenue",
+        "market",
+        "conditions",
+        "transformation",
+        "over",
+        "activity",
+        "success",
+        "measured",
+        "better",
+        "decisions",
+        "businesses",
+        "engagement",
+        "metrics",
+        "story",
+        "creates",
+        "meaning",
+        "narrative",
+        "structure",
+        "explains",
+        "happened",
+        "happens",
+        "next",
+        "complexity",
+        "behind",
+        "simplicity",
+        "departments",
+        "data",
+        "apis",
+        "stay",
+        "hidden",
+        "entrepreneur",
+        "experiences",
+        "rooms",
+        "missions",
+        "guidance",
+        "growth",
+        "planned",
+        "three",
+        "worlds",
+        "physical",
+        "world",
+        "experience",
+        "layer",
+        "civilization",
+        "infrastructure",
+        "elos",
+        "companies",
+        "knowledge",
+        "scale",
+        "300-500",
+        "pages",
+        "across",
+        "chapters",
+        "covering",
+        "user",
+        "journeys",
+        "room",
+        "designs",
+        "mission",
+        "systems",
+        "department",
+        "case",
+        "studies",
+        "63-room",
+        "blueprint",
+        "appendix",
+        "hero",
+        "journey",
+        "stages",
+        "arrival",
+        "identity",
+        "discovery",
+        "diagnosis",
+        "execution",
+        "contribution",
+        "legacy",
+        "capability",
+        "progression",
+        "non-gamified",
+        "requires",
+        "real",
+        "evidence"
+      ],
+      "source": "knowledge_library"
+    },
+    "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74:2": {
+      "chunk_id": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74:2",
+      "document_id": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+      "filename": "bos_ux_blueprint_v1.md",
+      "chunk_number": 2,
+      "content": "not artificial XP): Explorer -> Builder -> Operator -> Leader -> Strategist\n-> Visionary.",
+      "concepts": [
+        "artificial",
+        "explorer",
+        "builder",
+        "operator",
+        "leader",
+        "strategist",
+        "visionary"
+      ],
+      "source": "knowledge_library"
+    },
+    "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055:0": {
+      "chunk_id": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055:0",
+      "document_id": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055",
+      "filename": "bos_technical_blueprint_v1.md",
+      "chunk_number": 0,
+      "content": "# BOS (BSTM Operating System) — Technical Architecture Blueprint\n\nSTATUS: [PLANNED / FUTURE STATE]. This document defines the intended\ntechnical architecture for BOS -- what would need to be built, not what\nis currently deployed or operational.\n\n## What BOS Is Technically Meant To Be\n\nBOS is planned as a multi-layer operating environment connecting the\nentrepreneur through a BOS Interface Layer, BOS Core Services, the ELOS\nIntelligence Layer, BSTM Ecosystem Services, real-world operations, and\ndata feedback back into ELOS learning. It is designed as a connected\necosystem platform, not a single application.\n\n## Planned Technical Layers (10 total, none yet fully built)\n\n1. User Interface Layer -- planned frontend: React, Next.js, TypeScript,\n   Tailwind CSS; planned mobile: React Native, Flutter, PWA.\n2. BOS Core Engine -- planned backend: Node.js, Python; services would\n   include Identity Service, Journey Engine, Mission Engine, Capability\n   Engine.\n3. Database Architecture -- planned primary database: PostgreSQL (via\n   Supabase, Neon, or AWS RDS), with tables for users, businesses,\n   missions, departments, evidence, and a knowledge base.",
+      "concepts": [
+        "bos",
+        "bstm",
+        "operating",
+        "system",
+        "technical",
+        "architecture",
+        "blueprint",
+        "status",
+        "planned",
+        "future",
+        "state",
+        "document",
+        "defines",
+        "intended",
+        "need",
+        "built",
+        "currently",
+        "deployed",
+        "operational",
+        "technically",
+        "meant",
+        "multi-layer",
+        "environment",
+        "connecting",
+        "entrepreneur",
+        "through",
+        "interface",
+        "layer",
+        "core",
+        "services",
+        "elos",
+        "intelligence",
+        "ecosystem",
+        "real-world",
+        "operations",
+        "data",
+        "feedback",
+        "back",
+        "learning",
+        "designed",
+        "connected",
+        "platform",
+        "single",
+        "application",
+        "layers",
+        "total",
+        "none",
+        "yet",
+        "fully",
+        "user",
+        "frontend",
+        "react",
+        "next",
+        "typescript",
+        "tailwind",
+        "css",
+        "mobile",
+        "native",
+        "flutter",
+        "pwa",
+        "engine",
+        "backend",
+        "node",
+        "python",
+        "include",
+        "identity",
+        "service",
+        "journey",
+        "mission",
+        "capability",
+        "database",
+        "primary",
+        "postgresql",
+        "via",
+        "supabase",
+        "neon",
+        "aws",
+        "rds",
+        "tables",
+        "users",
+        "businesses",
+        "missions",
+        "departments",
+        "evidence",
+        "knowledge",
+        "base"
+      ],
+      "source": "knowledge_library"
+    },
+    "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055:1": {
+      "chunk_id": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055:1",
+      "document_id": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055",
+      "filename": "bos_technical_blueprint_v1.md",
+      "chunk_number": 1,
+      "content": "4. ELOS Integration Layer -- planned APIs: Audit API, Recommendation API,\n   Learning API, connecting BOS to ELOS intelligence.\n5. Department Operating System -- each of BSTM's 30 departments would\n   become a digital workspace with its own missions, tools, and metrics.\n6. Project Management System -- planned project/task/evidence tracking.\n7. Business Intelligence Layer -- planned dashboards via Metabase, Apache\n   Superset, Grafana, or Power BI.\n8. Economic Infrastructure -- planned integration of Marketplace,\n   THoBoCoin, FlowLedger, and payment systems (Paystack, Stripe, mobile\n   money).\n9. Authentication & Security -- planned via Supabase Auth, Auth0, or\n   Firebase Auth, with role-based permissions.\n10. Infrastructure Layer -- planned hosting via Vercel, AWS, Google Cloud,\n    or Azure.\n\n## Planned Development Phases\n\nPhase 1 (Foundation, 3-6 months): authentication, user profiles, business\nprofiles, dashboard, basic missions, ELOS connection.\nPhase 2 (Execution Layer, 6-12 months): department workspaces, project\nsystem, evidence tracking.\nPhase 3 (Ecosystem Integration, 12-24 months): connect CabLink,\nFlowLedger, Marketplace, THoBoCoin.",
+      "concepts": [
+        "elos",
+        "integration",
+        "layer",
+        "planned",
+        "apis",
+        "audit",
+        "api",
+        "recommendation",
+        "learning",
+        "connecting",
+        "bos",
+        "intelligence",
+        "department",
+        "operating",
+        "system",
+        "each",
+        "bstm's",
+        "departments",
+        "become",
+        "digital",
+        "workspace",
+        "own",
+        "missions",
+        "tools",
+        "metrics",
+        "project",
+        "management",
+        "task",
+        "evidence",
+        "tracking",
+        "business",
+        "dashboards",
+        "via",
+        "metabase",
+        "apache",
+        "superset",
+        "grafana",
+        "power",
+        "economic",
+        "infrastructure",
+        "marketplace",
+        "thobocoin",
+        "flowledger",
+        "payment",
+        "systems",
+        "paystack",
+        "stripe",
+        "mobile",
+        "money",
+        "authentication",
+        "security",
+        "supabase",
+        "auth",
+        "auth0",
+        "firebase",
+        "role-based",
+        "permissions",
+        "hosting",
+        "vercel",
+        "aws",
+        "google",
+        "cloud",
+        "azure",
+        "development",
+        "phases",
+        "phase",
+        "foundation",
+        "3-6",
+        "months",
+        "user",
+        "profiles",
+        "dashboard",
+        "basic",
+        "connection",
+        "execution",
+        "6-12",
+        "workspaces",
+        "ecosystem",
+        "12-24",
+        "connect",
+        "cablink"
+      ],
+      "source": "knowledge_library"
+    },
+    "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055:2": {
+      "chunk_id": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055:2",
+      "document_id": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055",
+      "filename": "bos_technical_blueprint_v1.md",
+      "chunk_number": 2,
+      "content": "Phase 4 (Civilization Platform, 24-60 months): 63 Rooms, virtual\nenvironment, advanced intelligence, global network.\n\n## Estimated Scale\n\nThe technical blueprint document itself is estimated at 250-400 pages.\nRequired technical documentation set (all planned, not yet written):\nArchitecture Document, API Documentation, Database Schema, Security\nManual, Developer Handbook, Department Integration Manual, Deployment\nManual, Testing Manual.",
+      "concepts": [
+        "phase",
+        "civilization",
+        "platform",
+        "24-60",
+        "months",
+        "rooms",
+        "virtual",
+        "environment",
+        "advanced",
+        "intelligence",
+        "global",
+        "network",
+        "estimated",
+        "scale",
+        "technical",
+        "blueprint",
+        "document",
+        "itself",
+        "250-400",
+        "pages",
+        "required",
+        "documentation",
+        "set",
+        "all",
+        "planned",
+        "yet",
+        "written",
+        "architecture",
+        "api",
+        "database",
+        "schema",
+        "security",
+        "manual",
+        "developer",
+        "handbook",
+        "department",
+        "integration",
+        "deployment",
+        "testing"
+      ],
+      "source": "knowledge_library"
     }
   },
   "concepts": {
     "digital": {
       "concept": "digital",
-      "document_count": 2,
+      "document_count": 4,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
-        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07"
+        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "todd": {
       "concept": "todd",
-      "document_count": 4,
+      "document_count": 5,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
-        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "genesis": {
@@ -1506,9 +2394,10 @@
     },
     "autonomous": {
       "concept": "autonomous",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "evolution": {
@@ -1529,11 +2418,14 @@
     },
     "knowledge": {
       "concept": "knowledge",
-      "document_count": 3,
+      "document_count": 6,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
-        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
+        "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "library": {
@@ -1574,10 +2466,12 @@
     },
     "learning": {
       "concept": "learning",
-      "document_count": 2,
+      "document_count": 4,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "grounding": {
@@ -1589,10 +2483,13 @@
     },
     "future": {
       "concept": "future",
-      "document_count": 2,
+      "document_count": 5,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "reasoning": {
@@ -1604,10 +2501,12 @@
     },
     "document": {
       "concept": "document",
-      "document_count": 2,
+      "document_count": 4,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "ingested": {
@@ -1661,17 +2560,21 @@
     },
     "concepts": {
       "concept": "concepts",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "engine": {
       "concept": "engine",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01"
+        "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "discover": {
@@ -1698,10 +2601,11 @@
     },
     "identify": {
       "concept": "identify",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "require": {
@@ -1777,23 +2681,29 @@
     },
     "bstm": {
       "concept": "bstm",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "ecosystem": {
       "concept": "ecosystem",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "building": {
       "concept": "building",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "impossible": {
@@ -1805,9 +2715,12 @@
     },
     "systems": {
       "concept": "systems",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "autobiography": {
@@ -1819,9 +2732,10 @@
     },
     "thobo": {
       "concept": "thobo",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "atlang": {
@@ -1833,9 +2747,10 @@
     },
     "mosanako": {
       "concept": "mosanako",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "founder": {
@@ -1868,9 +2783,10 @@
     },
     "botswana": {
       "concept": "botswana",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "version": {
@@ -1924,9 +2840,12 @@
     },
     "system": {
       "concept": "system",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "formation": {
@@ -1938,9 +2857,12 @@
     },
     "status": {
       "concept": "status",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "page": {
@@ -1952,9 +2874,10 @@
     },
     "exists": {
       "concept": "exists",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "book": {
@@ -1987,9 +2910,10 @@
     },
     "written": {
       "concept": "written",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "after": {
@@ -2001,9 +2925,10 @@
     },
     "success": {
       "concept": "success",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "snapshot": {
@@ -2043,9 +2968,10 @@
     },
     "builder": {
       "concept": "builder",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "location": {
@@ -2057,9 +2983,12 @@
     },
     "operating": {
       "concept": "operating",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "entity": {
@@ -2071,37 +3000,42 @@
     },
     "smart": {
       "concept": "smart",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "tech": {
       "concept": "tech",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "makers": {
       "concept": "makers",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "cipa-registered": {
       "concept": "cipa-registered",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "current": {
       "concept": "current",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "stage": {
@@ -2162,9 +3096,10 @@
     },
     "technical": {
       "concept": "technical",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "training": {
@@ -2176,16 +3111,18 @@
     },
     "none": {
       "concept": "none",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "primary": {
       "concept": "primary",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "device": {
@@ -2204,23 +3141,27 @@
     },
     "mission": {
       "concept": "mission",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "interconnected": {
       "concept": "interconnected",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "technology": {
       "concept": "technology",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "entrepreneurship": {
@@ -2239,16 +3180,21 @@
     },
     "built": {
       "concept": "built",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "designed": {
       "concept": "designed",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "create": {
@@ -2260,23 +3206,26 @@
     },
     "long-term": {
       "concept": "long-term",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "value": {
       "concept": "value",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "living": {
       "concept": "living",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "revised": {
@@ -2344,9 +3293,10 @@
     },
     "writing": {
       "concept": "writing",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "middle": {
@@ -2358,9 +3308,10 @@
     },
     "other": {
       "concept": "other",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "side": {
@@ -2456,23 +3407,27 @@
     },
     "connected": {
       "concept": "connected",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "set": {
       "concept": "set",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "real": {
       "concept": "real",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "working": {
@@ -2484,23 +3439,28 @@
     },
     "trading": {
       "concept": "trading",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "software": {
       "concept": "software",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "business": {
       "concept": "business",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "largely": {
@@ -2582,9 +3542,10 @@
     },
     "first": {
       "concept": "first",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "life": {
@@ -2617,9 +3578,10 @@
     },
     "money": {
       "concept": "money",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "learned": {
@@ -2666,44 +3628,55 @@
     },
     "itself": {
       "concept": "itself",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "actual": {
       "concept": "actual",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "cablink": {
       "concept": "cablink",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "marketplace": {
       "concept": "marketplace",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "flowledger": {
       "concept": "flowledger",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "thobocoin": {
       "concept": "thobocoin",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "others": {
@@ -2743,9 +3716,12 @@
     },
     "evidence": {
       "concept": "evidence",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "lessons": {
@@ -2778,9 +3754,11 @@
     },
     "pages": {
       "concept": "pages",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "four": {
@@ -2834,9 +3812,10 @@
     },
     "happened": {
       "concept": "happened",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "dates": {
@@ -2946,9 +3925,11 @@
     },
     "project": {
       "concept": "project",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "leaned": {
@@ -3023,9 +4004,10 @@
     },
     "support": {
       "concept": "support",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "deliberately": {
@@ -3058,9 +4040,11 @@
     },
     "meant": {
       "concept": "meant",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "checkable": {
@@ -3079,9 +4063,10 @@
     },
     "including": {
       "concept": "including",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "ones": {
@@ -3107,9 +4092,10 @@
     },
     "being": {
       "concept": "being",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "confirmed": {
@@ -3163,16 +4149,19 @@
     },
     "growth": {
       "concept": "growth",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "requires": {
       "concept": "requires",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "ecosystemgaborone": {
@@ -3240,9 +4229,11 @@
     },
     "across": {
       "concept": "across",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "kinds": {
@@ -3289,9 +4280,10 @@
     },
     "fully": {
       "concept": "fully",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "answered": {
@@ -3359,16 +4351,20 @@
     },
     "own": {
       "concept": "own",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "experience": {
       "concept": "experience",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "aside": {
@@ -3394,9 +4390,11 @@
     },
     "through": {
       "concept": "through",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "ideas": {
@@ -3415,9 +4413,11 @@
     },
     "conditions": {
       "concept": "conditions",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "protected": {
@@ -3548,9 +4548,11 @@
     },
     "each": {
       "concept": "each",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "covers": {
@@ -3590,9 +4592,12 @@
     },
     "environment": {
       "concept": "environment",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "attempts": {
@@ -3646,9 +4651,10 @@
     },
     "phase": {
       "concept": "phase",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "mentorship": {
@@ -3688,9 +4694,12 @@
     },
     "development": {
       "concept": "development",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "freecodecamp": {
@@ -3702,9 +4711,10 @@
     },
     "architecture": {
       "concept": "architecture",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "vii": {
@@ -3737,9 +4747,10 @@
     },
     "structure": {
       "concept": "structure",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "chapter": {
@@ -3765,23 +4776,26 @@
     },
     "layers": {
       "concept": "layers",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "every": {
       "concept": "every",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "story": {
       "concept": "story",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "treated": {
@@ -3870,9 +4884,11 @@
     },
     "application": {
       "concept": "application",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "takeaway": {
@@ -3891,9 +4907,10 @@
     },
     "full": {
       "concept": "full",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "added": {
@@ -3905,9 +4922,11 @@
     },
     "next": {
       "concept": "next",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "revisions": {
@@ -3933,9 +4952,10 @@
     },
     "remaining": {
       "concept": "remaining",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "exact": {
@@ -4059,9 +5079,10 @@
     },
     "appendix": {
       "concept": "appendix",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "archive": {
@@ -4101,16 +5122,20 @@
     },
     "100": {
       "concept": "100",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "trials": {
       "concept": "trials",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "toolkit": {
@@ -4122,9 +5147,11 @@
     },
     "reality": {
       "concept": "reality",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "observed": {
@@ -4332,9 +5359,10 @@
     },
     "single": {
       "concept": "single",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "traces": {
@@ -4353,9 +5381,10 @@
     },
     "back": {
       "concept": "back",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "everything": {
@@ -4381,9 +5410,10 @@
     },
     "decision": {
       "concept": "decision",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "wait": {
@@ -4472,9 +5502,10 @@
     },
     "any": {
       "concept": "any",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "person": {
@@ -4535,9 +5566,10 @@
     },
     "happens": {
       "concept": "happens",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "long": {
@@ -4626,9 +5658,10 @@
     },
     "resources": {
       "concept": "resources",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "did": {
@@ -4977,9 +6010,11 @@
     },
     "all": {
       "concept": "all",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "coincidence": {
@@ -5033,9 +6068,10 @@
     },
     "case": {
       "concept": "case",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "logistics": {
@@ -5047,9 +6083,10 @@
     },
     "creates": {
       "concept": "creates",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "intuitive": {
@@ -5131,9 +6168,10 @@
     },
     "independently": {
       "concept": "independently",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "don": {
@@ -5243,9 +6281,10 @@
     },
     "service": {
       "concept": "service",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "career": {
@@ -5299,9 +6338,11 @@
     },
     "currently": {
       "concept": "currently",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "followed": {
@@ -5320,9 +6361,10 @@
     },
     "three": {
       "concept": "three",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "junior": {
@@ -5397,9 +6439,10 @@
     },
     "education": {
       "concept": "education",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "continued": {
@@ -5481,9 +6524,10 @@
     },
     "testing": {
       "concept": "testing",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "theory-revision-testing-application": {
@@ -5586,9 +6630,12 @@
     },
     "become": {
       "concept": "become",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "outside": {
@@ -5670,9 +6717,10 @@
     },
     "yet": {
       "concept": "yet",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "whether": {
@@ -5775,9 +6823,10 @@
     },
     "purpose": {
       "concept": "purpose",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "precise": {
@@ -5817,9 +6866,10 @@
     },
     "states": {
       "concept": "states",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "disruptive": {
@@ -6027,16 +7077,20 @@
     },
     "intelligence": {
       "concept": "intelligence",
-      "document_count": 1,
+      "document_count": 4,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "produce": {
       "concept": "produce",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "different": {
@@ -6139,16 +7193,19 @@
     },
     "audit": {
       "concept": "audit",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "talent": {
       "concept": "talent",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "sometimes": {
@@ -6293,44 +7350,51 @@
     },
     "clothing": {
       "concept": "clothing",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "merchandise": {
       "concept": "merchandise",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "designs": {
       "concept": "designs",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "bstm-x": {
       "concept": "bstm-x",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "platform": {
       "concept": "platform",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "thb": {
       "concept": "thb",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "reserved": {
@@ -6349,23 +7413,26 @@
     },
     "pwa": {
       "concept": "pwa",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "offline": {
       "concept": "offline",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "agent": {
       "concept": "agent",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "zero": {
@@ -6391,44 +7458,52 @@
     },
     "branding": {
       "concept": "branding",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "social": {
       "concept": "social",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "media": {
       "concept": "media",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "management": {
       "concept": "management",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "network": {
       "concept": "network",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "app": {
       "concept": "app",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
       ]
     },
     "portfolio": {
@@ -6447,9 +7522,10 @@
     },
     "indicators": {
       "concept": "indicators",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "bot": {
@@ -6503,9 +7579,10 @@
     },
     "vercel": {
       "concept": "vercel",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "thobocoin-project-frontend": {
@@ -6580,9 +7657,10 @@
     },
     "linkedin": {
       "concept": "linkedin",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "www": {
@@ -6615,9 +7693,10 @@
     },
     "facebook": {
       "concept": "facebook",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "botswanaonlinenew": {
@@ -6657,9 +7736,10 @@
     },
     "deployment": {
       "concept": "deployment",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827"
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
       ]
     },
     "url": {
@@ -6671,9 +7751,10 @@
     },
     "human": {
       "concept": "human",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07"
+        "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
       ]
     },
     "powerhouse": {
@@ -6711,9 +7792,2246 @@
       "documents": [
         "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da"
       ]
+    },
+    "layer": {
+      "concept": "layer",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "master": {
+      "concept": "master",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "blueprint": {
+      "concept": "blueprint",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "founded": {
+      "concept": "founded",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "consisting": {
+      "concept": "consisting",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "independent": {
+      "concept": "independent",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "departments": {
+      "concept": "departments",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "unit": {
+      "concept": "unit",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "elos": {
+      "concept": "elos",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "integration": {
+      "concept": "integration",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "operational": {
+      "concept": "operational",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "framework": {
+      "concept": "framework",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "department": {
+      "concept": "department",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "operate": {
+      "concept": "operate",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "generate": {
+      "concept": "generate",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "revenue": {
+      "concept": "revenue",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "share": {
+      "concept": "share",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "continuously": {
+      "concept": "continuously",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "evolve": {
+      "concept": "evolve",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "data": {
+      "concept": "data",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "research": {
+      "concept": "research",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "real-world": {
+      "concept": "real-world",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "implementation": {
+      "concept": "implementation",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "core": {
+      "concept": "core",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "evolutionary": {
+      "concept": "evolutionary",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "capture": {
+      "concept": "capture",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "detect": {
+      "concept": "detect",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "patterns": {
+      "concept": "patterns",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "improve": {
+      "concept": "improve",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "decisions": {
+      "concept": "decisions",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "api": {
+      "concept": "api",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "connect": {
+      "concept": "connect",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "platforms": {
+      "concept": "platforms",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "applications": {
+      "concept": "applications",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "health": {
+      "concept": "health",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "diagnosis": {
+      "concept": "diagnosis",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "measure": {
+      "concept": "measure",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "improvement": {
+      "concept": "improvement",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "pathways": {
+      "concept": "pathways",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "economy": {
+      "concept": "economy",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "economic": {
+      "concept": "economic",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "infrastructure": {
+      "concept": "infrastructure",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "connecting": {
+      "concept": "connecting",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "exchange": {
+      "concept": "exchange",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "experimentation": {
+      "concept": "experimentation",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "collection": {
+      "concept": "collection",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "machine": {
+      "concept": "machine",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "develops": {
+      "concept": "develops",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "intelligent": {
+      "concept": "intelligent",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "powering": {
+      "concept": "powering",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "architectures": {
+      "concept": "architectures",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "automation": {
+      "concept": "automation",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "professional": {
+      "concept": "professional",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "algorithmic": {
+      "concept": "algorithmic",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "bots": {
+      "concept": "bots",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "vpn": {
+      "concept": "vpn",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "security": {
+      "concept": "security",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "privacy": {
+      "concept": "privacy",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "cybersecurity": {
+      "concept": "cybersecurity",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "web": {
+      "concept": "web",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "website": {
+      "concept": "website",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "client": {
+      "concept": "client",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "businesses": {
+      "concept": "businesses",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "mobile": {
+      "concept": "mobile",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "cross-platform": {
+      "concept": "cross-platform",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "connects": {
+      "concept": "connects",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "via": {
+      "concept": "via",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "apis": {
+      "concept": "apis",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "authentication": {
+      "concept": "authentication",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "synchronization": {
+      "concept": "synchronization",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "science": {
+      "concept": "science",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "analytics": {
+      "concept": "analytics",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "dashboards": {
+      "concept": "dashboards",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "blockchain": {
+      "concept": "blockchain",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "cryptocurrency": {
+      "concept": "cryptocurrency",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "wallet": {
+      "concept": "wallet",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "graphic": {
+      "concept": "graphic",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "design": {
+      "concept": "design",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "visual": {
+      "concept": "visual",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "identity": {
+      "concept": "identity",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "logos": {
+      "concept": "logos",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "brand": {
+      "concept": "brand",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "assets": {
+      "concept": "assets",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "content": {
+      "concept": "content",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "creation": {
+      "concept": "creation",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "copywriting": {
+      "concept": "copywriting",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "production": {
+      "concept": "production",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "books": {
+      "concept": "books",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "documentation": {
+      "concept": "documentation",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "audience": {
+      "concept": "audience",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "community": {
+      "concept": "community",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "whatsapp": {
+      "concept": "whatsapp",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "tiktok": {
+      "concept": "tiktok",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "marketing": {
+      "concept": "marketing",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "advertising": {
+      "concept": "advertising",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "campaigns": {
+      "concept": "campaigns",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "tutorial": {
+      "concept": "tutorial",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "center": {
+      "concept": "center",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "private": {
+      "concept": "private",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "music": {
+      "concept": "music",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "publishing": {
+      "concept": "publishing",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "transportation": {
+      "concept": "transportation",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "taxi": {
+      "concept": "taxi",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "rewards": {
+      "concept": "rewards",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "finance": {
+      "concept": "finance",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "accounting": {
+      "concept": "accounting",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "financial": {
+      "concept": "financial",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "e-commerce": {
+      "concept": "e-commerce",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "commerce": {
+      "concept": "commerce",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "vendor": {
+      "concept": "vendor",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "innovation": {
+      "concept": "innovation",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "experiments": {
+      "concept": "experiments",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "healthcare": {
+      "concept": "healthcare",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "information": {
+      "concept": "information",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "wellness": {
+      "concept": "wellness",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "nutrition": {
+      "concept": "nutrition",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "products": {
+      "concept": "products",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "micro": {
+      "concept": "micro",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "farming": {
+      "concept": "farming",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "urban": {
+      "concept": "urban",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "agriculture": {
+      "concept": "agriculture",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "agricultural": {
+      "concept": "agricultural",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "sustainability": {
+      "concept": "sustainability",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "green": {
+      "concept": "green",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "people": {
+      "concept": "people",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "office": {
+      "concept": "office",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "execution": {
+      "concept": "execution",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "coordination": {
+      "concept": "coordination",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "program": {
+      "concept": "program",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "legal": {
+      "concept": "legal",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "compliance": {
+      "concept": "compliance",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "governance": {
+      "concept": "governance",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "protection": {
+      "concept": "protection",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "global": {
+      "concept": "global",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "strategic": {
+      "concept": "strategic",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "fashion": {
+      "concept": "fashion",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "spiritual": {
+      "concept": "spiritual",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "guidance": {
+      "concept": "guidance",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "consciousness": {
+      "concept": "consciousness",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "bhd": {
+      "concept": "bhd",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "black": {
+      "concept": "black",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "hole": {
+      "concept": "hole",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "drive": {
+      "concept": "drive",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "advanced": {
+      "concept": "advanced",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "connectivity": {
+      "concept": "connectivity",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "vision": {
+      "concept": "vision",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "self-improving": {
+      "concept": "self-improving",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "customer": {
+      "concept": "customer",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "interaction": {
+      "concept": "interaction",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "assessment": {
+      "concept": "assessment",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "activity": {
+      "concept": "activity",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "generates": {
+      "concept": "generates",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "flows": {
+      "concept": "flows",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "analyzed": {
+      "concept": "analyzed",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "recommend": {
+      "concept": "recommend",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "actions": {
+      "concept": "actions",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "transform": {
+      "concept": "transform",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "services": {
+      "concept": "services",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "solutions": {
+      "concept": "solutions",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "bos": {
+      "concept": "bos",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "planned": {
+      "concept": "planned",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "user-facing": {
+      "concept": "user-facing",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "intended": {
+      "concept": "intended",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "coordinate": {
+      "concept": "coordinate",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "rooms": {
+      "concept": "rooms",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "missions": {
+      "concept": "missions",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "progression": {
+      "concept": "progression",
+      "document_count": 2,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "achievements": {
+      "concept": "achievements",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "reputation": {
+      "concept": "reputation",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "deployed": {
+      "concept": "deployed",
+      "document_count": 3,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "future-state": {
+      "concept": "future-state",
+      "document_count": 1,
+      "documents": [
+        "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca"
+      ]
+    },
+    "user": {
+      "concept": "user",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "state": {
+      "concept": "state",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "bible": {
+      "concept": "bible",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "defines": {
+      "concept": "defines",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "envisioned": {
+      "concept": "envisioned",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "entrepreneurs": {
+      "concept": "entrepreneurs",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "interact": {
+      "concept": "interact",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "civilization": {
+      "concept": "civilization",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "dashboard": {
+      "concept": "dashboard",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "game": {
+      "concept": "game",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "chatbot": {
+      "concept": "chatbot",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "bstm's": {
+      "concept": "bstm's",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "arc": {
+      "concept": "arc",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "arrival": {
+      "concept": "arrival",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "discovery": {
+      "concept": "discovery",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "understanding": {
+      "concept": "understanding",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "contribution": {
+      "concept": "contribution",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "legacy": {
+      "concept": "legacy",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "classification": {
+      "concept": "classification",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "bos's": {
+      "concept": "bos's",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "distinguishes": {
+      "concept": "distinguishes",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "feature": {
+      "concept": "feature",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "already": {
+      "concept": "already",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "base": {
+      "concept": "base",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "workspaces": {
+      "concept": "workspaces",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "tracking": {
+      "concept": "tracking",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "virtual": {
+      "concept": "virtual",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "sovereign": {
+      "concept": "sovereign",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "principles": {
+      "concept": "principles",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "begins": {
+      "concept": "begins",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "entrepreneur's": {
+      "concept": "entrepreneur's",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "skills": {
+      "concept": "skills",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "customers": {
+      "concept": "customers",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "market": {
+      "concept": "market",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "transformation": {
+      "concept": "transformation",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "over": {
+      "concept": "over",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "measured": {
+      "concept": "measured",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "better": {
+      "concept": "better",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "engagement": {
+      "concept": "engagement",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "metrics": {
+      "concept": "metrics",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "meaning": {
+      "concept": "meaning",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "narrative": {
+      "concept": "narrative",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "explains": {
+      "concept": "explains",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "complexity": {
+      "concept": "complexity",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "behind": {
+      "concept": "behind",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "simplicity": {
+      "concept": "simplicity",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "stay": {
+      "concept": "stay",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "hidden": {
+      "concept": "hidden",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "entrepreneur": {
+      "concept": "entrepreneur",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "experiences": {
+      "concept": "experiences",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "worlds": {
+      "concept": "worlds",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "physical": {
+      "concept": "physical",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "world": {
+      "concept": "world",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "companies": {
+      "concept": "companies",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "scale": {
+      "concept": "scale",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "300-500": {
+      "concept": "300-500",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "chapters": {
+      "concept": "chapters",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "covering": {
+      "concept": "covering",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "journeys": {
+      "concept": "journeys",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "room": {
+      "concept": "room",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "studies": {
+      "concept": "studies",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "63-room": {
+      "concept": "63-room",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "hero": {
+      "concept": "hero",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "journey": {
+      "concept": "journey",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "stages": {
+      "concept": "stages",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "capability": {
+      "concept": "capability",
+      "document_count": 2,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "non-gamified": {
+      "concept": "non-gamified",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "artificial": {
+      "concept": "artificial",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "explorer": {
+      "concept": "explorer",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "operator": {
+      "concept": "operator",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "leader": {
+      "concept": "leader",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "strategist": {
+      "concept": "strategist",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "visionary": {
+      "concept": "visionary",
+      "document_count": 1,
+      "documents": [
+        "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74"
+      ]
+    },
+    "need": {
+      "concept": "need",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "technically": {
+      "concept": "technically",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "multi-layer": {
+      "concept": "multi-layer",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "interface": {
+      "concept": "interface",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "operations": {
+      "concept": "operations",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "feedback": {
+      "concept": "feedback",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "total": {
+      "concept": "total",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "frontend": {
+      "concept": "frontend",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "react": {
+      "concept": "react",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "typescript": {
+      "concept": "typescript",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "tailwind": {
+      "concept": "tailwind",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "css": {
+      "concept": "css",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "native": {
+      "concept": "native",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "flutter": {
+      "concept": "flutter",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "backend": {
+      "concept": "backend",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "node": {
+      "concept": "node",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "python": {
+      "concept": "python",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "include": {
+      "concept": "include",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "database": {
+      "concept": "database",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "postgresql": {
+      "concept": "postgresql",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "supabase": {
+      "concept": "supabase",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "neon": {
+      "concept": "neon",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "aws": {
+      "concept": "aws",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "rds": {
+      "concept": "rds",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "tables": {
+      "concept": "tables",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "users": {
+      "concept": "users",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "recommendation": {
+      "concept": "recommendation",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "workspace": {
+      "concept": "workspace",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "tools": {
+      "concept": "tools",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "task": {
+      "concept": "task",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "metabase": {
+      "concept": "metabase",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "apache": {
+      "concept": "apache",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "superset": {
+      "concept": "superset",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "grafana": {
+      "concept": "grafana",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "power": {
+      "concept": "power",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "payment": {
+      "concept": "payment",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "paystack": {
+      "concept": "paystack",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "stripe": {
+      "concept": "stripe",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "auth": {
+      "concept": "auth",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "auth0": {
+      "concept": "auth0",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "firebase": {
+      "concept": "firebase",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "role-based": {
+      "concept": "role-based",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "permissions": {
+      "concept": "permissions",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "hosting": {
+      "concept": "hosting",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "google": {
+      "concept": "google",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "cloud": {
+      "concept": "cloud",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "azure": {
+      "concept": "azure",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "phases": {
+      "concept": "phases",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "foundation": {
+      "concept": "foundation",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "3-6": {
+      "concept": "3-6",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "months": {
+      "concept": "months",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "profiles": {
+      "concept": "profiles",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "basic": {
+      "concept": "basic",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "connection": {
+      "concept": "connection",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "6-12": {
+      "concept": "6-12",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "12-24": {
+      "concept": "12-24",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "24-60": {
+      "concept": "24-60",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "estimated": {
+      "concept": "estimated",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "250-400": {
+      "concept": "250-400",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "required": {
+      "concept": "required",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "schema": {
+      "concept": "schema",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "manual": {
+      "concept": "manual",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "developer": {
+      "concept": "developer",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
+    },
+    "handbook": {
+      "concept": "handbook",
+      "document_count": 1,
+      "documents": [
+        "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055"
+      ]
     }
   },
-  "last_rebuild": "2026-08-01T12:56:11.974873+00:00",
-  "total_chunks": 17,
-  "total_concepts": 745
+  "last_rebuild": "2026-08-10T05:55:03.401000+00:00",
+  "total_chunks": 28,
+  "total_concepts": 1053
 }

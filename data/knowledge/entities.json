@@ -19,9 +19,9 @@
     "description": "A cognitive system under development.",
     "confidence": 0.95,
     "source": "user_project_context",
-    "observations": 19,
+    "observations": 33,
     "first_seen": "2026-07-28T19:27:35.014844+00:00",
-    "last_seen": "2026-08-01T12:53:58.285718+00:00"
+    "last_seen": "2026-08-08T23:52:58.872905+00:00"
   },
   "digital todd genesis": {
     "id": "a1424298-ca67-4437-8fc9-dff51324d1c1",
