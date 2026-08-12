@@ -527,6 +527,15 @@ class ConversationEngine:
         return "KNOWN:\n" + known_department_fact(number)
 
 
+    def _answer_infrastructure(self):
+
+        from core.identity.infrastructure_facts import (
+            infrastructure_overview
+        )
+
+        return "KNOWN:\n" + infrastructure_overview()
+
+
     def build_model_prompt(
         self,
         message: str,
@@ -1124,6 +1133,22 @@ Give:
         ):
 
             return self._answer_who_is_digital_todd()
+
+
+        # --------------------------------
+        # INFRASTRUCTURE / SELF-HOSTING QUESTIONS
+        # --------------------------------
+
+        if (
+            "where do you run" in text
+            or "where are you hosted" in text
+            or "what do you run on" in text
+            or "your infrastructure" in text
+            or "where do you live" in text
+            or "what powers you" in text
+        ):
+
+            return self._answer_infrastructure()
 
 
         # --------------------------------
