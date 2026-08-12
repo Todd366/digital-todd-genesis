@@ -146,6 +146,26 @@ RESPONSE RULES:
                 1
             )[1].strip()
 
+        # Robust fallback for the above two exact-match strips:
+        # llama.cpp rarely reproduces the prompt byte-for-byte
+        # (line wrapping / whitespace normalization breaks an
+        # exact "prompt in output" match), so the checks above
+        # can silently no-op and leak the whole raw prompt
+        # through. Anchor on the fixed closing line every prompt
+        # from build_model_prompt() ends with instead -- if it's
+        # present, whatever comes after it is the real generated
+        # text and everything before it (echoed prompt, template
+        # scaffolding) gets dropped.
+        _PROMPT_END_ANCHORS = [
+            "If evidence is insufficient, state that clearly.",
+            "4. Risk considerations.",
+        ]
+
+        for anchor in _PROMPT_END_ANCHORS:
+            if anchor in output:
+                output = output.split(anchor, 1)[1].strip()
+                break
+
         # Remove the llama.cpp performance line.
         output = re.split(
             r"\[\s*Prompt:",
@@ -193,6 +213,8 @@ RESPONSE RULES:
 
                     break
 
+        output = self._enforce_identity_boundary(output)
+
         # Remove obvious CLI banner lines that may
         # remain at the beginning.
         lines = output.splitlines()
@@ -235,6 +257,51 @@ RESPONSE RULES:
         output = "\n".join(lines).strip()
 
         return output
+
+    def _enforce_identity_boundary(self, output):
+        """
+        The model is instructed 'You are Digital Todd Genesis' in
+        every prompt, but a small local model can still ignore that
+        and answer in Todd's own first-person voice instead (e.g.
+        "I am Todd, the creator of Digital Todd Genesis..."). That
+        is not a phrasing quirk -- it is Digital Todd claiming to
+        BE the person it's supposed to be a separate system about.
+        Nothing upstream currently checks for this, so it flows
+        straight to the user unless caught here.
+
+        This is a pattern-level guard, not a rewrite: on a hit, it
+        replaces the whole response with an explicit, honest
+        correction rather than trying to silently patch the wording.
+        """
+
+        if not output:
+            return output
+
+        lowered = output.strip().lower()
+
+        _IDENTITY_VIOLATION_PATTERNS = [
+            "i am todd,",
+            "i am todd.",
+            "i'm todd,",
+            "i'm todd.",
+            "as todd,",
+            "my name is todd",
+        ]
+
+        for pattern in _IDENTITY_VIOLATION_PATTERNS:
+            if lowered.startswith(pattern):
+                return (
+                    "[identity-boundary correction: the underlying "
+                    "model answered in Todd's voice instead of its "
+                    "own -- that response was discarded, not shown] "
+                    "I'm Digital Todd Genesis, not Todd himself. "
+                    "I don't have a reliable generated answer for "
+                    "that message right now."
+                )
+
+        return output
+
+
 
     def generate(self, prompt):
 
