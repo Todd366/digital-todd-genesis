@@ -277,7 +277,7 @@ RESPONSE RULES:
         if not output:
             return output
 
-        lowered = output.strip().lower()
+        window = output.strip().lower()[:200]
 
         _IDENTITY_VIOLATION_PATTERNS = [
             "i am todd,",
@@ -289,7 +289,7 @@ RESPONSE RULES:
         ]
 
         for pattern in _IDENTITY_VIOLATION_PATTERNS:
-            if lowered.startswith(pattern):
+            if pattern in window:
                 return (
                     "[identity-boundary correction: the underlying "
                     "model answered in Todd's voice instead of its "

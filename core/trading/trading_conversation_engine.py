@@ -667,6 +667,27 @@ class DigitalToddConversationEngine:
             message
         )
 
+        _CHALLENGE_MARKERS = (
+            "why not",
+            "but ",
+            "disagree",
+            "sure?",
+            "confident?",
+            "wrong",
+            "doubt",
+            "really?",
+            "you sure",
+            "isn't that",
+            "shouldn't you",
+        )
+
+        normalized_fallback_check = message.strip().lower()
+
+        is_challenge = any(
+            marker in normalized_fallback_check
+            for marker in _CHALLENGE_MARKERS
+        )
+
         intent = (
             self.recognize_intent(
                 message
@@ -759,8 +780,26 @@ class DigitalToddConversationEngine:
             message
         )
 
-        return self.defend_thesis(
-            message
+        if is_challenge:
+
+            return self.defend_thesis(
+                message
+            )
+
+        decision = (
+            self.conversation.state.decision
+        )
+
+        return (
+
+            f"On this instrument, my current read is "
+            f"{decision.decision} at "
+            f"{decision.confidence:.0%} confidence. "
+            f"{decision.rationale} "
+            f"(Ask me for the bullish case, bearish case, "
+            f"or what would change my mind if you want more "
+            f"detail than that.)"
+
         )
 
     # ========================================================
