@@ -1,8 +1,8 @@
 {
-  "learning_cycles": 268,
+  "learning_cycles": 276,
   "successful_predictions": 0,
   "failed_predictions": 0,
-  "concept_updates": 748,
+  "concept_updates": 763,
   "question_updates": 138,
   "correction_events": 0,
   "learning_history": [
@@ -2858,6 +2858,84 @@
       "concepts": [],
       "confidence": 0.25,
       "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "3323e414-0831-4ea3-a265-5db2d689420b",
+      "timestamp": "2026-08-12T11:04:08.556140+00:00",
+      "concepts": [],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "0503d86c-181e-44f4-9fa2-c850889664da",
+      "timestamp": "2026-08-12T11:06:33.917389+00:00",
+      "concepts": [
+        "buddy",
+        "like"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "95eb9c4c-dee9-41e2-9e3c-74012669ef41",
+      "timestamp": "2026-08-12T11:09:51.725529+00:00",
+      "concepts": [
+        "digital",
+        "alive"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "c98e34df-6c33-4f46-9ca1-76ce30e83ded",
+      "timestamp": "2026-08-12T11:13:08.142412+00:00",
+      "concepts": [
+        "digital",
+        "todd",
+        "alive"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "f4036924-c3c2-4071-bf20-e12ea3c2257c",
+      "timestamp": "2026-08-12T11:24:36.467661+00:00",
+      "concepts": [
+        "buddy",
+        "living"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "352bf5c5-0ca5-47cf-8385-59f036311fee",
+      "timestamp": "2026-08-12T11:29:11.292818+00:00",
+      "concepts": [
+        "digital",
+        "todd",
+        "alive"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "985f2187-c295-42b9-88a3-eca40d8d810c",
+      "timestamp": "2026-08-12T11:31:48.662544+00:00",
+      "concepts": [
+        "want"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "75d97c73-c679-4a32-bea9-f25ed7ea534c",
+      "timestamp": "2026-08-14T16:35:00.085698+00:00",
+      "concepts": [
+        "does",
+        "mean"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
     }
   ],
   "unresolved_questions": {
@@ -2889,10 +2967,10 @@
       "last_seen": "2026-08-01T22:06:18.701381+00:00"
     },
     "todd": {
-      "observations": 86,
-      "confidence": 0.945,
+      "observations": 88,
+      "confidence": 0.9452,
       "first_seen": "2026-07-28T19:27:35.022783+00:00",
-      "last_seen": "2026-08-09T06:20:05.419364+00:00"
+      "last_seen": "2026-08-12T11:29:11.323976+00:00"
     },
     "building": {
       "observations": 2,
@@ -2901,10 +2979,10 @@
       "last_seen": "2026-07-28T19:31:04.494850+00:00"
     },
     "digital": {
-      "observations": 33,
-      "confidence": 0.9364,
+      "observations": 36,
+      "confidence": 0.9376,
       "first_seen": "2026-07-28T19:27:35.024594+00:00",
-      "last_seen": "2026-08-08T23:52:58.945690+00:00"
+      "last_seen": "2026-08-12T11:29:11.293105+00:00"
     },
     "genesis": {
       "observations": 3,
@@ -2943,10 +3021,10 @@
       "last_seen": "2026-08-08T18:41:02.460953+00:00"
     },
     "want": {
-      "observations": 21,
+      "observations": 22,
       "confidence": 0.95,
       "first_seen": "2026-07-29T15:54:01.086661+00:00",
-      "last_seen": "2026-08-04T22:23:36.420981+00:00"
+      "last_seen": "2026-08-12T11:31:48.662813+00:00"
     },
     "understand": {
       "observations": 13,
@@ -2997,10 +3075,10 @@
       "last_seen": "2026-07-29T15:56:29.969279+00:00"
     },
     "buddy": {
-      "observations": 34,
-      "confidence": 0.7706,
+      "observations": 36,
+      "confidence": 0.7805,
       "first_seen": "2026-07-29T15:58:11.224711+00:00",
-      "last_seen": "2026-08-08T14:16:34.220129+00:00"
+      "last_seen": "2026-08-12T11:24:36.467856+00:00"
     },
     "love": {
       "observations": 1,
@@ -3189,10 +3267,10 @@
       "last_seen": "2026-07-29T21:42:04.138388+00:00"
     },
     "like": {
-      "observations": 4,
+      "observations": 5,
       "confidence": 0.95,
       "first_seen": "2026-07-29T21:49:26.207575+00:00",
-      "last_seen": "2026-08-09T06:20:05.394262+00:00"
+      "last_seen": "2026-08-12T11:06:33.951035+00:00"
     },
     "trade": {
       "observations": 6,
@@ -3549,10 +3627,10 @@
       "last_seen": "2026-08-01T12:53:58.346773+00:00"
     },
     "mean": {
-      "observations": 3,
-      "confidence": 0.3667,
+      "observations": 4,
+      "confidence": 0.5125,
       "first_seen": "2026-08-01T22:02:32.032865+00:00",
-      "last_seen": "2026-08-08T09:12:49.002934+00:00"
+      "last_seen": "2026-08-14T16:35:00.102202+00:00"
     },
     "capabilities": {
       "observations": 2,
@@ -3739,6 +3817,24 @@
       "confidence": 0.95,
       "first_seen": "2026-08-08T23:52:58.982547+00:00",
       "last_seen": "2026-08-08T23:52:58.982646+00:00"
+    },
+    "alive": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-08-12T11:09:51.754523+00:00",
+      "last_seen": "2026-08-12T11:29:11.347437+00:00"
+    },
+    "living": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-08-12T11:24:36.491754+00:00",
+      "last_seen": "2026-08-12T11:24:36.491920+00:00"
+    },
+    "does": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-08-14T16:35:00.085833+00:00",
+      "last_seen": "2026-08-14T16:35:00.085884+00:00"
     }
   }
 }

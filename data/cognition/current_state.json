@@ -4,38 +4,391 @@
   "active_goal": null,
   "working_memory": [
     {
-      "cycle_id": "bba7aa1b-6a8f-4652-8d82-a5d66766bc22",
-      "input": "Hi who are u",
-      "attention": "Hi who are u",
+      "cycle_id": "75d97c73-c679-4a32-bea9-f25ed7ea534c",
+      "input": "what does that mean?",
+      "attention": "what does that mean?",
       "entities": [],
-      "concepts": [],
-      "memories": 0,
-      "evidence": [],
-      "hypotheses": [],
-      "internal_questions": [
-        "What additional information is required to answer this?",
-        "Which parts of my interpretation are uncertain?"
+      "concepts": [
+        "does",
+        "mean"
       ],
-      "confidence": 0.25,
-      "uncertainty": 0.75,
+      "memories": 71,
+      "evidence": [
+        {
+          "source": "episodic_memory",
+          "content": "hello what what to know who is digital todd  human todd is asking that question",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hello what what to know who is digital todd  human todd is asking that question",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "I want Digital Todd to become a cognitive system that can learn.",
+          "confidence": 0.588
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What do you know about Digital Todd?",
+          "confidence": 0.57
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What do you know about Digital Todd Genesis?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "oohh ok so what else?",
+          "confidence": 0.74
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else?",
+          "confidence": 0.91
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else can you tell me about Todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do u think todd is thinking of ?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What else can you tell me about Todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Why is that true about nice?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what thats a lie",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do you know about Digital Todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is todd's history?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do u know about us?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do u like about us",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what you think about gold?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do you know about toddwho are you?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do you know about Todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Can you explain what you are and whether you are running locally?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Can you explain what you are and whether you are running locally?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Can you explain what you are and whether you are running locally?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What are the entry, stop loss and targets?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What is your confidence level and why?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "What is your confidence level and why?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do u think about todd what kind of person is he?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do u think about todd what kind of person is he?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ey buddy whats the time right now and what do u think about us",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ey buddy whats the time right now and what do u think about us",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do u like",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "thats really what todd would say 😂",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "thats really what todd would say 😂",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is the time right now should todd sleep?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is the time right now should todd sleep?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what about FVG?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what about FVG?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok what is the current capabilities of digital Todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok what is the current capabilities of digital Todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do you do for a leaving?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do you do for a leaving?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "\u001b[Ahi buddy please tell me about yourself, who u are, whats your reason of existing, what you want to become and what u want tohe human todd should do?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "\u001b[Ahi buddy please tell me about yourself, who u are, whats your reason of existing, what you want to become and what u want tohe human todd should do?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ey buddy so tell me about digital todd, what you do, what you are self awere of, what u want human todd to do,who you are and what u want to be?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ey buddy so tell me about digital todd, what you do, what you are self awere of, what u want human todd to do,who you are and what u want to be?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "who are you and what do you want?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "who are you and what do you want?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is your perpose",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is your perpose",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do u like about Todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is bstm?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is Todd trying to do/build?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is digital todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what is digital Todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok write a short story about what u know",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "create a story about what digital todd is imagining",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what do u like about todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi what do u what?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi buddy what do you like?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi buddy what do you do for a living?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Hi what do u want?",
+          "confidence": 0.95
+        }
+      ],
+      "hypotheses": [],
+      "internal_questions": [],
+      "confidence": 0.95,
+      "uncertainty": 0.05,
       "contradictions": [],
       "reflection": {
-        "self_observation": "I am processing a statement.",
-        "evidence_available": 0,
-        "confidence": 0.25,
-        "uncertainty": 0.75,
-        "known": false,
-        "needs_more_information": true,
-        "internal_questions": [
-          "What additional information is required to answer this?",
-          "Which parts of my interpretation are uncertain?"
-        ],
+        "self_observation": "I am processing a question.",
+        "evidence_available": 71,
+        "confidence": 0.95,
+        "uncertainty": 0.05,
+        "known": true,
+        "needs_more_information": false,
+        "internal_questions": [],
         "hypotheses": []
       }
     }
   ],
   "uncertainties": [
-    0.75
+    0.05
   ],
   "hypotheses": []
 }
