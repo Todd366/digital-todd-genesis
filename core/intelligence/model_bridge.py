@@ -23,7 +23,7 @@ class ModelBridge:
         )
 
         self.threads = 6
-        self.context_size = 2048
+        self.context_size = 1536
         self.max_tokens = 128
         self.timeout = 120
 
