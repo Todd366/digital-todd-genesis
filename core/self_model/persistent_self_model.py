@@ -122,6 +122,43 @@ class PersistentSelfModel:
             self.path
         )
 
+        self._sync_to_neon()
+
+    def _sync_to_neon(self):
+        """
+        Best-effort durable backup of the local self-model to
+        Neon -- local JSON stays primary, this is purely additive
+        and must never break a save() call.
+        """
+
+        try:
+
+            from core.persistence.neon_store import (
+                sync_self_model
+            )
+
+            sync_self_model(
+                version=self.state.get("version", ""),
+                total_cycles=self.state.get(
+                    "total_cycles", 0
+                ),
+                confidence=self.state.get("confidence"),
+                uncertainty=self.state.get("uncertainty"),
+                active_goal=self.state.get("active_goal"),
+                capabilities=self.state.get(
+                    "capabilities", []
+                ),
+                known_limitations=self.state.get(
+                    "known_limitations", []
+                ),
+                self_corrections=self.state.get(
+                    "self_corrections", 0
+                ),
+            )
+
+        except Exception:
+            pass
+
     def update(
         self,
         **changes
