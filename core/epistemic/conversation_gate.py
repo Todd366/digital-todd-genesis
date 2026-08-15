@@ -31,7 +31,8 @@ from core.epistemic.learning import (
 _GAP_DETECTOR = KnowledgeGapDetector()
 
 _ALREADY_HEDGED_MARKERS = (
-    "unknown",
+    "is unknown",
+    "are unknown",
     "not established",
     "i don't know",
     "i do not know",

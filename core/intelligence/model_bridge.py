@@ -162,8 +162,15 @@ RESPONSE RULES:
         ]
 
         for anchor in _PROMPT_END_ANCHORS:
-            if anchor in output:
-                output = output.split(anchor, 1)[1].strip()
+
+            anchor_pattern = r"\s+".join(
+                re.escape(word) for word in anchor.split()
+            )
+
+            match = re.search(anchor_pattern, output)
+
+            if match:
+                output = output[match.end():].strip()
                 break
 
         # Remove the llama.cpp performance line.
@@ -277,7 +284,7 @@ RESPONSE RULES:
         if not output:
             return output
 
-        window = output.strip().lower()[:200]
+        window = output.strip().lower()
 
         _IDENTITY_VIOLATION_PATTERNS = [
             "i am todd,",
