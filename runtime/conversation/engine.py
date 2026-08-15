@@ -536,6 +536,30 @@ class ConversationEngine:
         return "KNOWN:\n" + infrastructure_overview()
 
 
+    def _apply_epistemic_gate(self, response, workspace):
+        """
+        Connects the previously-unwired epistemic learning module
+        (core/epistemic/learning.py) into the live response path.
+        """
+
+        try:
+
+            from core.epistemic.conversation_gate import (
+                apply_epistemic_gate
+            )
+
+            confidence = workspace.get("confidence", 0)
+
+            return apply_epistemic_gate(
+                response,
+                confidence,
+            )
+
+        except Exception:
+
+            return response
+
+
     def build_model_prompt(
         self,
         message: str,
@@ -822,6 +846,11 @@ Give:
                 self.response_intelligence
                 .generate(trace)
             )
+
+        response = self._apply_epistemic_gate(
+            response,
+            real_workspace
+        )
 
 
         formatted = (
