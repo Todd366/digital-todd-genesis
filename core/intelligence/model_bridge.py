@@ -146,32 +146,44 @@ RESPONSE RULES:
                 1
             )[1].strip()
 
-        # Robust fallback for the above two exact-match strips:
-        # llama.cpp rarely reproduces the prompt byte-for-byte
-        # (line wrapping / whitespace normalization breaks an
-        # exact "prompt in output" match), so the checks above
-        # can silently no-op and leak the whole raw prompt
-        # through. Anchor on the fixed closing line every prompt
-        # from build_model_prompt() ends with instead -- if it's
-        # present, whatever comes after it is the real generated
-        # text and everything before it (echoed prompt, template
-        # scaffolding) gets dropped.
-        _PROMPT_END_ANCHORS = [
-            "If evidence is insufficient, state that clearly.",
-            "4. Risk considerations.",
-        ]
+        # Exact-match and whitespace-tolerant anchor matching both
+        # failed on real device output. Root cause, confirmed by
+        # direct diff testing: llama.cpp's echo of the prompt is
+        # NOT a raw copy of the input string -- it's a tokenize ->
+        # detokenize round trip, which can silently alter quotes,
+        # spacing, and punctuation in ways invisible to the eye but
+        # fatal to any text-based match.
+        #
+        # Real fix: build_model_prompt() plants a short, plain,
+        # punctuation-free marker as the very last thing in the
+        # prompt. A single unbroken lowercase alphanumeric token
+        # has nothing for BPE detokenization to alter internally,
+        # so it survives the round trip intact.
+        _RESPONSE_MARKER = "dtgenesisrespondmarker7743"
 
-        for anchor in _PROMPT_END_ANCHORS:
+        if _RESPONSE_MARKER in output:
+            output = output.rsplit(
+                _RESPONSE_MARKER, 1
+            )[1].strip()
 
-            anchor_pattern = r"\s+".join(
-                re.escape(word) for word in anchor.split()
-            )
+        else:
 
-            match = re.search(anchor_pattern, output)
+            _PROMPT_END_ANCHORS = [
+                "If evidence is insufficient, state that clearly.",
+                "4. Risk considerations.",
+            ]
 
-            if match:
-                output = output[match.end():].strip()
-                break
+            for anchor in _PROMPT_END_ANCHORS:
+
+                anchor_pattern = r"\s+".join(
+                    re.escape(word) for word in anchor.split()
+                )
+
+                match = re.search(anchor_pattern, output)
+
+                if match:
+                    output = output[match.end():].strip()
+                    break
 
         # Remove the llama.cpp performance line.
         output = re.split(
