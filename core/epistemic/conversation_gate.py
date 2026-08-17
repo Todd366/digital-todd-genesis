@@ -2,33 +2,51 @@
 core/epistemic/conversation_gate.py
 
 Wires the epistemic learning architecture (core/epistemic/learning.py
--- KnowledgeGapDetector, EpistemicAssessment) into the live response
-path for the first time. Before this, that whole module was fully
-built and 100% disconnected: no response was ever checked against
-it.
+-- KnowledgeGapDetector, EpistemicAssessment, and now Inquiry /
+InformationValueEngine / ResearchTask) into the live response path.
+Before tonight, all of this was fully built and 100% disconnected:
+no response was ever checked against it, and no record existed of
+what Digital Todd actually doesn't know.
 
-This is deliberately a thin, narrow bridge, not a rewrite of the
-response pipeline. It answers one question: given the confidence
-score the cognitive workspace already computed for this turn, does
-the response text sound more confident than that number justifies?
-If so, it gets an honest, visible confidence disclosure instead of
-silently asserting a claim the evidence doesn't support.
+Two things happen when a knowledge gap is detected:
 
-This is the direct fix for the failure mode observed in testing:
-workspace confidence was 0.5 (below the 0.7 threshold), the intent
-was classified 'unknown', and the response still asserted "I am
-alive" with no hedge at all. That's exactly what
-KnowledgeGapDetector.detect() exists to catch.
+1. The response gets an honest, visible confidence disclosure
+   instead of silently asserting a claim the evidence doesn't
+   support (this part existed already).
+
+2. NEW: a concrete Inquiry is generated -- an actual question,
+   not just a confidence number -- scored by InformationValueEngine
+   and logged to a local JSONL file. Over time this becomes a real,
+   growing record of specific things worth teaching Digital Todd,
+   instead of the gap just vanishing the moment the response is
+   sent.
+
+Deliberately not wired here: ContradictionEngine. It needs a
+reliable way to classify whether a piece of evidence supports or
+contradicts a claim, and nothing in this system currently does
+that reliably -- faking it with a keyword heuristic would produce
+false confidence in something that isn't actually working, so it
+stays unwired until there's a real classifier for it.
 """
 
 from __future__ import annotations
 
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
 from core.epistemic.learning import (
     EpistemicAssessment,
+    InformationValueEngine,
+    Inquiry,
     KnowledgeGapDetector,
+    ResearchTask,
 )
 
 _GAP_DETECTOR = KnowledgeGapDetector()
+_VALUE_ENGINE = InformationValueEngine()
+
+_INQUIRY_LOG_PATH = Path("data/epistemic/pending_inquiries.jsonl")
 
 _ALREADY_HEDGED_MARKERS = (
     "is unknown",
@@ -50,6 +68,36 @@ _ALREADY_HEDGED_MARKERS = (
 )
 
 
+def _log_inquiry(inquiry: Inquiry, research: ResearchTask) -> None:
+    """
+    Best-effort append to a local JSONL log. Fails soft -- a
+    logging failure here must never be able to break the
+    conversation turn it's recording.
+    """
+
+    try:
+
+        _INQUIRY_LOG_PATH.parent.mkdir(
+            parents=True, exist_ok=True
+        )
+
+        record = {
+            "logged_at": datetime.now(
+                timezone.utc
+            ).isoformat(),
+            "inquiry": inquiry.to_dict(),
+            "research": research.to_dict(),
+        }
+
+        with _INQUIRY_LOG_PATH.open(
+            "a", encoding="utf-8"
+        ) as f:
+            f.write(json.dumps(record) + "\n")
+
+    except Exception:
+        pass
+
+
 def apply_epistemic_gate(
     response_text: str,
     confidence: float,
@@ -58,9 +106,9 @@ def apply_epistemic_gate(
     """
     Returns response_text unchanged if it's already honest about
     its own uncertainty, or if confidence clears the threshold.
-    Otherwise prepends a visible, factual confidence disclosure --
-    it does not try to rewrite or soften the model's wording, only
-    to make the actual confidence level visible instead of hidden.
+    Otherwise prepends a visible, factual confidence disclosure,
+    and logs a scored Inquiry recording what specifically wasn't
+    known well enough.
     """
 
     if not response_text:
@@ -86,6 +134,30 @@ def apply_epistemic_gate(
 
     if gap is None:
         return response_text
+
+    try:
+
+        inquiry = Inquiry(
+            subject=subject,
+            question=(
+                f"What is the actual, confirmed answer "
+                f"regarding: {subject}?"
+            ),
+        )
+
+        information_value = _VALUE_ENGINE.calculate(
+            assessment, gap
+        )
+
+        research = ResearchTask(
+            inquiry_id=inquiry.inquiry_id,
+            information_value=information_value,
+        )
+
+        _log_inquiry(inquiry, research)
+
+    except Exception:
+        pass
 
     return (
         f"[confidence: {confidence:.0%}, below my 70% threshold "
