@@ -124,6 +124,42 @@ class PersistentSelfModel:
 
         self._sync_to_neon()
 
+        self._sync_genesis_state()
+
+    def _sync_genesis_state(self):
+        """
+        Connects genesis_state (formal genesis_id/instance_id
+        identity lineage with fingerprint-verified persistence)
+        into the same save cycle.
+        """
+
+        try:
+
+            from core.genesis_state.bridge import (
+                sync_genesis_state
+            )
+
+            sync_genesis_state(
+                active_capabilities=self.state.get(
+                    "capabilities", []
+                ),
+                known_facts=[],
+                uncertainties=self.state.get(
+                    "known_limitations", []
+                ),
+                epistemic_state={
+                    "confidence": self.state.get(
+                        "confidence"
+                    ),
+                    "uncertainty": self.state.get(
+                        "uncertainty"
+                    ),
+                },
+            )
+
+        except Exception:
+            pass
+
     def _sync_to_neon(self):
         """
         Best-effort durable backup of the local self-model to
