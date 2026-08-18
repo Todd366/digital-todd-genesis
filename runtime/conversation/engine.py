@@ -375,6 +375,22 @@ class ConversationEngine:
             if c["first"]["subject"].lower() == "todd"
         ]
 
+        semantic_contradictions = []
+        try:
+            from core.contradiction.contradiction_engine import (
+                ContradictionEngine
+            )
+            todd_relationships = (
+                self.knowledge_graph.find_relationships(
+                    subject="Todd"
+                )
+            )
+            semantic_contradictions = (
+                ContradictionEngine().find(todd_relationships)
+            )
+        except Exception:
+            pass
+
         response = "KNOWN:\n" + known + "\n\n"
 
         if recorded:
@@ -386,10 +402,13 @@ class ConversationEngine:
         if inferred:
             response += "INFERRED:\n" + inferred + "\n\n"
 
-        if contradictions:
+        if contradictions or semantic_contradictions:
+            total = len(contradictions) + len(
+                semantic_contradictions
+            )
             response += (
                 "CONTRADICTED:\n"
-                f"{len(contradictions)} conflicting fact(s) "
+                f"{total} conflicting fact(s) "
                 "found -- flagging rather than picking one "
                 "silently.\n\n"
             )
