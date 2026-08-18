@@ -1,7 +1,10 @@
 import glob
+import json
 import os
-import re
+import time
 import subprocess
+import urllib.request
+import urllib.error
 
 from core.identity.identity_loader import identity_as_prompt_line
 from core.identity.speaker_context import SpeakerContext
@@ -16,7 +19,7 @@ class ModelBridge:
         self.model_name = None
         self.model_path = None
 
-        self.llama_cli = "llama-cli"
+        self.llama_server = "llama-server"
 
         self.model_repo = (
             "Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M"
@@ -24,31 +27,23 @@ class ModelBridge:
 
         self.threads = 6
         self.context_size = 1536
-        self.max_tokens = 128
+        self.max_tokens = 80
         self.timeout = 120
 
-        # Who Digital Todd believes it is talking to this
-        # session. Defaults to Todd (single-user local device).
-        self.speaker = SpeakerContext()
+        self.server_port = 8090
+        self.server_url = (
+            f"http://127.0.0.1:{self.server_port}"
+        )
+        self.server_process = None
+        self.server_startup_timeout = 90
 
-        # Persistent picture of Todd built from the cognitive
-        # ledger, plus logged ideas and self-created capabilities.
+        self.speaker = SpeakerContext()
         self.todd_profile = ToddProfile()
 
     def set_speaker(self, name: str, is_todd: bool = False):
         self.speaker.set(name, is_todd)
 
     def _find_local_model_file(self):
-        # llama-cli's --hf-repo flag makes it resolve/verify the
-        # model against the network on every call, even when it's
-        # already fully cached locally -- on a phone with variable
-        # connectivity that resolution step can stall unpredictably
-        # and eat into the generation timeout before a single token
-        # is produced. If the model is already sitting in the
-        # huggingface cache, point straight at the file instead.
-        # Falls back to None (and the old --hf-repo behavior) if
-        # the cache layout doesn't match what's expected, so this
-        # never breaks generation -- only speeds it up when it can.
         repo = self.model_repo.split(":")[0]
 
         cache_dir_name = (
@@ -64,6 +59,74 @@ class ModelBridge:
 
         return matches[0] if matches else None
 
+    def _server_is_healthy(self):
+
+        try:
+
+            request = urllib.request.Request(
+                f"{self.server_url}/health"
+            )
+
+            with urllib.request.urlopen(
+                request, timeout=3
+            ) as response:
+
+                body = json.loads(
+                    response.read().decode("utf-8")
+                )
+
+                return body.get("status") == "ok"
+
+        except Exception:
+            return False
+
+    def _start_server(self):
+        """
+        Starts llama-server as a background process if one isn't
+        already answering health checks on this port, then polls
+        until it's actually ready. Replaces spawning a fresh
+        llama-cli subprocess (reloading the model from disk) per
+        message -- the model now loads once and stays resident,
+        and returns clean structured JSON instead of human-
+        terminal text needing fragile parsing.
+        """
+
+        if self._server_is_healthy():
+            return True
+
+        if not self.model_path:
+            return False
+
+        command = [
+            self.llama_server,
+            "-m", self.model_path,
+            "-c", str(self.context_size),
+            "-t", str(self.threads),
+            "--port", str(self.server_port),
+        ]
+
+        try:
+
+            self.server_process = subprocess.Popen(
+                command,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+
+        except FileNotFoundError:
+            return False
+
+        deadline = time.time() + self.server_startup_timeout
+
+        while time.time() < deadline:
+
+            if self._server_is_healthy():
+                return True
+
+            time.sleep(2)
+
+        return False
+
     def connect(self, model_name=None):
 
         if model_name:
@@ -73,14 +136,17 @@ class ModelBridge:
 
         self.model_path = self._find_local_model_file()
 
-        self.connected = True
+        server_ready = self._start_server()
+
+        self.connected = server_ready
 
         return {
-            "status": "connected",
+            "status": "connected" if server_ready else "error",
             "model": self.model_name,
             "model_path": self.model_path,
-            "runtime": "llama.cpp",
+            "runtime": "llama.cpp (server mode)",
             "local": True,
+            "server_url": self.server_url,
         }
 
     def _runtime_system_prompt(self):
@@ -123,174 +189,12 @@ RESPONSE RULES:
 - This applies in creative writing too: if asked to write a story about yourself, stay honest about being software rather than fictionalizing sentience.
 """
 
-    def _clean_output(self, output, prompt):
-
-        if not output:
-            return ""
-
-        output = output.strip()
-
-        # Remove echoed user prompt.
-        if prompt and prompt in output:
-            output = output.split(
-                prompt,
-                1
-            )[1].strip()
-
-        # Remove echoed system prompt if present.
-        system_prompt = self._runtime_system_prompt()
-
-        if system_prompt in output:
-            output = output.split(
-                system_prompt,
-                1
-            )[1].strip()
-
-        # Exact-match and whitespace-tolerant anchor matching both
-        # failed on real device output. Root cause, confirmed by
-        # direct diff testing: llama.cpp's echo of the prompt is
-        # NOT a raw copy of the input string -- it's a tokenize ->
-        # detokenize round trip, which can silently alter quotes,
-        # spacing, and punctuation in ways invisible to the eye but
-        # fatal to any text-based match.
-        #
-        # Real fix: build_model_prompt() plants a short, plain,
-        # punctuation-free marker as the very last thing in the
-        # prompt. A single unbroken lowercase alphanumeric token
-        # has nothing for BPE detokenization to alter internally,
-        # so it survives the round trip intact.
-        _RESPONSE_MARKER = "dtgenesisrespondmarker7743"
-
-        if _RESPONSE_MARKER in output:
-            output = output.rsplit(
-                _RESPONSE_MARKER, 1
-            )[1].strip()
-
-        else:
-
-            _PROMPT_END_ANCHORS = [
-                "If evidence is insufficient, state that clearly.",
-                "4. Risk considerations.",
-            ]
-
-            for anchor in _PROMPT_END_ANCHORS:
-
-                anchor_pattern = r"\s+".join(
-                    re.escape(word) for word in anchor.split()
-                )
-
-                match = re.search(anchor_pattern, output)
-
-                if match:
-                    output = output[match.end():].strip()
-                    break
-
-        # Remove the llama.cpp performance line.
-        output = re.split(
-            r"\[\s*Prompt:",
-            output,
-            maxsplit=1
-        )[0].strip()
-
-        # Remove exit marker.
-        output = re.sub(
-            r"\s*Exiting\.\.\.\s*$",
-            "",
-            output,
-            flags=re.IGNORECASE
-        ).strip()
-
-        # If the full llama.cpp banner is present,
-        # find the actual generated answer.
-        banner_marker = "> You are Digital Todd Genesis."
-
-        if banner_marker in output:
-
-            output = output.split(
-                banner_marker,
-                1
-            )[1].strip()
-
-            # Remove the echoed system/user prompt
-            # section by finding the first generated
-            # response after the prompt.
-            response_markers = [
-                "I am Digital Todd Genesis",
-                "As Digital Todd Genesis",
-                "Digital Todd Genesis is",
-                "I’m Digital Todd Genesis",
-                "I'm Digital Todd Genesis",
-            ]
-
-            for marker in response_markers:
-
-                if marker in output:
-
-                    output = output[
-                        output.find(marker):
-                    ]
-
-                    break
-
-        output = self._enforce_identity_boundary(output)
-
-        # Remove obvious CLI banner lines that may
-        # remain at the beginning.
-        lines = output.splitlines()
-
-        while lines:
-
-            line = lines[0].strip()
-
-            if not line:
-                lines.pop(0)
-                continue
-
-            if line in (
-                "Loading model...",
-                "available commands:",
-                "▄▄ ▄▄",
-                "██ ██",
-            ):
-                lines.pop(0)
-                continue
-
-            if line.startswith(
-                (
-                    "build      :",
-                    "model      :",
-                    "ftype      :",
-                    "modalities :",
-                    "/exit",
-                    "/regen",
-                    "/clear",
-                    "/read",
-                    "/glob",
-                )
-            ):
-                lines.pop(0)
-                continue
-
-            break
-
-        output = "\n".join(lines).strip()
-
-        return output
-
     def _enforce_identity_boundary(self, output):
         """
         The model is instructed 'You are Digital Todd Genesis' in
         every prompt, but a small local model can still ignore that
-        and answer in Todd's own first-person voice instead (e.g.
-        "I am Todd, the creator of Digital Todd Genesis..."). That
-        is not a phrasing quirk -- it is Digital Todd claiming to
-        BE the person it's supposed to be a separate system about.
-        Nothing upstream currently checks for this, so it flows
-        straight to the user unless caught here.
-
-        This is a pattern-level guard, not a rewrite: on a hit, it
-        replaces the whole response with an explicit, honest
-        correction rather than trying to silently patch the wording.
+        and answer in Todd's own first-person voice instead. Scans
+        the whole response, not just the start.
         """
 
         if not output:
@@ -320,18 +224,21 @@ RESPONSE RULES:
 
         return output
 
-
-
     def generate(self, prompt):
 
         if not self.connected:
 
-            return {
-                "response":
-                    "Local model bridge is not connected.",
-                "confidence": 0.0,
-                "success": False,
-            }
+            if not self._start_server():
+
+                return {
+                    "response":
+                        "Local model server is not running "
+                        "and could not be started.",
+                    "confidence": 0.0,
+                    "success": False,
+                }
+
+            self.connected = True
 
         if not prompt or not str(prompt).strip():
 
@@ -343,66 +250,33 @@ RESPONSE RULES:
 
         try:
 
-            model_flags = (
-                ["-m", self.model_path]
-                if self.model_path
-                else ["--hf-repo", self.model_name]
+            full_prompt = (
+                self._runtime_system_prompt()
+                + "\n\n"
+                + prompt
             )
 
-            command = [
-                self.llama_cli,
+            payload = json.dumps({
+                "prompt": full_prompt,
+                "n_predict": self.max_tokens,
+            }).encode("utf-8")
 
-                *model_flags,
-
-                "--system-prompt",
-                self._runtime_system_prompt(),
-
-                "-c",
-                str(self.context_size),
-
-                "-n",
-                str(self.max_tokens),
-
-                "-t",
-                str(self.threads),
-
-                "--single-turn",
-
-                "--no-display-prompt",
-
-                "--simple-io",
-
-                "-p",
-                prompt,
-            ]
-
-            result = subprocess.run(
-                command,
-                capture_output=True,
-                text=True,
-                timeout=self.timeout,
+            request = urllib.request.Request(
+                f"{self.server_url}/completion",
+                data=payload,
+                headers={"Content-Type": "application/json"},
+                method="POST",
             )
 
-            if result.returncode != 0:
+            with urllib.request.urlopen(
+                request, timeout=self.timeout
+            ) as response:
 
-                error = (
-                    result.stderr.strip()
-                    or result.stdout.strip()
-                    or "Unknown llama.cpp error."
+                body = json.loads(
+                    response.read().decode("utf-8")
                 )
 
-                return {
-                    "response":
-                        "Local model inference failed: "
-                        + error,
-                    "confidence": 0.0,
-                    "success": False,
-                }
-
-            output = self._clean_output(
-                result.stdout,
-                prompt,
-            )
+            output = body.get("content", "").strip()
 
             if not output:
 
@@ -413,30 +287,32 @@ RESPONSE RULES:
                     "success": False,
                 }
 
+            output = self._enforce_identity_boundary(output)
+
             return {
                 "response": output,
                 "confidence": 0.8,
                 "success": True,
                 "model": self.model_name,
-                "runtime": "llama.cpp",
+                "runtime": "llama.cpp (server mode)",
                 "local": True,
             }
 
-        except subprocess.TimeoutExpired:
+        except urllib.error.URLError as e:
 
             return {
                 "response":
-                    "Local model inference timed out.",
+                    "Local model server unreachable: "
+                    + str(e),
                 "confidence": 0.0,
                 "success": False,
             }
 
-        except FileNotFoundError:
+        except TimeoutError:
 
             return {
                 "response":
-                    "llama-cli was not found. "
-                    "Install llama-cpp in Termux.",
+                    "Local model inference timed out.",
                 "confidence": 0.0,
                 "success": False,
             }
