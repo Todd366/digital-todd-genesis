@@ -700,13 +700,24 @@ class ConversationEngine:
             for entity in entities
         ]
 
-        evidence_text = [
-            str(item.get(
-                "content",
-                item
-            ))
-            for item in evidence[:10]
-        ]
+        _MAX_ITEM_CHARS = 220
+        _MAX_TOTAL_EVIDENCE_CHARS = 1200
+
+        evidence_text = []
+        total_chars = 0
+
+        for item in evidence[:10]:
+
+            content = str(item.get("content", item))
+
+            if len(content) > _MAX_ITEM_CHARS:
+                content = content[:_MAX_ITEM_CHARS].rstrip() + "..."
+
+            if total_chars + len(content) > _MAX_TOTAL_EVIDENCE_CHARS:
+                break
+
+            evidence_text.append(content)
+            total_chars += len(content)
 
 
         market = cognitive_packet.get(
