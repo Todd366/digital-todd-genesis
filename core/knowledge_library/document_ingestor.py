@@ -19,6 +19,7 @@ autonomous evolution system.
 
 import hashlib
 import json
+import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -329,6 +330,37 @@ class DocumentIngestor:
             ] += 1
 
             self._save_index()
+
+            # This was the missing piece: processed_path was
+            # created as a directory in __init__ but nothing
+            # ever moved a file into it, so incoming/ grew
+            # forever and every scan re-discovered the same
+            # already-ingested files. Move it now that it's
+            # safely recorded in the index -- content-hash
+            # dedup above means even a partial/duplicate move
+            # can't cause double-ingestion.
+            try:
+
+                destination = (
+                    self.processed_path / path.name
+                )
+
+                if destination.exists():
+
+                    destination = (
+                        self.processed_path
+                        / f"{content_hash[:8]}_{path.name}"
+                    )
+
+                shutil.move(str(path), str(destination))
+
+            except Exception:
+                # Moving the file is a bonus, not a
+                # requirement -- the document is already
+                # safely indexed above even if this fails
+                # (e.g. permissions), so don't let a move
+                # failure look like an ingestion failure.
+                pass
 
             return {
 
