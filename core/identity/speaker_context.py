@@ -35,7 +35,7 @@ class SpeakerContext:
         if self.is_todd:
             return (
                 "You are currently speaking with Todd "
-                "(Thobo Mosanako), your founder and creator. "
+                "(Thobo Atlang Mosanako), your founder and creator. "
                 "Speak to him directly and personally."
             )
 

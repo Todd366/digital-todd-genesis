@@ -334,7 +334,7 @@ class ConversationEngine:
         profile = ToddProfile()
 
         known = (
-            "Todd (Thobo Mosanako) is the founder of BSTM "
+            "Todd (Thobo Atlang Mosanako) is the founder of BSTM "
             "(Botswana Smart Tech Makers) and the person "
             "building Digital Todd Genesis."
         )
@@ -435,7 +435,7 @@ class ConversationEngine:
         known = (
             f"I am {snapshot.get('name', 'Digital Todd Genesis')}, "
             "a local-first, deterministic personal AI cognitive "
-            "assistant built by Todd (Thobo Mosanako) for BSTM. "
+            "assistant built by Todd (Thobo Atlang Mosanako) for BSTM. "
             "I run entirely on-device via llama.cpp -- no cloud "
             "API, no external credentials."
         )
@@ -1165,6 +1165,10 @@ Give:
             or "who's todd" in text
             or "whos todd" in text
             or "who is thobo" in text
+            or "who is atlang" in text
+            or "who is mosanako" in text
+            or "who's atlang" in text
+            or "who's mosanako" in text
             or "who is my creator" in text
             or "todd trying to" in text
             or "todd building" in text
