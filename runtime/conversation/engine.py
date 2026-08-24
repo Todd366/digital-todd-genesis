@@ -330,14 +330,24 @@ class ConversationEngine:
     def _answer_who_is_todd(self):
 
         from core.identity.todd_profile import ToddProfile
+        import random
 
         profile = ToddProfile()
 
-        known = (
+        known = random.choice((
             "Todd (Thobo Atlang Mosanako) is the founder of BSTM "
             "(Botswana Smart Tech Makers) and the person "
-            "building Digital Todd Genesis."
-        )
+            "building Digital Todd Genesis.",
+
+            "Thobo Atlang Mosanako -- known as Todd -- founded "
+            "BSTM (Botswana Smart Tech Makers) and is the one "
+            "building me, Digital Todd Genesis.",
+
+            "Todd, full name Thobo Atlang Mosanako, is BSTM's "
+            "founder. BSTM stands for Botswana Smart Tech Makers, "
+            "and Todd is the person actively building Digital "
+            "Todd Genesis.",
+        ))
 
         states = self.search_states("todd")
 
@@ -1180,6 +1190,30 @@ Give:
         ):
 
             return self._answer_who_is_todd()
+
+
+        # --------------------------------
+        # DICTIONARY LOOKUP (free public API,
+        # zero-LLM -- never depends on the local
+        # model, so it can't time out or garble)
+        # --------------------------------
+
+        try:
+
+            from core.knowledge.external.dictionary import (
+                is_definition_question,
+                lookup,
+            )
+
+            if is_definition_question(text):
+
+                definition = lookup(text)
+
+                if definition:
+                    return definition
+
+        except Exception:
+            pass
 
 
         # --------------------------------
