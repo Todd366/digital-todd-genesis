@@ -35,6 +35,35 @@ _GENESIS_ID_PATH = Path("data/genesis_state/genesis_id.txt")
 _INSTANCE_ID_PATH = Path("data/genesis_state/instance_id.txt")
 _STATE_PATH = Path("data/genesis_state/current_state.json")
 
+_LEGACY_IDENTITY_PATH = Path(
+    "data/identity/genesis_identity.json"
+)
+
+
+def _read_legacy_identity():
+    """
+    An older genesis-identity record predates this module by
+    weeks (data/identity/genesis_identity.json, used by
+    core/lineage/genesis_beacon.py in research_mode). This
+    module originally generated a brand-new random genesis_id
+    without checking for that existing record first. The legacy
+    file's genesis_id is the true original and takes priority.
+    """
+
+    if not _LEGACY_IDENTITY_PATH.exists():
+        return None
+
+    try:
+
+        with _LEGACY_IDENTITY_PATH.open(
+            "r", encoding="utf-8"
+        ) as f:
+
+            return json.load(f)
+
+    except Exception:
+        return None
+
 
 def _read_or_create(path: Path) -> str:
     """
@@ -57,7 +86,39 @@ def _read_or_create(path: Path) -> str:
 
 
 def get_genesis_id() -> str:
-    return _read_or_create(_GENESIS_ID_PATH)
+
+    legacy = _read_legacy_identity()
+    legacy_id = legacy.get("genesis_id") if legacy else None
+
+    if not _GENESIS_ID_PATH.exists():
+
+        if legacy_id:
+
+            _GENESIS_ID_PATH.parent.mkdir(
+                parents=True, exist_ok=True
+            )
+
+            _GENESIS_ID_PATH.write_text(
+                legacy_id, encoding="utf-8"
+            )
+
+            return legacy_id
+
+        return _read_or_create(_GENESIS_ID_PATH)
+
+    current = _GENESIS_ID_PATH.read_text(
+        encoding="utf-8"
+    ).strip()
+
+    if legacy_id and current != legacy_id:
+
+        _GENESIS_ID_PATH.write_text(
+            legacy_id, encoding="utf-8"
+        )
+
+        return legacy_id
+
+    return current
 
 
 def get_instance_id() -> str:
