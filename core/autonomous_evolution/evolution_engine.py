@@ -879,9 +879,6 @@ class AutonomousEvolutionEngine:
                     verification_records
                 ),
 
-            "verification":
-                self.verification_engine.statistics(),
-
             "library":
                 self.library.statistics(),
 
