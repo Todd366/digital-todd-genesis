@@ -99,11 +99,12 @@ def main():
 
             print()
 
+            graph_stats = loop.graph.statistics()
+
             print(
-                "KNOWLEDGE NODES:",
-                len(
-                    loop.graph.all_records()
-                )
+                "KNOWLEDGE GRAPH:",
+                sum(graph_stats.values()),
+                "(" + str(graph_stats) + ")"
             )
 
             print(
