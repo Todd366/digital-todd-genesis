@@ -26,9 +26,9 @@ class ModelBridge:
         )
 
         self.threads = 6
-        self.context_size = 1536
+        self.context_size = 768
         self.max_tokens = 80
-        self.timeout = 120
+        self.timeout = 240
 
         self.server_port = 8090
         self.server_url = (
@@ -102,6 +102,7 @@ class ModelBridge:
             "-m", self.model_path,
             "-c", str(self.context_size),
             "-t", str(self.threads),
+            "-np", "1",
             "--port", str(self.server_port),
         ]
 
@@ -224,6 +225,14 @@ RESPONSE RULES:
 
         return output
 
+    def _build_chatml_prompt(self, user_message: str) -> str:
+        system_text = self._runtime_system_prompt().strip()
+        return (
+            f"<|im_start|>system\n{system_text}<|im_end|>\n"
+            f"<|im_start|>user\n{user_message}<|im_end|>\n"
+            f"<|im_start|>assistant\n"
+        )
+
     def generate(self, prompt):
 
         if not self.connected:
@@ -250,15 +259,15 @@ RESPONSE RULES:
 
         try:
 
-            full_prompt = (
-                self._runtime_system_prompt()
-                + "\n\n"
-                + prompt
-            )
+            full_prompt = self._build_chatml_prompt(prompt)
 
             payload = json.dumps({
                 "prompt": full_prompt,
                 "n_predict": self.max_tokens,
+                "stop": [
+                    "<|im_end|>",
+                    "<|im_start|>",
+                ],
             }).encode("utf-8")
 
             request = urllib.request.Request(

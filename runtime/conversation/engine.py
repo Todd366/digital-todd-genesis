@@ -191,6 +191,22 @@ class ConversationEngine:
 
             self.history = self.history[-20:]
 
+    def _speaker_is_todd(self) -> bool:
+        return bool(
+            getattr(
+                self.model_bridge.speaker,
+                "is_todd",
+                True,
+            )
+        )
+
+    def _speaker_name(self) -> str:
+        return getattr(
+            self.model_bridge.speaker,
+            "name",
+            "Todd",
+        ) or "Todd"
+
 
     def extract_subject(
         self,
@@ -1142,8 +1158,17 @@ Give:
 
         if trading_request:
 
-            return self.trading_response(
-                message
+            if self._speaker_is_todd():
+                return self.trading_response(
+                    message
+                )
+
+            return (
+                "Live trade detail (entry, stop loss, take profit) "
+                "is reserved for Todd. I can confirm BSTM-X is "
+                "running in SIGNAL_ONLY mode -- no order execution "
+                "happens through this system regardless of who's "
+                "asking."
             )
 
         # --------------------------------
@@ -1158,10 +1183,20 @@ Give:
             "hello digital todd",
         }:
 
+            if self._speaker_is_todd():
+                return (
+                    "Hello Todd. "
+                    "I'm here. "
+                    "What would you like to explore?"
+                )
+
             return (
-                "Hello Todd. "
-                "I'm here. "
-                "What would you like to explore?"
+                f"Hello {self._speaker_name()}. "
+                "I'm Digital Todd -- built by Todd, "
+                "not by an AI company. "
+                "I don't have shared history with you "
+                "the way I do with him. "
+                "What can I help you with?"
             )
 
 
