@@ -496,6 +496,17 @@ class ConversationEngine:
                 f"capabilities over time. Most recent: {recent}."
             )
 
+        remembered = [
+            i for i in profile.recent_ideas(limit=10000)
+            if i.get("tag") == "remembered_fact"
+        ]
+        if remembered:
+            recorded_parts.append(
+                f"Todd has directly taught me {len(remembered)} "
+                "things I've kept on record, most recently: "
+                f"\"{remembered[-1].get('content', '')[:100]}\"."
+            )
+
         correction_stats = self.correction_engine.statistics()
         if correction_stats["total_corrections"] > 0:
             recorded_parts.append(
@@ -1121,6 +1132,57 @@ Give:
         )
 
         text = message.lower().strip()
+
+        # --------------------------------
+        # IDENTITY GROWTH -- LIVE WRITE PATH
+        # --------------------------------
+
+        remember_triggers = (
+            "remember that ",
+            "remember this: ",
+            "remember this -- ",
+            "note that ",
+            "please remember that ",
+        )
+
+        for trigger in remember_triggers:
+
+            if text.startswith(trigger):
+
+                if not self._speaker_is_todd():
+
+                    return (
+                        "Only Todd can teach me new things about "
+                        "myself or add to what I remember long "
+                        "term -- that keeps my self-model "
+                        "trustworthy. I can still chat with you "
+                        "normally."
+                    )
+
+                fact = message[len(trigger):].strip()
+
+                if not fact:
+
+                    return (
+                        "I didn't catch what to remember -- "
+                        "say it again after \"remember that\"."
+                    )
+
+                from core.identity.todd_profile import (
+                    ToddProfile
+                )
+
+                profile = ToddProfile()
+                profile.record_idea(fact, tag="remembered_fact")
+
+                total = len(profile.recent_ideas(limit=10000))
+
+                return (
+                    f"Noted -- that's now part of what I "
+                    f"actually remember, not just something "
+                    f"logged in passing. I have {total} "
+                    f"remembered items on record now."
+                )
 
         # --------------------------------
         # LIVE GOLD TRADING REQUESTS
