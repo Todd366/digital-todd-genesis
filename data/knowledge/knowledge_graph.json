@@ -94,7 +94,7 @@
       "object": "prediction:baf3ba0d9ac3516509d19ba3",
       "confidence": 0.75,
       "source": "research_cycle",
-      "timestamp": "2026-07-30T10:38:42.363458+00:00"
+      "timestamp": "2026-08-29T02:12:53.275746+00:00"
     },
     {
       "subject": "Autonomous learning",
@@ -102,7 +102,7 @@
       "object": "uncertainty:afe6a7ec06147e94251812d3",
       "confidence": 0.5,
       "source": "research_cycle",
-      "timestamp": "2026-07-30T10:38:42.375110+00:00"
+      "timestamp": "2026-08-29T02:12:53.295391+00:00"
     },
     {
       "subject": "Autonomous learning",
@@ -110,7 +110,7 @@
       "object": "curiosity_question:55a758e83eaefd9613cf232f",
       "confidence": 0.5,
       "source": "research_cycle",
-      "timestamp": "2026-07-30T10:38:42.383448+00:00"
+      "timestamp": "2026-08-29T02:12:53.312802+00:00"
     },
     {
       "subject": "TEST: semantic memory cross-cycle reuse",
@@ -191,6 +191,38 @@
       "confidence": 1.0,
       "source": "research_cycle",
       "timestamp": "2026-07-30T10:38:42.354547+00:00"
+    },
+    {
+      "subject": "observation:3ce2c295bfbbe96a43fe10ca",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-08-28T05:23:04.849961+00:00"
+    },
+    {
+      "subject": "observation:3f4244f892b7edebd3be90f3",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-08-28T10:37:02.078249+00:00"
+    },
+    {
+      "subject": "observation:b011dd11b1b506e1ee74a2a2",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-08-28T10:39:36.554991+00:00"
+    },
+    {
+      "subject": "observation:ddbce4c4ecd40d42a64be33a",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-08-29T02:12:53.258064+00:00"
     }
   ],
   "facts": [
@@ -969,6 +1001,102 @@
       "confidence": 1.0,
       "source": "identity",
       "timestamp": "2026-08-10T00:18:21.427068+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 516 discoverable files.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T05:23:04.794656+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 516 discoverable files.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T05:23:04.809986+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 516 discoverable files.",
+      "predicate": "file_count",
+      "value": 516,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T05:23:04.826004+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 517 discoverable files.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:37:02.009989+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 517 discoverable files.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:37:02.028089+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 517 discoverable files.",
+      "predicate": "file_count",
+      "value": 517,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:37:02.046431+00:00"
+    },
+    {
+      "subject": "Exactly. And the key is that “information” is not one homogeneous thing. If we're building this as a serious model, we need to classify information by how it is generated, represented, carried, received, and transformed.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:39:36.472576+00:00"
+    },
+    {
+      "subject": "Exactly. And the key is that “information” is not one homogeneous thing. If we're building this as a serious model, we need to classify information by how it is generated, represented, carried, received, and transformed.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:39:36.495283+00:00"
+    },
+    {
+      "subject": "Exactly. And the key is that “information” is not one homogeneous thing. If we're building this as a serious model, we need to classify information by how it is generated, represented, carried, received, and transformed.",
+      "predicate": "file_count",
+      "value": 518,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:39:36.519158+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 519 discoverable files.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-29T02:12:53.194587+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 519 discoverable files.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-29T02:12:53.213533+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 519 discoverable files.",
+      "predicate": "file_count",
+      "value": 519,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-29T02:12:53.231534+00:00"
     }
   ],
   "contradictions": [

@@ -1,0 +1,29 @@
+{
+  "active_capabilities": [
+    "perception",
+    "memory",
+    "reasoning",
+    "reflection",
+    "learning",
+    "self_monitoring",
+    "uncertainty_detection"
+  ],
+  "active_goals": [],
+  "created_at": "2026-09-02T12:25:14.491435+00:00",
+  "epistemic_state": {
+    "confidence": 0.95,
+    "uncertainty": 0.05
+  },
+  "genesis_id": "481db97f-1c87-43e3-9f00-948d735ff897",
+  "instance_id": "25330c00-7795-4f14-8efa-f2da9b573265",
+  "known_facts": [],
+  "learning_events": [],
+  "previous_state_id": "353d92d9-1aee-4655-b3e9-ef94de34a4e5",
+  "state_fingerprint": "0de74b6046f26f4128904c5b7f09bc2856e3ebde7a1dcf03e94283434c626ff4",
+  "state_id": "0ed3d296-bc9b-4d13-b828-d70d2f42a516",
+  "uncertainties": [
+    "no_foundation_model",
+    "limited_semantic_reasoning",
+    "limited_world_knowledge"
+  ]
+}

@@ -4,25 +4,32 @@
   "active_goal": null,
   "working_memory": [
     {
-      "cycle_id": "75d97c73-c679-4a32-bea9-f25ed7ea534c",
-      "input": "what does that mean?",
-      "attention": "what does that mean?",
-      "entities": [],
-      "concepts": [
-        "does",
-        "mean"
+      "cycle_id": "f3dce38c-73ee-412d-a440-3f423416206b",
+      "input": "hi am Todd",
+      "attention": "hi am Todd",
+      "entities": [
+        {
+          "id": "35828502-9eeb-4a70-8d8c-d0d3ff166ae4",
+          "name": "Todd",
+          "normalized_name": "todd",
+          "type": "PERSON",
+          "description": null,
+          "confidence": 0.95,
+          "source": "explicit_user_statement",
+          "observations": 2,
+          "first_seen": "2026-07-28T19:27:35.013284+00:00",
+          "last_seen": "2026-07-28T19:31:04.487113+00:00"
+        }
       ],
-      "memories": 71,
+      "concepts": [
+        "todd"
+      ],
+      "memories": 68,
       "evidence": [
         {
           "source": "episodic_memory",
-          "content": "hello what what to know who is digital todd  human todd is asking that question",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "hello what what to know who is digital todd  human todd is asking that question",
-          "confidence": 0.95
+          "content": "My name is Todd and I am building Digital Todd Genesis.",
+          "confidence": 0.5
         },
         {
           "source": "episodic_memory",
@@ -31,62 +38,17 @@
         },
         {
           "source": "episodic_memory",
-          "content": "What do you know about Digital Todd?",
-          "confidence": 0.57
+          "content": "My name is Todd and I am building Digital Todd Genesis.",
+          "confidence": 0.5
+        },
+        {
+          "source": "episodic_memory",
+          "content": "My name is Todd and I am building Digital Todd Genesis.",
+          "confidence": 0.95
         },
         {
           "source": "episodic_memory",
           "content": "What do you know about Digital Todd Genesis?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "oohh ok so what else?",
-          "confidence": 0.74
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What else?",
-          "confidence": 0.91
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What else?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What else?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What else?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What else?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What else?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What else?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What else can you tell me about Todd?",
           "confidence": 0.95
         },
         {
@@ -96,102 +58,47 @@
         },
         {
           "source": "episodic_memory",
-          "content": "What else can you tell me about Todd?",
+          "content": "who is digital todd",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "Why is that true about nice?",
+          "content": "todd",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
+          "content": "wow todd is suprised",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what thats a lie",
+          "content": "hi am todd",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what do you know about Digital Todd?",
+          "content": "who is digital todd",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what is todd's history?",
+          "content": "todd is Thobo Atlang Mosanako",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what do u know about us?",
+          "content": "who is digital todd",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what do u like about us",
+          "content": "todd is Thobo Atlang Mosanako",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what you think about gold?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "what do you know about toddwho are you?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "what do you know about Todd?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "Hello Digital Todd. I am Todd, and I want to understand who you are and what your current purpose is.",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "Can you explain what you are and whether you are running locally?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "Can you explain what you are and whether you are running locally?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "Can you explain what you are and whether you are running locally?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What are the entry, stop loss and targets?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What is your confidence level and why?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "What is your confidence level and why?",
+          "content": "Todd is Thobo Atlang Mosanako",
           "confidence": 0.95
         },
         {
@@ -206,17 +113,27 @@
         },
         {
           "source": "episodic_memory",
-          "content": "ey buddy whats the time right now and what do u think about us",
+          "content": "hello todd how u doing hows ur current emosions?",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "ey buddy whats the time right now and what do u think about us",
+          "content": "hello todd how u doing hows ur current emosions?",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what do u like",
+          "content": "todd is amazing",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "todd is amazing",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "your name is todd",
           "confidence": 0.95
         },
         {
@@ -241,12 +158,47 @@
         },
         {
           "source": "episodic_memory",
-          "content": "what about FVG?",
+          "content": "ok good night todd the human todd is going to sleep night buddy",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what about FVG?",
+          "content": "ok good night todd the human todd is going to sleep night buddy",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Todd is fun in person",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hello what what to know who is digital todd  human todd is asking that question",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hello what what to know who is digital todd  human todd is asking that question",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "is the digital todd awere between human todd and digital todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "is the digital todd awere between human todd and digital todd?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok buddy tell me about digital todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok buddy tell me about digital todd",
           "confidence": 0.95
         },
         {
@@ -261,12 +213,42 @@
         },
         {
           "source": "episodic_memory",
-          "content": "what do you do for a leaving?",
+          "content": "ok Human todd want to understand the suggestions of digital Todd about itself",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "what do you do for a leaving?",
+          "content": "ok Human todd want to understand the suggestions of digital Todd about itself",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok the another name for human todd is Guru",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok the another name for human todd is Guru",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "todd has a task for digital todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "todd has a task for digital todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hello buddy human todd whats to know about quantum science",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hello buddy human todd whats to know about quantum science",
           "confidence": 0.95
         },
         {
@@ -291,32 +273,12 @@
         },
         {
           "source": "episodic_memory",
-          "content": "who are you and what do you want?",
+          "content": "who is todd",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "who are you and what do you want?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "what is your perpose",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "what is your perpose",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "what do u like about Todd?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "what is bstm?",
+          "content": "who is todd",
           "confidence": 0.95
         },
         {
@@ -331,12 +293,7 @@
         },
         {
           "source": "episodic_memory",
-          "content": "what is digital Todd?",
-          "confidence": 0.95
-        },
-        {
-          "source": "episodic_memory",
-          "content": "ok write a short story about what u know",
+          "content": "human todd loves digital Todd",
           "confidence": 0.95
         },
         {
@@ -346,49 +303,239 @@
         },
         {
           "source": "episodic_memory",
-          "content": "what do u like about todd?",
+          "content": "is Digital todd alive?",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "hi what do u what?",
+          "content": "is Digital Todd alive?",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "hi buddy what do you like?",
+          "content": "ok i hear you buddy and Is Digital Todd alive?",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "hi buddy what do you do for a living?",
+          "content": "hi am Todd",
           "confidence": 0.95
         },
         {
           "source": "episodic_memory",
-          "content": "Hi what do u want?",
+          "content": "hi who is Digital Todd",
           "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi todd How are you?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "Todd loves you",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "i mean Human Todd loves digital Todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi buddy human todd is a system's thinker",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi am todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi buddy am todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi am todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "hi am todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "identity",
+            "object": "Todd",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017193+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "building",
+            "object": "Digital Todd Genesis",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017839+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "is",
+            "value": "the creator of Digital Todd Genesis",
+            "confidence": 0.95,
+            "source": "explicit_user_statement",
+            "timestamp": "2026-07-28T19:27:35.018457+00:00"
+          },
+          "confidence": 0.95
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "is",
+            "value": "the creator of Digital Todd Genesis",
+            "confidence": 0.95,
+            "source": "explicit_user_statement",
+            "timestamp": "2026-07-28T19:31:04.489838+00:00"
+          },
+          "confidence": 0.95
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "founder_of",
+            "value": "BSTM",
+            "confidence": 1.0,
+            "source": "identity",
+            "timestamp": "2026-08-10T00:18:21.414545+00:00"
+          },
+          "confidence": 1.0
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "built",
+            "value": "Digital Todd Genesis",
+            "confidence": 1.0,
+            "source": "identity",
+            "timestamp": "2026-08-10T00:18:21.420959+00:00"
+          },
+          "confidence": 1.0
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "identity",
+            "object": "Todd",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017193+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "relation": "building",
+            "object": "Digital Todd Genesis",
+            "confidence": 0.85,
+            "source": "user_input",
+            "timestamp": "2026-07-28T19:27:35.017839+00:00"
+          },
+          "confidence": 0.85
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "is",
+            "value": "the creator of Digital Todd Genesis",
+            "confidence": 0.95,
+            "source": "explicit_user_statement",
+            "timestamp": "2026-07-28T19:27:35.018457+00:00"
+          },
+          "confidence": 0.95
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "is",
+            "value": "the creator of Digital Todd Genesis",
+            "confidence": 0.95,
+            "source": "explicit_user_statement",
+            "timestamp": "2026-07-28T19:31:04.489838+00:00"
+          },
+          "confidence": 0.95
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "founder_of",
+            "value": "BSTM",
+            "confidence": 1.0,
+            "source": "identity",
+            "timestamp": "2026-08-10T00:18:21.414545+00:00"
+          },
+          "confidence": 1.0
+        },
+        {
+          "source": "knowledge_graph",
+          "content": {
+            "subject": "Todd",
+            "predicate": "built",
+            "value": "Digital Todd Genesis",
+            "confidence": 1.0,
+            "source": "identity",
+            "timestamp": "2026-08-10T00:18:21.420959+00:00"
+          },
+          "confidence": 1.0
         }
       ],
-      "hypotheses": [],
+      "hypotheses": [
+        "Todd is relevant to the current query."
+      ],
       "internal_questions": [],
       "confidence": 0.95,
       "uncertainty": 0.05,
       "contradictions": [],
       "reflection": {
-        "self_observation": "I am processing a question.",
-        "evidence_available": 71,
+        "self_observation": "I am processing a identity_statement.",
+        "evidence_available": 80,
         "confidence": 0.95,
         "uncertainty": 0.05,
         "known": true,
         "needs_more_information": false,
         "internal_questions": [],
-        "hypotheses": []
+        "hypotheses": [
+          "Todd is relevant to the current query."
+        ]
       }
     }
   ],
   "uncertainties": [
     0.05
   ],
-  "hypotheses": []
+  "hypotheses": [
+    "Todd is relevant to the current query."
+  ]
 }
