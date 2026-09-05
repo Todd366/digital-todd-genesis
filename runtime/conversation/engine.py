@@ -191,6 +191,31 @@ class ConversationEngine:
 
             self.history = self.history[-20:]
 
+    def _log_empty_generation(
+        self, message, prompt, raw_text
+    ):
+        import json
+        from pathlib import Path
+        from datetime import datetime, timezone
+
+        log_path = Path('logs/empty_generation_debug.jsonl')
+        log_path.parent.mkdir(parents=True, exist_ok=True)
+
+        entry = {
+            'timestamp': datetime.now(
+                timezone.utc
+            ).isoformat(),
+            'message': message,
+            'raw_model_output': raw_text,
+            'prompt_char_length': len(prompt),
+        }
+
+        try:
+            with open(log_path, 'a') as f:
+                f.write(json.dumps(entry) + chr(10))
+        except Exception:
+            pass
+
     def _speaker_is_todd(self) -> bool:
         return bool(
             getattr(
@@ -737,8 +762,8 @@ class ConversationEngine:
             for entity in entities
         ]
 
-        _MAX_ITEM_CHARS = 220
-        _MAX_TOTAL_EVIDENCE_CHARS = 1200
+        _MAX_ITEM_CHARS = 150
+        _MAX_TOTAL_EVIDENCE_CHARS = 700
 
         evidence_text = []
         total_chars = 0
@@ -762,39 +787,20 @@ class ConversationEngine:
             {}
         )
 
-        packet_text = f"""
-
-DIGITAL TODD INTERNAL COGNITIVE STATE
-
-You already analysed this request internally.
-
-Market:
-Symbol: {market.get("symbol")}
-Signal: {market.get("signal")}
-Bias: {market.get("bias")}
-Confidence: {market.get("confidence")}%
-Current price: {market.get("price")}
-
-Reasoning confidence:
-{cognitive_packet.get("reasoning", {}).get("confidence")}
-
-Required response:
-Explain the analysis using the internal intelligence above.
-
-Important:
-The internal modules have already completed analysis.
-The user does not need to provide additional market data.
-Never say information is missing if the cognitive state contains analysis.
-Do not contradict the market_summary.
-Answer as Digital Todd Genesis presenting its own analysis.
-
-Give:
-1. Current market condition.
-2. Signal and confidence.
-3. Reasoning behind the signal.
-4. Risk considerations.
-
-"""
+        packet_text = (
+            "\n\nINTERNAL COGNITIVE STATE (already analysed -- "
+            "don't ask the user for more market data or say info "
+            "is missing):\n"
+            f"Symbol {market.get('symbol')}, signal "
+            f"{market.get('signal')}, bias {market.get('bias')}, "
+            f"confidence {market.get('confidence')}%, price "
+            f"{market.get('price')}. Reasoning confidence: "
+            f"{cognitive_packet.get('reasoning', {}).get('confidence')}.\n"
+            "Answer as Digital Todd Genesis: state the market "
+            "condition, the signal and confidence, the reasoning "
+            "behind it, and risk considerations. Don't contradict "
+            "the numbers above.\n\n"
+        )
 
 
         return (
@@ -901,6 +907,10 @@ Give:
         response = model_result
 
         if not response:
+
+            self._log_empty_generation(
+                message, model_prompt, model_response_text
+            )
 
             response = (
                 self.response_synthesizer
@@ -1382,7 +1392,6 @@ Give:
         if (
             "what do you know" in text
             or "what do you remember" in text
-            or "tell me about" in text
         ):
 
             states = self.search_states(

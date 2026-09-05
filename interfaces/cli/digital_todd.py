@@ -1,4 +1,13 @@
 import argparse
+import re
+
+_CONTROL_CHAR_RE = re.compile(
+    r'\x1b\[[0-9;]*[A-Za-z]|[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]'
+)
+
+
+def _sanitize_input(text):
+    return _CONTROL_CHAR_RE.sub('', text).strip()
 
 from runtime.conversation.engine import (
     ConversationEngine
@@ -68,9 +77,11 @@ def main():
 
         try:
 
-            message = input(
-                "TODD: "
-            ).strip()
+            message = _sanitize_input(
+                input(
+                    "TODD: "
+                ).strip()
+            )
 
         except (
             KeyboardInterrupt,

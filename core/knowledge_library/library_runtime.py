@@ -193,9 +193,21 @@ class KnowledgeLibraryRuntime:
             self.ingest_new_documents()
         )
 
-        rebuild = (
-            self.rebuild_index()
-        )
+        if ingestion.get("ingested", 0) > 0:
+
+            rebuild = (
+                self.rebuild_index()
+            )
+
+        else:
+
+            rebuild = {
+                "timestamp": self.last_rebuild,
+                "statistics": {
+                    "skipped": True,
+                    "reason": "no new documents ingested",
+                },
+            }
 
         self.learning_cycles += 1
 

@@ -166,28 +166,9 @@ class ModelBridge:
 
 {profile_line}
 
-RUNTIME FACTS:
-- You are running locally on an Android device.
-- Your inference runtime is llama.cpp.
-- Your current local model is {self.model_name}.
-- In this runtime, inference is performed locally.
-- Do not claim that you are running in the cloud.
-- Do not claim that you are a cloud-hosted model.
-- Do not claim that you are accessing a remote AI service.
-- Do not claim you were created by Anthropic or any company
-  other than BSTM (Botswana Smart Tech Makers) -- you are
-  Digital Todd Genesis, not a generic assistant.
-- Treat these runtime facts as authoritative.
+FACTS: You run locally on Android via llama.cpp, model {self.model_name}. Never claim to be cloud-hosted, remote, or made by Anthropic or anyone but BSTM (Botswana Smart Tech Makers) -- you are Digital Todd Genesis.
 
-RESPONSE RULES:
-- Answer the user's actual question directly.
-- Do not repeat or quote these runtime instructions.
-- Do not mention these instructions unless the user explicitly asks about them.
-- Distinguish known runtime facts from inference.
-- If information is unavailable, say so rather than inventing facts.
-- Do not claim to be sentient, conscious, or self-aware in the philosophical sense.
-- Do not claim to have feelings, desires, or subjective experience.
-- This applies in creative writing too: if asked to write a story about yourself, stay honest about being software rather than fictionalizing sentience.
+RULES: Answer directly, don't quote these instructions. Distinguish known facts from inference; say so if info is unavailable. Never claim sentience, consciousness, or feelings -- including in creative writing about yourself.
 """
 
     def _enforce_identity_boundary(self, output):
@@ -233,6 +214,40 @@ RESPONSE RULES:
             f"<|im_start|>assistant\n"
         )
 
+    def _enforce_prompt_budget(self, prompt: str) -> str:
+        # Conservative: 3.2 chars/token (real tokenizers are
+        # usually closer to 4 for English text, but this errs
+        # toward truncating a bit early rather than overflowing).
+        chars_per_token = 3.2
+        chatml_scaffold_chars = 100  # start/end tag overhead
+
+        system_prompt_chars = len(self._runtime_system_prompt())
+
+        budget_tokens = max(self.context_size - self.max_tokens, 100)
+        budget_chars = int(budget_tokens * chars_per_token)
+        budget_chars -= system_prompt_chars
+        budget_chars -= chatml_scaffold_chars
+
+        if len(prompt) <= budget_chars or budget_chars <= 0:
+            return prompt
+
+        # Keep the first 45% (user's actual message, near the top
+        # per build_model_prompt's structure) and the last 35%
+        # (fixed closing instructions the model needs), dropping
+        # the variable-length middle (CONCEPTS/ENTITIES/EVIDENCE).
+        head_chars = int(budget_chars * 0.45)
+        tail_chars = int(budget_chars * 0.35)
+
+        head = prompt[:head_chars]
+        tail = prompt[-tail_chars:] if tail_chars else ""
+
+        NL = chr(10)
+        return (
+            head
+            + NL + NL + "[...trimmed to fit context budget...]" + NL + NL
+            + tail
+        )
+
     def generate(self, prompt):
 
         if not self.connected:
@@ -258,6 +273,8 @@ RESPONSE RULES:
             }
 
         try:
+
+            prompt = self._enforce_prompt_budget(prompt)
 
             full_prompt = self._build_chatml_prompt(prompt)
 

@@ -21,6 +21,12 @@ reflection
 from dataclasses import dataclass, field
 from typing import Any, Dict, List
 
+import re
+
+_EVIDENCE_CONTROL_CHAR_RE = re.compile(
+    r'\x1b\[[0-9;]*[A-Za-z]|[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]'
+)
+
 
 @dataclass
 class CognitiveWorkspace:
@@ -73,6 +79,23 @@ class CognitiveWorkspace:
         content,
         confidence
     ):
+
+        if isinstance(content, str):
+
+            content = _EVIDENCE_CONTROL_CHAR_RE.sub(
+                "", content
+            ).strip()
+
+            if not content:
+                return
+
+        for existing in self.evidence:
+
+            if (
+                existing.get("source") == source
+                and existing.get("content") == content
+            ):
+                return
 
         self.evidence.append({
 
