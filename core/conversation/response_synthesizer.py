@@ -165,14 +165,13 @@ class ResponseSynthesizer:
             {}
         )
 
-        model_result = model_bridge.get(
+        model_response = model_bridge.get(
             "result",
-            {}
+            ""
         )
 
-        model_response = model_result.get(
-            "response"
-        )
+        if not isinstance(model_response, str):
+            model_response = ""
 
         if (
             model_bridge.get("invoked")

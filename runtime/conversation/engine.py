@@ -216,6 +216,28 @@ class ConversationEngine:
         except Exception:
             pass
 
+    def _is_echo(self, response, message):
+        if not response or not message:
+            return False
+
+        def normalize(t):
+            return " ".join(t.lower().split())
+
+        r = normalize(response)
+        m = normalize(message)
+
+        if r == m:
+            return True
+
+        # near-exact: response is just the message plus a
+        # few extra characters (punctuation, a trailing word)
+        if m and (r.startswith(m) or r.endswith(m)):
+            extra = len(r) - len(m)
+            if extra <= 5:
+                return True
+
+        return False
+
     def _speaker_is_todd(self) -> bool:
         return bool(
             getattr(
@@ -483,12 +505,17 @@ class ConversationEngine:
         snapshot = load_identity_snapshot()
         profile = ToddProfile()
 
+        from core.identity.core_judgment import (
+            WHY_DIGITAL_TODD_EXISTS
+        )
+
         known = (
             f"I am {snapshot.get('name', 'Digital Todd Genesis')}, "
             "a local-first, deterministic personal AI cognitive "
             "assistant built by Todd (Thobo Atlang Mosanako) for BSTM. "
             "I run entirely on-device via llama.cpp -- no cloud "
-            "API, no external credentials."
+            "API, no external credentials. "
+            + WHY_DIGITAL_TODD_EXISTS
         )
 
         version = snapshot.get("version")
@@ -894,6 +921,9 @@ class ConversationEngine:
             )
         )
 
+        if self._is_echo(model_result, message):
+            model_result = ""
+
         trace["model_bridge"] = {
             "connected": self.model_bridge.connected,
             "model_name": self.model_bridge.model_name,
@@ -1273,6 +1303,41 @@ class ConversationEngine:
 
 
         # --------------------------------
+        # REAL LESSONS -- ADVICE / WISDOM QUESTIONS
+        # --------------------------------
+
+        wisdom_triggers = (
+            "what have you learned",
+            "what matters most",
+            "what's the biggest lesson",
+            "whats the biggest lesson",
+            "give me some advice",
+            "give me advice",
+            "what should i know",
+            "what is the most important lesson",
+        )
+
+        if any(t in text for t in wisdom_triggers):
+
+            from core.identity.core_judgment import (
+                get_lesson
+            )
+
+            picked = get_lesson()
+
+            return (
+                f"{picked['lesson']}"
+                + chr(10) + chr(10)
+                + f"{picked['context']}"
+                + chr(10) + chr(10)
+                + "That's Todd's lived experience, not "
+                "something I've lived myself -- but it's real, "
+                "and it's part of why BSTM is built the way "
+                "it is."
+            )
+
+
+        # --------------------------------
         # IDENTITY QUESTIONS ABOUT TODD
         # --------------------------------
 
@@ -1463,10 +1528,6 @@ class ConversationEngine:
 
         if text.startswith("why"):
 
-            memories = self.search_memory(
-                message
-            )
-
             states = self.search_states(
                 message
             )
@@ -1488,20 +1549,9 @@ class ConversationEngine:
                     f"with high confidence."
                 )
 
-
-            if memories:
-
-                return (
-                    "I found related memories, "
-                    "but I do not yet have enough "
-                    "reasoning capability to establish "
-                    "a reliable causal explanation.\n\n"
-                    "Relevant memory:\n"
-                    + "\n".join(
-                        f"- {e.content}"
-                        for e in memories[:3]
-                    )
-                )
+            # No matching reasoning state -- fall through to the
+            # real cognitive_response() / model + RAG path below,
+            # same as "tell me about" does after patch 019.
 
 
         # --------------------------------
