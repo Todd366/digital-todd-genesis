@@ -231,6 +231,14 @@
       "confidence": 0.85,
       "source": "user_input",
       "timestamp": "2026-09-06T19:39:11.532192+00:00"
+    },
+    {
+      "subject": "Digital Todd",
+      "relation": "intended_capability",
+      "object": "cognitive system",
+      "confidence": 0.85,
+      "source": "user_input",
+      "timestamp": "2026-09-08T17:51:55.782945+00:00"
     }
   ],
   "facts": [

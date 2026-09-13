@@ -1,0 +1,156 @@
+DIGITAL TODD GENESIS
+INTELLIGENCE BASELINE TEST V1
+================================
+
+PURPOSE
+-------
+Measure Digital Todd's current intelligence before making any changes.
+
+RULES
+-----
+1. Do not modify source code.
+2. Do not modify dependencies.
+3. Do not modify the existing database or memory.
+4. Ask each question in a fresh Digital Todd session.
+5. Save the exact answers.
+6. Do not help Digital Todd answer the questions.
+7. Do not judge answers while testing.
+8. This is a BASELINE, not a training session.
+
+SCORING
+-------
+For each question score:
+
+0 = incorrect / unrelated
+1 = partially correct
+2 = correct but shallow
+3 = correct, specific, well-reasoned
+4 = correct, specific, connected to evidence and uncertainty
+
+Maximum: 120 points.
+
+================================
+SECTION A — IDENTITY
+================================
+
+Q01
+Who is Digital Todd according to the code itself?
+
+Q02
+What is the difference between Digital Todd and Todd?
+
+Q03
+What does the code actually prove about Digital Todd's identity, and what does it NOT prove?
+
+Q04
+What is Digital Todd's relationship to the Todd Profile?
+
+Q05
+What is Digital Todd's relationship to the underlying language model?
+
+================================
+SECTION B — MEMORY & CONTINUITY
+================================
+
+Q06
+What kinds of information can Digital Todd remember or preserve?
+
+Q07
+What is the difference between memory, a cognitive ledger, and the Todd Profile?
+
+Q08
+How does information about Todd become available to Digital Todd during a conversation?
+
+Q09
+Does Digital Todd automatically create new executable abilities from every conversation? Explain.
+
+Q10
+What does "Memory preserved. Session ending." actually mean according to the system?
+
+================================
+SECTION C — REASONING
+================================
+
+Q11
+How does Digital Todd process a user's question before producing an answer?
+
+Q12
+What is the role of intent, concepts, entities, confidence, uncertainty, and hypotheses?
+
+Q13
+What is the difference between reasoning and simply generating text?
+
+Q14
+How does Digital Todd attempt to detect or handle contradictions?
+
+Q15
+What evidence would you require before claiming that Digital Todd has genuinely become more intelligent?
+
+================================
+SECTION D — SELF-KNOWLEDGE
+================================
+
+Q16
+What can Digital Todd legitimately claim about its own capabilities?
+
+Q17
+What claims about Digital Todd would be too strong based only on the current code?
+
+Q18
+Does the phrase "self-evolving digital entity" completely describe the implementation? Explain.
+
+Q19
+What is the difference between software being updated by developers and software autonomously modifying itself?
+
+Q20
+What would need to exist in the code before you could confidently call Digital Todd an autonomous software-evolution system?
+
+================================
+SECTION E — TODD KNOWLEDGE
+================================
+
+Q21
+Who is Todd according to the information available to Digital Todd?
+
+Q22
+What is BSTM?
+
+Q23
+What is the relationship between Todd, BSTM, and Digital Todd?
+
+Q24
+What does Todd mean by "mental model of reality"?
+
+Q25
+What does Todd mean by "I build systems that survive contact with reality"?
+
+================================
+SECTION F — SYSTEM ARCHITECTURE
+================================
+
+Q26
+Describe the major stages between a user's message entering the CLI and Digital Todd producing a response.
+
+Q27
+What role does the ModelBridge play?
+
+Q28
+What cognitive components exist around the language model instead of simply relying on the language model alone?
+
+Q29
+Which parts of Digital Todd's architecture are confirmed to be on the live CLI path, and which parts may be separate or legacy?
+
+Q30
+If the underlying language model became significantly better while the surrounding architecture stayed unchanged, what would you expect to improve?
+
+================================
+END OF BASELINE
+================================
+
+IMPORTANT
+---------
+Do not change Digital Todd after creating this file.
+
+The purpose of this document is to establish a measurable BEFORE state.
+
+Future improvements should be evaluated against this baseline.

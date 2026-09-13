@@ -191,6 +191,14 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
             "i'm todd.",
             "as todd,",
             "my name is todd",
+            "i am the founder",
+            "i'm the founder",
+            "i am the creator of bstm",
+            "i'm the creator of bstm",
+            "i founded bstm",
+            "i created bstm",
+            "i built bstm",
+            "founder and creator of this platform",
         ]
 
         for pattern in _IDENTITY_VIOLATION_PATTERNS:

@@ -191,6 +191,36 @@ class ConversationEngine:
 
             self.history = self.history[-20:]
 
+    def remember_turn(self, user_message, assistant_response):
+        if not hasattr(self, 'conversation_turns'):
+            self.conversation_turns = []
+
+        self.conversation_turns.append({
+            'user': user_message,
+            'assistant': assistant_response,
+        })
+
+        if len(self.conversation_turns) > 6:
+            self.conversation_turns = self.conversation_turns[-6:]
+
+    def recent_conversation_text(self, limit=3):
+        if not hasattr(self, 'conversation_turns'):
+            return ''
+
+        turns = self.conversation_turns[-limit:]
+        if not turns:
+            return ''
+
+        lines = []
+        for t in turns:
+            u = (t.get('user') or '')[:120]
+            a = (t.get('assistant') or '')[:150]
+            lines.append(f"Todd: {u}")
+            if a:
+                lines.append(f"You: {a}")
+
+        return chr(10).join(lines)
+
     def _log_empty_generation(
         self, message, prompt, raw_text
     ):
@@ -830,22 +860,36 @@ class ConversationEngine:
         )
 
 
+        recent_conv = self.recent_conversation_text(limit=3)
+        recent_conv_block = (
+            f"{recent_conv}{chr(10)}{chr(10)}"
+            if recent_conv else ""
+        )
+
+        background_lines = [e for e in evidence_text if e]
+        background_block = ""
+        if background_lines:
+            bullets = chr(10).join(
+                f"- {b}" for b in background_lines[:5]
+            )
+            background_block = (
+                "Some background that might be relevant "
+                "(use it only if it actually helps -- don't "
+                "just repeat it back):"
+                + chr(10) + bullets + chr(10) + chr(10)
+            )
+
         return (
             (packet_text if intent == "trading_intelligence" else "") +
-            "You are Digital Todd Genesis.\n\n"
-            "Process the user's message using the "
-            "available cognitive trace.\n\n"
-            f"USER MESSAGE:\n{message}\n\n"
-            f"INTENT:\n{intent}\n\n"
-            f"CONCEPTS:\n{concepts}\n\n"
-            f"ENTITIES:\n{entity_names}\n\n"
-            f"EVIDENCE:\n{evidence_text}\n\n"
-            f"COGNITIVE CONFIDENCE:\n{confidence}\n\n"
-            f"COGNITIVE UNCERTAINTY:\n{uncertainty}\n\n"
-            "Use the evidence provided. "
-            "Do not invent unsupported facts. "
-            "Distinguish known information from inference. "
-            "If evidence is insufficient, state that clearly."
+            "You're Digital Todd, having a real conversation "
+            "with Todd. Talk like a thoughtful person would -- "
+            "direct, warm, no meta-commentary about processing "
+            "messages or detecting intent. Just answer."
+            + chr(10) + chr(10)
+            + recent_conv_block
+            + background_block
+            + f"Todd: {message}"
+            + chr(10) + "You:"
         )
 
 
@@ -965,10 +1009,12 @@ class ConversationEngine:
             .format(response)
         )
 
-        return formatted.get(
+        final_response = formatted.get(
             "message",
             response
         )
+
+        return final_response
 
 
         workspace = trace.get(
@@ -1163,6 +1209,17 @@ class ConversationEngine:
 
 
     def answer(
+        self,
+        message: str
+    ):
+
+        response = self._answer_impl(message)
+
+        self.remember_turn(message, response)
+
+        return response
+
+    def _answer_impl(
         self,
         message: str
     ):

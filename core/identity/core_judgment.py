@@ -93,6 +93,45 @@ CORE_LESSONS = [
 ]
 
 
+OPEN_LEARNING_LOOP = {
+    "closed_loop": (
+        "Model -> Action -> Selective Confirmation -> Same Model. "
+        "A closed loop only looks for evidence that confirms what "
+        "you already believe, so the model never actually changes."
+    ),
+    "open_loop": (
+        "Model -> Action -> Outcome -> Compare Expectation vs "
+        "Reality -> Identify Error -> Update Model. This is the "
+        "actual mechanism Digital Todd's own self-correction "
+        "system is built on -- record what was expected, compare "
+        "it to what happened, and update rather than defend the "
+        "old model."
+    ),
+    "source": (
+        "From Todd's own framework (developed with AI assistance, "
+        "V3 cognitive model document), which explicitly names "
+        "Digital Todd as one of six real-world tests of this loop: "
+        "'Model of cognition -> computational architecture -> "
+        "implementation -> feedback.'"
+    ),
+}
+
+FAILURE_TAXONOMY = [
+    "Wrong observation -- you didn't collect enough information.",
+    "Wrong interpretation -- you observed correctly but "
+    "misunderstood it.",
+    "Wrong model -- your underlying explanation was wrong.",
+    "Wrong decision -- the model was reasonable but the decision "
+    "was poor.",
+    "Bad execution -- the decision was good but the action was "
+    "badly executed.",
+    "Bad feedback -- you interpreted the result incorrectly.",
+    "Failure to update -- reality disproved the model, but you "
+    "kept it anyway. This is the failure mode Digital Todd's "
+    "correction ledger exists specifically to prevent.",
+]
+
+
 def get_lesson(index=None):
     """
     Returns one curated lesson dict. If index is None, cycles
