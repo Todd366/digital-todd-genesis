@@ -1,85 +1,11 @@
 {
-  "learning_cycles": 1754,
+  "learning_cycles": 1763,
   "successful_predictions": 0,
   "failed_predictions": 0,
-  "concept_updates": 3960,
-  "question_updates": 1888,
+  "concept_updates": 3975,
+  "question_updates": 1889,
   "correction_events": 0,
   "learning_history": [
-    {
-      "cycle_id": "0a16564c-d2b8-4a93-a890-f17419f03b6a",
-      "timestamp": "2026-09-06T19:28:43.183857+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "2d749ef6-e0b1-41dc-9b6e-0985c4ee6d48",
-      "timestamp": "2026-09-06T19:28:43.445220+00:00",
-      "concepts": [
-        "error"
-      ],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "17017345-670d-4b59-901d-5c2681e8686d",
-      "timestamp": "2026-09-06T19:28:43.688835+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "1ed7fdd3-7e88-4a78-bb0b-19e17bee4f01",
-      "timestamp": "2026-09-06T19:28:43.953740+00:00",
-      "concepts": [
-        "wrong",
-        "were"
-      ],
-      "confidence": 0.52,
-      "uncertainty": 0.48
-    },
-    {
-      "cycle_id": "f03ca751-51b6-4b18-9f9d-0fa7d09e6b2e",
-      "timestamp": "2026-09-06T19:28:44.201249+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "c33ba397-f9fc-4a7e-9e9a-8a920b297c78",
-      "timestamp": "2026-09-06T19:28:44.463697+00:00",
-      "concepts": [
-        "update"
-      ],
-      "confidence": 0.4,
-      "uncertainty": 0.6
-    },
-    {
-      "cycle_id": "cb18f32d-2eb0-460a-a8ad-eb073a0c3bcf",
-      "timestamp": "2026-09-06T19:28:44.665036+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "b9a090fb-515e-4049-b2b9-90d1d807a44d",
-      "timestamp": "2026-09-06T19:28:44.930739+00:00",
-      "concepts": [
-        "should",
-        "model",
-        "change"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "88514c17-55de-41b0-8287-aea1cf0f6a44",
-      "timestamp": "2026-09-06T19:28:45.172943+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
     {
       "cycle_id": "81f2193a-4be1-4797-8422-df3355188596",
       "timestamp": "2026-09-06T19:28:45.369632+00:00",
@@ -9855,17 +9781,104 @@
       ],
       "confidence": 0.95,
       "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "51e0f493-b033-4b45-979d-9cce27d9470f",
+      "timestamp": "2026-09-13T18:18:07.069186+00:00",
+      "concepts": [
+        "know"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "14b574ee-8c99-4d70-834e-31ff90d4f31c",
+      "timestamp": "2026-09-13T18:31:34.648235+00:00",
+      "concepts": [
+        "remember"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "49cf051e-53ba-4180-af14-704934e6ec8d",
+      "timestamp": "2026-09-13T20:20:04.559103+00:00",
+      "concepts": [
+        "else"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "bf038b69-e133-4008-9135-88a387be536e",
+      "timestamp": "2026-09-13T20:22:17.272809+00:00",
+      "concepts": [
+        "todd",
+        "doesnt",
+        "understand",
+        "your",
+        "respond"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "37ba3747-5736-41c3-8e14-1328b7f55133",
+      "timestamp": "2026-09-13T20:23:40.834706+00:00",
+      "concepts": [
+        "continue"
+      ],
+      "confidence": 0.4,
+      "uncertainty": 0.6
+    },
+    {
+      "cycle_id": "2123036f-a6f7-4801-9318-083d8cd07d92",
+      "timestamp": "2026-09-13T20:30:43.226912+00:00",
+      "concepts": [
+        "thanks",
+        "else"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b496504f-8271-4c99-b9d7-e30251facdd0",
+      "timestamp": "2026-09-13T20:31:57.100108+00:00",
+      "concepts": [
+        "tasks",
+        "talking"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "67fc7773-0b15-46f3-a365-23f6b2cb60bf",
+      "timestamp": "2026-09-14T04:47:21.597412+00:00",
+      "concepts": [
+        "know"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d8c518e7-9a92-4713-865a-2d3b3640867b",
+      "timestamp": "2026-09-14T04:47:22.363225+00:00",
+      "concepts": [
+        "remember"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
     }
   ],
   "unresolved_questions": {
     "which parts of my interpretation are uncertain?": {
       "question": "Which parts of my interpretation are uncertain?",
       "first_seen": "2026-07-28T19:27:35.026925+00:00",
-      "last_seen": "2026-09-13T14:49:42.105833+00:00",
-      "occurrences": 998,
+      "last_seen": "2026-09-13T20:23:41.011885+00:00",
+      "occurrences": 999,
       "resolved": false,
       "resolution": null,
-      "last_cycle_id": "8dcde8fa-dab8-4647-9771-69e0003e2646"
+      "last_cycle_id": "37ba3747-5736-41c3-8e14-1328b7f55133"
     },
     "what additional information is required to answer this?": {
       "question": "What additional information is required to answer this?",
@@ -9886,10 +9899,10 @@
       "last_seen": "2026-09-06T19:33:13.281628+00:00"
     },
     "todd": {
-      "observations": 185,
+      "observations": 186,
       "confidence": 0.9455,
       "first_seen": "2026-07-28T19:27:35.022783+00:00",
-      "last_seen": "2026-09-13T15:39:09.940471+00:00"
+      "last_seen": "2026-09-13T20:22:17.273387+00:00"
     },
     "building": {
       "observations": 7,
@@ -9934,10 +9947,10 @@
       "last_seen": "2026-09-13T15:19:10.391080+00:00"
     },
     "know": {
-      "observations": 29,
-      "confidence": 0.9259,
+      "observations": 31,
+      "confidence": 0.9275,
       "first_seen": "2026-07-29T09:24:31.298605+00:00",
-      "last_seen": "2026-09-13T18:05:25.136768+00:00"
+      "last_seen": "2026-09-14T04:47:21.597692+00:00"
     },
     "want": {
       "observations": 42,
@@ -9946,16 +9959,16 @@
       "last_seen": "2026-09-13T10:11:52.325408+00:00"
     },
     "understand": {
-      "observations": 15,
+      "observations": 16,
       "confidence": 0.95,
       "first_seen": "2026-07-29T15:54:01.088849+00:00",
-      "last_seen": "2026-09-06T18:52:52.798762+00:00"
+      "last_seen": "2026-09-13T20:22:17.441955+00:00"
     },
     "your": {
-      "observations": 65,
-      "confidence": 0.9377,
+      "observations": 66,
+      "confidence": 0.9379,
       "first_seen": "2026-07-29T15:54:01.091017+00:00",
-      "last_seen": "2026-09-13T10:13:30.916215+00:00"
+      "last_seen": "2026-09-13T20:22:17.507717+00:00"
     },
     "current": {
       "observations": 22,
@@ -10012,10 +10025,10 @@
       "last_seen": "2026-07-29T16:04:57.576546+00:00"
     },
     "else": {
-      "observations": 56,
-      "confidence": 0.9455,
+      "observations": 58,
+      "confidence": 0.9457,
       "first_seen": "2026-07-29T16:04:57.580104+00:00",
-      "last_seen": "2026-09-13T10:13:31.223067+00:00"
+      "last_seen": "2026-09-13T20:30:43.303151+00:00"
     },
     "memor": {
       "observations": 1,
@@ -10432,10 +10445,10 @@
       "last_seen": "2026-09-06T19:29:05.827282+00:00"
     },
     "talking": {
-      "observations": 3,
+      "observations": 4,
       "confidence": 0.95,
       "first_seen": "2026-07-31T21:24:58.173920+00:00",
-      "last_seen": "2026-09-08T16:54:26.037124+00:00"
+      "last_seen": "2026-09-13T20:31:57.188305+00:00"
     },
     "time": {
       "observations": 13,
@@ -10882,10 +10895,10 @@
       "last_seen": "2026-08-19T13:25:08.992508+00:00"
     },
     "continue": {
-      "observations": 1,
-      "confidence": 0.45,
+      "observations": 2,
+      "confidence": 0.425,
       "first_seen": "2026-08-23T10:39:18.252447+00:00",
-      "last_seen": "2026-08-23T10:39:18.252673+00:00"
+      "last_seen": "2026-09-13T20:23:40.835044+00:00"
     },
     "left": {
       "observations": 1,
@@ -10912,10 +10925,10 @@
       "last_seen": "2026-09-10T11:32:26.905643+00:00"
     },
     "remember": {
-      "observations": 11,
+      "observations": 13,
       "confidence": 0.95,
       "first_seen": "2026-09-05T19:41:00.803706+00:00",
-      "last_seen": "2026-09-13T18:09:26.237597+00:00"
+      "last_seen": "2026-09-14T04:47:22.363431+00:00"
     },
     "since": {
       "observations": 1,
@@ -13462,10 +13475,10 @@
       "last_seen": "2026-09-06T19:30:56.777559+00:00"
     },
     "respond": {
-      "observations": 2,
-      "confidence": 0.76,
+      "observations": 3,
+      "confidence": 0.8233,
       "first_seen": "2026-09-06T19:30:57.541713+00:00",
-      "last_seen": "2026-09-06T19:32:47.044904+00:00"
+      "last_seen": "2026-09-13T20:22:17.573260+00:00"
     },
     "maybe": {
       "observations": 1,
@@ -14452,10 +14465,10 @@
       "last_seen": "2026-09-06T19:32:56.266098+00:00"
     },
     "tasks": {
-      "observations": 9,
-      "confidence": 0.8722,
+      "observations": 10,
+      "confidence": 0.88,
       "first_seen": "2026-09-06T19:32:56.324096+00:00",
-      "last_seen": "2026-09-08T17:49:52.480136+00:00"
+      "last_seen": "2026-09-13T20:31:57.100646+00:00"
     },
     "health": {
       "observations": 1,
@@ -15938,6 +15951,18 @@
       "confidence": 0.69,
       "first_seen": "2026-09-13T16:38:43.281785+00:00",
       "last_seen": "2026-09-13T16:38:43.281902+00:00"
+    },
+    "doesnt": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-13T20:22:17.373766+00:00",
+      "last_seen": "2026-09-13T20:22:17.373913+00:00"
+    },
+    "thanks": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-13T20:30:43.227244+00:00",
+      "last_seen": "2026-09-13T20:30:43.227406+00:00"
     }
   }
 }

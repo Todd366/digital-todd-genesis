@@ -1562,18 +1562,20 @@ class ConversationEngine:
 
             if memories:
 
-                response = (
-                    "Here is what I currently "
-                    "have in memory:\n\n"
-                )
-
+                topics = []
                 for entry in memories[:5]:
+                    subj = getattr(entry, 'subject', None)
+                    if subj and subj not in topics:
+                        topics.append(subj)
 
-                    response += (
-                        f"- {entry.content}\n"
+                if topics:
+                    response = (
+                        "Topics we've actually discussed "
+                        "that relate to this:" + chr(10) + chr(10)
                     )
-
-                return response
+                    for t in topics:
+                        response += f"- {t}" + chr(10)
+                    return response
 
             # No ledger state or matching memory found --
             # fall through to the live cognitive engine below.
