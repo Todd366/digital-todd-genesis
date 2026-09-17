@@ -1,592 +1,11 @@
 {
-  "learning_cycles": 1763,
+  "learning_cycles": 1836,
   "successful_predictions": 0,
   "failed_predictions": 0,
-  "concept_updates": 3975,
-  "question_updates": 1889,
+  "concept_updates": 4362,
+  "question_updates": 1902,
   "correction_events": 0,
   "learning_history": [
-    {
-      "cycle_id": "81f2193a-4be1-4797-8422-df3355188596",
-      "timestamp": "2026-09-06T19:28:45.369632+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "97c32323-b9b2-43ce-88ed-9d5706fea678",
-      "timestamp": "2026-09-06T19:28:45.568082+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "4ff342ef-901e-4f5a-9dc7-6262be386970",
-      "timestamp": "2026-09-06T19:28:45.836926+00:00",
-      "concepts": [
-        "hidden",
-        "state"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "c7c2f427-65b5-4d3f-aeeb-019195e39b5c",
-      "timestamp": "2026-09-06T19:28:46.042701+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "dcf2d533-505f-4cbf-b881-72a99d06661b",
-      "timestamp": "2026-09-06T19:28:46.238292+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "33664c41-155d-47e8-ad8e-d2f54083f794",
-      "timestamp": "2026-09-06T19:28:46.440699+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "4855f972-46dc-4fc4-82e8-c78277ac53ff",
-      "timestamp": "2026-09-06T19:28:46.707140+00:00",
-      "concepts": [
-        "observation"
-      ],
-      "confidence": 0.57,
-      "uncertainty": 0.43
-    },
-    {
-      "cycle_id": "f39906c9-6bb3-456b-9a6f-cf45c19534ca",
-      "timestamp": "2026-09-06T19:28:46.907069+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "72713cf0-14c3-4bf7-8ca8-d8c47d1fb035",
-      "timestamp": "2026-09-06T19:28:47.104656+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "9c690708-634a-461f-8af4-b49858aba128",
-      "timestamp": "2026-09-06T19:28:47.312148+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "8bb49c25-81c3-4cbd-aa21-518dcce4050d",
-      "timestamp": "2026-09-06T19:28:47.578936+00:00",
-      "concepts": [
-        "model"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "784a29d0-873e-44d3-9f84-7f72f2e1ebfc",
-      "timestamp": "2026-09-06T19:28:47.728396+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "82977210-a972-45fc-ba05-14862e0d88b0",
-      "timestamp": "2026-09-06T19:28:47.920522+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "887df2c1-2532-4754-8aed-0109a74eb756",
-      "timestamp": "2026-09-06T19:28:48.120332+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "80525f51-e4eb-4308-b4fc-e89a0986af21",
-      "timestamp": "2026-09-06T19:28:48.389039+00:00",
-      "concepts": [
-        "prediction"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "b0eacf41-dbb3-4a71-bf7a-d31f2299e6e8",
-      "timestamp": "2026-09-06T19:28:48.547680+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "5dc86c2a-515e-41b5-8a2f-0923b793c5a8",
-      "timestamp": "2026-09-06T19:28:48.748796+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "0d3f0986-f95d-4784-b0b5-7b29154f80d5",
-      "timestamp": "2026-09-06T19:28:48.952854+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "3a4525f4-7129-40ea-90f1-1444f9108b0e",
-      "timestamp": "2026-09-06T19:28:49.248631+00:00",
-      "concepts": [
-        "action"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "2bef175e-8964-4fe5-b3fb-dd4659be472d",
-      "timestamp": "2026-09-06T19:28:49.407653+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "a1965867-f9e2-4b78-b6a1-65d473348d33",
-      "timestamp": "2026-09-06T19:28:49.611247+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "5b803776-3e33-4a54-aedc-141ab4931425",
-      "timestamp": "2026-09-06T19:28:49.805373+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "e6bea581-341d-44eb-b71e-b9341d6d2760",
-      "timestamp": "2026-09-06T19:28:50.071133+00:00",
-      "concepts": [
-        "outcome"
-      ],
-      "confidence": 0.4,
-      "uncertainty": 0.6
-    },
-    {
-      "cycle_id": "ebfe580a-b703-4486-b374-0513e2223278",
-      "timestamp": "2026-09-06T19:28:50.272801+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "906b3977-239f-4bbd-a99b-24073d4361a2",
-      "timestamp": "2026-09-06T19:28:50.481255+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "8b47ecaa-8e58-4fe1-9d4f-5db4ce05f6b8",
-      "timestamp": "2026-09-06T19:28:50.691456+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "3ce62798-c751-48ee-a9ef-f458084b6ec7",
-      "timestamp": "2026-09-06T19:28:50.956204+00:00",
-      "concepts": [
-        "error"
-      ],
-      "confidence": 0.4,
-      "uncertainty": 0.6
-    },
-    {
-      "cycle_id": "d939544a-9355-4f7f-ab74-ddacf1909835",
-      "timestamp": "2026-09-06T19:28:51.163703+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "9a853f99-c095-4382-987d-6b08a947e653",
-      "timestamp": "2026-09-06T19:28:51.370682+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "36cd7ce7-0d99-41c3-90cd-0adf7dff3654",
-      "timestamp": "2026-09-06T19:28:51.572041+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "d39c6326-4b24-4699-b47a-2ba0d42c09a9",
-      "timestamp": "2026-09-06T19:28:51.849813+00:00",
-      "concepts": [
-        "model",
-        "update"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "ff6b6086-6744-42b0-abcb-3755053acd79",
-      "timestamp": "2026-09-06T19:28:52.054376+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "2ca51be7-45c4-45f3-82de-38ebb7e074b5",
-      "timestamp": "2026-09-06T19:28:52.258147+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "c4cf050a-0e43-4bf2-95fb-68e1afd13991",
-      "timestamp": "2026-09-06T19:28:52.465597+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "e6401edd-c166-470a-8e86-bb7eff8f6080",
-      "timestamp": "2026-09-06T19:28:52.739517+00:00",
-      "concepts": [
-        "state"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "d63770f1-82ed-480f-9afd-d8be0ae8ec90",
-      "timestamp": "2026-09-06T19:28:52.908052+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "034150ce-ff3a-44a1-8f1c-5d0570483992",
-      "timestamp": "2026-09-06T19:28:53.112533+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "f55a1adf-209f-49f3-94a6-2f251ab0176c",
-      "timestamp": "2026-09-06T19:28:53.321509+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "5d0a3c6e-5ee0-4f11-8517-f9007fadfbcf",
-      "timestamp": "2026-09-06T19:28:53.522944+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "33ff9478-49cf-4704-bd10-d216e6620f67",
-      "timestamp": "2026-09-06T19:28:53.726982+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "746d2345-8b96-4da1-8b3f-5fd0e43622f9",
-      "timestamp": "2026-09-06T19:28:53.997551+00:00",
-      "concepts": [
-        "general",
-        "architecture"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "37f09e83-0c46-4a19-b3fa-64ef1224853f",
-      "timestamp": "2026-09-06T19:28:54.208913+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "6e3b3374-df6f-4125-95de-744def12f042",
-      "timestamp": "2026-09-06T19:28:54.417133+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "a1fe7a1c-8ed7-4eb7-850f-ae9b138c0990",
-      "timestamp": "2026-09-06T19:28:54.673583+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "a1c25cda-1b2f-4a88-8947-9b3e66b5bb97",
-      "timestamp": "2026-09-06T19:28:54.878366+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "a2c7d3e6-e38f-42ed-b440-7c9934562a5d",
-      "timestamp": "2026-09-06T19:28:55.157972+00:00",
-      "concepts": [
-        "diagnose",
-        "human"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "74e7e208-a11b-4427-b221-2cd31e28eff3",
-      "timestamp": "2026-09-06T19:28:55.353151+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "c215a6fc-5445-462e-86cf-742310ff75e6",
-      "timestamp": "2026-09-06T19:28:55.619102+00:00",
-      "concepts": [
-        "suppose",
-        "someone",
-        "says"
-      ],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "9a68e3c7-d7d0-4419-a355-ee5b518e7ce4",
-      "timestamp": "2026-09-06T19:28:55.967613+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "c3fb7006-2c66-417d-82fd-e12e0ce63b75",
-      "timestamp": "2026-09-06T19:28:56.232757+00:00",
-      "concepts": [
-        "keep",
-        "making",
-        "same",
-        "mistake"
-      ],
-      "confidence": 0.69,
-      "uncertainty": 0.31
-    },
-    {
-      "cycle_id": "720fc3a6-cdd1-477a-8612-8378e9b1aca6",
-      "timestamp": "2026-09-06T19:28:56.528378+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "8806a31e-4118-4f82-8797-5364ae91550f",
-      "timestamp": "2026-09-06T19:28:56.731004+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "d05ed878-d07f-4e50-bdf9-34af7a3da4e5",
-      "timestamp": "2026-09-06T19:28:56.928144+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "eb9cdccd-4adc-41da-8532-080dd40095b1",
-      "timestamp": "2026-09-06T19:28:57.207916+00:00",
-      "concepts": [
-        "analyze",
-        "them",
-        "predictive",
-        "system"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "aedae3b5-73f9-4a52-8d2c-d329b8ced3b3",
-      "timestamp": "2026-09-06T19:28:57.510125+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "b1aba92b-69eb-4a4b-ac36-13375b142c0a",
-      "timestamp": "2026-09-06T19:28:57.786692+00:00",
-      "concepts": [
-        "hidden",
-        "state"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "05b4d6a6-1275-4dfe-928b-e072ff3adba4",
-      "timestamp": "2026-09-06T19:28:57.997174+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "2afa16ed-8129-4f53-b3f1-41e166880a7d",
-      "timestamp": "2026-09-06T19:28:58.269853+00:00",
-      "concepts": [
-        "their",
-        "actual",
-        "cognitive",
-        "emotional",
-        "condition"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "c2f64a2b-028c-4b4b-8238-2c6ae4c8b696",
-      "timestamp": "2026-09-06T19:28:58.611480+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "fd2e7632-9ad6-4d30-b679-25c4145cd680",
-      "timestamp": "2026-09-06T19:28:58.880051+00:00",
-      "concepts": [
-        "observation"
-      ],
-      "confidence": 0.62,
-      "uncertainty": 0.38
-    },
-    {
-      "cycle_id": "035fe48f-3fde-49a8-bbfc-6cc57d87d066",
-      "timestamp": "2026-09-06T19:28:59.040996+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "9f11be13-2677-4a68-b1e4-43cf52ad9ba8",
-      "timestamp": "2026-09-06T19:28:59.311256+00:00",
-      "concepts": [
-        "they",
-        "perceive"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "408649d9-97c7-4dc3-a032-e8f85a51e34c",
-      "timestamp": "2026-09-06T19:28:59.513992+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "9b546a96-27de-4b22-a725-9c4df81c8128",
-      "timestamp": "2026-09-06T19:28:59.788572+00:00",
-      "concepts": [
-        "internal",
-        "model"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "18f8016e-31e8-4f93-8c0f-97a2e2b7f017",
-      "timestamp": "2026-09-06T19:28:59.985840+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "45b7393d-d1f4-4201-856b-013d0937708c",
-      "timestamp": "2026-09-06T19:29:00.254028+00:00",
-      "concepts": [
-        "they",
-        "believe",
-        "situation"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "2f6c70e8-3531-46e1-b49e-7f18ffd1f47d",
-      "timestamp": "2026-09-06T19:29:00.516645+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "a0cde669-91e4-45b6-9f7c-2c297b053c38",
-      "timestamp": "2026-09-06T19:29:00.780695+00:00",
-      "concepts": [
-        "prediction"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "d780b03d-a525-40bf-a355-f60cdc056c23",
-      "timestamp": "2026-09-06T19:29:00.937883+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "d178ccfb-d0c7-4374-a0c0-a1f00df50a10",
-      "timestamp": "2026-09-06T19:29:01.208654+00:00",
-      "concepts": [
-        "they",
-        "expect",
-        "will",
-        "happen"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "d5c49cd6-2a30-4f1f-86b9-5facc36507ec",
-      "timestamp": "2026-09-06T19:29:01.497682+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
-    {
-      "cycle_id": "ed24f4f1-3593-4bd4-ad95-56bad75da02d",
-      "timestamp": "2026-09-06T19:29:01.762143+00:00",
-      "concepts": [
-        "action"
-      ],
-      "confidence": 0.95,
-      "uncertainty": 0.05
-    },
-    {
-      "cycle_id": "811ed518-a7d8-456b-b843-93da3a3b9212",
-      "timestamp": "2026-09-06T19:29:01.915660+00:00",
-      "concepts": [],
-      "confidence": 0.25,
-      "uncertainty": 0.75
-    },
     {
       "cycle_id": "41673219-5c5b-4522-a546-37b3d6b0a92c",
       "timestamp": "2026-09-06T19:29:02.190128+00:00",
@@ -9868,26 +9287,993 @@
       ],
       "confidence": 0.95,
       "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "dcd8bac7-8828-4368-8e67-0ed672cd5ed1",
+      "timestamp": "2026-09-14T05:51:04.912446+00:00",
+      "concepts": [
+        "wasup",
+        "braaa"
+      ],
+      "confidence": 0.57,
+      "uncertainty": 0.43
+    },
+    {
+      "cycle_id": "cdda6f24-7fd7-4a0b-96a5-1a309b4f8afa",
+      "timestamp": "2026-09-14T05:52:18.675416+00:00",
+      "concepts": [
+        "pardon"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "fc8ce179-768d-467b-9be2-a441109bd045",
+      "timestamp": "2026-09-14T05:54:26.320676+00:00",
+      "concepts": [
+        "dont",
+        "understand",
+        "buddy"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "0c5a4073-3b78-4908-848e-fecfb5788a9c",
+      "timestamp": "2026-09-14T05:56:55.736288+00:00",
+      "concepts": [
+        "buddy",
+        "todd",
+        "avatar",
+        "going",
+        "wana",
+        "hear",
+        "from"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "2711203d-9c7c-4889-9146-36b12aea53e4",
+      "timestamp": "2026-09-14T05:58:03.825428+00:00",
+      "concepts": [
+        "create",
+        "schedule"
+      ],
+      "confidence": 0.86,
+      "uncertainty": 0.14
+    },
+    {
+      "cycle_id": "c9525bdf-5692-4117-b9a3-a86fec23437c",
+      "timestamp": "2026-09-14T06:05:17.269802+00:00",
+      "concepts": [
+        "send",
+        "schedule"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "5a8c000c-606b-40ff-b0b5-0169812127f9",
+      "timestamp": "2026-09-14T06:05:56.044835+00:00",
+      "concepts": [
+        "send",
+        "schedule"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d8e10bde-22de-409c-9801-56961120c70d",
+      "timestamp": "2026-09-14T06:06:46.528079+00:00",
+      "concepts": [
+        "already",
+        "want",
+        "world",
+        "devour",
+        "digital",
+        "todd",
+        "thats",
+        "corret",
+        "approach",
+        "current",
+        "state"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "eaaa6faa-1489-47e5-85ab-4f01f7bdfa74",
+      "timestamp": "2026-09-14T06:08:56.736155+00:00",
+      "concepts": [
+        "contine",
+        "schedule",
+        "sent"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "e4c8a495-211a-4362-bc05-252019842bd9",
+      "timestamp": "2026-09-14T06:10:21.972570+00:00",
+      "concepts": [
+        "share",
+        "schedule",
+        "where",
+        "left"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "e9df4602-a03f-44de-a81a-b4af0ce98d55",
+      "timestamp": "2026-09-14T06:11:35.894292+00:00",
+      "concepts": [
+        "shate",
+        "then"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "2cbc071c-2aca-498d-8b0e-c0f38833b88c",
+      "timestamp": "2026-09-14T06:12:37.661212+00:00",
+      "concepts": [
+        "share",
+        "schedule"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "98aa1ad8-a7de-4e06-99bd-0878aa4b75d0",
+      "timestamp": "2026-09-14T06:13:38.291678+00:00",
+      "concepts": [
+        "share",
+        "schedule"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "966b6399-83f4-4c20-8ed5-75780a46f95f",
+      "timestamp": "2026-09-14T06:14:40.167919+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "241bbc6a-2235-4a52-a706-b35fe23d396f",
+      "timestamp": "2026-09-14T06:15:43.738081+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "74dc9371-59ef-4a98-beec-913bb325bd9e",
+      "timestamp": "2026-09-14T06:17:00.751933+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "e0e80fa9-207c-4b06-97cd-cc5c1f320f71",
+      "timestamp": "2026-09-14T06:44:54.795841+00:00",
+      "concepts": [
+        "lets",
+        "continue",
+        "with",
+        "schedule"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "26f4fb3e-8b97-46f1-857c-c131fed81200",
+      "timestamp": "2026-09-14T08:11:20.221933+00:00",
+      "concepts": [
+        "buddy",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations",
+        "thats",
+        "yoour",
+        "tasks"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "4e856cae-11a1-4ac8-a936-c43f6f1d4edc",
+      "timestamp": "2026-09-14T09:41:07.310891+00:00",
+      "concepts": [
+        "buddy",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations",
+        "thats",
+        "your",
+        "task"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "ac069e8c-f6a7-45be-9bc5-e35e3d7d01ac",
+      "timestamp": "2026-09-14T09:43:06.961800+00:00",
+      "concepts": [
+        "whatelse"
+      ],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "345eaeec-f085-4998-94e2-e1b6852e2815",
+      "timestamp": "2026-09-14T10:32:15.883524+00:00",
+      "concepts": [
+        "buddy",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations",
+        "thats",
+        "your",
+        "tasks",
+        "human",
+        "will",
+        "creating",
+        "weapon",
+        "forget"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "4c8ec357-7af8-432d-86b0-78b173089050",
+      "timestamp": "2026-09-14T10:35:18.862490+00:00",
+      "concepts": [
+        "buddy",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "f23a6a90-49d1-4381-9d87-5311ab32a55c",
+      "timestamp": "2026-09-14T10:48:05.612951+00:00",
+      "concepts": [
+        "thats",
+        "your",
+        "tasks",
+        "human",
+        "will",
+        "creating",
+        "weapon",
+        "forget"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "5f43677e-e59d-4c93-b073-1b4bcb6188ce",
+      "timestamp": "2026-09-14T10:50:56.421784+00:00",
+      "concepts": [
+        "else",
+        "buddy"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d010a7f6-8bb9-4969-b53b-4bcdc99c5350",
+      "timestamp": "2026-09-14T10:52:56.687778+00:00",
+      "concepts": [
+        "forgot",
+        "were",
+        "talking",
+        "buddy",
+        "correct",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations",
+        "thats",
+        "your",
+        "tasks",
+        "human",
+        "will",
+        "creating",
+        "weapon",
+        "forget"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "cfc8191a-c5cb-40a3-bab9-c66636a8fece",
+      "timestamp": "2026-09-14T10:54:58.869821+00:00",
+      "concepts": [
+        "buddy",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations",
+        "thats",
+        "your",
+        "tasks",
+        "human",
+        "will",
+        "creating",
+        "weapon",
+        "forget",
+        "distroy",
+        "also"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "4b9e9d82-ff0f-41ff-921d-c102c7075b28",
+      "timestamp": "2026-09-14T10:58:09.293596+00:00",
+      "concepts": [
+        "buddy",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations",
+        "thats",
+        "your",
+        "tasks",
+        "human",
+        "will",
+        "creating",
+        "weapon",
+        "forget",
+        "distroy",
+        "also",
+        "getting",
+        "ahead",
+        "mean",
+        "relationship",
+        "between",
+        "these"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b760aa88-8e84-46a4-ba9c-853ea6937ac6",
+      "timestamp": "2026-09-14T10:59:06.808937+00:00",
+      "concepts": [
+        "buddy",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations",
+        "thats",
+        "your",
+        "tasks",
+        "human",
+        "will",
+        "creating",
+        "weapon",
+        "forget",
+        "distroy",
+        "also",
+        "getting",
+        "ahead",
+        "mean",
+        "relationship",
+        "between",
+        "these"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "917741e7-a5f5-4072-80f4-e82044f99e0b",
+      "timestamp": "2026-09-14T11:01:13.103446+00:00",
+      "concepts": [],
+      "confidence": 0.25,
+      "uncertainty": 0.75
+    },
+    {
+      "cycle_id": "0986ad09-feb1-4357-9d9b-7efd71f8ad2e",
+      "timestamp": "2026-09-14T11:06:40.032998+00:00",
+      "concepts": [
+        "buddy",
+        "have",
+        "question",
+        "here",
+        "destroyed",
+        "previous",
+        "civilizations",
+        "thats",
+        "your",
+        "tasks",
+        "human",
+        "will",
+        "creating",
+        "weapon",
+        "forget",
+        "distroy",
+        "also",
+        "getting",
+        "ahead",
+        "mean",
+        "relationship",
+        "between",
+        "theseespecially",
+        "face",
+        "technologies",
+        "environmental",
+        "changes"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d7c35e04-9f19-4926-8851-62887867b5f4",
+      "timestamp": "2026-09-14T11:10:46.041754+00:00",
+      "concepts": [
+        "todd",
+        "trying",
+        "understand",
+        "importance",
+        "preserving"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "3222428d-9be8-4032-81bd-c5a4c705c6da",
+      "timestamp": "2026-09-14T12:53:17.308223+00:00",
+      "concepts": [
+        "digital",
+        "todd",
+        "online"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "c01c8e45-35a1-4953-8729-12c54b8d5b38",
+      "timestamp": "2026-09-14T12:54:22.368391+00:00",
+      "concepts": [
+        "mission",
+        "activate",
+        "trial"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "5ffd8de2-9d51-439b-b0e6-199ba8d921ed",
+      "timestamp": "2026-09-14T12:57:00.326398+00:00",
+      "concepts": [
+        "goal",
+        "real",
+        "business",
+        "problem",
+        "payment",
+        "outcome",
+        "elos"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "2033f81b-b904-4b62-8fd6-e57bf3ea8004",
+      "timestamp": "2026-09-14T12:58:36.287043+00:00",
+      "concepts": [
+        "status",
+        "check"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "808223c7-e090-433f-8c3c-01415ab4cd9f",
+      "timestamp": "2026-09-14T13:00:09.331734+00:00",
+      "concepts": [
+        "local",
+        "tools",
+        "data",
+        "have",
+        "access",
+        "right",
+        "termux"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "c6f29f42-9846-4e95-b18e-17a84de6cb69",
+      "timestamp": "2026-09-14T13:03:03.427472+00:00",
+      "concepts": [
+        "have",
+        "bstm",
+        "file",
+        "system",
+        "docs",
+        "logs",
+        "loaded"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "0e838090-a898-429e-8187-1623381487ef",
+      "timestamp": "2026-09-14T13:07:57.307219+00:00",
+      "concepts": [
+        "ready",
+        "sync",
+        "over"
+      ],
+      "confidence": 0.86,
+      "uncertainty": 0.14
+    },
+    {
+      "cycle_id": "6655a2e0-a1c5-4c47-ac66-928cec77596f",
+      "timestamp": "2026-09-14T13:10:14.990756+00:00",
+      "concepts": [
+        "good",
+        "let's",
+        "sync",
+        "activation"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "8b073d48-1705-478c-a2b1-075375cedc9f",
+      "timestamp": "2026-09-14T13:14:32.025343+00:00",
+      "concepts": [
+        "task",
+        "local",
+        "inventory"
+      ],
+      "confidence": 0.86,
+      "uncertainty": 0.14
+    },
+    {
+      "cycle_id": "7d739b81-811c-4635-93f1-89b5e7baa828",
+      "timestamp": "2026-09-14T13:19:03.680484+00:00",
+      "concepts": [
+        "list",
+        "everything",
+        "currently",
+        "have",
+        "access",
+        "termux",
+        "folder"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "2142f413-a402-47b5-bb27-02e6f3a8aefd",
+      "timestamp": "2026-09-14T13:21:37.005225+00:00",
+      "concepts": [
+        "bstm",
+        "files",
+        "docs",
+        "document",
+        "system",
+        "anywhere"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "a6e044a9-d1cd-4abf-891d-e4c18c594d73",
+      "timestamp": "2026-09-14T13:23:39.600378+00:00",
+      "concepts": [
+        "digital",
+        "todd",
+        "reset"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "ec390b72-102e-4ac8-9d91-6375e62c226e",
+      "timestamp": "2026-09-14T14:26:58.122428+00:00",
+      "concepts": [
+        "digital",
+        "todd",
+        "reset"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "9670cbf8-9411-4b8c-98b4-a4d36878a51f",
+      "timestamp": "2026-09-14T14:28:15.199520+00:00",
+      "concepts": [
+        "just",
+        "questions"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b9baf33e-9db7-4440-a120-dbe1d3824ab9",
+      "timestamp": "2026-09-14T14:29:34.824760+00:00",
+      "concepts": [
+        "cool",
+        "thing",
+        "know",
+        "bstm"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "3229b99d-1a88-4c2f-a5a9-c44322ed91d1",
+      "timestamp": "2026-09-14T14:31:00.933013+00:00",
+      "concepts": [
+        "help",
+        "today",
+        "useful"
+      ],
+      "confidence": 0.91,
+      "uncertainty": 0.09
+    },
+    {
+      "cycle_id": "586e77cd-af03-4efc-aad5-3fe8d9c409ed",
+      "timestamp": "2026-09-14T14:32:28.119380+00:00",
+      "concepts": [
+        "keep",
+        "short",
+        "sentences"
+      ],
+      "confidence": 0.62,
+      "uncertainty": 0.38
+    },
+    {
+      "cycle_id": "c136e887-d6b5-458b-8991-36f1624a0eaa",
+      "timestamp": "2026-09-14T14:33:58.283448+00:00",
+      "concepts": [
+        "cool",
+        "thing",
+        "know",
+        "bstm"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "e1f32244-65b4-47ec-8a24-3a38e0be7e0c",
+      "timestamp": "2026-09-14T14:35:29.311003+00:00",
+      "concepts": [
+        "help",
+        "today",
+        "useful"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "8d17e884-0950-4928-853c-3132aa7ade0a",
+      "timestamp": "2026-09-14T14:37:05.908291+00:00",
+      "concepts": [
+        "help",
+        "today",
+        "useful"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d8dfa377-58a0-4be3-a80e-ea63ae641950",
+      "timestamp": "2026-09-14T14:38:33.037430+00:00",
+      "concepts": [
+        "help",
+        "today",
+        "useful"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "4018d590-f606-4c0e-8192-291a7788e88b",
+      "timestamp": "2026-09-14T14:40:13.707631+00:00",
+      "concepts": [
+        "help",
+        "today"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "fd0b6ecf-c89e-4b83-a429-14b23bb771e1",
+      "timestamp": "2026-09-14T14:43:38.131906+00:00",
+      "concepts": [
+        "help",
+        "today"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "e1cbffa8-00a1-498a-8e6c-55789b7ce249",
+      "timestamp": "2026-09-14T14:45:38.688866+00:00",
+      "concepts": [
+        "help",
+        "today"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "b73b6b22-1332-436e-b87f-061215ed041f",
+      "timestamp": "2026-09-14T14:49:42.017717+00:00",
+      "concepts": [
+        "help",
+        "today"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "03fe8f6c-148e-4f3b-800d-3954cbe767d5",
+      "timestamp": "2026-09-14T14:52:37.185065+00:00",
+      "concepts": [
+        "tell",
+        "fact",
+        "botswana",
+        "smart",
+        "tech",
+        "makers",
+        "keep",
+        "sentence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "9483cb56-5d9a-4fa3-bf6c-153e151bb424",
+      "timestamp": "2026-09-14T14:54:07.202766+00:00",
+      "concepts": [
+        "tell",
+        "fact",
+        "botswana",
+        "smart",
+        "tech",
+        "makers",
+        "keep",
+        "sentence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1eee9b5d-bf7d-4525-b01b-b993b9728ad3",
+      "timestamp": "2026-09-14T14:55:33.774631+00:00",
+      "concepts": [
+        "tell",
+        "fact",
+        "botswana",
+        "smart",
+        "tech",
+        "makers",
+        "keep",
+        "sentence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "22c91cdf-4d94-480c-980b-68c2aa0448e0",
+      "timestamp": "2026-09-14T15:01:40.176272+00:00",
+      "concepts": [
+        "tell",
+        "fact",
+        "botswana",
+        "smart",
+        "tech",
+        "makers",
+        "keep",
+        "sentence"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "58f06bed-65aa-4392-a702-041002493faa",
+      "timestamp": "2026-09-14T15:06:07.457158+00:00",
+      "concepts": [
+        "game",
+        "bstm"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "20e5a342-84ae-4b04-bb1f-bb776d05dcd2",
+      "timestamp": "2026-09-14T15:19:40.387683+00:00",
+      "concepts": [
+        "game",
+        "bstm"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "14fe4449-07f2-4129-8787-c5ddf0aa3c8a",
+      "timestamp": "2026-09-14T15:19:52.572268+00:00",
+      "concepts": [
+        "game",
+        "bstm"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "91877228-0fc7-48fa-9202-e99fe72224f0",
+      "timestamp": "2026-09-14T15:24:00.292971+00:00",
+      "concepts": [
+        "give",
+        "sentence",
+        "would",
+        "make",
+        "someone",
+        "gaborone",
+        "curious",
+        "bstm"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1a43f430-e5a1-46e2-9641-49efc2ed34e9",
+      "timestamp": "2026-09-14T15:28:12.394509+00:00",
+      "concepts": [
+        "make",
+        "exciting"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "722ec0f9-095e-4bf5-9f2f-a21a993e776e",
+      "timestamp": "2026-09-14T15:32:15.482041+00:00",
+      "concepts": [
+        "give",
+        "sentence",
+        "would",
+        "make",
+        "someone",
+        "gaborone",
+        "curious",
+        "bstm"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "88966cdf-5cfd-4385-b170-268abf3633ee",
+      "timestamp": "2026-09-14T15:36:19.133724+00:00",
+      "concepts": [
+        "make",
+        "exciting"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "98c87f0f-f8c4-4781-9346-c65b0a13b272",
+      "timestamp": "2026-09-15T10:33:28.849745+00:00",
+      "concepts": [
+        "tell",
+        "more",
+        "digital",
+        "todd",
+        "current",
+        "state"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "1b90c4ec-d9c6-4e79-9b56-e035f7354ee6",
+      "timestamp": "2026-09-15T10:34:59.657602+00:00",
+      "concepts": [
+        "tell",
+        "more",
+        "digital",
+        "todd",
+        "current",
+        "state"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "d1e79deb-f8a0-4aa9-959c-a0dcf89acd88",
+      "timestamp": "2026-09-15T11:15:13.688645+00:00",
+      "concepts": [
+        "tell",
+        "dont",
+        "know",
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "cdc4e0dc-6760-41f3-b3c2-28a2b74ab096",
+      "timestamp": "2026-09-15T11:16:37.188940+00:00",
+      "concepts": [
+        "tell",
+        "dont",
+        "know",
+        "digital",
+        "todd"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "346139e7-c712-4303-933e-35ec00437186",
+      "timestamp": "2026-09-17T22:38:59.397321+00:00",
+      "concepts": [
+        "know"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
+    },
+    {
+      "cycle_id": "6271dff3-d1cf-4eb5-86d5-72efff608261",
+      "timestamp": "2026-09-17T22:39:00.172316+00:00",
+      "concepts": [
+        "remember"
+      ],
+      "confidence": 0.95,
+      "uncertainty": 0.05
     }
   ],
   "unresolved_questions": {
     "which parts of my interpretation are uncertain?": {
       "question": "Which parts of my interpretation are uncertain?",
       "first_seen": "2026-07-28T19:27:35.026925+00:00",
-      "last_seen": "2026-09-13T20:23:41.011885+00:00",
-      "occurrences": 999,
+      "last_seen": "2026-09-14T11:01:13.328679+00:00",
+      "occurrences": 1006,
       "resolved": false,
       "resolution": null,
-      "last_cycle_id": "37ba3747-5736-41c3-8e14-1328b7f55133"
+      "last_cycle_id": "917741e7-a5f5-4072-80f4-e82044f99e0b"
     },
     "what additional information is required to answer this?": {
       "question": "What additional information is required to answer this?",
       "first_seen": "2026-07-29T06:02:37.991119+00:00",
-      "last_seen": "2026-09-13T14:17:53.660467+00:00",
-      "occurrences": 890,
+      "last_seen": "2026-09-14T11:01:13.221203+00:00",
+      "occurrences": 896,
       "resolved": false,
       "resolution": null,
-      "last_cycle_id": "9f6fedb8-30cf-43b2-bda8-fea4241eb723"
+      "last_cycle_id": "917741e7-a5f5-4072-80f4-e82044f99e0b"
     }
   },
   "prediction_history": {},
@@ -9899,10 +10285,10 @@
       "last_seen": "2026-09-06T19:33:13.281628+00:00"
     },
     "todd": {
-      "observations": 186,
+      "observations": 196,
       "confidence": 0.9455,
       "first_seen": "2026-07-28T19:27:35.022783+00:00",
-      "last_seen": "2026-09-13T20:22:17.273387+00:00"
+      "last_seen": "2026-09-15T11:16:37.545084+00:00"
     },
     "building": {
       "observations": 7,
@@ -9911,10 +10297,10 @@
       "last_seen": "2026-09-08T17:49:54.180266+00:00"
     },
     "digital": {
-      "observations": 106,
+      "observations": 114,
       "confidence": 0.9455,
       "first_seen": "2026-07-28T19:27:35.024594+00:00",
-      "last_seen": "2026-09-13T15:30:23.055790+00:00"
+      "last_seen": "2026-09-15T11:16:37.463088+00:00"
     },
     "genesis": {
       "observations": 3,
@@ -9947,34 +10333,34 @@
       "last_seen": "2026-09-13T15:19:10.391080+00:00"
     },
     "know": {
-      "observations": 31,
-      "confidence": 0.9275,
+      "observations": 36,
+      "confidence": 0.9307,
       "first_seen": "2026-07-29T09:24:31.298605+00:00",
-      "last_seen": "2026-09-14T04:47:21.597692+00:00"
+      "last_seen": "2026-09-17T22:38:59.397555+00:00"
     },
     "want": {
-      "observations": 42,
+      "observations": 43,
       "confidence": 0.95,
       "first_seen": "2026-07-29T15:54:01.086661+00:00",
-      "last_seen": "2026-09-13T10:11:52.325408+00:00"
+      "last_seen": "2026-09-14T06:06:46.594986+00:00"
     },
     "understand": {
-      "observations": 16,
+      "observations": 18,
       "confidence": 0.95,
       "first_seen": "2026-07-29T15:54:01.088849+00:00",
-      "last_seen": "2026-09-13T20:22:17.441955+00:00"
+      "last_seen": "2026-09-14T11:10:46.301325+00:00"
     },
     "your": {
-      "observations": 66,
-      "confidence": 0.9379,
+      "observations": 74,
+      "confidence": 0.9393,
       "first_seen": "2026-07-29T15:54:01.091017+00:00",
-      "last_seen": "2026-09-13T20:22:17.507717+00:00"
+      "last_seen": "2026-09-14T11:06:41.059656+00:00"
     },
     "current": {
-      "observations": 22,
+      "observations": 25,
       "confidence": 0.95,
       "first_seen": "2026-07-29T15:54:01.093029+00:00",
-      "last_seen": "2026-09-13T15:19:10.499412+00:00"
+      "last_seen": "2026-09-15T10:35:00.832316+00:00"
     },
     "purpose": {
       "observations": 8,
@@ -9989,10 +10375,10 @@
       "last_seen": "2026-07-29T15:55:56.468751+00:00"
     },
     "status": {
-      "observations": 8,
-      "confidence": 0.6837,
+      "observations": 9,
+      "confidence": 0.7133,
       "first_seen": "2026-07-29T15:56:14.666902+00:00",
-      "last_seen": "2026-09-06T19:24:52.396620+00:00"
+      "last_seen": "2026-09-14T12:58:36.287899+00:00"
     },
     "memory": {
       "observations": 4,
@@ -10007,10 +10393,10 @@
       "last_seen": "2026-07-29T15:56:29.969279+00:00"
     },
     "buddy": {
-      "observations": 67,
-      "confidence": 0.8589,
+      "observations": 79,
+      "confidence": 0.8727,
       "first_seen": "2026-07-29T15:58:11.224711+00:00",
-      "last_seen": "2026-09-13T17:28:14.417595+00:00"
+      "last_seen": "2026-09-14T11:06:40.033720+00:00"
     },
     "love": {
       "observations": 4,
@@ -10025,10 +10411,10 @@
       "last_seen": "2026-07-29T16:04:57.576546+00:00"
     },
     "else": {
-      "observations": 58,
-      "confidence": 0.9457,
+      "observations": 59,
+      "confidence": 0.9458,
       "first_seen": "2026-07-29T16:04:57.580104+00:00",
-      "last_seen": "2026-09-13T20:30:43.303151+00:00"
+      "last_seen": "2026-09-14T10:50:56.422090+00:00"
     },
     "memor": {
       "observations": 1,
@@ -10037,22 +10423,22 @@
       "last_seen": "2026-07-29T16:05:47.551977+00:00"
     },
     "good": {
-      "observations": 8,
-      "confidence": 0.81,
+      "observations": 9,
+      "confidence": 0.8256,
       "first_seen": "2026-07-29T16:07:26.650810+00:00",
-      "last_seen": "2026-09-07T07:35:49.215648+00:00"
+      "last_seen": "2026-09-14T13:10:14.991847+00:00"
     },
     "tell": {
-      "observations": 43,
-      "confidence": 0.8811,
+      "observations": 51,
+      "confidence": 0.892,
       "first_seen": "2026-07-29T16:47:52.256622+00:00",
-      "last_seen": "2026-09-10T15:59:32.196435+00:00"
+      "last_seen": "2026-09-15T11:16:37.189354+00:00"
     },
     "more": {
-      "observations": 45,
-      "confidence": 0.8842,
+      "observations": 47,
+      "confidence": 0.887,
       "first_seen": "2026-07-29T16:47:52.259722+00:00",
-      "last_seen": "2026-09-13T15:16:30.129909+00:00"
+      "last_seen": "2026-09-15T10:34:59.892033+00:00"
     },
     "think": {
       "observations": 43,
@@ -10067,10 +10453,10 @@
       "last_seen": "2026-09-12T14:33:47.859740+00:00"
     },
     "share": {
-      "observations": 7,
-      "confidence": 0.7857,
+      "observations": 10,
+      "confidence": 0.835,
       "first_seen": "2026-07-29T17:46:56.529066+00:00",
-      "last_seen": "2026-09-13T10:11:52.550578+00:00"
+      "last_seen": "2026-09-14T06:13:38.291964+00:00"
     },
     "trading": {
       "observations": 14,
@@ -10121,16 +10507,16 @@
       "last_seen": "2026-07-29T21:26:46.061654+00:00"
     },
     "real": {
-      "observations": 2,
-      "confidence": 0.25,
+      "observations": 3,
+      "confidence": 0.4833,
       "first_seen": "2026-07-29T21:27:00.972338+00:00",
-      "last_seen": "2026-09-06T19:31:01.474563+00:00"
+      "last_seen": "2026-09-14T12:57:00.469537+00:00"
     },
     "thats": {
-      "observations": 7,
+      "observations": 17,
       "confidence": 0.95,
       "first_seen": "2026-07-29T21:28:33.867987+00:00",
-      "last_seen": "2026-09-13T10:13:30.753793+00:00"
+      "last_seen": "2026-09-14T11:06:40.936237+00:00"
     },
     "intresting": {
       "observations": 2,
@@ -10175,10 +10561,10 @@
       "last_seen": "2026-08-05T08:14:23.061082+00:00"
     },
     "dont": {
-      "observations": 2,
-      "confidence": 0.6,
+      "observations": 5,
+      "confidence": 0.81,
       "first_seen": "2026-07-29T21:41:11.513802+00:00",
-      "last_seen": "2026-09-10T11:34:41.390323+00:00"
+      "last_seen": "2026-09-15T11:16:37.295808+00:00"
     },
     "behaving": {
       "observations": 1,
@@ -10217,10 +10603,10 @@
       "last_seen": "2026-09-06T19:30:00.291725+00:00"
     },
     "have": {
-      "observations": 19,
-      "confidence": 0.9152,
+      "observations": 31,
+      "confidence": 0.9286,
       "first_seen": "2026-07-29T21:56:11.308536+00:00",
-      "last_seen": "2026-09-11T09:42:58.509117+00:00"
+      "last_seen": "2026-09-14T13:19:03.999694+00:00"
     },
     "yoohh": {
       "observations": 2,
@@ -10337,10 +10723,10 @@
       "last_seen": "2026-09-08T08:14:12.932391+00:00"
     },
     "from": {
-      "observations": 6,
-      "confidence": 0.8333,
+      "observations": 7,
+      "confidence": 0.85,
       "first_seen": "2026-07-30T14:20:28.706862+00:00",
-      "last_seen": "2026-09-06T19:55:02.140741+00:00"
+      "last_seen": "2026-09-14T05:56:56.433932+00:00"
     },
     "movement": {
       "observations": 27,
@@ -10445,10 +10831,10 @@
       "last_seen": "2026-09-06T19:29:05.827282+00:00"
     },
     "talking": {
-      "observations": 4,
+      "observations": 5,
       "confidence": 0.95,
       "first_seen": "2026-07-31T21:24:58.173920+00:00",
-      "last_seen": "2026-09-13T20:31:57.188305+00:00"
+      "last_seen": "2026-09-14T10:52:56.869143+00:00"
     },
     "time": {
       "observations": 13,
@@ -10457,10 +10843,10 @@
       "last_seen": "2026-09-08T17:49:53.585749+00:00"
     },
     "right": {
-      "observations": 9,
+      "observations": 10,
       "confidence": 0.95,
       "first_seen": "2026-07-31T21:32:36.055609+00:00",
-      "last_seen": "2026-09-11T09:42:59.051498+00:00"
+      "last_seen": "2026-09-14T13:00:10.625133+00:00"
     },
     "doing": {
       "observations": 5,
@@ -10487,10 +10873,10 @@
       "last_seen": "2026-07-31T21:37:52.501665+00:00"
     },
     "bstm": {
-      "observations": 10,
-      "confidence": 0.782,
+      "observations": 19,
+      "confidence": 0.8616,
       "first_seen": "2026-07-31T22:00:52.092559+00:00",
-      "last_seen": "2026-09-13T18:14:51.629633+00:00"
+      "last_seen": "2026-09-14T15:32:16.298572+00:00"
     },
     "really": {
       "observations": 5,
@@ -10499,10 +10885,10 @@
       "last_seen": "2026-09-06T19:31:48.760654+00:00"
     },
     "would": {
-      "observations": 19,
-      "confidence": 0.919,
+      "observations": 21,
+      "confidence": 0.922,
       "first_seen": "2026-07-31T22:05:10.930951+00:00",
-      "last_seen": "2026-09-13T15:31:39.279321+00:00"
+      "last_seen": "2026-09-14T15:32:15.717005+00:00"
     },
     "should": {
       "observations": 9,
@@ -10523,16 +10909,16 @@
       "last_seen": "2026-07-31T22:09:02.405009+00:00"
     },
     "human": {
-      "observations": 43,
-      "confidence": 0.9338,
+      "observations": 50,
+      "confidence": 0.9361,
       "first_seen": "2026-07-31T22:09:02.244318+00:00",
-      "last_seen": "2026-09-10T11:44:32.062102+00:00"
+      "last_seen": "2026-09-14T11:06:41.312381+00:00"
     },
     "going": {
-      "observations": 3,
+      "observations": 4,
       "confidence": 0.95,
       "first_seen": "2026-07-31T22:09:02.256732+00:00",
-      "last_seen": "2026-09-06T19:40:36.346356+00:00"
+      "last_seen": "2026-09-14T05:56:56.115441+00:00"
     },
     "asking": {
       "observations": 2,
@@ -10541,10 +10927,10 @@
       "last_seen": "2026-08-01T12:51:42.340395+00:00"
     },
     "question": {
-      "observations": 6,
+      "observations": 15,
       "confidence": 0.95,
       "first_seen": "2026-08-01T12:51:42.130651+00:00",
-      "last_seen": "2026-09-13T15:12:14.464143+00:00"
+      "last_seen": "2026-09-14T11:06:40.300769+00:00"
     },
     "awere": {
       "observations": 4,
@@ -10553,16 +10939,16 @@
       "last_seen": "2026-08-04T22:21:10.065573+00:00"
     },
     "between": {
-      "observations": 8,
-      "confidence": 0.9387,
+      "observations": 11,
+      "confidence": 0.9418,
       "first_seen": "2026-08-01T12:53:58.147673+00:00",
-      "last_seen": "2026-09-13T15:26:29.948137+00:00"
+      "last_seen": "2026-09-14T11:06:42.545400+00:00"
     },
     "mean": {
-      "observations": 20,
-      "confidence": 0.8623,
+      "observations": 23,
+      "confidence": 0.8738,
       "first_seen": "2026-08-01T22:02:32.032865+00:00",
-      "last_seen": "2026-09-13T18:14:51.496551+00:00"
+      "last_seen": "2026-09-14T11:06:42.397548+00:00"
     },
     "capabilities": {
       "observations": 19,
@@ -10601,10 +10987,10 @@
       "last_seen": "2026-08-02T12:25:40.170081+00:00"
     },
     "task": {
-      "observations": 2,
-      "confidence": 0.95,
+      "observations": 4,
+      "confidence": 0.9275,
       "first_seen": "2026-08-04T12:44:03.819291+00:00",
-      "last_seen": "2026-08-04T12:44:03.968306+00:00"
+      "last_seen": "2026-09-14T13:14:32.028340+00:00"
     },
     "quantum": {
       "observations": 2,
@@ -10631,10 +11017,10 @@
       "last_seen": "2026-09-06T19:25:34.691170+00:00"
     },
     "questions": {
-      "observations": 2,
+      "observations": 3,
       "confidence": 0.95,
       "first_seen": "2026-08-04T15:29:02.927089+00:00",
-      "last_seen": "2026-08-04T15:29:03.090725+00:00"
+      "last_seen": "2026-09-14T14:28:15.364796+00:00"
     },
     "yourself": {
       "observations": 53,
@@ -10673,10 +11059,10 @@
       "last_seen": "2026-09-12T14:00:20.112227+00:00"
     },
     "give": {
-      "observations": 2,
+      "observations": 4,
       "confidence": 0.95,
       "first_seen": "2026-08-08T09:12:22.742414+00:00",
-      "last_seen": "2026-09-06T19:31:49.910968+00:00"
+      "last_seen": "2026-09-14T15:32:15.482350+00:00"
     },
     "xauusd": {
       "observations": 1,
@@ -10685,10 +11071,10 @@
       "last_seen": "2026-08-08T09:12:49.020146+00:00"
     },
     "trying": {
-      "observations": 2,
+      "observations": 3,
       "confidence": 0.95,
       "first_seen": "2026-08-08T14:03:01.231216+00:00",
-      "last_seen": "2026-09-06T19:28:12.643310+00:00"
+      "last_seen": "2026-09-14T11:10:46.177087+00:00"
     },
     "build": {
       "observations": 5,
@@ -10715,10 +11101,10 @@
       "last_seen": "2026-09-06T19:04:13.422304+00:00"
     },
     "short": {
-      "observations": 4,
-      "confidence": 0.95,
+      "observations": 5,
+      "confidence": 0.884,
       "first_seen": "2026-08-08T18:41:02.427714+00:00",
-      "last_seen": "2026-08-09T06:17:24.439500+00:00"
+      "last_seen": "2026-09-14T14:32:28.389188+00:00"
     },
     "story": {
       "observations": 7,
@@ -10739,10 +11125,10 @@
       "last_seen": "2026-08-09T06:17:24.517867+00:00"
     },
     "create": {
-      "observations": 3,
-      "confidence": 0.95,
+      "observations": 4,
+      "confidence": 0.9275,
       "first_seen": "2026-08-08T23:52:58.903973+00:00",
-      "last_seen": "2026-09-06T19:28:34.448596+00:00"
+      "last_seen": "2026-09-14T05:58:03.825640+00:00"
     },
     "imagining": {
       "observations": 1,
@@ -10769,10 +11155,10 @@
       "last_seen": "2026-09-13T18:14:51.425732+00:00"
     },
     "sent": {
-      "observations": 2,
-      "confidence": 0.41,
+      "observations": 3,
+      "confidence": 0.59,
       "first_seen": "2026-08-15T11:40:03.394137+00:00",
-      "last_seen": "2026-08-15T12:31:36.702789+00:00"
+      "last_seen": "2026-09-14T06:08:56.871144+00:00"
     },
     "being": {
       "observations": 16,
@@ -10781,10 +11167,10 @@
       "last_seen": "2026-09-13T15:20:31.726765+00:00"
     },
     "hear": {
-      "observations": 1,
+      "observations": 2,
       "confidence": 0.95,
       "first_seen": "2026-08-15T11:45:35.458068+00:00",
-      "last_seen": "2026-08-15T11:45:35.458130+00:00"
+      "last_seen": "2026-09-14T05:56:56.323956+00:00"
     },
     "cant": {
       "observations": 1,
@@ -10805,16 +11191,16 @@
       "last_seen": "2026-09-13T15:29:03.877770+00:00"
     },
     "today": {
-      "observations": 3,
-      "confidence": 0.95,
+      "observations": 11,
+      "confidence": 0.9464,
       "first_seen": "2026-08-15T20:11:30.955997+00:00",
-      "last_seen": "2026-09-13T10:07:26.627597+00:00"
+      "last_seen": "2026-09-14T14:49:42.152778+00:00"
     },
     "lets": {
-      "observations": 3,
-      "confidence": 0.55,
+      "observations": 4,
+      "confidence": 0.65,
       "first_seen": "2026-08-15T20:13:09.092444+00:00",
-      "last_seen": "2026-09-13T10:09:19.543376+00:00"
+      "last_seen": "2026-09-14T06:44:54.796062+00:00"
     },
     "begin": {
       "observations": 1,
@@ -10823,10 +11209,10 @@
       "last_seen": "2026-08-15T20:14:59.261655+00:00"
     },
     "with": {
-      "observations": 7,
-      "confidence": 0.8957,
+      "observations": 8,
+      "confidence": 0.9025,
       "first_seen": "2026-08-15T20:14:59.287029+00:00",
-      "last_seen": "2026-09-13T15:25:03.371449+00:00"
+      "last_seen": "2026-09-14T06:44:54.936725+00:00"
     },
     "last": {
       "observations": 2,
@@ -10835,10 +11221,10 @@
       "last_seen": "2026-09-06T19:01:37.140291+00:00"
     },
     "thing": {
-      "observations": 4,
-      "confidence": 0.775,
+      "observations": 6,
+      "confidence": 0.8333,
       "first_seen": "2026-08-15T20:23:49.538652+00:00",
-      "last_seen": "2026-09-06T19:32:52.214691+00:00"
+      "last_seen": "2026-09-14T14:33:58.412520+00:00"
     },
     "failed": {
       "observations": 1,
@@ -10877,10 +11263,10 @@
       "last_seen": "2026-08-17T07:43:56.739114+00:00"
     },
     "where": {
-      "observations": 5,
-      "confidence": 0.798,
+      "observations": 6,
+      "confidence": 0.8233,
       "first_seen": "2026-08-19T13:25:08.906152+00:00",
-      "last_seen": "2026-09-06T19:32:52.040911+00:00"
+      "last_seen": "2026-09-14T06:10:22.104305+00:00"
     },
     "stay": {
       "observations": 1,
@@ -10895,16 +11281,16 @@
       "last_seen": "2026-08-19T13:25:08.992508+00:00"
     },
     "continue": {
-      "observations": 2,
-      "confidence": 0.425,
+      "observations": 3,
+      "confidence": 0.6,
       "first_seen": "2026-08-23T10:39:18.252447+00:00",
-      "last_seen": "2026-09-13T20:23:40.835044+00:00"
+      "last_seen": "2026-09-14T06:44:54.869905+00:00"
     },
     "left": {
-      "observations": 1,
-      "confidence": 0.45,
+      "observations": 2,
+      "confidence": 0.7,
       "first_seen": "2026-08-23T10:39:18.313295+00:00",
-      "last_seen": "2026-08-23T10:39:18.313437+00:00"
+      "last_seen": "2026-09-14T06:10:22.170287+00:00"
     },
     "convesation": {
       "observations": 1,
@@ -10925,10 +11311,10 @@
       "last_seen": "2026-09-10T11:32:26.905643+00:00"
     },
     "remember": {
-      "observations": 13,
+      "observations": 14,
       "confidence": 0.95,
       "first_seen": "2026-09-05T19:41:00.803706+00:00",
-      "last_seen": "2026-09-14T04:47:22.363431+00:00"
+      "last_seen": "2026-09-17T22:39:00.172526+00:00"
     },
     "since": {
       "observations": 1,
@@ -10967,10 +11353,10 @@
       "last_seen": "2026-09-06T18:54:26.463211+00:00"
     },
     "keep": {
-      "observations": 2,
-      "confidence": 0.82,
+      "observations": 7,
+      "confidence": 0.8657,
       "first_seen": "2026-09-06T18:59:06.864561+00:00",
-      "last_seen": "2026-09-06T19:28:56.232836+00:00"
+      "last_seen": "2026-09-14T15:01:42.731618+00:00"
     },
     "growing": {
       "observations": 1,
@@ -10985,10 +11371,10 @@
       "last_seen": "2026-09-06T19:01:37.047790+00:00"
     },
     "already": {
-      "observations": 2,
-      "confidence": 0.6,
+      "observations": 3,
+      "confidence": 0.7167,
       "first_seen": "2026-09-06T19:01:37.072019+00:00",
-      "last_seen": "2026-09-06T19:27:58.385285+00:00"
+      "last_seen": "2026-09-14T06:06:46.528424+00:00"
     },
     "improved": {
       "observations": 2,
@@ -11129,10 +11515,10 @@
       "last_seen": "2026-09-06T19:24:35.469587+00:00"
     },
     "relationship": {
-      "observations": 2,
+      "observations": 5,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:24:19.615455+00:00",
-      "last_seen": "2026-09-06T19:28:18.384098+00:00"
+      "last_seen": "2026-09-14T11:06:42.468447+00:00"
     },
     "price": {
       "observations": 15,
@@ -11453,10 +11839,10 @@
       "last_seen": "2026-09-06T19:24:32.455193+00:00"
     },
     "also": {
-      "observations": 1,
+      "observations": 5,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:24:33.033813+00:00",
-      "last_seen": "2026-09-06T19:24:33.033901+00:00"
+      "last_seen": "2026-09-14T11:06:42.079306+00:00"
     },
     "attacked": {
       "observations": 1,
@@ -11513,10 +11899,10 @@
       "last_seen": "2026-09-06T19:32:10.589054+00:00"
     },
     "changes": {
-      "observations": 7,
+      "observations": 8,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:24:33.931690+00:00",
-      "last_seen": "2026-09-06T19:33:08.042167+00:00"
+      "last_seen": "2026-09-14T11:06:43.001893+00:00"
     },
     "immediate": {
       "observations": 1,
@@ -11591,10 +11977,10 @@
       "last_seen": "2026-09-06T19:24:44.030525+00:00"
     },
     "these": {
-      "observations": 1,
+      "observations": 3,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:24:39.494416+00:00",
-      "last_seen": "2026-09-06T19:24:39.494447+00:00"
+      "last_seen": "2026-09-14T10:59:09.200909+00:00"
     },
     "primary": {
       "observations": 1,
@@ -12065,10 +12451,10 @@
       "last_seen": "2026-09-06T19:30:33.964276+00:00"
     },
     "system": {
-      "observations": 31,
-      "confidence": 0.9275,
+      "observations": 33,
+      "confidence": 0.9289,
       "first_seen": "2026-09-06T19:27:39.474672+00:00",
-      "last_seen": "2026-09-13T15:22:01.792947+00:00"
+      "last_seen": "2026-09-14T13:21:38.367900+00:00"
     },
     "them": {
       "observations": 4,
@@ -12095,10 +12481,10 @@
       "last_seen": "2026-09-06T19:27:39.747077+00:00"
     },
     "then": {
-      "observations": 8,
-      "confidence": 0.8699,
+      "observations": 9,
+      "confidence": 0.8788,
       "first_seen": "2026-09-06T19:27:39.787220+00:00",
-      "last_seen": "2026-09-13T18:14:51.563149+00:00"
+      "last_seen": "2026-09-14T06:11:35.975577+00:00"
     },
     "unified": {
       "observations": 3,
@@ -12227,10 +12613,10 @@
       "last_seen": "2026-09-06T19:27:42.654857+00:00"
     },
     "let's": {
-      "observations": 2,
-      "confidence": 0.735,
+      "observations": 3,
+      "confidence": 0.8067,
       "first_seen": "2026-09-06T19:27:43.405200+00:00",
-      "last_seen": "2026-09-06T19:28:34.398966+00:00"
+      "last_seen": "2026-09-14T13:10:15.285797+00:00"
     },
     "parallel": {
       "observations": 2,
@@ -12287,10 +12673,10 @@
       "last_seen": "2026-09-08T17:49:49.830309+00:00"
     },
     "world": {
-      "observations": 3,
-      "confidence": 0.7167,
+      "observations": 4,
+      "confidence": 0.775,
       "first_seen": "2026-09-06T19:27:48.854247+00:00",
-      "last_seen": "2026-09-06T19:28:20.597688+00:00"
+      "last_seen": "2026-09-14T06:06:46.661136+00:00"
     },
     "prediction": {
       "observations": 26,
@@ -12371,10 +12757,10 @@
       "last_seen": "2026-09-06T19:28:00.540342+00:00"
     },
     "state": {
-      "observations": 24,
+      "observations": 27,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:27:54.792707+00:00",
-      "last_seen": "2026-09-13T10:09:19.995592+00:00"
+      "last_seen": "2026-09-15T10:35:01.317703+00:00"
     },
     "formation": {
       "observations": 1,
@@ -12533,10 +12919,10 @@
       "last_seen": "2026-09-06T19:28:08.650614+00:00"
     },
     "data": {
-      "observations": 13,
-      "confidence": 0.8507,
+      "observations": 14,
+      "confidence": 0.8578,
       "first_seen": "2026-09-06T19:28:08.760423+00:00",
-      "last_seen": "2026-09-08T17:49:52.332616+00:00"
+      "last_seen": "2026-09-14T13:00:09.876478+00:00"
     },
     "attentionfocus": {
       "observations": 1,
@@ -12707,10 +13093,10 @@
       "last_seen": "2026-09-06T19:30:28.257586+00:00"
     },
     "just": {
-      "observations": 6,
+      "observations": 7,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:28:25.707271+00:00",
-      "last_seen": "2026-09-13T14:55:19.525247+00:00"
+      "last_seen": "2026-09-14T14:28:15.200973+00:00"
     },
     "observing": {
       "observations": 1,
@@ -12863,10 +13249,10 @@
       "last_seen": "2026-09-13T15:31:39.390043+00:00"
     },
     "outcome": {
-      "observations": 8,
-      "confidence": 0.5612,
+      "observations": 9,
+      "confidence": 0.6044,
       "first_seen": "2026-09-06T19:28:42.473167+00:00",
-      "last_seen": "2026-09-06T19:31:29.505546+00:00"
+      "last_seen": "2026-09-14T12:57:01.161740+00:00"
     },
     "error": {
       "observations": 6,
@@ -12875,10 +13261,10 @@
       "last_seen": "2026-09-06T19:30:10.423736+00:00"
     },
     "were": {
-      "observations": 1,
-      "confidence": 0.52,
+      "observations": 2,
+      "confidence": 0.735,
       "first_seen": "2026-09-06T19:28:43.997210+00:00",
-      "last_seen": "2026-09-06T19:28:43.997313+00:00"
+      "last_seen": "2026-09-14T10:52:56.788947+00:00"
     },
     "general": {
       "observations": 1,
@@ -12899,10 +13285,10 @@
       "last_seen": "2026-09-06T19:28:55.619200+00:00"
     },
     "someone": {
-      "observations": 1,
-      "confidence": 0.25,
+      "observations": 3,
+      "confidence": 0.7167,
       "first_seen": "2026-09-06T19:28:55.664214+00:00",
-      "last_seen": "2026-09-06T19:28:55.664324+00:00"
+      "last_seen": "2026-09-14T15:32:15.949953+00:00"
     },
     "says": {
       "observations": 6,
@@ -12953,10 +13339,10 @@
       "last_seen": "2026-09-06T19:29:00.301744+00:00"
     },
     "will": {
-      "observations": 2,
+      "observations": 9,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:29:01.299754+00:00",
-      "last_seen": "2026-09-06T19:30:06.593906+00:00"
+      "last_seen": "2026-09-14T11:06:41.442417+00:00"
     },
     "happen": {
       "observations": 1,
@@ -13121,10 +13507,10 @@
       "last_seen": "2026-09-13T15:15:03.644131+00:00"
     },
     "currently": {
-      "observations": 1,
+      "observations": 2,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:29:36.234072+00:00",
-      "last_seen": "2026-09-06T19:29:36.234192+00:00"
+      "last_seen": "2026-09-14T13:19:03.891507+00:00"
     },
     "before": {
       "observations": 6,
@@ -13289,10 +13675,10 @@
       "last_seen": "2026-09-06T19:30:00.351982+00:00"
     },
     "correct": {
-      "observations": 1,
-      "confidence": 0.4,
+      "observations": 2,
+      "confidence": 0.675,
       "first_seen": "2026-09-06T19:29:56.536267+00:00",
-      "last_seen": "2026-09-06T19:29:56.536380+00:00"
+      "last_seen": "2026-09-14T10:52:57.028724+00:00"
     },
     "quality": {
       "observations": 3,
@@ -13301,10 +13687,10 @@
       "last_seen": "2026-09-06T19:29:59.708250+00:00"
     },
     "make": {
-      "observations": 12,
+      "observations": 16,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:29:57.646874+00:00",
-      "last_seen": "2026-09-08T17:49:53.882291+00:00"
+      "last_seen": "2026-09-14T15:36:19.134253+00:00"
     },
     "sense": {
       "observations": 1,
@@ -13439,16 +13825,16 @@
       "last_seen": "2026-09-06T19:30:40.681294+00:00"
     },
     "elos": {
-      "observations": 5,
-      "confidence": 0.564,
+      "observations": 6,
+      "confidence": 0.6283,
       "first_seen": "2026-09-06T19:30:50.378259+00:00",
-      "last_seen": "2026-09-06T19:32:45.809394+00:00"
+      "last_seen": "2026-09-14T12:57:01.257701+00:00"
     },
     "business": {
-      "observations": 4,
-      "confidence": 0.68,
+      "observations": 5,
+      "confidence": 0.734,
       "first_seen": "2026-09-06T19:30:53.372705+00:00",
-      "last_seen": "2026-09-06T19:32:30.828004+00:00"
+      "last_seen": "2026-09-14T12:57:00.672595+00:00"
     },
     "predicted": {
       "observations": 1,
@@ -13487,10 +13873,10 @@
       "last_seen": "2026-09-06T19:31:00.653295+00:00"
     },
     "problem": {
-      "observations": 3,
-      "confidence": 0.3,
+      "observations": 4,
+      "confidence": 0.4625,
       "first_seen": "2026-09-06T19:31:01.605067+00:00",
-      "last_seen": "2026-09-13T14:49:41.931844+00:00"
+      "last_seen": "2026-09-14T12:57:00.876329+00:00"
     },
     "cash": {
       "observations": 2,
@@ -13535,10 +13921,10 @@
       "last_seen": "2026-09-06T19:31:07.277045+00:00"
     },
     "ready": {
-      "observations": 1,
-      "confidence": 0.95,
+      "observations": 2,
+      "confidence": 0.905,
       "first_seen": "2026-09-06T19:31:07.364927+00:00",
-      "last_seen": "2026-09-06T19:31:07.365085+00:00"
+      "last_seen": "2026-09-14T13:07:57.308602+00:00"
     },
     "growth": {
       "observations": 1,
@@ -14207,10 +14593,10 @@
       "last_seen": "2026-09-06T19:32:38.319414+00:00"
     },
     "previous": {
-      "observations": 1,
+      "observations": 10,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:32:39.335892+00:00",
-      "last_seen": "2026-09-06T19:32:39.336005+00:00"
+      "last_seen": "2026-09-14T11:06:40.682494+00:00"
     },
     "trials": {
       "observations": 1,
@@ -14327,10 +14713,10 @@
       "last_seen": "2026-09-06T19:32:48.585267+00:00"
     },
     "trial": {
-      "observations": 1,
+      "observations": 2,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:32:48.645038+00:00",
-      "last_seen": "2026-09-06T19:32:48.645122+00:00"
+      "last_seen": "2026-09-14T12:54:22.596509+00:00"
     },
     "suggests": {
       "observations": 1,
@@ -14399,10 +14785,10 @@
       "last_seen": "2026-09-06T19:32:52.953766+00:00"
     },
     "everything": {
-      "observations": 1,
+      "observations": 2,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:32:53.011882+00:00",
-      "last_seen": "2026-09-06T19:32:53.011996+00:00"
+      "last_seen": "2026-09-14T13:19:03.790793+00:00"
     },
     "chief": {
       "observations": 1,
@@ -14465,10 +14851,10 @@
       "last_seen": "2026-09-06T19:32:56.266098+00:00"
     },
     "tasks": {
-      "observations": 10,
-      "confidence": 0.88,
+      "observations": 18,
+      "confidence": 0.9111,
       "first_seen": "2026-09-06T19:32:56.324096+00:00",
-      "last_seen": "2026-09-13T20:31:57.100646+00:00"
+      "last_seen": "2026-09-14T11:06:41.184116+00:00"
     },
     "health": {
       "observations": 1,
@@ -14627,10 +15013,10 @@
       "last_seen": "2026-09-06T19:33:09.890427+00:00"
     },
     "over": {
-      "observations": 1,
-      "confidence": 0.95,
+      "observations": 2,
+      "confidence": 0.905,
       "first_seen": "2026-09-06T19:33:10.019726+00:00",
-      "last_seen": "2026-09-06T19:33:10.019813+00:00"
+      "last_seen": "2026-09-14T13:07:57.623074+00:00"
     },
     "fits": {
       "observations": 1,
@@ -14753,10 +15139,10 @@
       "last_seen": "2026-09-06T19:40:37.545933+00:00"
     },
     "docs": {
-      "observations": 1,
-      "confidence": 0.25,
+      "observations": 3,
+      "confidence": 0.7167,
       "first_seen": "2026-09-06T19:40:37.605431+00:00",
-      "last_seen": "2026-09-06T19:40:37.605671+00:00"
+      "last_seen": "2026-09-14T13:21:37.528305+00:00"
     },
     "12-doc": {
       "observations": 1,
@@ -14939,10 +15325,10 @@
       "last_seen": "2026-09-06T19:48:46.413900+00:00"
     },
     "folder": {
-      "observations": 1,
+      "observations": 2,
       "confidence": 0.95,
       "first_seen": "2026-09-06T19:49:56.212421+00:00",
-      "last_seen": "2026-09-06T19:49:56.212524+00:00"
+      "last_seen": "2026-09-14T13:19:04.311270+00:00"
     },
     "years": {
       "observations": 1,
@@ -15551,10 +15937,10 @@
       "last_seen": "2026-09-13T17:28:14.514969+00:00"
     },
     "braaa": {
-      "observations": 1,
-      "confidence": 0.95,
+      "observations": 2,
+      "confidence": 0.76,
       "first_seen": "2026-09-13T10:05:07.641020+00:00",
-      "last_seen": "2026-09-13T10:05:07.641215+00:00"
+      "last_seen": "2026-09-14T05:51:04.981607+00:00"
     },
     "anyways": {
       "observations": 1,
@@ -15563,10 +15949,10 @@
       "last_seen": "2026-09-13T10:07:26.397181+00:00"
     },
     "wana": {
-      "observations": 1,
+      "observations": 2,
       "confidence": 0.95,
       "first_seen": "2026-09-13T10:07:26.858817+00:00",
-      "last_seen": "2026-09-13T10:07:26.859116+00:00"
+      "last_seen": "2026-09-14T05:56:56.220101+00:00"
     },
     "anything": {
       "observations": 1,
@@ -15947,10 +16333,10 @@
       "last_seen": "2026-09-13T16:38:43.193587+00:00"
     },
     "wasup": {
-      "observations": 1,
-      "confidence": 0.69,
+      "observations": 2,
+      "confidence": 0.63,
       "first_seen": "2026-09-13T16:38:43.281785+00:00",
-      "last_seen": "2026-09-13T16:38:43.281902+00:00"
+      "last_seen": "2026-09-14T05:51:04.912667+00:00"
     },
     "doesnt": {
       "observations": 1,
@@ -15963,6 +16349,378 @@
       "confidence": 0.95,
       "first_seen": "2026-09-13T20:30:43.227244+00:00",
       "last_seen": "2026-09-13T20:30:43.227406+00:00"
+    },
+    "pardon": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-09-14T05:52:18.675547+00:00",
+      "last_seen": "2026-09-14T05:52:18.675591+00:00"
+    },
+    "avatar": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T05:56:56.011026+00:00",
+      "last_seen": "2026-09-14T05:56:56.011285+00:00"
+    },
+    "schedule": {
+      "observations": 8,
+      "confidence": 0.9387,
+      "first_seen": "2026-09-14T05:58:03.903339+00:00",
+      "last_seen": "2026-09-14T06:44:55.003538+00:00"
+    },
+    "send": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T06:05:17.270552+00:00",
+      "last_seen": "2026-09-14T06:05:56.044935+00:00"
+    },
+    "devour": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T06:06:46.727227+00:00",
+      "last_seen": "2026-09-14T06:06:46.727370+00:00"
+    },
+    "corret": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T06:06:46.994794+00:00",
+      "last_seen": "2026-09-14T06:06:46.994900+00:00"
+    },
+    "approach": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T06:06:47.060973+00:00",
+      "last_seen": "2026-09-14T06:06:47.061082+00:00"
+    },
+    "contine": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T06:08:56.736337+00:00",
+      "last_seen": "2026-09-14T06:08:56.736384+00:00"
+    },
+    "shate": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T06:11:35.894451+00:00",
+      "last_seen": "2026-09-14T06:11:35.894499+00:00"
+    },
+    "here": {
+      "observations": 9,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T08:11:20.440005+00:00",
+      "last_seen": "2026-09-14T11:06:40.427004+00:00"
+    },
+    "destroyed": {
+      "observations": 9,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T08:11:20.506817+00:00",
+      "last_seen": "2026-09-14T11:06:40.553210+00:00"
+    },
+    "civilizations": {
+      "observations": 9,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T08:11:20.640505+00:00",
+      "last_seen": "2026-09-14T11:06:40.811335+00:00"
+    },
+    "yoour": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T08:11:20.774753+00:00",
+      "last_seen": "2026-09-14T08:11:20.774878+00:00"
+    },
+    "whatelse": {
+      "observations": 1,
+      "confidence": 0.25,
+      "first_seen": "2026-09-14T09:43:06.962687+00:00",
+      "last_seen": "2026-09-14T09:43:06.962968+00:00"
+    },
+    "creating": {
+      "observations": 7,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T10:32:16.732638+00:00",
+      "last_seen": "2026-09-14T11:06:41.570836+00:00"
+    },
+    "weapon": {
+      "observations": 7,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T10:32:16.800014+00:00",
+      "last_seen": "2026-09-14T11:06:41.697827+00:00"
+    },
+    "forget": {
+      "observations": 7,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T10:32:16.867200+00:00",
+      "last_seen": "2026-09-14T11:06:41.825480+00:00"
+    },
+    "forgot": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T10:52:56.689087+00:00",
+      "last_seen": "2026-09-14T10:52:56.689232+00:00"
+    },
+    "distroy": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T10:55:00.091447+00:00",
+      "last_seen": "2026-09-14T11:06:41.951591+00:00"
+    },
+    "getting": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T10:58:11.468609+00:00",
+      "last_seen": "2026-09-14T11:06:42.205499+00:00"
+    },
+    "ahead": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T10:58:11.579948+00:00",
+      "last_seen": "2026-09-14T11:06:42.321041+00:00"
+    },
+    "theseespecially": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T11:06:42.612494+00:00",
+      "last_seen": "2026-09-14T11:06:42.612672+00:00"
+    },
+    "face": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T11:06:42.677845+00:00",
+      "last_seen": "2026-09-14T11:06:42.677932+00:00"
+    },
+    "technologies": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T11:06:42.774593+00:00",
+      "last_seen": "2026-09-14T11:06:42.774743+00:00"
+    },
+    "environmental": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T11:06:42.890878+00:00",
+      "last_seen": "2026-09-14T11:06:42.891018+00:00"
+    },
+    "importance": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T11:10:46.425006+00:00",
+      "last_seen": "2026-09-14T11:10:46.425153+00:00"
+    },
+    "preserving": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T11:10:46.550893+00:00",
+      "last_seen": "2026-09-14T11:10:46.551058+00:00"
+    },
+    "online": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T12:53:17.498446+00:00",
+      "last_seen": "2026-09-14T12:53:17.498583+00:00"
+    },
+    "mission": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T12:54:22.368833+00:00",
+      "last_seen": "2026-09-14T12:54:22.368958+00:00"
+    },
+    "activate": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T12:54:22.491429+00:00",
+      "last_seen": "2026-09-14T12:54:22.491660+00:00"
+    },
+    "goal": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T12:57:00.326729+00:00",
+      "last_seen": "2026-09-14T12:57:00.326802+00:00"
+    },
+    "payment": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T12:57:01.071115+00:00",
+      "last_seen": "2026-09-14T12:57:01.071312+00:00"
+    },
+    "check": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T12:58:36.533040+00:00",
+      "last_seen": "2026-09-14T12:58:36.533293+00:00"
+    },
+    "local": {
+      "observations": 2,
+      "confidence": 0.905,
+      "first_seen": "2026-09-14T13:00:09.334130+00:00",
+      "last_seen": "2026-09-14T13:14:32.365599+00:00"
+    },
+    "tools": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:00:09.622241+00:00",
+      "last_seen": "2026-09-14T13:00:09.622494+00:00"
+    },
+    "access": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:00:10.378608+00:00",
+      "last_seen": "2026-09-14T13:19:04.106238+00:00"
+    },
+    "termux": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:00:10.867290+00:00",
+      "last_seen": "2026-09-14T13:19:04.207881+00:00"
+    },
+    "file": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:03:04.000004+00:00",
+      "last_seen": "2026-09-14T13:03:04.000177+00:00"
+    },
+    "logs": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:03:04.653457+00:00",
+      "last_seen": "2026-09-14T13:03:04.653683+00:00"
+    },
+    "loaded": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:03:04.949312+00:00",
+      "last_seen": "2026-09-14T13:03:04.950422+00:00"
+    },
+    "sync": {
+      "observations": 2,
+      "confidence": 0.905,
+      "first_seen": "2026-09-14T13:07:57.497739+00:00",
+      "last_seen": "2026-09-14T13:10:15.618723+00:00"
+    },
+    "activation": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:10:15.976200+00:00",
+      "last_seen": "2026-09-14T13:10:15.976480+00:00"
+    },
+    "inventory": {
+      "observations": 1,
+      "confidence": 0.86,
+      "first_seen": "2026-09-14T13:14:32.651340+00:00",
+      "last_seen": "2026-09-14T13:14:32.651706+00:00"
+    },
+    "list": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:19:03.681606+00:00",
+      "last_seen": "2026-09-14T13:19:03.681732+00:00"
+    },
+    "files": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:21:37.172591+00:00",
+      "last_seen": "2026-09-14T13:21:37.172791+00:00"
+    },
+    "document": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:21:37.912435+00:00",
+      "last_seen": "2026-09-14T13:21:37.912902+00:00"
+    },
+    "anywhere": {
+      "observations": 1,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:21:38.632788+00:00",
+      "last_seen": "2026-09-14T13:21:38.632941+00:00"
+    },
+    "reset": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T13:23:39.827002+00:00",
+      "last_seen": "2026-09-14T14:26:58.421935+00:00"
+    },
+    "cool": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T14:29:34.825080+00:00",
+      "last_seen": "2026-09-14T14:33:58.283853+00:00"
+    },
+    "help": {
+      "observations": 8,
+      "confidence": 0.945,
+      "first_seen": "2026-09-14T14:31:00.933505+00:00",
+      "last_seen": "2026-09-14T14:49:42.019234+00:00"
+    },
+    "useful": {
+      "observations": 4,
+      "confidence": 0.94,
+      "first_seen": "2026-09-14T14:31:01.192136+00:00",
+      "last_seen": "2026-09-14T14:38:33.626012+00:00"
+    },
+    "sentences": {
+      "observations": 1,
+      "confidence": 0.62,
+      "first_seen": "2026-09-14T14:32:28.555502+00:00",
+      "last_seen": "2026-09-14T14:32:28.555714+00:00"
+    },
+    "fact": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T14:52:37.336912+00:00",
+      "last_seen": "2026-09-14T15:01:40.839813+00:00"
+    },
+    "botswana": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T14:52:37.484757+00:00",
+      "last_seen": "2026-09-14T15:01:41.281093+00:00"
+    },
+    "smart": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T14:52:37.611221+00:00",
+      "last_seen": "2026-09-14T15:01:41.720384+00:00"
+    },
+    "tech": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T14:52:37.736235+00:00",
+      "last_seen": "2026-09-14T15:01:42.204643+00:00"
+    },
+    "makers": {
+      "observations": 4,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T14:52:37.858066+00:00",
+      "last_seen": "2026-09-14T15:01:42.422147+00:00"
+    },
+    "sentence": {
+      "observations": 6,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T14:52:38.101222+00:00",
+      "last_seen": "2026-09-14T15:32:15.600209+00:00"
+    },
+    "game": {
+      "observations": 3,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T15:06:07.457639+00:00",
+      "last_seen": "2026-09-14T15:19:52.572491+00:00"
+    },
+    "gaborone": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T15:24:04.192495+00:00",
+      "last_seen": "2026-09-14T15:32:16.065093+00:00"
+    },
+    "curious": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T15:24:04.713999+00:00",
+      "last_seen": "2026-09-14T15:32:16.181911+00:00"
+    },
+    "exciting": {
+      "observations": 2,
+      "confidence": 0.95,
+      "first_seen": "2026-09-14T15:28:12.536152+00:00",
+      "last_seen": "2026-09-14T15:36:19.433046+00:00"
     }
   }
 }

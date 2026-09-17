@@ -1,0 +1,3226 @@
+{
+  "relationships": [
+    {
+      "subject": "Todd",
+      "relation": "identity",
+      "object": "Todd",
+      "confidence": 0.85,
+      "source": "user_input",
+      "timestamp": "2026-07-28T19:27:35.017193+00:00"
+    },
+    {
+      "subject": "Todd",
+      "relation": "building",
+      "object": "Digital Todd Genesis",
+      "confidence": 0.85,
+      "source": "user_input",
+      "timestamp": "2026-07-28T19:27:35.017839+00:00"
+    },
+    {
+      "subject": "TEST: semantic research relationship integration",
+      "relation": "supports",
+      "object": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:09:49.346622+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "relation": "generates",
+      "object": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:09:49.347638+00:00"
+    },
+    {
+      "subject": "Autonomous learning",
+      "relation": "has_uncertainty",
+      "object": "Does repeated autonomous processing produce measurable improvement over time?",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:09:49.349191+00:00"
+    },
+    {
+      "subject": "Autonomous learning",
+      "relation": "generates_question",
+      "object": "Which learning cycle produced the greatest measurable improvement in prediction accuracy?",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:09:49.350268+00:00"
+    },
+    {
+      "subject": "TEST: fully structured semantic research graph",
+      "relation": "supports",
+      "object": "hypothesis:A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.216540+00:00"
+    },
+    {
+      "subject": "hypothesis:A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "relation": "generates",
+      "object": "prediction:After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.218115+00:00"
+    },
+    {
+      "subject": "Autonomous learning",
+      "relation": "has_uncertainty",
+      "object": "uncertainty:Does repeated autonomous processing produce measurable improvement over time?",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.234866+00:00"
+    },
+    {
+      "subject": "Autonomous learning",
+      "relation": "generates_question",
+      "object": "curiosity_question:Which learning cycle produced the greatest measurable improvement in prediction accuracy?",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.236554+00:00"
+    },
+    {
+      "subject": "TEST: active semantic memory retrieval",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:28:32.594823+00:00"
+    },
+    {
+      "subject": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "relation": "generates",
+      "object": "prediction:baf3ba0d9ac3516509d19ba3",
+      "confidence": 0.75,
+      "source": "research_cycle",
+      "timestamp": "2026-08-29T02:12:53.275746+00:00"
+    },
+    {
+      "subject": "Autonomous learning",
+      "relation": "has_uncertainty",
+      "object": "uncertainty:afe6a7ec06147e94251812d3",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-08-29T02:12:53.295391+00:00"
+    },
+    {
+      "subject": "Autonomous learning",
+      "relation": "generates_question",
+      "object": "curiosity_question:55a758e83eaefd9613cf232f",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-08-29T02:12:53.312802+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:32:09.740069+00:00"
+    },
+    {
+      "subject": "observation:d35dc2b0bf07c6ec221f47c1",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:35:33.987047+00:00"
+    },
+    {
+      "subject": "observation:0806e38489c28d408e8fc785",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:39:33.584637+00:00"
+    },
+    {
+      "subject": "observation:dc98242384b64cd1825572fa",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.8500000000000002,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:58:01.707531+00:00"
+    },
+    {
+      "subject": "observation:32a238c79cc563961009c0fb",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.9000000000000002,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:22:25.335646+00:00"
+    },
+    {
+      "subject": "observation:f73b201b51e09f4411466fa5",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.9500000000000003,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:28:37.676614+00:00"
+    },
+    {
+      "subject": "observation:f8fc6af6769d65257ddcd482",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:34:56.088363+00:00"
+    },
+    {
+      "subject": "observation:c8d03531b17d7462c49bdc75",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:39:41.305118+00:00"
+    },
+    {
+      "subject": "observation:dc22628c140cd214ce3ec09b",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:56:44.207742+00:00"
+    },
+    {
+      "subject": "observation:58869b845149eb8cd1bf5ef3",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-07-30T10:38:42.354547+00:00"
+    },
+    {
+      "subject": "observation:3ce2c295bfbbe96a43fe10ca",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-08-28T05:23:04.849961+00:00"
+    },
+    {
+      "subject": "observation:3f4244f892b7edebd3be90f3",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-08-28T10:37:02.078249+00:00"
+    },
+    {
+      "subject": "observation:b011dd11b1b506e1ee74a2a2",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-08-28T10:39:36.554991+00:00"
+    },
+    {
+      "subject": "observation:ddbce4c4ecd40d42a64be33a",
+      "relation": "supports",
+      "object": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-08-29T02:12:53.258064+00:00"
+    },
+    {
+      "subject": "Digital Todd",
+      "relation": "goal",
+      "object": "learning",
+      "confidence": 0.85,
+      "source": "user_input",
+      "timestamp": "2026-09-06T19:39:11.532192+00:00"
+    },
+    {
+      "subject": "Digital Todd",
+      "relation": "intended_capability",
+      "object": "cognitive system",
+      "confidence": 0.85,
+      "source": "user_input",
+      "timestamp": "2026-09-08T17:51:55.782945+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "Todd",
+      "predicate": "is",
+      "value": "the creator of Digital Todd Genesis",
+      "confidence": 0.95,
+      "source": "explicit_user_statement",
+      "timestamp": "2026-07-28T19:27:35.018457+00:00"
+    },
+    {
+      "subject": "Todd",
+      "predicate": "is",
+      "value": "the creator of Digital Todd Genesis",
+      "confidence": 0.95,
+      "source": "explicit_user_statement",
+      "timestamp": "2026-07-28T19:31:04.489838+00:00"
+    },
+    {
+      "subject": "TEST: canonical graph integration",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:04:33.642560+00:00"
+    },
+    {
+      "subject": "TEST: semantic research relationship integration",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:09:49.341454+00:00"
+    },
+    {
+      "subject": "TEST: semantic research relationship integration",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:09:49.343208+00:00"
+    },
+    {
+      "subject": "TEST: semantic research relationship integration",
+      "predicate": "file_count",
+      "value": 380,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:09:49.344175+00:00"
+    },
+    {
+      "subject": "TEST: fully structured semantic research graph",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:11:22.196847+00:00"
+    },
+    {
+      "subject": "TEST: fully structured semantic research graph",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:11:22.199204+00:00"
+    },
+    {
+      "subject": "TEST: fully structured semantic research graph",
+      "predicate": "file_count",
+      "value": 381,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:11:22.200553+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "node_type",
+      "value": "hypothesis",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.206845+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.208530+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "confidence",
+      "value": 0.65,
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.210571+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "node_type",
+      "value": "prediction",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.212058+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.213659+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "confidence",
+      "value": 0.6,
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.215127+00:00"
+    },
+    {
+      "subject": "Does repeated autonomous processing produce measurable improvement over time?",
+      "predicate": "node_type",
+      "value": "uncertainty",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.223973+00:00"
+    },
+    {
+      "subject": "Does repeated autonomous processing produce measurable improvement over time?",
+      "predicate": "domain",
+      "value": "Autonomous learning",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.226045+00:00"
+    },
+    {
+      "subject": "Does repeated autonomous processing produce measurable improvement over time?",
+      "predicate": "priority",
+      "value": "high",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.227789+00:00"
+    },
+    {
+      "subject": "Which learning cycle produced the greatest measurable improvement in prediction accuracy?",
+      "predicate": "node_type",
+      "value": "curiosity_question",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.229525+00:00"
+    },
+    {
+      "subject": "Which learning cycle produced the greatest measurable improvement in prediction accuracy?",
+      "predicate": "domain",
+      "value": "Autonomous learning",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.231301+00:00"
+    },
+    {
+      "subject": "Which learning cycle produced the greatest measurable improvement in prediction accuracy?",
+      "predicate": "priority",
+      "value": "high",
+      "confidence": 0.5,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:11:22.233143+00:00"
+    },
+    {
+      "subject": "TEST: active semantic memory retrieval",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:28:32.570398+00:00"
+    },
+    {
+      "subject": "TEST: active semantic memory retrieval",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:28:32.575064+00:00"
+    },
+    {
+      "subject": "TEST: active semantic memory retrieval",
+      "predicate": "file_count",
+      "value": 382,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:28:32.578165+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:28:32.587632+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:28:32.591261+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:32:09.714913+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:32:09.719193+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse",
+      "predicate": "file_count",
+      "value": 383,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:32:09.722561+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:32:09.732087+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:32:09.736267+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse",
+      "predicate": "file_count",
+      "value": 384,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:32:09.934308+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:32:09.938864+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:32:09.941828+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse",
+      "predicate": "file_count",
+      "value": 385,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:35:33.976016+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:35:33.980965+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:35:33.984028+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse",
+      "predicate": "file_count",
+      "value": 386,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:35:34.170878+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse supports A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "node_type",
+      "value": "semantic_context",
+      "confidence": 0.65,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.175679+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse supports A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "depth",
+      "value": 1,
+      "confidence": 0.65,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.179021+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse supports A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "relation",
+      "value": "supports",
+      "confidence": 0.65,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.182218+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse supports A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "source_node",
+      "value": "observation:d35dc2b0bf07c6ec221f47c1",
+      "confidence": 0.65,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.185900+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory cross-cycle reuse supports A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "target_node",
+      "value": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.65,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.189483+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles. generates After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "node_type",
+      "value": "semantic_context",
+      "confidence": 0.6,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.192818+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles. generates After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "depth",
+      "value": 2,
+      "confidence": 0.6,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.195796+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles. generates After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "relation",
+      "value": "generates",
+      "confidence": 0.6,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.200995+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles. generates After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "source_node",
+      "value": "hypothesis:f477b38301ad1bbfcfbdcc4c",
+      "confidence": 0.6,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.204284+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles. generates After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "target_node",
+      "value": "prediction:baf3ba0d9ac3516509d19ba3",
+      "confidence": 0.6,
+      "source": "active_semantic_memory",
+      "timestamp": "2026-07-29T11:35:34.207644+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:35:34.211690+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:35:34.214929+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory evidence reuse",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:39:33.558347+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory evidence reuse",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:39:33.562352+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory evidence reuse",
+      "predicate": "file_count",
+      "value": 387,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:39:33.565728+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:39:33.575144+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:39:33.580195+00:00"
+    },
+    {
+      "subject": "TEST: semantic memory evidence reuse",
+      "predicate": "file_count",
+      "value": 388,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:39:33.770688+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+      "confidence": 0.65,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:39:33.778179+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:39:33.782055+00:00"
+    },
+    {
+      "subject": "TEST: hypothesis evolution cycle",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:57:17.926076+00:00"
+    },
+    {
+      "subject": "TEST: hypothesis evolution cycle",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:57:17.930940+00:00"
+    },
+    {
+      "subject": "TEST: hypothesis evolution cycle",
+      "predicate": "file_count",
+      "value": 389,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:57:17.934691+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "hypothesis_id",
+      "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+      "confidence": 0.7000000000000001,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:57:17.946423+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "confidence",
+      "value": 0.7000000000000001,
+      "confidence": 0.7000000000000001,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:57:17.949948+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "hypothesis_id",
+      "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+      "confidence": 0.6,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:57:17.953439+00:00"
+    },
+    {
+      "subject": "TEST: hypothesis evolution cycle",
+      "predicate": "file_count",
+      "value": 390,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:57:18.153337+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "confidence",
+      "value": 0.7500000000000001,
+      "confidence": 0.7500000000000001,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:57:18.164756+00:00"
+    },
+    {
+      "subject": "TEST: hypothesis evolution cycle",
+      "predicate": "file_count",
+      "value": 391,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:58:01.488001+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "confidence",
+      "value": 0.8000000000000002,
+      "confidence": 0.8000000000000002,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:58:01.498834+00:00"
+    },
+    {
+      "subject": "TEST: hypothesis evolution cycle",
+      "predicate": "file_count",
+      "value": 392,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T11:58:01.692480+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "confidence",
+      "value": 0.8500000000000002,
+      "confidence": 0.8500000000000002,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T11:58:01.703644+00:00"
+    },
+    {
+      "subject": "TEST: confidence calibration integration",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:22:25.303084+00:00"
+    },
+    {
+      "subject": "TEST: confidence calibration integration",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:22:25.309202+00:00"
+    },
+    {
+      "subject": "TEST: confidence calibration integration",
+      "predicate": "file_count",
+      "value": 396,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:22:25.314565+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "confidence",
+      "value": 0.9000000000000002,
+      "confidence": 0.9000000000000002,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:22:25.330353+00:00"
+    },
+    {
+      "subject": "TEST: prediction identity persistence",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:28:37.647839+00:00"
+    },
+    {
+      "subject": "TEST: prediction identity persistence",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:28:37.653569+00:00"
+    },
+    {
+      "subject": "TEST: prediction identity persistence",
+      "predicate": "file_count",
+      "value": 397,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:28:37.658353+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "confidence",
+      "value": 0.9500000000000003,
+      "confidence": 0.9500000000000003,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:28:37.671599+00:00"
+    },
+    {
+      "subject": "TEST: closed loop learning validation",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:33:29.582201+00:00"
+    },
+    {
+      "subject": "TEST: closed loop learning validation",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:33:29.588018+00:00"
+    },
+    {
+      "subject": "TEST: closed loop learning validation",
+      "predicate": "file_count",
+      "value": 399,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:33:29.593152+00:00"
+    },
+    {
+      "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+      "predicate": "confidence",
+      "value": 1.0,
+      "confidence": 1.0,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:33:29.606997+00:00"
+    },
+    {
+      "subject": "TEST: closed loop learning validation",
+      "predicate": "file_count",
+      "value": 400,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:34:56.074277+00:00"
+    },
+    {
+      "subject": "FINAL SYSTEM VALIDATION",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:39:41.270540+00:00"
+    },
+    {
+      "subject": "FINAL SYSTEM VALIDATION",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:39:41.277082+00:00"
+    },
+    {
+      "subject": "FINAL SYSTEM VALIDATION",
+      "predicate": "file_count",
+      "value": 402,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:39:41.282331+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "confidence",
+      "value": 0.75,
+      "confidence": 0.75,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:39:41.299554+00:00"
+    },
+    {
+      "subject": "FINAL HEALTH HISTORY VALIDATION",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:56:44.170941+00:00"
+    },
+    {
+      "subject": "FINAL HEALTH HISTORY VALIDATION",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:56:44.178224+00:00"
+    },
+    {
+      "subject": "FINAL HEALTH HISTORY VALIDATION",
+      "predicate": "file_count",
+      "value": 405,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-29T12:56:44.184677+00:00"
+    },
+    {
+      "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+      "predicate": "confidence",
+      "value": 0.7125,
+      "confidence": 0.7125,
+      "source": "research_cycle",
+      "timestamp": "2026-07-29T12:56:44.199784+00:00"
+    },
+    {
+      "subject": "Review the current state of Digital Todd. Identify one architectural weakness, one uncertainty, and one concrete improvement that should be investigated.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-30T10:31:12.901752+00:00"
+    },
+    {
+      "subject": "Review the current state of Digital Todd. Identify one architectural weakness, one uncertainty, and one concrete improvement that should be investigated.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-30T10:31:12.910764+00:00"
+    },
+    {
+      "subject": "Review the current state of Digital Todd. Identify one architectural weakness, one uncertainty, and one concrete improvement that should be investigated.",
+      "predicate": "file_count",
+      "value": 618,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-07-30T10:31:12.919111+00:00"
+    },
+    {
+      "subject": "Todd",
+      "predicate": "founder_of",
+      "value": "BSTM",
+      "confidence": 1.0,
+      "source": "identity",
+      "timestamp": "2026-08-10T00:18:21.414545+00:00"
+    },
+    {
+      "subject": "Todd",
+      "predicate": "built",
+      "value": "Digital Todd Genesis",
+      "confidence": 1.0,
+      "source": "identity",
+      "timestamp": "2026-08-10T00:18:21.420959+00:00"
+    },
+    {
+      "subject": "BSTM",
+      "predicate": "full_name",
+      "value": "Botswana Smart Tech Makers",
+      "confidence": 1.0,
+      "source": "identity",
+      "timestamp": "2026-08-10T00:18:21.427068+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 516 discoverable files.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T05:23:04.794656+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 516 discoverable files.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T05:23:04.809986+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 516 discoverable files.",
+      "predicate": "file_count",
+      "value": 516,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T05:23:04.826004+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 517 discoverable files.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:37:02.009989+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 517 discoverable files.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:37:02.028089+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 517 discoverable files.",
+      "predicate": "file_count",
+      "value": 517,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:37:02.046431+00:00"
+    },
+    {
+      "subject": "Exactly. And the key is that “information” is not one homogeneous thing. If we're building this as a serious model, we need to classify information by how it is generated, represented, carried, received, and transformed.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:39:36.472576+00:00"
+    },
+    {
+      "subject": "Exactly. And the key is that “information” is not one homogeneous thing. If we're building this as a serious model, we need to classify information by how it is generated, represented, carried, received, and transformed.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:39:36.495283+00:00"
+    },
+    {
+      "subject": "Exactly. And the key is that “information” is not one homogeneous thing. If we're building this as a serious model, we need to classify information by how it is generated, represented, carried, received, and transformed.",
+      "predicate": "file_count",
+      "value": 518,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-28T10:39:36.519158+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 519 discoverable files.",
+      "predicate": "node_type",
+      "value": "observation",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-29T02:12:53.194587+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 519 discoverable files.",
+      "predicate": "source",
+      "value": "autonomous_repository_scan",
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-29T02:12:53.213533+00:00"
+    },
+    {
+      "subject": "The Digital Todd Genesis repository currently contains 519 discoverable files.",
+      "predicate": "file_count",
+      "value": 519,
+      "confidence": 0.5,
+      "source": "internal",
+      "timestamp": "2026-08-29T02:12:53.231534+00:00"
+    }
+  ],
+  "contradictions": [
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.208530+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.587632+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.208530+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.732087+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.208530+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.938864+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.208530+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.980965+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.208530+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.211690+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.208530+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.575144+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.208530+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.778179+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.208530+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.946423+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.65,
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.210571+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7000000000000001,
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.949948+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.65,
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.210571+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7500000000000001,
+        "confidence": 0.7500000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:18.164756+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.65,
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.210571+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8000000000000002,
+        "confidence": 0.8000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.498834+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.65,
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.210571+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8500000000000002,
+        "confidence": 0.8500000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.703644+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.65,
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.210571+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9000000000000002,
+        "confidence": 0.9000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:22:25.330353+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.65,
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.210571+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9500000000000003,
+        "confidence": 0.9500000000000003,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:28:37.671599+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.65,
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.210571+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 1.0,
+        "confidence": 1.0,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:33:29.606997+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.213659+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.591261+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.213659+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.736267+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.213659+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.941828+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.213659+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.984028+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.213659+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.214929+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.213659+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.580195+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.213659+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.782055+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "13879f09-592c-4d7f-acfa-405cd250e3a1",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.213659+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.953439+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "confidence",
+        "value": 0.6,
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.215127+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "confidence",
+        "value": 0.75,
+        "confidence": 0.75,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:39:41.299554+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "confidence",
+        "value": 0.6,
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:11:22.215127+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "confidence",
+        "value": 0.7125,
+        "confidence": 0.7125,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:56:44.199784+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.587632+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.732087+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.587632+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.938864+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.587632+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.980965+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.587632+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.211690+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.587632+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.575144+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.587632+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.778179+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.587632+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.946423+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.591261+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.736267+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.591261+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.941828+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.591261+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.984028+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.591261+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.214929+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.591261+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.580195+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.591261+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.782055+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "dfd3f2eb-4d12-4b09-9f9d-dffd0a560d5a",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:28:32.591261+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.953439+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 383,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:32:09.722561+00:00"
+      },
+      "second": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 384,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:32:09.934308+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 383,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:32:09.722561+00:00"
+      },
+      "second": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 385,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:35:33.976016+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 383,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:32:09.722561+00:00"
+      },
+      "second": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 386,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:35:34.170878+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.732087+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.938864+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.732087+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.980965+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.732087+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.211690+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.732087+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.575144+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.732087+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.778179+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.732087+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.946423+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.736267+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.941828+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.736267+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.984028+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.736267+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.214929+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.736267+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.580195+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.736267+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.782055+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "bbf12d1a-a5a2-43a6-b863-5bf09b027b54",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.736267+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.953439+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 384,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:32:09.934308+00:00"
+      },
+      "second": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 385,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:35:33.976016+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 384,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:32:09.934308+00:00"
+      },
+      "second": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 386,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:35:34.170878+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.938864+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.980965+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.938864+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.211690+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.938864+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.575144+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.938864+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.778179+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.938864+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.946423+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.941828+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.984028+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.941828+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.214929+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.941828+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.580195+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.941828+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.782055+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "53732a33-6aa0-45a4-8192-cf5724c3f331",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:32:09.941828+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.953439+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 385,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:35:33.976016+00:00"
+      },
+      "second": {
+        "subject": "TEST: semantic memory cross-cycle reuse",
+        "predicate": "file_count",
+        "value": 386,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:35:34.170878+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.980965+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.211690+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.980965+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.575144+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.980965+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.778179+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.980965+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.946423+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.984028+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.214929+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.984028+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.580195+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.984028+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.782055+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "ab862b2f-3549-4b0e-a7ee-a5f485ef6749",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:33.984028+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.953439+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.211690+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.575144+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.211690+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.778179+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.211690+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.946423+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.214929+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.580195+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.214929+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.782055+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "1b64c7f4-2fcc-407c-a9df-1539fc0f3f68",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:35:34.214929+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.953439+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: semantic memory evidence reuse",
+        "predicate": "file_count",
+        "value": 387,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:39:33.565728+00:00"
+      },
+      "second": {
+        "subject": "TEST: semantic memory evidence reuse",
+        "predicate": "file_count",
+        "value": 388,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:39:33.770688+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.575144+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.778179+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.575144+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.946423+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.580195+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.782055+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "539baa2e-ad2a-4c5b-97d6-0fa3ba803ec8",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.580195+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.953439+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.65,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.778179+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.946423+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "c1cf995e-57d7-42af-bf49-3224c2e15698",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:39:33.782055+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "hypothesis_id",
+        "value": "51e256c5-a573-4838-a130-72dc10d3a532",
+        "confidence": 0.6,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.953439+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 389,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:57:17.934691+00:00"
+      },
+      "second": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 390,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:57:18.153337+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 389,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:57:17.934691+00:00"
+      },
+      "second": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 391,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:58:01.488001+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 389,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:57:17.934691+00:00"
+      },
+      "second": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 392,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:58:01.692480+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7000000000000001,
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.949948+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7500000000000001,
+        "confidence": 0.7500000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:18.164756+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7000000000000001,
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.949948+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8000000000000002,
+        "confidence": 0.8000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.498834+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7000000000000001,
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.949948+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8500000000000002,
+        "confidence": 0.8500000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.703644+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7000000000000001,
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.949948+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9000000000000002,
+        "confidence": 0.9000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:22:25.330353+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7000000000000001,
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.949948+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9500000000000003,
+        "confidence": 0.9500000000000003,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:28:37.671599+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7000000000000001,
+        "confidence": 0.7000000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:17.949948+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 1.0,
+        "confidence": 1.0,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:33:29.606997+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 390,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:57:18.153337+00:00"
+      },
+      "second": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 391,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:58:01.488001+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 390,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:57:18.153337+00:00"
+      },
+      "second": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 392,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:58:01.692480+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7500000000000001,
+        "confidence": 0.7500000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:18.164756+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8000000000000002,
+        "confidence": 0.8000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.498834+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7500000000000001,
+        "confidence": 0.7500000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:18.164756+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8500000000000002,
+        "confidence": 0.8500000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.703644+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7500000000000001,
+        "confidence": 0.7500000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:18.164756+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9000000000000002,
+        "confidence": 0.9000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:22:25.330353+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7500000000000001,
+        "confidence": 0.7500000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:18.164756+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9500000000000003,
+        "confidence": 0.9500000000000003,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:28:37.671599+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.7500000000000001,
+        "confidence": 0.7500000000000001,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:57:18.164756+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 1.0,
+        "confidence": 1.0,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:33:29.606997+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 391,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:58:01.488001+00:00"
+      },
+      "second": {
+        "subject": "TEST: hypothesis evolution cycle",
+        "predicate": "file_count",
+        "value": 392,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T11:58:01.692480+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8000000000000002,
+        "confidence": 0.8000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.498834+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8500000000000002,
+        "confidence": 0.8500000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.703644+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8000000000000002,
+        "confidence": 0.8000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.498834+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9000000000000002,
+        "confidence": 0.9000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:22:25.330353+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8000000000000002,
+        "confidence": 0.8000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.498834+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9500000000000003,
+        "confidence": 0.9500000000000003,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:28:37.671599+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8000000000000002,
+        "confidence": 0.8000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.498834+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 1.0,
+        "confidence": 1.0,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:33:29.606997+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8500000000000002,
+        "confidence": 0.8500000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.703644+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9000000000000002,
+        "confidence": 0.9000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:22:25.330353+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8500000000000002,
+        "confidence": 0.8500000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.703644+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9500000000000003,
+        "confidence": 0.9500000000000003,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:28:37.671599+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.8500000000000002,
+        "confidence": 0.8500000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T11:58:01.703644+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 1.0,
+        "confidence": 1.0,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:33:29.606997+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9000000000000002,
+        "confidence": 0.9000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:22:25.330353+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9500000000000003,
+        "confidence": 0.9500000000000003,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:28:37.671599+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9000000000000002,
+        "confidence": 0.9000000000000002,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:22:25.330353+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 1.0,
+        "confidence": 1.0,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:33:29.606997+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 0.9500000000000003,
+        "confidence": 0.9500000000000003,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:28:37.671599+00:00"
+      },
+      "second": {
+        "subject": "A repository that continuously records observations, tests hypotheses and measures errors can improve its knowledge model over repeated cycles.",
+        "predicate": "confidence",
+        "value": 1.0,
+        "confidence": 1.0,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:33:29.606997+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "TEST: closed loop learning validation",
+        "predicate": "file_count",
+        "value": 399,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T12:33:29.593152+00:00"
+      },
+      "second": {
+        "subject": "TEST: closed loop learning validation",
+        "predicate": "file_count",
+        "value": 400,
+        "confidence": 0.5,
+        "source": "internal",
+        "timestamp": "2026-07-29T12:34:56.074277+00:00"
+      }
+    },
+    {
+      "first": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "confidence",
+        "value": 0.75,
+        "confidence": 0.75,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:39:41.299554+00:00"
+      },
+      "second": {
+        "subject": "After multiple learning cycles, the system should accumulate more structured knowledge and reduce repeated uncertainty.",
+        "predicate": "confidence",
+        "value": 0.7125,
+        "confidence": 0.7125,
+        "source": "research_cycle",
+        "timestamp": "2026-07-29T12:56:44.199784+00:00"
+      }
+    }
+  ]
+}

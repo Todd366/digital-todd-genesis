@@ -4,14 +4,14 @@
   "active_goal": null,
   "working_memory": [
     {
-      "cycle_id": "d8c518e7-9a92-4713-865a-2d3b3640867b",
+      "cycle_id": "6271dff3-d1cf-4eb5-86d5-72efff608261",
       "input": "what do you remember",
       "attention": "what do you remember",
       "entities": [],
       "concepts": [
         "remember"
       ],
-      "memories": 266,
+      "memories": 292,
       "evidence": [
         {
           "source": "episodic_memory",
@@ -827,6 +827,81 @@
           "source": "episodic_memory",
           "content": "what tasks are you talking about",
           "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "i am already what i want to be and i want the world to devour to digital todd any thats a corret approach on this state",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok i am already what i want to be and i want the world to devour to digital todd any thats a corret approach on this current state of digital todd",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ey buddy i have a question here what destroyed previous civilizations? thats one of yoour top tasks",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok ey buddy i have a question here what destroyed previous civilizations? thats one of your top task",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ey buddy i have a question here what destroyed previous civilizations? thats one of your top tasks",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok ey buddy i have a question here what destroyed previous civilizations? thats one of your top tasks  eg human will be creating a weapon and forget how to use it",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok ey buddy i have a question here what destroyed previous civilizations?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "what else buddy",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "you forgot what we were talking about buddy correct that so ok ey buddy i have a question here what destroyed previous civilizations? thats one of your top tasks  eg human will be creating a weapon and forget how to use i",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok ey buddy i have a question here what destroyed previous civilizations? thats one of your top tasks  eg human will be creating a weapon and forget how to use it and it will distroy this one also",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok ey buddy i have a question here what destroyed previous civilizations? thats one of your top tasks  eg human will be creating a weapon and forget how to use it and it will distroy this one also am mot getting ahead i mean the relationship between these",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "exatly ok ey buddy i have a question here what destroyed previous civilizations? thats one of your top tasks  eg human will be creating a weapon and forget how to use it and it will distroy this one also am mot getting ahead i mean the relationship between these",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "ok ey buddy i have a question here what destroyed previous civilizations? thats one of your top tasks  eg human will be creating a weapon and forget how to use it and it will distroy this one also am mot getting ahead i mean the relationship between theseespecially in the face of new technologies or environmental changes.",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "1. What local tools/data do you have access to right now in Termux?",
+          "confidence": 0.95
+        },
+        {
+          "source": "episodic_memory",
+          "content": "tell me what i dont know about digital todd",
+          "confidence": 0.95
         }
       ],
       "hypotheses": [],
@@ -836,7 +911,7 @@
       "contradictions": [],
       "reflection": {
         "self_observation": "I am processing a statement.",
-        "evidence_available": 163,
+        "evidence_available": 178,
         "confidence": 0.95,
         "uncertainty": 0.05,
         "known": true,
