@@ -488,6 +488,70 @@ class AdaptiveLearningEngine:
             3
         )
 
+
+    def get_unresolved_summary(self):
+        from datetime import datetime, timezone
+
+        questions = self.state['unresolved_questions']
+        open_qs = [
+            q for q in questions.values()
+            if not q.get('resolved')
+        ]
+
+        if not open_qs:
+            return {'open_count': 0, 'oldest_age_days': 0}
+
+        now = datetime.now(timezone.utc)
+        ages = []
+        for q in open_qs:
+            try:
+                first = datetime.fromisoformat(q['first_seen'])
+                ages.append((now - first).days)
+            except (KeyError, ValueError):
+                continue
+
+        return {
+            'open_count': len(open_qs),
+            'oldest_age_days': max(ages) if ages else 0,
+        }
+
+    def get_stale_unresolved_questions(
+        self, min_age_days=7, min_occurrences=3
+    ):
+        from datetime import datetime, timezone
+
+        now = datetime.now(timezone.utc)
+        stale = []
+
+        for q in self.state['unresolved_questions'].values():
+            if q.get('resolved'):
+                continue
+
+            age_days = 0
+            try:
+                first = datetime.fromisoformat(q['first_seen'])
+                age_days = (now - first).days
+            except (KeyError, ValueError):
+                pass
+
+            occurrences = q.get('occurrences', 0)
+
+            if (
+                age_days >= min_age_days
+                or occurrences >= min_occurrences
+            ):
+                stale.append({
+                    'question': q.get('question', ''),
+                    'age_days': age_days,
+                    'occurrences': occurrences,
+                })
+
+        stale.sort(
+            key=lambda s: (s['occurrences'], s['age_days']),
+            reverse=True,
+        )
+        return stale
+
     def statistics(self):
 
         return {

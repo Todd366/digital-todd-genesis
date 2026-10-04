@@ -7,7 +7,7 @@
       "extension": ".txt",
       "content_hash": "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
       "ingested_at": "2026-07-29T09:51:41.918486+00:00",
-      "indexed_at": "2026-09-12T14:00:17.462415+00:00",
+      "indexed_at": "2026-09-29T07:07:05.462536+00:00",
       "status": "indexed"
     },
     "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827": {
@@ -17,7 +17,7 @@
       "extension": ".md",
       "content_hash": "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
       "ingested_at": "2026-07-31T21:52:39.777243+00:00",
-      "indexed_at": "2026-09-12T14:00:17.463957+00:00",
+      "indexed_at": "2026-09-29T07:07:05.463074+00:00",
       "status": "indexed"
     },
     "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07": {
@@ -27,7 +27,7 @@
       "extension": ".md",
       "content_hash": "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
       "ingested_at": "2026-08-01T08:43:03.797867+00:00",
-      "indexed_at": "2026-09-12T14:00:17.542141+00:00",
+      "indexed_at": "2026-09-29T07:07:05.496823+00:00",
       "status": "indexed"
     },
     "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da": {
@@ -37,7 +37,7 @@
       "extension": ".md",
       "content_hash": "8b8e5a095dce69239fb6d58f1604bbd6d33ea01eb2dde3d7c6953bd64778f4da",
       "ingested_at": "2026-08-01T08:43:53.140706+00:00",
-      "indexed_at": "2026-09-12T14:00:17.542304+00:00",
+      "indexed_at": "2026-09-29T07:07:05.496990+00:00",
       "status": "indexed"
     },
     "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca": {
@@ -47,7 +47,7 @@
       "extension": ".md",
       "content_hash": "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
       "ingested_at": "2026-08-08T14:01:04.785339+00:00",
-      "indexed_at": "2026-09-12T14:00:17.542388+00:00",
+      "indexed_at": "2026-09-29T07:07:05.497064+00:00",
       "status": "indexed"
     },
     "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74": {
@@ -57,7 +57,7 @@
       "extension": ".md",
       "content_hash": "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
       "ingested_at": "2026-08-08T23:47:15.395544+00:00",
-      "indexed_at": "2026-09-12T14:00:17.547514+00:00",
+      "indexed_at": "2026-09-29T07:07:05.501976+00:00",
       "status": "indexed"
     },
     "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055": {
@@ -67,7 +67,7 @@
       "extension": ".md",
       "content_hash": "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055",
       "ingested_at": "2026-08-08T23:47:15.398073+00:00",
-      "indexed_at": "2026-09-12T14:00:17.549866+00:00",
+      "indexed_at": "2026-09-29T07:07:05.504356+00:00",
       "status": "indexed"
     },
     "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b": {
@@ -77,7 +77,7 @@
       "extension": ".md",
       "content_hash": "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
       "ingested_at": "2026-08-23T10:36:48.902882+00:00",
-      "indexed_at": "2026-09-12T14:00:17.552570+00:00",
+      "indexed_at": "2026-09-29T07:07:05.507075+00:00",
       "status": "indexed"
     },
     "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af": {
@@ -87,7 +87,7 @@
       "extension": ".md",
       "content_hash": "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
       "ingested_at": "2026-08-23T10:36:48.913451+00:00",
-      "indexed_at": "2026-09-12T14:00:17.920640+00:00",
+      "indexed_at": "2026-09-29T07:07:05.913498+00:00",
       "status": "indexed"
     },
     "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1": {
@@ -97,7 +97,7 @@
       "extension": ".md",
       "content_hash": "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
       "ingested_at": "2026-08-23T10:36:48.921383+00:00",
-      "indexed_at": "2026-09-12T14:00:17.929802+00:00",
+      "indexed_at": "2026-09-29T07:07:05.922836+00:00",
       "status": "indexed"
     },
     "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076": {
@@ -107,7 +107,7 @@
       "extension": ".md",
       "content_hash": "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
       "ingested_at": "2026-08-23T10:36:48.930157+00:00",
-      "indexed_at": "2026-09-12T14:00:17.937699+00:00",
+      "indexed_at": "2026-09-29T07:07:05.930824+00:00",
       "status": "indexed"
     },
     "0270ffbeacd8587507c3a4a9adbe12056e69867695c2136e99e5288ee7861a52": {
@@ -117,7 +117,7 @@
       "extension": ".md",
       "content_hash": "0270ffbeacd8587507c3a4a9adbe12056e69867695c2136e99e5288ee7861a52",
       "ingested_at": "2026-09-06T19:24:13.455544+00:00",
-      "indexed_at": "2026-09-12T14:00:17.989603+00:00",
+      "indexed_at": "2026-09-29T07:07:05.984461+00:00",
       "status": "indexed"
     },
     "6f5a53d0fe7e03a41ffd8d823f73b91a293bc30d7430d1eb99b8ccf9a70cebad": {
@@ -127,7 +127,7 @@
       "extension": ".md",
       "content_hash": "6f5a53d0fe7e03a41ffd8d823f73b91a293bc30d7430d1eb99b8ccf9a70cebad",
       "ingested_at": "2026-09-06T19:27:37.358997+00:00",
-      "indexed_at": "2026-09-12T14:00:17.990015+00:00",
+      "indexed_at": "2026-09-29T07:07:05.984887+00:00",
       "status": "indexed"
     },
     "fb0f00141e6ce1aebe2c0236cac48142a91a92c37bae31bb01e2a064c2dda69b": {
@@ -137,7 +137,7 @@
       "extension": ".md",
       "content_hash": "fb0f00141e6ce1aebe2c0236cac48142a91a92c37bae31bb01e2a064c2dda69b",
       "ingested_at": "2026-09-06T19:40:20.151023+00:00",
-      "indexed_at": "2026-09-12T14:00:17.990128+00:00",
+      "indexed_at": "2026-09-29T07:07:05.985003+00:00",
       "status": "indexed"
     },
     "308eeeebe9822a189736bc8eeb969644c1553c100ec86aa9e1fc4d2316796231": {
@@ -147,7 +147,7 @@
       "extension": ".md",
       "content_hash": "308eeeebe9822a189736bc8eeb969644c1553c100ec86aa9e1fc4d2316796231",
       "ingested_at": "2026-09-06T19:40:34.956887+00:00",
-      "indexed_at": "2026-09-12T14:00:17.990173+00:00",
+      "indexed_at": "2026-09-29T07:07:05.985049+00:00",
       "status": "indexed"
     },
     "62ff6ceec1027dbcfb0f193aae4669646796e75798b578e0a4ca5a0e291e1714": {
@@ -157,7 +157,7 @@
       "extension": ".md",
       "content_hash": "62ff6ceec1027dbcfb0f193aae4669646796e75798b578e0a4ca5a0e291e1714",
       "ingested_at": "2026-09-07T10:36:35.895467+00:00",
-      "indexed_at": "2026-09-12T14:00:17.990227+00:00",
+      "indexed_at": "2026-09-29T07:07:05.985104+00:00",
       "status": "indexed"
     },
     "0373d2ce85fa462c745aeb5872f99c7359c08f797988f5659ca5265b16408f83": {
@@ -167,7 +167,7 @@
       "extension": ".md",
       "content_hash": "0373d2ce85fa462c745aeb5872f99c7359c08f797988f5659ca5265b16408f83",
       "ingested_at": "2026-09-07T10:36:35.909174+00:00",
-      "indexed_at": "2026-09-12T14:00:17.990284+00:00",
+      "indexed_at": "2026-09-29T07:07:05.985160+00:00",
       "status": "indexed"
     },
     "046c0666f91d778746c6ec0e7f618f227212274ceb0951da01d130ae49707599": {
@@ -177,7 +177,7 @@
       "extension": ".md",
       "content_hash": "046c0666f91d778746c6ec0e7f618f227212274ceb0951da01d130ae49707599",
       "ingested_at": "2026-09-07T11:52:15.486854+00:00",
-      "indexed_at": "2026-09-12T14:00:17.990352+00:00",
+      "indexed_at": "2026-09-29T07:07:05.985224+00:00",
       "status": "indexed"
     },
     "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667": {
@@ -187,7 +187,7 @@
       "extension": ".md",
       "content_hash": "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
       "ingested_at": "2026-09-08T17:43:42.284474+00:00",
-      "indexed_at": "2026-09-12T14:00:17.990417+00:00",
+      "indexed_at": "2026-09-29T07:07:05.985286+00:00",
       "status": "indexed"
     },
     "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64": {
@@ -197,7 +197,7 @@
       "extension": ".md",
       "content_hash": "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
       "ingested_at": "2026-09-08T17:44:35.807879+00:00",
-      "indexed_at": "2026-09-12T14:00:17.991117+00:00",
+      "indexed_at": "2026-09-29T07:07:05.985982+00:00",
       "status": "indexed"
     },
     "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855": {
@@ -207,7 +207,297 @@
       "extension": ".md",
       "content_hash": "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
       "ingested_at": "2026-09-12T14:00:17.430125+00:00",
-      "indexed_at": "2026-09-12T14:00:17.991751+00:00",
+      "indexed_at": "2026-09-29T07:07:05.986600+00:00",
+      "status": "indexed"
+    },
+    "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2": {
+      "document_id": "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2",
+      "filename": "teach_20260929_062231.md",
+      "relative_path": "teach_20260929_062231.md",
+      "extension": ".md",
+      "content_hash": "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2",
+      "ingested_at": "2026-09-29T06:22:31.233414+00:00",
+      "indexed_at": "2026-09-29T07:07:07.122478+00:00",
+      "status": "indexed"
+    },
+    "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c": {
+      "document_id": "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c",
+      "filename": "teach_20260929_062450.md",
+      "relative_path": "teach_20260929_062450.md",
+      "extension": ".md",
+      "content_hash": "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c",
+      "ingested_at": "2026-09-29T06:24:50.311338+00:00",
+      "indexed_at": "2026-09-29T07:07:07.123404+00:00",
+      "status": "indexed"
+    },
+    "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796": {
+      "document_id": "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796",
+      "filename": "teach_20260929_062532.md",
+      "relative_path": "teach_20260929_062532.md",
+      "extension": ".md",
+      "content_hash": "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796",
+      "ingested_at": "2026-09-29T06:25:33.124217+00:00",
+      "indexed_at": "2026-09-29T07:07:07.123547+00:00",
+      "status": "indexed"
+    },
+    "41ece1e0acc067bcba16454823b497c837a287111d78912779cb84e66a03cea5": {
+      "document_id": "41ece1e0acc067bcba16454823b497c837a287111d78912779cb84e66a03cea5",
+      "filename": "teach_20260929_062751.md",
+      "relative_path": "teach_20260929_062751.md",
+      "extension": ".md",
+      "content_hash": "41ece1e0acc067bcba16454823b497c837a287111d78912779cb84e66a03cea5",
+      "ingested_at": "2026-09-29T06:27:51.646810+00:00",
+      "indexed_at": "2026-09-29T07:07:07.123611+00:00",
+      "status": "indexed"
+    },
+    "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630": {
+      "document_id": "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630",
+      "filename": "teach_20260929_063038.md",
+      "relative_path": "teach_20260929_063038.md",
+      "extension": ".md",
+      "content_hash": "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630",
+      "ingested_at": "2026-09-29T06:30:38.358327+00:00",
+      "indexed_at": "2026-09-29T07:07:07.123669+00:00",
+      "status": "indexed"
+    },
+    "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76": {
+      "document_id": "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76",
+      "filename": "teach_20260929_063124.md",
+      "relative_path": "teach_20260929_063124.md",
+      "extension": ".md",
+      "content_hash": "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76",
+      "ingested_at": "2026-09-29T06:31:24.400359+00:00",
+      "indexed_at": "2026-09-29T07:07:07.123728+00:00",
+      "status": "indexed"
+    },
+    "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301": {
+      "document_id": "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301",
+      "filename": "teach_20260929_063623.md",
+      "relative_path": "teach_20260929_063623.md",
+      "extension": ".md",
+      "content_hash": "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301",
+      "ingested_at": "2026-09-29T06:36:23.553507+00:00",
+      "indexed_at": "2026-09-29T07:07:07.123788+00:00",
+      "status": "indexed"
+    },
+    "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c": {
+      "document_id": "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c",
+      "filename": "teach_20260929_064350.md",
+      "relative_path": "teach_20260929_064350.md",
+      "extension": ".md",
+      "content_hash": "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c",
+      "ingested_at": "2026-09-29T06:43:50.547426+00:00",
+      "indexed_at": "2026-09-29T07:07:07.123877+00:00",
+      "status": "indexed"
+    },
+    "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf": {
+      "document_id": "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf",
+      "filename": "teach_20260929_064700.md",
+      "relative_path": "teach_20260929_064700.md",
+      "extension": ".md",
+      "content_hash": "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf",
+      "ingested_at": "2026-09-29T06:47:01.101625+00:00",
+      "indexed_at": "2026-09-29T07:07:07.123960+00:00",
+      "status": "indexed"
+    },
+    "de702c5e3665c6f910bffce29564c0a9357ae80bf79b0777aa70e7bca0fe92fd": {
+      "document_id": "de702c5e3665c6f910bffce29564c0a9357ae80bf79b0777aa70e7bca0fe92fd",
+      "filename": "teach_20260929_064958.md",
+      "relative_path": "teach_20260929_064958.md",
+      "extension": ".md",
+      "content_hash": "de702c5e3665c6f910bffce29564c0a9357ae80bf79b0777aa70e7bca0fe92fd",
+      "ingested_at": "2026-09-29T06:49:59.035024+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124030+00:00",
+      "status": "indexed"
+    },
+    "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db": {
+      "document_id": "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db",
+      "filename": "teach_20260929_065025.md",
+      "relative_path": "teach_20260929_065025.md",
+      "extension": ".md",
+      "content_hash": "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db",
+      "ingested_at": "2026-09-29T06:50:25.874080+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124076+00:00",
+      "status": "indexed"
+    },
+    "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4": {
+      "document_id": "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4",
+      "filename": "teach_20260929_065048.md",
+      "relative_path": "teach_20260929_065048.md",
+      "extension": ".md",
+      "content_hash": "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4",
+      "ingested_at": "2026-09-29T06:50:48.344598+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124143+00:00",
+      "status": "indexed"
+    },
+    "8f838108cec8bc803b6ef09f01a6e91f7665d6da7089308e4f341ad32727f312": {
+      "document_id": "8f838108cec8bc803b6ef09f01a6e91f7665d6da7089308e4f341ad32727f312",
+      "filename": "teach_20260929_065108.md",
+      "relative_path": "teach_20260929_065108.md",
+      "extension": ".md",
+      "content_hash": "8f838108cec8bc803b6ef09f01a6e91f7665d6da7089308e4f341ad32727f312",
+      "ingested_at": "2026-09-29T06:51:08.620734+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124222+00:00",
+      "status": "indexed"
+    },
+    "e7b9cb3d5424f94d3c356b470974ffbcebe3e03dcec7e1ae912f546e8e64bd8f": {
+      "document_id": "e7b9cb3d5424f94d3c356b470974ffbcebe3e03dcec7e1ae912f546e8e64bd8f",
+      "filename": "teach_20260929_065139.md",
+      "relative_path": "teach_20260929_065139.md",
+      "extension": ".md",
+      "content_hash": "e7b9cb3d5424f94d3c356b470974ffbcebe3e03dcec7e1ae912f546e8e64bd8f",
+      "ingested_at": "2026-09-29T06:51:39.646684+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124275+00:00",
+      "status": "indexed"
+    },
+    "6de62f1e26e9c5e69055fc8ec5a13156e25601b52c9b366e03b1b9889b64341d": {
+      "document_id": "6de62f1e26e9c5e69055fc8ec5a13156e25601b52c9b366e03b1b9889b64341d",
+      "filename": "teach_20260929_065220.md",
+      "relative_path": "teach_20260929_065220.md",
+      "extension": ".md",
+      "content_hash": "6de62f1e26e9c5e69055fc8ec5a13156e25601b52c9b366e03b1b9889b64341d",
+      "ingested_at": "2026-09-29T06:52:20.392399+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124320+00:00",
+      "status": "indexed"
+    },
+    "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805": {
+      "document_id": "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805",
+      "filename": "teach_20260929_065257.md",
+      "relative_path": "teach_20260929_065257.md",
+      "extension": ".md",
+      "content_hash": "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805",
+      "ingested_at": "2026-09-29T06:52:57.579386+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124361+00:00",
+      "status": "indexed"
+    },
+    "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d": {
+      "document_id": "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d",
+      "filename": "teach_20260929_065508.md",
+      "relative_path": "teach_20260929_065508.md",
+      "extension": ".md",
+      "content_hash": "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d",
+      "ingested_at": "2026-09-29T06:55:09.089730+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124445+00:00",
+      "status": "indexed"
+    },
+    "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d": {
+      "document_id": "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d",
+      "filename": "teach_20260929_065549.md",
+      "relative_path": "teach_20260929_065549.md",
+      "extension": ".md",
+      "content_hash": "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d",
+      "ingested_at": "2026-09-29T06:55:49.596144+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124545+00:00",
+      "status": "indexed"
+    },
+    "fc628eab480ae4c419f6c883f2ce37f88481dd6f617ee9a7a54efa617600d2f0": {
+      "document_id": "fc628eab480ae4c419f6c883f2ce37f88481dd6f617ee9a7a54efa617600d2f0",
+      "filename": "teach_20260929_065752.md",
+      "relative_path": "teach_20260929_065752.md",
+      "extension": ".md",
+      "content_hash": "fc628eab480ae4c419f6c883f2ce37f88481dd6f617ee9a7a54efa617600d2f0",
+      "ingested_at": "2026-09-29T06:57:53.055129+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124619+00:00",
+      "status": "indexed"
+    },
+    "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a": {
+      "document_id": "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a",
+      "filename": "teach_20260929_065903.md",
+      "relative_path": "teach_20260929_065903.md",
+      "extension": ".md",
+      "content_hash": "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a",
+      "ingested_at": "2026-09-29T06:59:03.974646+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124670+00:00",
+      "status": "indexed"
+    },
+    "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a": {
+      "document_id": "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a",
+      "filename": "teach_20260929_065929.md",
+      "relative_path": "teach_20260929_065929.md",
+      "extension": ".md",
+      "content_hash": "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a",
+      "ingested_at": "2026-09-29T06:59:30.021307+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124876+00:00",
+      "status": "indexed"
+    },
+    "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8": {
+      "document_id": "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8",
+      "filename": "teach_20260929_065954.md",
+      "relative_path": "teach_20260929_065954.md",
+      "extension": ".md",
+      "content_hash": "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8",
+      "ingested_at": "2026-09-29T06:59:54.391872+00:00",
+      "indexed_at": "2026-09-29T07:07:07.124978+00:00",
+      "status": "indexed"
+    },
+    "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23": {
+      "document_id": "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23",
+      "filename": "teach_20260929_070141.md",
+      "relative_path": "teach_20260929_070141.md",
+      "extension": ".md",
+      "content_hash": "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23",
+      "ingested_at": "2026-09-29T07:01:41.685973+00:00",
+      "indexed_at": "2026-09-29T07:07:07.125045+00:00",
+      "status": "indexed"
+    },
+    "5b6979250ff560c9e7dd3fc12e343cbf4c0c7a699e5126fdefd3b2d6457d5b89": {
+      "document_id": "5b6979250ff560c9e7dd3fc12e343cbf4c0c7a699e5126fdefd3b2d6457d5b89",
+      "filename": "teach_20260929_070208.md",
+      "relative_path": "teach_20260929_070208.md",
+      "extension": ".md",
+      "content_hash": "5b6979250ff560c9e7dd3fc12e343cbf4c0c7a699e5126fdefd3b2d6457d5b89",
+      "ingested_at": "2026-09-29T07:02:08.507152+00:00",
+      "indexed_at": "2026-09-29T07:07:07.125131+00:00",
+      "status": "indexed"
+    },
+    "3a12a1b9c9c9e6f0c10ac9d8b124fb1db793fa57a349c7d8bcdeff9717759072": {
+      "document_id": "3a12a1b9c9c9e6f0c10ac9d8b124fb1db793fa57a349c7d8bcdeff9717759072",
+      "filename": "teach_20260929_070308.md",
+      "relative_path": "teach_20260929_070308.md",
+      "extension": ".md",
+      "content_hash": "3a12a1b9c9c9e6f0c10ac9d8b124fb1db793fa57a349c7d8bcdeff9717759072",
+      "ingested_at": "2026-09-29T07:03:08.577706+00:00",
+      "indexed_at": "2026-09-29T07:07:07.125178+00:00",
+      "status": "indexed"
+    },
+    "f79b56140024d7668fa8d7df162c4de35bfda3d225a115e29589195d071081ec": {
+      "document_id": "f79b56140024d7668fa8d7df162c4de35bfda3d225a115e29589195d071081ec",
+      "filename": "teach_20260929_070334.md",
+      "relative_path": "teach_20260929_070334.md",
+      "extension": ".md",
+      "content_hash": "f79b56140024d7668fa8d7df162c4de35bfda3d225a115e29589195d071081ec",
+      "ingested_at": "2026-09-29T07:03:34.638377+00:00",
+      "indexed_at": "2026-09-29T07:07:07.125226+00:00",
+      "status": "indexed"
+    },
+    "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524": {
+      "document_id": "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524",
+      "filename": "teach_20260929_070514.md",
+      "relative_path": "teach_20260929_070514.md",
+      "extension": ".md",
+      "content_hash": "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524",
+      "ingested_at": "2026-09-29T07:05:14.739267+00:00",
+      "indexed_at": "2026-09-29T07:07:07.125266+00:00",
+      "status": "indexed"
+    },
+    "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395": {
+      "document_id": "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395",
+      "filename": "teach_20260929_070547.md",
+      "relative_path": "teach_20260929_070547.md",
+      "extension": ".md",
+      "content_hash": "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395",
+      "ingested_at": "2026-09-29T07:05:47.348696+00:00",
+      "indexed_at": "2026-09-29T07:07:07.125404+00:00",
+      "status": "indexed"
+    },
+    "8a15e8c0c9315905cca474931b0e036e1d69f592a7e0908a7b6a059a55a82136": {
+      "document_id": "8a15e8c0c9315905cca474931b0e036e1d69f592a7e0908a7b6a059a55a82136",
+      "filename": "teach_20260929_070705.md",
+      "relative_path": "teach_20260929_070705.md",
+      "extension": ".md",
+      "content_hash": "8a15e8c0c9315905cca474931b0e036e1d69f592a7e0908a7b6a059a55a82136",
+      "ingested_at": "2026-09-29T07:07:05.439919+00:00",
+      "indexed_at": "2026-09-29T07:07:07.125533+00:00",
       "status": "indexed"
     }
   },
@@ -35598,12 +35888,471 @@
         "begins"
       ],
       "source": "knowledge_library"
+    },
+    "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2:0": {
+      "chunk_id": "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2:0",
+      "document_id": "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2",
+      "filename": "teach_20260929_062231.md",
+      "chunk_number": 0,
+      "content": "I must preserve the possibility that the thing currently telling me what reality is—including myself—is wrong",
+      "concepts": [
+        "must",
+        "preserve",
+        "possibility",
+        "thing",
+        "currently",
+        "telling",
+        "reality",
+        "including",
+        "myself",
+        "wrong"
+      ],
+      "source": "knowledge_library"
+    },
+    "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c:0": {
+      "chunk_id": "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c:0",
+      "document_id": "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c",
+      "filename": "teach_20260929_062450.md",
+      "chunk_number": 0,
+      "content": "What happens when the system you built becomes better at detecting your self-deception than you are?",
+      "concepts": [
+        "happens",
+        "system",
+        "built",
+        "becomes",
+        "better",
+        "detecting",
+        "self-deception"
+      ],
+      "source": "knowledge_library"
+    },
+    "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796:0": {
+      "chunk_id": "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796:0",
+      "document_id": "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796",
+      "filename": "teach_20260929_062532.md",
+      "chunk_number": 0,
+      "content": "Language is external memory.",
+      "concepts": [
+        "language",
+        "external",
+        "memory"
+      ],
+      "source": "knowledge_library"
+    },
+    "41ece1e0acc067bcba16454823b497c837a287111d78912779cb84e66a03cea5:0": {
+      "chunk_id": "41ece1e0acc067bcba16454823b497c837a287111d78912779cb84e66a03cea5:0",
+      "document_id": "41ece1e0acc067bcba16454823b497c837a287111d78912779cb84e66a03cea5",
+      "filename": "teach_20260929_062751.md",
+      "chunk_number": 0,
+      "content": "Layer 1 — Self-report",
+      "concepts": [
+        "layer",
+        "self-report"
+      ],
+      "source": "knowledge_library"
+    },
+    "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630:0": {
+      "chunk_id": "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630:0",
+      "document_id": "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630",
+      "filename": "teach_20260929_063038.md",
+      "chunk_number": 0,
+      "content": "Todd challenges the analysis.",
+      "concepts": [
+        "todd",
+        "challenges",
+        "analysis"
+      ],
+      "source": "knowledge_library"
+    },
+    "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76:0": {
+      "chunk_id": "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76:0",
+      "document_id": "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76",
+      "filename": "teach_20260929_063124.md",
+      "chunk_number": 0,
+      "content": "prediction → confidence → outcome → update",
+      "concepts": [
+        "prediction",
+        "confidence",
+        "outcome",
+        "update"
+      ],
+      "source": "knowledge_library"
+    },
+    "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301:0": {
+      "chunk_id": "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301:0",
+      "document_id": "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301",
+      "filename": "teach_20260929_063623.md",
+      "chunk_number": 0,
+      "content": "And then Digital Todd shouldn't immediately tell you which one is “the truth.”",
+      "concepts": [
+        "digital",
+        "todd",
+        "shouldn't",
+        "immediately",
+        "tell",
+        "one",
+        "truth"
+      ],
+      "source": "knowledge_library"
+    },
+    "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c:0": {
+      "chunk_id": "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c:0",
+      "document_id": "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c",
+      "filename": "teach_20260929_064350.md",
+      "chunk_number": 0,
+      "content": "a system capable of disagreeing with Todd for reasons that survive inspection.",
+      "concepts": [
+        "system",
+        "capable",
+        "disagreeing",
+        "todd",
+        "reasons",
+        "survive",
+        "inspection"
+      ],
+      "source": "knowledge_library"
+    },
+    "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf:0": {
+      "chunk_id": "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf:0",
+      "document_id": "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf",
+      "filename": "teach_20260929_064700.md",
+      "chunk_number": 0,
+      "content": "The real milestone would be when the system can say:",
+      "concepts": [
+        "real",
+        "milestone",
+        "system",
+        "say"
+      ],
+      "source": "knowledge_library"
+    },
+    "de702c5e3665c6f910bffce29564c0a9357ae80bf79b0777aa70e7bca0fe92fd:0": {
+      "chunk_id": "de702c5e3665c6f910bffce29564c0a9357ae80bf79b0777aa70e7bca0fe92fd:0",
+      "document_id": "de702c5e3665c6f910bffce29564c0a9357ae80bf79b0777aa70e7bca0fe92fd",
+      "filename": "teach_20260929_064958.md",
+      "chunk_number": 0,
+      "content": "You forget.",
+      "concepts": [
+        "forget"
+      ],
+      "source": "knowledge_library"
+    },
+    "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db:0": {
+      "chunk_id": "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db:0",
+      "document_id": "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db",
+      "filename": "teach_20260929_065025.md",
+      "chunk_number": 0,
+      "content": "Because imagine Digital Todd eventually telling you:",
+      "concepts": [
+        "because",
+        "imagine",
+        "digital",
+        "todd",
+        "eventually",
+        "telling"
+      ],
+      "source": "knowledge_library"
+    },
+    "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4:0": {
+      "chunk_id": "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4:0",
+      "document_id": "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4",
+      "filename": "teach_20260929_065048.md",
+      "chunk_number": 0,
+      "content": "How do I remain capable of discovering that my understanding of reality is wrong?",
+      "concepts": [
+        "how",
+        "remain",
+        "capable",
+        "discovering",
+        "understanding",
+        "reality",
+        "wrong"
+      ],
+      "source": "knowledge_library"
+    },
+    "8f838108cec8bc803b6ef09f01a6e91f7665d6da7089308e4f341ad32727f312:0": {
+      "chunk_id": "8f838108cec8bc803b6ef09f01a6e91f7665d6da7089308e4f341ad32727f312:0",
+      "document_id": "8f838108cec8bc803b6ef09f01a6e91f7665d6da7089308e4f341ad32727f312",
+      "filename": "teach_20260929_065108.md",
+      "chunk_number": 0,
+      "content": "Your thinking → architecture.",
+      "concepts": [
+        "thinking",
+        "architecture"
+      ],
+      "source": "knowledge_library"
+    },
+    "e7b9cb3d5424f94d3c356b470974ffbcebe3e03dcec7e1ae912f546e8e64bd8f:0": {
+      "chunk_id": "e7b9cb3d5424f94d3c356b470974ffbcebe3e03dcec7e1ae912f546e8e64bd8f:0",
+      "document_id": "e7b9cb3d5424f94d3c356b470974ffbcebe3e03dcec7e1ae912f546e8e64bd8f",
+      "filename": "teach_20260929_065139.md",
+      "chunk_number": 0,
+      "content": "First:",
+      "concepts": [
+        "first"
+      ],
+      "source": "knowledge_library"
+    },
+    "6de62f1e26e9c5e69055fc8ec5a13156e25601b52c9b366e03b1b9889b64341d:0": {
+      "chunk_id": "6de62f1e26e9c5e69055fc8ec5a13156e25601b52c9b366e03b1b9889b64341d:0",
+      "document_id": "6de62f1e26e9c5e69055fc8ec5a13156e25601b52c9b366e03b1b9889b64341d",
+      "filename": "teach_20260929_065220.md",
+      "chunk_number": 0,
+      "content": "It's:",
+      "concepts": [],
+      "source": "knowledge_library"
+    },
+    "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805:0": {
+      "chunk_id": "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805:0",
+      "document_id": "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805",
+      "filename": "teach_20260929_065257.md",
+      "chunk_number": 0,
+      "content": "The more interesting possibility is that it becomes different enough from Todd to be useful.",
+      "concepts": [
+        "interesting",
+        "possibility",
+        "becomes",
+        "different",
+        "enough",
+        "todd",
+        "useful"
+      ],
+      "source": "knowledge_library"
+    },
+    "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d:0": {
+      "chunk_id": "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d:0",
+      "document_id": "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d",
+      "filename": "teach_20260929_065508.md",
+      "chunk_number": 0,
+      "content": "Just better at holding the accumulated record still while you are living inside the current moment.",
+      "concepts": [
+        "just",
+        "better",
+        "holding",
+        "accumulated",
+        "record",
+        "still",
+        "living",
+        "inside",
+        "current",
+        "moment"
+      ],
+      "source": "knowledge_library"
+    },
+    "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d:0": {
+      "chunk_id": "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d:0",
+      "document_id": "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d",
+      "filename": "teach_20260929_065549.md",
+      "chunk_number": 0,
+      "content": "“What would make Todd accept a disagreement from Digital Todd?”",
+      "concepts": [
+        "make",
+        "todd",
+        "accept",
+        "disagreement",
+        "digital"
+      ],
+      "source": "knowledge_library"
+    },
+    "fc628eab480ae4c419f6c883f2ce37f88481dd6f617ee9a7a54efa617600d2f0:0": {
+      "chunk_id": "fc628eab480ae4c419f6c883f2ce37f88481dd6f617ee9a7a54efa617600d2f0:0",
+      "document_id": "fc628eab480ae4c419f6c883f2ce37f88481dd6f617ee9a7a54efa617600d2f0",
+      "filename": "teach_20260929_065752.md",
+      "chunk_number": 0,
+      "content": "it eventually tells you:",
+      "concepts": [
+        "eventually",
+        "tells"
+      ],
+      "source": "knowledge_library"
+    },
+    "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a:0": {
+      "chunk_id": "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a:0",
+      "document_id": "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a",
+      "filename": "teach_20260929_065903.md",
+      "chunk_number": 0,
+      "content": "You could start attacking the measurement.Then the classification.Then the data selection.Then the interpretation.Then the system's reasoning.And eventually: “Digital Todd doesn't understand what I'm actually doing.” Notice what happened. Digital Todd didn't necessarily lose the argument.",
+      "concepts": [
+        "start",
+        "attacking",
+        "measurement",
+        "classification",
+        "data",
+        "selection",
+        "interpretation",
+        "system's",
+        "reasoning",
+        "eventually",
+        "digital",
+        "todd",
+        "doesn't",
+        "understand",
+        "i'm",
+        "actually",
+        "doing",
+        "notice",
+        "happened",
+        "didn't",
+        "necessarily",
+        "lose",
+        "argument"
+      ],
+      "source": "knowledge_library"
+    },
+    "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a:0": {
+      "chunk_id": "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a:0",
+      "document_id": "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a",
+      "filename": "teach_20260929_065929.md",
+      "chunk_number": 0,
+      "content": "Because a sufficiently sophisticated person can defeat almost any criticism by continually relocating the dispute:",
+      "concepts": [
+        "because",
+        "sufficiently",
+        "sophisticated",
+        "person",
+        "defeat",
+        "almost",
+        "any",
+        "criticism",
+        "continually",
+        "relocating",
+        "dispute"
+      ],
+      "source": "knowledge_library"
+    },
+    "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8:0": {
+      "chunk_id": "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8:0",
+      "document_id": "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8",
+      "filename": "teach_20260929_065954.md",
+      "chunk_number": 0,
+      "content": "A system becomes interesting when you can identify:",
+      "concepts": [
+        "system",
+        "becomes",
+        "interesting",
+        "identify"
+      ],
+      "source": "knowledge_library"
+    },
+    "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23:0": {
+      "chunk_id": "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23:0",
+      "document_id": "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23",
+      "filename": "teach_20260929_070141.md",
+      "chunk_number": 0,
+      "content": "What observable evidence could force Todd to revise a persistent belief about himself?",
+      "concepts": [
+        "observable",
+        "evidence",
+        "force",
+        "todd",
+        "revise",
+        "persistent",
+        "belief",
+        "himself"
+      ],
+      "source": "knowledge_library"
+    },
+    "5b6979250ff560c9e7dd3fc12e343cbf4c0c7a699e5126fdefd3b2d6457d5b89:0": {
+      "chunk_id": "5b6979250ff560c9e7dd3fc12e343cbf4c0c7a699e5126fdefd3b2d6457d5b89:0",
+      "document_id": "5b6979250ff560c9e7dd3fc12e343cbf4c0c7a699e5126fdefd3b2d6457d5b89",
+      "filename": "teach_20260929_070208.md",
+      "chunk_number": 0,
+      "content": "Then it shows:",
+      "concepts": [
+        "shows"
+      ],
+      "source": "knowledge_library"
+    },
+    "3a12a1b9c9c9e6f0c10ac9d8b124fb1db793fa57a349c7d8bcdeff9717759072:0": {
+      "chunk_id": "3a12a1b9c9c9e6f0c10ac9d8b124fb1db793fa57a349c7d8bcdeff9717759072:0",
+      "document_id": "3a12a1b9c9c9e6f0c10ac9d8b124fb1db793fa57a349c7d8bcdeff9717759072",
+      "filename": "teach_20260929_070308.md",
+      "chunk_number": 0,
+      "content": "Instead it says:",
+      "concepts": [
+        "instead",
+        "says"
+      ],
+      "source": "knowledge_library"
+    },
+    "f79b56140024d7668fa8d7df162c4de35bfda3d225a115e29589195d071081ec:0": {
+      "chunk_id": "f79b56140024d7668fa8d7df162c4de35bfda3d225a115e29589195d071081ec:0",
+      "document_id": "f79b56140024d7668fa8d7df162c4de35bfda3d225a115e29589195d071081ec",
+      "filename": "teach_20260929_070334.md",
+      "chunk_number": 0,
+      "content": "Todd",
+      "concepts": [
+        "todd"
+      ],
+      "source": "knowledge_library"
+    },
+    "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524:0": {
+      "chunk_id": "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524:0",
+      "document_id": "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524",
+      "filename": "teach_20260929_070514.md",
+      "chunk_number": 0,
+      "content": "A system can contain many true statements and still become epistemically closed if it acquires the ability to determine which criticisms are allowed to count against it.",
+      "concepts": [
+        "system",
+        "contain",
+        "many",
+        "true",
+        "statements",
+        "still",
+        "become",
+        "epistemically",
+        "closed",
+        "acquires",
+        "ability",
+        "determine",
+        "criticisms",
+        "allowed",
+        "count",
+        "against"
+      ],
+      "source": "knowledge_library"
+    },
+    "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395:0": {
+      "chunk_id": "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395:0",
+      "document_id": "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395",
+      "filename": "teach_20260929_070547.md",
+      "chunk_number": 0,
+      "content": "What happens when externalized cognition stops merely remembering Todd and starts exposing the difference between Todd's self-model and Todd's observed trajectory?",
+      "concepts": [
+        "happens",
+        "externalized",
+        "cognition",
+        "stops",
+        "merely",
+        "remembering",
+        "todd",
+        "starts",
+        "exposing",
+        "difference",
+        "between",
+        "todd's",
+        "self-model",
+        "observed",
+        "trajectory"
+      ],
+      "source": "knowledge_library"
+    },
+    "8a15e8c0c9315905cca474931b0e036e1d69f592a7e0908a7b6a059a55a82136:0": {
+      "chunk_id": "8a15e8c0c9315905cca474931b0e036e1d69f592a7e0908a7b6a059a55a82136:0",
+      "document_id": "8a15e8c0c9315905cca474931b0e036e1d69f592a7e0908a7b6a059a55a82136",
+      "filename": "teach_20260929_070705.md",
+      "chunk_number": 0,
+      "content": "DimensionTodd",
+      "concepts": [
+        "dimensiontodd"
+      ],
+      "source": "knowledge_library"
     }
   },
   "concepts": {
     "digital": {
       "concept": "digital",
-      "document_count": 11,
+      "document_count": 15,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "e71bf1ba3b6b5b1c71d1efc863b58c8a0b026b664aae0507510ed602e815ce07",
@@ -35615,12 +36364,16 @@
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301",
+        "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db",
+        "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "todd": {
       "concept": "todd",
-      "document_count": 14,
+      "document_count": 24,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
@@ -35635,7 +36388,17 @@
         "fb0f00141e6ce1aebe2c0236cac48142a91a92c37bae31bb01e2a064c2dda69b",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630",
+        "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301",
+        "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c",
+        "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db",
+        "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805",
+        "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a",
+        "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23",
+        "f79b56140024d7668fa8d7df162c4de35bfda3d225a115e29589195d071081ec",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "genesis": {
@@ -35781,11 +36544,12 @@
     },
     "reasoning": {
       "concept": "reasoning",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "document": {
@@ -35893,13 +36657,14 @@
     },
     "record": {
       "concept": "record",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
       ]
     },
     "input": {
@@ -35913,14 +36678,15 @@
     },
     "identify": {
       "concept": "identify",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8"
       ]
     },
     "require": {
@@ -35947,11 +36713,12 @@
     },
     "preserve": {
       "concept": "preserve",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2"
       ]
     },
     "provenance": {
@@ -35985,11 +36752,12 @@
     },
     "persistent": {
       "concept": "persistent",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "7afb690951a10dfd1c020d901ad0d6a398cdab598a8c03771ff38fbd728a9c01",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23"
       ]
     },
     "log": {
@@ -36204,14 +36972,15 @@
     },
     "one": {
       "concept": "one",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301"
       ]
     },
     "front": {
@@ -36232,7 +37001,7 @@
     },
     "system": {
       "concept": "system",
-      "document_count": 11,
+      "document_count": 16,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
@@ -36244,7 +37013,12 @@
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c",
+        "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c",
+        "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf",
+        "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "formation": {
@@ -36387,12 +37161,14 @@
     },
     "still": {
       "concept": "still",
-      "document_count": 4,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "underway": {
@@ -36488,7 +37264,7 @@
     },
     "current": {
       "concept": "current",
-      "document_count": 7,
+      "document_count": 8,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
@@ -36496,7 +37272,8 @@
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
       ]
     },
     "stage": {
@@ -36557,12 +37334,13 @@
     },
     "start": {
       "concept": "start",
-      "document_count": 4,
+      "document_count": 5,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "formal": {
@@ -36685,7 +37463,7 @@
     },
     "built": {
       "concept": "built",
-      "document_count": 8,
+      "document_count": 9,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
@@ -36694,7 +37472,8 @@
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c"
       ]
     },
     "designed": {
@@ -36744,12 +37523,13 @@
     },
     "living": {
       "concept": "living",
-      "document_count": 4,
+      "document_count": 5,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
       ]
     },
     "revised": {
@@ -36820,12 +37600,14 @@
     },
     "because": {
       "concept": "because",
-      "document_count": 4,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db",
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
       ]
     },
     "describes": {
@@ -36915,13 +37697,14 @@
     },
     "outcome": {
       "concept": "outcome",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76"
       ]
     },
     "follows": {
@@ -36952,12 +37735,13 @@
     },
     "how": {
       "concept": "how",
-      "document_count": 4,
+      "document_count": 5,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4"
       ]
     },
     "got": {
@@ -37001,14 +37785,15 @@
     },
     "real": {
       "concept": "real",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf"
       ]
     },
     "working": {
@@ -37159,14 +37944,15 @@
     },
     "first": {
       "concept": "first",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "e7b9cb3d5424f94d3c356b470974ffbcebe3e03dcec7e1ae912f546e8e64bd8f"
       ]
     },
     "life": {
@@ -37247,13 +38033,14 @@
     },
     "myself": {
       "concept": "myself",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2"
       ]
     },
     "build": {
@@ -37398,7 +38185,7 @@
     },
     "evidence": {
       "concept": "evidence",
-      "document_count": 9,
+      "document_count": 10,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
@@ -37408,7 +38195,8 @@
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "0373d2ce85fa462c745aeb5872f99c7359c08f797988f5659ca5265b16408f83",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23"
       ]
     },
     "lessons": {
@@ -37529,14 +38317,15 @@
     },
     "happened": {
       "concept": "happened",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "dates": {
@@ -37562,13 +38351,14 @@
     },
     "interpretation": {
       "concept": "interpretation",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "those": {
@@ -37610,13 +38400,14 @@
     },
     "actually": {
       "concept": "actually",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "open": {
@@ -37722,11 +38513,12 @@
     },
     "language": {
       "concept": "language",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796"
       ]
     },
     "framing": {
@@ -37861,13 +38653,14 @@
     },
     "including": {
       "concept": "including",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2"
       ]
     },
     "ones": {
@@ -38185,13 +38978,14 @@
     },
     "useful": {
       "concept": "useful",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805"
       ]
     },
     "take": {
@@ -38233,13 +39027,14 @@
     },
     "against": {
       "concept": "against",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "own": {
@@ -38431,14 +39226,15 @@
     },
     "thinking": {
       "concept": "thinking",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "6f5a53d0fe7e03a41ffd8d823f73b91a293bc30d7430d1eb99b8ccf9a70cebad",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "8f838108cec8bc803b6ef09f01a6e91f7665d6da7089308e4f341ad32727f312"
       ]
     },
     "structured": {
@@ -38728,7 +39524,7 @@
     },
     "architecture": {
       "concept": "architecture",
-      "document_count": 7,
+      "document_count": 8,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055",
@@ -38736,7 +39532,8 @@
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "8f838108cec8bc803b6ef09f01a6e91f7665d6da7089308e4f341ad32727f312"
       ]
     },
     "vii": {
@@ -38797,11 +39594,12 @@
     },
     "inside": {
       "concept": "inside",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
       ]
     },
     "five": {
@@ -39288,7 +40086,7 @@
     },
     "reality": {
       "concept": "reality",
-      "document_count": 7,
+      "document_count": 9,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
@@ -39296,16 +40094,19 @@
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2",
+        "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4"
       ]
     },
     "observed": {
       "concept": "observed",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "understood": {
@@ -39375,13 +40176,14 @@
     },
     "between": {
       "concept": "between",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "long-haul": {
@@ -39728,24 +40530,26 @@
     },
     "any": {
       "concept": "any",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
       ]
     },
     "person": {
       "concept": "person",
-      "document_count": 4,
+      "document_count": 5,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
       ]
     },
     "absorbs": {
@@ -39805,13 +40609,15 @@
     },
     "happens": {
       "concept": "happens",
-      "document_count": 5,
+      "document_count": 7,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "long": {
@@ -40013,13 +40819,14 @@
     },
     "memory": {
       "concept": "memory",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796"
       ]
     },
     "year": {
@@ -40744,10 +41551,11 @@
     },
     "moment": {
       "concept": "moment",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b"
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
       ]
     },
     "replace": {
@@ -40768,14 +41576,15 @@
     },
     "currently": {
       "concept": "currently",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "722ec0462794a39a1b427ec334099f55fdcacf3349bdc24abb3d2b12b2a48055",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2"
       ]
     },
     "followed": {
@@ -41026,10 +41835,11 @@
     },
     "shows": {
       "concept": "shows",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5b6979250ff560c9e7dd3fc12e343cbf4c0c7a699e5126fdefd3b2d6457d5b89"
       ]
     },
     "get": {
@@ -41118,7 +41928,7 @@
     },
     "become": {
       "concept": "become",
-      "document_count": 11,
+      "document_count": 12,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
@@ -41130,7 +41940,8 @@
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "outside": {
@@ -41279,21 +42090,23 @@
     },
     "enough": {
       "concept": "enough",
-      "document_count": 3,
-      "documents": [
-        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
-      ]
-    },
-    "say": {
-      "concept": "say",
       "document_count": 4,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805"
+      ]
+    },
+    "say": {
+      "concept": "say",
+      "document_count": 5,
+      "documents": [
+        "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf"
       ]
     },
     "trained": {
@@ -41697,13 +42510,14 @@
     },
     "different": {
       "concept": "different",
-      "document_count": 5,
+      "document_count": 6,
       "documents": [
         "57b6a079cf00ba3e02a01fd40118c34f64711f8560dc3616ddc7aa59304d4827",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805"
       ]
     },
     "results": {
@@ -42552,7 +43366,7 @@
     },
     "layer": {
       "concept": "layer",
-      "document_count": 8,
+      "document_count": 9,
       "documents": [
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
@@ -42561,7 +43375,8 @@
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "41ece1e0acc067bcba16454823b497c837a287111d78912779cb84e66a03cea5"
       ]
     },
     "master": {
@@ -42755,7 +43570,7 @@
     },
     "data": {
       "concept": "data",
-      "document_count": 9,
+      "document_count": 10,
       "documents": [
         "6f61b728fe09ae8b6c5b8940b45e77a72c8fae48895402f4fe8e186b8ddeb8ca",
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
@@ -42765,7 +43580,8 @@
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "research": {
@@ -44298,14 +45114,15 @@
     },
     "understanding": {
       "concept": "understanding",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4"
       ]
     },
     "contribution": {
@@ -44327,10 +45144,11 @@
     },
     "classification": {
       "concept": "classification",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "bos's": {
@@ -44501,12 +45319,14 @@
     },
     "better": {
       "concept": "better",
-      "document_count": 4,
+      "document_count": 6,
       "documents": [
         "18c9ba99682cbe8ad60bf4e67d7e91d716d4e3e0fdae741e83ee459484b70a74",
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
       ]
     },
     "engagement": {
@@ -45530,11 +46350,12 @@
     },
     "understand": {
       "concept": "understand",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "shaped": {
@@ -45625,10 +46446,13 @@
     },
     "eventually": {
       "concept": "eventually",
-      "document_count": 2,
+      "document_count": 5,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db",
+        "fc628eab480ae4c419f6c883f2ce37f88481dd6f617ee9a7a54efa617600d2f0",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "evolved": {
@@ -45650,9 +46474,10 @@
     },
     "accumulated": {
       "concept": "accumulated",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b"
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
       ]
     },
     "result": {
@@ -45858,12 +46683,13 @@
     },
     "analysis": {
       "concept": "analysis",
-      "document_count": 4,
+      "document_count": 5,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630"
       ]
     },
     "risk": {
@@ -45957,11 +46783,12 @@
     },
     "must": {
       "concept": "must",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2"
       ]
     },
     "influence": {
@@ -46168,11 +46995,12 @@
     },
     "instead": {
       "concept": "instead",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "3a12a1b9c9c9e6f0c10ac9d8b124fb1db793fa57a349c7d8bcdeff9717759072"
       ]
     },
     "treating": {
@@ -46290,11 +47118,12 @@
     },
     "merely": {
       "concept": "merely",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "want": {
@@ -46310,11 +47139,12 @@
     },
     "many": {
       "concept": "many",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "belong": {
@@ -46424,11 +47254,12 @@
     },
     "prediction": {
       "concept": "prediction",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76"
       ]
     },
     "acquisition": {
@@ -46672,11 +47503,12 @@
     },
     "ability": {
       "concept": "ability",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "translate": {
@@ -47346,10 +48178,11 @@
     },
     "allowed": {
       "concept": "allowed",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "assess": {
@@ -47561,12 +48394,14 @@
     },
     "capable": {
       "concept": "capable",
-      "document_count": 4,
+      "document_count": 6,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c",
+        "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4"
       ]
     },
     "taking": {
@@ -47678,11 +48513,12 @@
     },
     "confidence": {
       "concept": "confidence",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76"
       ]
     },
     "figures": {
@@ -47714,11 +48550,14 @@
     },
     "becomes": {
       "concept": "becomes",
-      "document_count": 3,
+      "document_count": 6,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c",
+        "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805",
+        "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8"
       ]
     },
     "branch": {
@@ -47731,11 +48570,12 @@
     },
     "sophisticated": {
       "concept": "sophisticated",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
       ]
     },
     "market-analysis": {
@@ -47883,11 +48723,12 @@
     },
     "force": {
       "concept": "force",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23"
       ]
     },
     "correct": {
@@ -48074,11 +48915,12 @@
     },
     "survive": {
       "concept": "survive",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c"
       ]
     },
     "organize": {
@@ -48191,10 +49033,11 @@
     },
     "contain": {
       "concept": "contain",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "comfortably": {
@@ -48224,11 +49067,12 @@
     },
     "external": {
       "concept": "external",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "7bfdf07bba7d7c33b0544c8010162e7a163b614a884ec7094b802e2d2882b796"
       ]
     },
     "themselves": {
@@ -48880,10 +49724,12 @@
     },
     "wrong": {
       "concept": "wrong",
-      "document_count": 2,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2",
+        "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4"
       ]
     },
     "fail": {
@@ -49028,10 +49874,11 @@
     },
     "starts": {
       "concept": "starts",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "partially": {
@@ -49052,14 +49899,15 @@
     },
     "make": {
       "concept": "make",
-      "document_count": 6,
+      "document_count": 7,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
         "b7b4703a8a50a69ff3a4e89165e1ccbc7db817624e4f44c8e1c3149a83f40667",
         "93727216508a8585ce6130cd9ddea8cfa5d2c4991f3f8f20a1fdf0cfc0ed6d64",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d"
       ]
     },
     "contribute": {
@@ -49105,10 +49953,11 @@
     },
     "sufficiently": {
       "concept": "sufficiently",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
       ]
     },
     "body": {
@@ -49173,9 +50022,10 @@
     },
     "remembering": {
       "concept": "remembering",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b"
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "manually": {
@@ -49528,11 +50378,12 @@
     },
     "measurement": {
       "concept": "measurement",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "compressed": {
@@ -49776,10 +50627,11 @@
     },
     "remain": {
       "concept": "remain",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4"
       ]
     },
     "properly": {
@@ -49993,12 +50845,13 @@
     },
     "todd's": {
       "concept": "todd's",
-      "document_count": 4,
+      "document_count": 5,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "modest": {
@@ -50088,10 +50941,11 @@
     },
     "himself": {
       "concept": "himself",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23"
       ]
     },
     "consistently": {
@@ -50166,11 +51020,12 @@
     },
     "thing": {
       "concept": "thing",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2"
       ]
     },
     "manage": {
@@ -50451,9 +51306,10 @@
     },
     "discovering": {
       "concept": "discovering",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b"
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "5912238e9a95aecb0f475ede22746b068a112d50eef577ea03a9f0eb06a7faa4"
       ]
     },
     "several": {
@@ -50608,12 +51464,13 @@
     },
     "difference": {
       "concept": "difference",
-      "document_count": 4,
+      "document_count": 5,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "show": {
@@ -50717,11 +51574,12 @@
     },
     "necessarily": {
       "concept": "necessarily",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "authorized": {
@@ -51058,10 +51916,12 @@
     },
     "telling": {
       "concept": "telling",
-      "document_count": 2,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2",
+        "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db"
       ]
     },
     "vaguely": {
@@ -51520,9 +52380,10 @@
     },
     "milestone": {
       "concept": "milestone",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b"
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "c10cf95c4b5855bcfc92207674cbdb613ce125ac8838b4ede0345ddcb4eb2bbf"
       ]
     },
     "existence": {
@@ -51797,10 +52658,11 @@
     },
     "doesn't": {
       "concept": "doesn't",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "self-funded": {
@@ -52481,9 +53343,10 @@
     },
     "stops": {
       "concept": "stops",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b"
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "completion": {
@@ -53509,9 +54372,10 @@
     },
     "challenges": {
       "concept": "challenges",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b"
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "67331c5eea7a712f358a46b05200869585dd4a8fe5d79c71a639e91ce3e7b630"
       ]
     },
     "affordable": {
@@ -53896,10 +54760,11 @@
     },
     "determine": {
       "concept": "determine",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "choose": {
@@ -54627,9 +55492,10 @@
     },
     "selection": {
       "concept": "selection",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b"
+        "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "overwhelm": {
@@ -54789,11 +55655,12 @@
     },
     "just": {
       "concept": "just",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "a5dc4af19223fba37ec5ff59e6c4290f483edd19cdfd2fc1a5b7a0acd01609af",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
       ]
     },
     "anymore": {
@@ -54821,10 +55688,12 @@
     },
     "interesting": {
       "concept": "interesting",
-      "document_count": 2,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805",
+        "2b6fbc406293ff18123244433065fbb1603d577a4268853c5eb663bc5948c5e8"
       ]
     },
     "explained": {
@@ -54877,11 +55746,12 @@
     },
     "i'm": {
       "concept": "i'm",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "folder": {
@@ -55197,11 +56067,12 @@
     },
     "imagine": {
       "concept": "imagine",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "20ede8d1534cbf6958c31c0d4fdc2c1886e3c96301e98e33360cc4a000fe10db"
       ]
     },
     "approaching": {
@@ -55939,10 +56810,11 @@
     },
     "doing": {
       "concept": "doing",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4ea8485be61070905d46028b66af05c94ba489fe70ab92d4316e2d9e03ae288b",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "contacted": {
@@ -56711,10 +57583,11 @@
     },
     "system's": {
       "concept": "system's",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "behavior": {
@@ -57448,19 +58321,21 @@
     },
     "closed": {
       "concept": "closed",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "update": {
       "concept": "update",
-      "document_count": 3,
+      "document_count": 4,
       "documents": [
         "8a64983dba038cf811c6222a3afa5274a7677ea70c3cb808f5649cd4b0392cd1",
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "3ad1ea3b2ee9cdddb8cb16d98fa2a5a216a6c4bdafb6f6d0f94366ee8319aa76"
       ]
     },
     "ineffective": {
@@ -58038,9 +58913,10 @@
     },
     "inspection": {
       "concept": "inspection",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076"
+        "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
+        "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c"
       ]
     },
     "systems-focused": {
@@ -58410,9 +59286,10 @@
     },
     "exposing": {
       "concept": "exposing",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076"
+        "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "unvalidated": {
@@ -58623,9 +59500,10 @@
     },
     "self-deception": {
       "concept": "self-deception",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076"
+        "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
+        "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c"
       ]
     },
     "subsequently": {
@@ -59082,10 +59960,11 @@
     },
     "tell": {
       "concept": "tell",
-      "document_count": 2,
+      "document_count": 3,
       "documents": [
         "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301"
       ]
     },
     "yourself": {
@@ -59161,9 +60040,10 @@
     },
     "detecting": {
       "concept": "detecting",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076"
+        "4c00c4662e9addf16eb87326ab10f4e59b928c5caff9e4f001b55fe456cd1076",
+        "5fb5be1be19bd3c22d3f6e06d6d4eec30c19a7f1fbd15f42aa30d27949ccc88c"
       ]
     },
     "hire": {
@@ -59874,9 +60754,10 @@
     },
     "didn't": {
       "concept": "didn't",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "gave": {
@@ -60049,9 +60930,10 @@
     },
     "lose": {
       "concept": "lose",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "likely": {
@@ -60154,9 +61036,10 @@
     },
     "almost": {
       "concept": "almost",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
       ]
     },
     "tendency": {
@@ -60245,9 +61128,10 @@
     },
     "revise": {
       "concept": "revise",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23"
       ]
     },
     "dense": {
@@ -60343,9 +61227,10 @@
     },
     "cognition": {
       "concept": "cognition",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "we've": {
@@ -60392,9 +61277,10 @@
     },
     "says": {
       "concept": "says",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "3a12a1b9c9c9e6f0c10ac9d8b124fb1db793fa57a349c7d8bcdeff9717759072"
       ]
     },
     "early-environment": {
@@ -60483,9 +61369,10 @@
     },
     "belief": {
       "concept": "belief",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23"
       ]
     },
     "buy": {
@@ -60553,9 +61440,10 @@
     },
     "continually": {
       "concept": "continually",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
       ]
     },
     "improving": {
@@ -61134,9 +62022,10 @@
     },
     "externalized": {
       "concept": "externalized",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "speak": {
@@ -61260,9 +62149,10 @@
     },
     "immediately": {
       "concept": "immediately",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301"
       ]
     },
     "snake-oil": {
@@ -61295,9 +62185,10 @@
     },
     "shouldn't": {
       "concept": "shouldn't",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301"
       ]
     },
     "rich": {
@@ -61351,9 +62242,10 @@
     },
     "notice": {
       "concept": "notice",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "receiving": {
@@ -61764,9 +62656,10 @@
     },
     "tells": {
       "concept": "tells",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "fc628eab480ae4c419f6c883f2ce37f88481dd6f617ee9a7a54efa617600d2f0"
       ]
     },
     "novel": {
@@ -61834,9 +62727,10 @@
     },
     "true": {
       "concept": "true",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "boundaries": {
@@ -62254,9 +63148,10 @@
     },
     "self-model": {
       "concept": "self-model",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "continuity": {
@@ -62583,9 +63478,10 @@
     },
     "count": {
       "concept": "count",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "known": {
@@ -64550,9 +65446,11 @@
     },
     "possibility": {
       "concept": "possibility",
-      "document_count": 1,
+      "document_count": 3,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "55955356fc1d3651f6fb00f956d94683f31caa7e96c309fbeed72be214905af2",
+        "6eda6bd3cc147c95aea7dc74ef612cde1c494838352b4c7b41a2300259864805"
       ]
     },
     "human-readable": {
@@ -64816,9 +65714,10 @@
     },
     "observable": {
       "concept": "observable",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "bb0e3f7d3a36a2222350d6bf2c20562f9c69d2178a467e405625af52b13e4f23"
       ]
     },
     "reproduced": {
@@ -65873,9 +66772,10 @@
     },
     "accept": {
       "concept": "accept",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d"
       ]
     },
     "unexplained": {
@@ -65929,9 +66829,10 @@
     },
     "statements": {
       "concept": "statements",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
       ]
     },
     "observer-object": {
@@ -68204,9 +69105,10 @@
     },
     "argument": {
       "concept": "argument",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "broad": {
@@ -68414,9 +69316,10 @@
     },
     "attacking": {
       "concept": "attacking",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "ce796da7d4149475e6bb8c7af49aef2cfc9ceada85d4e0fae01d731f881c8f0a"
       ]
     },
     "unidentified": {
@@ -69891,9 +70794,10 @@
     },
     "trajectory": {
       "concept": "trajectory",
-      "document_count": 1,
+      "document_count": 2,
       "documents": [
-        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
+        "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855",
+        "6bf61f2af56dc3a0a01da0f31a47ca3a6b5c24e34170c653fe33b997caf68395"
       ]
     },
     "nastier": {
@@ -70329,9 +71233,114 @@
       "documents": [
         "a8964d8038008c53ccef9ead5fe293a89b4363a13d636fc2cd476f364d59a855"
       ]
+    },
+    "self-report": {
+      "concept": "self-report",
+      "document_count": 1,
+      "documents": [
+        "41ece1e0acc067bcba16454823b497c837a287111d78912779cb84e66a03cea5"
+      ]
+    },
+    "truth": {
+      "concept": "truth",
+      "document_count": 1,
+      "documents": [
+        "c33264816fd5099ce4a2d34c64e692c249c03ab3d27c1a8638d3cca158f81301"
+      ]
+    },
+    "disagreeing": {
+      "concept": "disagreeing",
+      "document_count": 1,
+      "documents": [
+        "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c"
+      ]
+    },
+    "reasons": {
+      "concept": "reasons",
+      "document_count": 1,
+      "documents": [
+        "8591a8c1509fbebaebeaf110b9db6da1bd6a2a63ad80f11dd14efe6a332a642c"
+      ]
+    },
+    "forget": {
+      "concept": "forget",
+      "document_count": 1,
+      "documents": [
+        "de702c5e3665c6f910bffce29564c0a9357ae80bf79b0777aa70e7bca0fe92fd"
+      ]
+    },
+    "holding": {
+      "concept": "holding",
+      "document_count": 1,
+      "documents": [
+        "342150cb46bee1e8de1f231233a2bea746033fc301b7827bb72ff158ad7fc95d"
+      ]
+    },
+    "disagreement": {
+      "concept": "disagreement",
+      "document_count": 1,
+      "documents": [
+        "12e3ea9b96d3bc352ce8714f9b9bf535a06c5e3194ed8994ea10b879b58bf67d"
+      ]
+    },
+    "defeat": {
+      "concept": "defeat",
+      "document_count": 1,
+      "documents": [
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
+      ]
+    },
+    "criticism": {
+      "concept": "criticism",
+      "document_count": 1,
+      "documents": [
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
+      ]
+    },
+    "relocating": {
+      "concept": "relocating",
+      "document_count": 1,
+      "documents": [
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
+      ]
+    },
+    "dispute": {
+      "concept": "dispute",
+      "document_count": 1,
+      "documents": [
+        "efdc29f9e7c2ace1ed723ae1da1466da9b4e8ed6d12b086297e4cea0a22d623a"
+      ]
+    },
+    "epistemically": {
+      "concept": "epistemically",
+      "document_count": 1,
+      "documents": [
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
+      ]
+    },
+    "acquires": {
+      "concept": "acquires",
+      "document_count": 1,
+      "documents": [
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
+      ]
+    },
+    "criticisms": {
+      "concept": "criticisms",
+      "document_count": 1,
+      "documents": [
+        "f6aeb899c81813c0e0e19b1e5cb5207291e3d2d5f26fc3a40728ce50b722f524"
+      ]
+    },
+    "dimensiontodd": {
+      "concept": "dimensiontodd",
+      "document_count": 1,
+      "documents": [
+        "8a15e8c0c9315905cca474931b0e036e1d69f592a7e0908a7b6a059a55a82136"
+      ]
     }
   },
-  "last_rebuild": "2026-09-12T14:00:19.111100+00:00",
-  "total_chunks": 394,
-  "total_concepts": 4419
+  "last_rebuild": "2026-09-29T07:07:07.125576+00:00",
+  "total_chunks": 423,
+  "total_concepts": 4434
 }

@@ -1585,6 +1585,50 @@ class ConversationEngine:
         # WHY QUESTIONS
         # --------------------------------
 
+
+        stale_triggers = (
+            'what are you unsure about',
+            'what are you uncertain about',
+            'unresolved questions',
+            "what's unresolved",
+            'what have you not figured out',
+        )
+        if any(t in text for t in stale_triggers):
+            summary = (
+                self.orchestrator.learning
+                .get_unresolved_summary()
+            )
+            if summary['open_count'] == 0:
+                return (
+                    'Nothing unresolved on record right now.'
+                )
+
+            stale = (
+                self.orchestrator.learning
+                .get_stale_unresolved_questions()
+            )
+
+            response = (
+                f"{summary['open_count']} open question(s), "
+                f"oldest one {summary['oldest_age_days']} "
+                f"days unresolved."
+                + chr(10) + chr(10)
+            )
+
+            if stale:
+                response += (
+                    'These have gone stale -- either sitting '
+                    'too long or keep coming back without an '
+                    'answer:' + chr(10)
+                )
+                for s in stale[:5]:
+                    response += (
+                        f"- {s['question']} "
+                        f"({s['occurrences']}x, "
+                        f"{s['age_days']}d)" + chr(10)
+                    )
+
+            return response
         if text.startswith("why"):
 
             states = self.search_states(

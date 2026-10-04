@@ -68,6 +68,17 @@ from core.knowledge_library.library_runtime import (
 )
 
 
+def classify_evidence_level(source):
+    mapping = {
+        'explicit_user_statement': 'E3',
+        'identity': 'E1',
+        'user_input': 'E5',
+        'internal': 'E5',
+        'research_cycle': 'E7',
+        'active_semantic_memory': 'E5',
+    }
+    return mapping.get(source, 'E5')
+
 class AdaptiveGroundedOrchestrator(
     SemanticCognitiveOrchestrator
 ):
@@ -102,6 +113,8 @@ class AdaptiveGroundedOrchestrator(
         self.knowledge_library = (
             KnowledgeLibraryRuntime()
         )
+
+        self._processed_contradictions = set()
 
     def timestamp(self):
 
@@ -267,6 +280,49 @@ class AdaptiveGroundedOrchestrator(
 
         return learning_record
 
+    def populate_contradictions(self, trace):
+        found = self.graph.detect_contradictions()
+
+        bridged = []
+        for item in found:
+            first = item.get('first', {})
+            second = item.get('second', {})
+
+            older, newer = (
+                (first, second)
+                if first.get('timestamp', '')
+                <= second.get('timestamp', '')
+                else (second, first)
+            )
+
+            signature = (
+                older.get('subject', ''), older.get('predicate', ''),
+                older.get('value', ''), newer.get('value', ''),
+            )
+            if signature in self._processed_contradictions:
+                continue
+            self._processed_contradictions.add(signature)
+
+            bridged.append({
+                'existing': (
+                    f"{older.get('subject','')} "
+                    f"{older.get('predicate','')} "
+                    f"{older.get('value','')}"
+                ),
+                'incoming': (
+                    f"{newer.get('subject','')} "
+                    f"{newer.get('predicate','')} "
+                    f"{newer.get('value','')}"
+                ),
+                'existing_confidence': older.get('confidence', 0.0),
+                'incoming_confidence': newer.get('confidence', 0.0),
+                'evidence_level': classify_evidence_level(
+                    newer.get('source', '')
+                ),
+            })
+
+        trace['workspace']['contradictions'] = bridged
+        return trace
     def detect_self_correction(
         self,
         trace
@@ -325,7 +381,11 @@ class AdaptiveGroundedOrchestrator(
                         contradiction.get(
                             "incoming_confidence",
                             0.0
-                        )
+                        ),
+
+                    evidence_level=contradiction.get(
+                        "evidence_level", "E5"
+                    )
                 )
             )
 
@@ -373,6 +433,8 @@ class AdaptiveGroundedOrchestrator(
                 trace
             )
         )
+
+        trace = self.populate_contradictions(trace)
 
         corrections = (
             self.detect_self_correction(

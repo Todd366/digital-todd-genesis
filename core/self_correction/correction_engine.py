@@ -45,7 +45,8 @@ class SelfCorrectionEngine:
         corrected_belief: str,
         reason: str,
         old_confidence: float,
-        new_confidence: float
+        new_confidence: float,
+        evidence_level: str = "E5"
     ):
 
         correction = {
@@ -69,7 +70,10 @@ class SelfCorrectionEngine:
                 old_confidence,
 
             "new_confidence":
-                new_confidence
+                new_confidence,
+
+            "evidence_level":
+                evidence_level
         }
 
         with self.path.open(
