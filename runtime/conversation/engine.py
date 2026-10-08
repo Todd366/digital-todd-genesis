@@ -268,6 +268,19 @@ class ConversationEngine:
 
         return False
 
+    _ANALYTICAL_MARKERS = (
+        "relationship", "difference", "between", "versus",
+        " vs ", "compare", "how does", "how do ", "why does",
+        "why is", "what would", "what evidence", "what claims",
+    )
+
+    def _is_analytical_question(self, text: str) -> bool:
+        # Relational / analytical questions need reasoning over
+        # evidence, not a canned fact dump. They skip the
+        # deterministic fast paths and go to the cognitive engine.
+        padded = " " + text.lower() + " "
+        return any(m in padded for m in self._ANALYTICAL_MARKERS)
+
     def _speaker_is_todd(self) -> bool:
         return bool(
             getattr(
@@ -1448,9 +1461,11 @@ class ConversationEngine:
         # QUESTIONS ABOUT DIGITAL TODD ITSELF
         # --------------------------------
 
-        if (
+        if not self._is_analytical_question(text) and (
             "what is digital todd" in text
             or "what's digital todd" in text
+            or "who is digital todd" in text
+            or "who's digital todd" in text
             or "who are you" in text
             or "what are you" in text
             or "tell me about yourself" in text
@@ -1496,11 +1511,19 @@ class ConversationEngine:
             or "explain" in text
         )
 
-        if department and is_question:
+        if (
+            department
+            and is_question
+            and not self._is_analytical_question(text)
+        ):
 
             return self._answer_department(department)
 
-        if ecosystem_terms and is_question:
+        if (
+            ecosystem_terms
+            and is_question
+            and not self._is_analytical_question(text)
+        ):
 
             return self._answer_ecosystem_terms(
                 ecosystem_terms
@@ -1662,9 +1685,13 @@ class ConversationEngine:
         # --------------------------------
 
         if (
-            "uncertain" in text
-            or "don't know" in text
-            or "not sure" in text
+            (
+                re.search(r"\buncertain\b", text)
+                or "don't know" in text
+                or "not sure" in text
+            )
+            and len(text.split()) <= 12
+            and not self._is_analytical_question(text)
         ):
 
             return (

@@ -80,7 +80,13 @@ def match_ecosystem_terms(text: str) -> List[str]:
     for all of them, not just the first.
     """
     text = text.lower()
-    return [term for term in _FACTS if term in text]
+    return [
+        term for term in _FACTS
+        if re.search(
+            r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])",
+            text,
+        )
+    ]
 
 
 def match_ecosystem_term(text: str) -> Optional[str]:
@@ -143,9 +149,25 @@ def match_department(text: str) -> Optional[str]:
         if num in _DEPARTMENTS:
             return num
 
+    mentions_department = bool(
+        re.search(r"\b(department|dept)s?\b", text)
+    )
+
     for num, (name, _) in _DEPARTMENTS.items():
-        if name.split(" — ")[0].split(" & ")[0].lower() in text:
-            return num
+        full = name.split(" — ")[0].lower()
+        short = full.split(" & ")[0]
+        for candidate, needs_dept_word in (
+            (full, False),
+            (short, True),
+        ):
+            if needs_dept_word and not mentions_department:
+                continue
+            if re.search(
+                r"(?<![a-z0-9])" + re.escape(candidate)
+                + r"(?![a-z0-9])",
+                text,
+            ):
+                return num
 
     return None
 
