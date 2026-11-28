@@ -4,13 +4,14 @@ Persistent cognitive state manager.
 
 import json
 from pathlib import Path
+from core.paths import dt_path
 
 
 class CognitiveStateManager:
 
     def __init__(
         self,
-        path: str = "data/cognition/current_state.json"
+        path: str = dt_path("data/cognition/current_state.json")
     ):
 
         self.path = Path(path)

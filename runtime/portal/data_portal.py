@@ -4,6 +4,7 @@ import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from core.paths import dt_path
 
 
 class DataPortal:
@@ -27,7 +28,7 @@ class DataPortal:
 
         manifest_path:
             str =
-            "data/portal/ingestion_manifest.jsonl"
+            dt_path("data/portal/ingestion_manifest.jsonl")
 
     ):
 

@@ -1,6 +1,7 @@
 from core.cognitive_os.adaptive_orchestrator import (
     AdaptiveGroundedOrchestrator
 )
+from core.paths import dt_path
 
 
 def print_trace(trace):
@@ -362,7 +363,7 @@ def main():
             from pathlib import Path
             from datetime import datetime, timezone
 
-            teach_dir = Path("data/library/incoming")
+            teach_dir = Path(dt_path("data/library/incoming"))
             teach_dir.mkdir(parents=True, exist_ok=True)
 
             filename = (

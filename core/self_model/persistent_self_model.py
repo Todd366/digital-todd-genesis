@@ -5,13 +5,14 @@ Digital Todd Persistent Self Model
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from core.paths import dt_path
 
 
 class PersistentSelfModel:
 
     def __init__(
         self,
-        path: str = "data/self/self_model.json"
+        path: str = dt_path("data/self/self_model.json")
     ):
 
         self.path = Path(path)

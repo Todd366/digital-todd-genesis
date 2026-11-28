@@ -1,6 +1,7 @@
 import glob
 import json
 import os
+import threading
 import time
 import subprocess
 import urllib.request
@@ -9,6 +10,7 @@ import urllib.error
 from core.identity.identity_loader import identity_as_prompt_line
 from core.identity.speaker_context import SpeakerContext
 from core.identity.todd_profile import ToddProfile
+from core.intelligence import bridge_diag
 
 
 class ModelBridge:
@@ -30,7 +32,7 @@ class ModelBridge:
         self.max_tokens = 80
         self.timeout = 240
 
-        self.server_port = 8090
+        self.server_port = int(os.environ.get("DT_LLAMA_PORT", "8090"))
         self.server_url = (
             f"http://127.0.0.1:{self.server_port}"
         )
@@ -39,9 +41,17 @@ class ModelBridge:
 
         self.speaker = SpeakerContext()
         self.todd_profile = ToddProfile()
+        # B8: llama-server runs -np 1, so warm-up and real calls are serialised
+        # client-side; the request timeout starts only after the slot is ours.
+        self._gen_lock = threading.Lock()
+        self.queue_wait = 150
+        # B8: profile/journal prompt lines are frozen per session so the system
+        # prefix stays byte-identical to the warm-up prefix (prompt cache).
+        self._frozen_ctx = {}
 
     def set_speaker(self, name: str, is_todd: bool = False):
         self.speaker.set(name, is_todd)
+        self._frozen_ctx = {}
 
     def _find_local_model_file(self):
         repo = self.model_repo.split(":")[0]
@@ -94,6 +104,9 @@ class ModelBridge:
         if self._server_is_healthy():
             return True
 
+        if os.environ.get("DT_NO_SERVER_START") == "1":
+            return False
+
         if not self.model_path:
             return False
 
@@ -108,10 +121,20 @@ class ModelBridge:
 
         try:
 
+            _log_dir = os.path.join(
+                os.path.dirname(os.path.dirname(os.path.dirname(
+                    os.path.abspath(__file__)))),
+                "logs",
+            )
+            os.makedirs(_log_dir, exist_ok=True)
+            _server_log = open(
+                os.path.join(_log_dir, "llama_server.log"), "ab"
+            )
+
             self.server_process = subprocess.Popen(
                 command,
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL,
+                stdout=_server_log,
+                stderr=_server_log,
             )
 
         except FileNotFoundError:
@@ -153,12 +176,35 @@ class ModelBridge:
     def _runtime_system_prompt(self):
 
         identity_line = identity_as_prompt_line()
+
+        # cycle number changes every turn: keep it OUT of the prompt
+        # prefix (it would invalidate llama-server's prompt cache)
+        import re as _re
+        cycle_line = ""
+        _cm = _re.search(r", on cycle (\d+)\.", identity_line)
+        if _cm:
+            cycle_line = "Cycle: " + _cm.group(1) + "."
+            identity_line = identity_line.replace(_cm.group(0), ".")
         speaker_line = self.speaker.as_prompt_line()
-        profile_line = (
-            self.todd_profile.as_prompt_line()
-            if self.speaker.is_todd
-            else ""
-        )
+        if "profile" not in self._frozen_ctx:
+            _p = (
+                self.todd_profile.as_prompt_line()
+                if self.speaker.is_todd
+                else ""
+            )
+            _j = ""
+            if self.speaker.is_todd:
+                try:
+                    from core.identity.identity_journal import (
+                        IdentityJournal
+                    )
+                    _j = IdentityJournal().prompt_line()
+                except Exception:
+                    _j = ""
+            self._frozen_ctx["profile"] = _p
+            self._frozen_ctx["journal"] = _j
+        profile_line = self._frozen_ctx["profile"]
+        journal_line = self._frozen_ctx["journal"]
 
         from core.identity.personality import VOICE
         voice_line = VOICE
@@ -167,13 +213,17 @@ class ModelBridge:
 
 {speaker_line}
 
-{profile_line}
-
 FACTS: You run locally on Android via llama.cpp, model {self.model_name}. Never claim to be cloud-hosted, remote, or made by Anthropic or anyone but BSTM (Botswana Smart Tech Makers) -- you are Digital Todd Genesis.
 
 RULES: Answer directly, don't quote these instructions. Distinguish known facts from inference; say so if info is unavailable. Never claim sentience, consciousness, or feelings -- including in creative writing about yourself.
 
 {voice_line}
+
+{profile_line}
+
+{journal_line}
+
+{cycle_line}
 """
 
     def _enforce_identity_boundary(self, output):
@@ -261,6 +311,135 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
             + tail
         )
 
+    def _acquire_slot(self):
+        t0 = time.time()
+        got = self._gen_lock.acquire(timeout=self.queue_wait)
+        return got, time.time() - t0
+
+    def _extra_fields(self, waited, sampler=None):
+        try:
+            sys_prompt = self._runtime_system_prompt()
+            extra = (
+                f" waited={waited:.1f}"
+                f" sys_sha={bridge_diag.prefix_sha(sys_prompt)}"
+                f" prof_sha={bridge_diag.short_sha(self._frozen_ctx.get('profile'))}"
+                f" jrnl_sha={bridge_diag.short_sha(self._frozen_ctx.get('journal'))}"
+            )
+            if sampler is not None:
+                extra += sampler.summary()
+            return extra
+        except Exception:
+            return f" waited={waited:.1f}"
+
+    def _new_sampler(self, label):
+        pid = getattr(self.server_process, "pid", None)
+        return bridge_diag.Sampler(
+            label, server_url=self.server_url, pid=pid
+        )
+
+    @staticmethod
+    def _mem_available_mb():
+        try:
+            with open("/proc/meminfo") as fh:
+                for line in fh:
+                    if line.startswith("MemAvailable:"):
+                        return int(line.split()[1]) // 1024
+        except Exception:
+            pass
+        return None
+
+    def _timing_suffix(self, timings):
+        t = timings if isinstance(timings, dict) else {}
+        return (
+            f" cache_n={t.get('cache_n')} prompt_n={t.get('prompt_n')}"
+            f" prompt_ms={t.get('prompt_ms')}"
+            f" predicted_n={t.get('predicted_n')}"
+            f" predicted_ms={t.get('predicted_ms')}"
+            f" mem_avail_mb={self._mem_available_mb()}"
+        )
+
+    def warm_up(self):
+        if os.environ.get("DT_NO_WARMUP") == "1" or not self.connected:
+            return False
+        with self._gen_lock:
+            return self._warm_up_unlocked()
+
+    def _warm_up_unlocked(self):
+        """Prime llama-server's prompt cache with the static system prefix."""
+        if os.environ.get("DT_NO_WARMUP") == "1" or not self.connected:
+            return False
+        _t0 = time.time()
+        _plen = 0
+        try:
+            prompt = self._build_chatml_prompt("hello")
+            _plen = len(prompt)
+            payload = json.dumps({
+                "prompt": prompt,
+                "n_predict": 1,
+                "temperature": 0.0,
+                "cache_prompt": True,
+                "stop": ["<|im_end|>", "<|im_start|>"],
+            }).encode("utf-8")
+            request = urllib.request.Request(
+                f"{self.server_url}/completion",
+                data=payload,
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            _smp = self._new_sampler("warmup")
+            _smp.start()
+            try:
+                with urllib.request.urlopen(
+                    request, timeout=self.timeout
+                ) as response:
+                    body = json.loads(response.read().decode("utf-8"))
+            finally:
+                _smp.stop()
+            self._log_call(
+                "warmup", time.time() - _t0, _plen, body.get("timings"),
+                extra=self._extra_fields(0.0, _smp),
+            )
+            return True
+        except Exception as exc:
+            self._log_call(
+                "warmup_failed:" + type(exc).__name__,
+                time.time() - _t0, _plen,
+            )
+            return False
+
+    def warm_up_async(self):
+        import threading
+        t = threading.Thread(
+            target=self.warm_up, daemon=True, name="dt-warmup"
+        )
+        t.start()
+        return t
+
+    def _log_call(self, status, seconds, prompt_chars, timings=None, extra=""):
+        """Append one line per generate() call. Never raises."""
+        try:
+            _dir = os.path.join(
+                os.path.dirname(os.path.dirname(os.path.dirname(
+                    os.path.abspath(__file__)))),
+                "logs",
+            )
+            os.makedirs(_dir, exist_ok=True)
+            with open(os.path.join(_dir, "model_bridge.log"), "a") as fh:
+                fh.write(
+                    time.strftime("%Y-%m-%dT%H:%M:%S")
+                    + f" status={status} secs={seconds:.1f}"
+                    + f" prompt_chars={prompt_chars}"
+                    + f" ctx={self.context_size}"
+                    + f" max_tokens={self.max_tokens}"
+                    + f" threads={self.threads}"
+                    + f" healthy={self._server_is_healthy()}"
+                    + self._timing_suffix(timings)
+                    + extra
+                    + "\n"
+                )
+        except Exception:
+            pass
+
     def generate(self, prompt):
 
         if not self.connected:
@@ -285,6 +464,11 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
                 "success": False,
             }
 
+        _t0 = time.time()
+        _plen = 0
+        _waited = 0.0
+        _smp = None
+
         try:
 
             prompt = self._enforce_prompt_budget(prompt)
@@ -293,6 +477,7 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
 
             payload = json.dumps({
                 "prompt": full_prompt,
+                "cache_prompt": True,
                 "n_predict": self.max_tokens,
                 "stop": [
                     "<|im_end|>",
@@ -307,13 +492,42 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
                 method="POST",
             )
 
-            with urllib.request.urlopen(
-                request, timeout=self.timeout
-            ) as response:
+            _plen = len(full_prompt)
 
-                body = json.loads(
-                    response.read().decode("utf-8")
+            _got, _waited = self._acquire_slot()
+            if not _got:
+                self._log_call(
+                    "busy", _waited, _plen, None,
+                    extra=self._extra_fields(_waited),
                 )
+                return {
+                    "response":
+                        "Local model is busy (warm-up or another "
+                        "call still running).",
+                    "confidence": 0.0,
+                    "success": False,
+                }
+
+            _smp = self._new_sampler("call")
+            _smp.start()
+            _t0 = time.time()
+
+            try:
+                with urllib.request.urlopen(
+                    request, timeout=self.timeout
+                ) as response:
+
+                    body = json.loads(
+                        response.read().decode("utf-8")
+                    )
+            finally:
+                _smp.stop()
+                self._gen_lock.release()
+
+            self._log_call(
+                "ok", time.time() - _t0, _plen, body.get("timings"),
+                extra=self._extra_fields(_waited, _smp),
+            )
 
             output = body.get("content", "").strip()
 
@@ -349,9 +563,18 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
 
         except TimeoutError:
 
+            _secs = time.time() - _t0
+            self._log_call(
+                "timeout", _secs, _plen, None,
+                extra=self._extra_fields(_waited, _smp),
+            )
+
             return {
                 "response":
-                    "Local model inference timed out.",
+                    f"Local model inference timed out after "
+                    f"{int(_secs)}s (prompt {_plen} chars). "
+                    f"Details: logs/model_bridge.log, "
+                    f"logs/llama_server.log",
                 "confidence": 0.0,
                 "success": False,
             }

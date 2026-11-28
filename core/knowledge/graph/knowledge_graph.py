@@ -22,13 +22,14 @@ import json
 from datetime import datetime, timezone
 import hashlib
 from pathlib import Path
+from core.paths import dt_path
 
 
 class KnowledgeGraph:
 
     def __init__(
         self,
-        path="data/knowledge/knowledge_graph.json"
+        path=dt_path("data/knowledge/knowledge_graph.json")
     ):
 
         self.path = Path(path)

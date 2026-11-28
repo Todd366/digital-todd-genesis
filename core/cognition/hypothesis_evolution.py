@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 from datetime import datetime, timezone
+from core.paths import dt_path
 
 
 def utc_now():
@@ -13,7 +14,7 @@ class HypothesisEvolution:
 
     def __init__(
         self,
-        storage_path="data/hypothesis_evolution.jsonl"
+        storage_path=dt_path("data/hypothesis_evolution.jsonl")
     ):
 
         self.storage_path = Path(

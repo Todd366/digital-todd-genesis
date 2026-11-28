@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 from datetime import datetime, timezone
+from core.paths import dt_path
 
 
 class GenesisBeacon:
@@ -11,7 +12,7 @@ class GenesisBeacon:
     def __init__(
         self,
         identity_path=
-        "data/identity/genesis_identity.json"
+        dt_path("data/identity/genesis_identity.json")
     ):
 
         self.identity_path = Path(

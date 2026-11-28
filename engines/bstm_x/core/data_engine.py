@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 import yfinance as yf
+from core.paths import dt_path
 
 
 class MarketDataEngine:
@@ -44,7 +45,7 @@ class MarketDataEngine:
 
     def __init__(
         self,
-        cache_path="engines/bstm_x/cache",
+        cache_path=dt_path("engines/bstm_x/cache"),
         ticker=None,
         retries=3,
         retry_delay=4,

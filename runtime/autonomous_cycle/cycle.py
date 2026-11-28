@@ -19,6 +19,7 @@ from runtime.portal.data_portal import (
 from runtime.self_dialogue.debate import (
     SelfDialogue
 )
+from core.paths import dt_path
 
 
 class AutonomousCycle:
@@ -33,7 +34,7 @@ class AutonomousCycle:
         self.portal = DataPortal()
 
         self.cycle_dir = Path(
-            "data/learning_cycles"
+            dt_path("data/learning_cycles")
         )
 
         self.cycle_dir.mkdir(

@@ -1,13 +1,14 @@
 import json
 from pathlib import Path
 from datetime import datetime, timezone
+from core.paths import dt_path
 
 
 class ContextManager:
 
     def __init__(
         self,
-        path="data/memory/context.json"
+        path=dt_path("data/memory/context.json")
     ):
 
         self.path = Path(path)

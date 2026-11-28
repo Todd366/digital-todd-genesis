@@ -33,10 +33,11 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import List, Dict
+from core.paths import dt_path
 
-LEDGER_PATH = Path("data/cognitive_ledger/runtime_ledger.jsonl")
-IDEAS_PATH = Path("data/todd_profile/ideas.jsonl")
-SKILLS_PATH = Path("data/todd_profile/self_created_skills.jsonl")
+LEDGER_PATH = Path(dt_path("data/cognitive_ledger/runtime_ledger.jsonl"))
+IDEAS_PATH = Path(dt_path("data/todd_profile/ideas.jsonl"))
+SKILLS_PATH = Path(dt_path("data/todd_profile/self_created_skills.jsonl"))
 
 _STOPWORDS = {
     "the", "a", "an", "is", "are", "was", "were", "be", "been",

@@ -21,13 +21,14 @@ import json
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
+from core.paths import dt_path
 
 
 class EntityRegistry:
 
     def __init__(
         self,
-        path="data/knowledge/entities.json"
+        path=dt_path("data/knowledge/entities.json")
     ):
 
         self.path = Path(path)

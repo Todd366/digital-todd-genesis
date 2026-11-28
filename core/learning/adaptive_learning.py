@@ -19,13 +19,14 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List
+from core.paths import dt_path
 
 
 class AdaptiveLearningEngine:
 
     def __init__(
         self,
-        path: str = "data/learning/learning_state.json"
+        path: str = dt_path("data/learning/learning_state.json")
     ):
 
         self.path = Path(path)

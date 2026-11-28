@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from core.paths import dt_path
 
 
 class IdentityIntegrity:
@@ -22,7 +23,7 @@ class IdentityIntegrity:
 
         for file in self.REQUIRED_FILES:
 
-            path = Path(file)
+            path = Path(dt_path(file))
 
             results.append({
 

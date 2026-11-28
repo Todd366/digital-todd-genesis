@@ -26,3 +26,5 @@ audit_tmp/
 *.repaired
 *_backup
 digital-todd-genesis.zip
+# private identity journal
+data/identity/journal.jsonl

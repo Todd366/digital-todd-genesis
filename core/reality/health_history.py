@@ -1,13 +1,14 @@
 import json
 from pathlib import Path
 from datetime import datetime, timezone
+from core.paths import dt_path
 
 
 class HealthHistory:
 
     def __init__(
         self,
-        storage_path="data/system_health/history.jsonl"
+        storage_path=dt_path("data/system_health/history.jsonl")
     ):
 
         self.storage_path = Path(

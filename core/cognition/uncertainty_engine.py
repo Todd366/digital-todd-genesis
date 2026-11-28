@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone
 from uuid import uuid4
+from core.paths import dt_path
 
 
 def utc_now():
@@ -17,7 +18,7 @@ class UncertaintyEngine:
 
     def __init__(
         self,
-        storage_path="data/uncertainties/uncertainties.jsonl"
+        storage_path=dt_path("data/uncertainties/uncertainties.jsonl")
     ):
 
         self.storage_path = Path(

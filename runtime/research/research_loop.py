@@ -53,6 +53,7 @@ from core.decision.decision_registry import DecisionRegistry
 from core.reality.improvement_engine import ImprovementEngine
 from core.cognition.strategy_memory import StrategyMemory
 from core.planning.adaptive_planner import AdaptivePlanner
+from core.paths import dt_path
 
 
 class ResearchLoop:
@@ -144,7 +145,7 @@ class ResearchLoop:
         self.portal = DataPortal()
 
         self.cycle_dir = Path(
-            "data/learning_cycles"
+            dt_path("data/learning_cycles")
         )
 
         self.cycle_dir.mkdir(

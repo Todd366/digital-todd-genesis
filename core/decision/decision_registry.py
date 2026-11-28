@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 from datetime import datetime, timezone
+from core.paths import dt_path
 
 
 class DecisionRegistry:
@@ -8,7 +9,7 @@ class DecisionRegistry:
 
     def __init__(
         self,
-        path="data/decisions.jsonl"
+        path=dt_path("data/decisions.jsonl")
     ):
 
         self.path = Path(path)

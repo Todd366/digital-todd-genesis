@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import List, Optional
 
 from .state import CognitiveState
+from core.paths import dt_path
 
 
 class CognitiveStateStore:
@@ -15,7 +16,7 @@ class CognitiveStateStore:
     def __init__(
         self,
         storage_path: str =
-        "data/cognitive_state/states.jsonl"
+        dt_path("data/cognitive_state/states.jsonl")
     ):
 
         self.storage_path = Path(

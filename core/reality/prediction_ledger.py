@@ -4,6 +4,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
+from core.paths import dt_path
 
 
 def utc_now():
@@ -29,7 +30,7 @@ class PredictionLedger:
 
     def __init__(
         self,
-        storage_path="data/predictions/ledger.jsonl"
+        storage_path=dt_path("data/predictions/ledger.jsonl")
     ):
 
         self.storage_path = Path(

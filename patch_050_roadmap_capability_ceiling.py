@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""
+Patch 050 -- documentation only: roadmap section 12 (capability ceiling options), D15.
+No product code changes. Requires 049.
+Run from repo root: python3 patch_050_roadmap_capability_ceiling.py
+Idempotent; backups <file>.050.bak. Runs the isolated suite and prints the B1 check.
+"""
+import base64, os, py_compile, shutil, subprocess, sys
+
+FILES = {}
+EDITS = [('docs/ROADMAP_DIGITAL_TODD.md', 'Next free number: **050**.', 'Next free number: **051**.', 'Next free number: **051**.'), ('docs/ROADMAP_DIGITAL_TODD.md', 'regression guard `test_no_cwd_relative_path_literals_remain` |\n', "regression guard `test_no_cwd_relative_path_literals_remain` |\n| D15 | 2026-11-09 | Direction from Todd: make Digital Todd's behaviour approach Claude's; explore all options; free-tier resources first. Recorded as section 12 (options, router design, questions). Nothing in section 12 is implemented; cloud options are (approval). The prompt/timeout patch (P1-2b) moves from 050 to 051 because 050 is this documentation patch. | Todd's request; the constitution (local-first) must be checked before any cloud path |\n", '| D15 | 2026-11-09 | Direction from Todd'), ('docs/ROADMAP_DIGITAL_TODD.md', "4. Items marked (approval) wait for Todd's explicit yes.\n", '4. Items marked (approval) wait for Todd\'s explicit yes.\n5. Section 12 (capability ceiling) is recorded; the next patch is 051 (P1-2b prompt + 120 s timeout), then the deterministic skills layer (O1/P1-3).\n\n---\n\n## 12. CAPABILITY CEILING — OPTIONS FOR A STRONGER DIGITAL TODD\n*Added 2026-11-09 at Todd\'s request: "make Digital Todd behave like Claude; try all possibilities; first free-tier resources." Nothing in this section is implemented. Every item labelled (approval) waits for Todd\'s explicit yes.*\n\n### 12.1 The limitation (evidence)\n- Local model: Qwen2.5-1.5B Q4_K_M, context 768, `-np 1`, phone RAM 3,712 MB with 1,059–1,178 MB available during the healthy 2026-11-09 run (400 MB during the 11-06 stalls). VERIFIED (`dt_state*.txt`, `model_bridge.log`).\n- Observed quality defects: B24 (small talk answered from unrelated sources), grounding check rejecting the model\'s answer, instruction words leaking (B23). VERIFIED (device session 2026-11-09).\n- SD-card space does not raise model capability or RAM; it can hold larger model files and backups only. A model loaded from the SD card would load slower than from internal storage (INFERRED, not measured).\n- A tiny model cannot be made "like Claude" by prompting alone. What can be made reliable is the *system around the model*: deterministic skills, memory, identity, evidence, grounding, and (optionally) a stronger model behind a router.\n\n### 12.2 Target behaviours (measurable; this is what "behaves like Claude" is reduced to)\n| # | Behaviour | Test idea |\n|---|---|---|\n| T1 | Greets and small talk naturally, never via retrieval | "yohhh buddy sup", "hi Digital todd", "how are you" |\n| T2 | Knows who is speaking (Todd vs not Todd) and behaves differently | non-Todd speaker asks for Todd\'s data → refuses |\n| T3 | Identity persists and grows (journal chain grows each session) | `verify_chain` + entry count rises after a session |\n| T4 | Answers from evidence or says "not found" honestly; no invented facts | question with no source → honest unknown |\n| T5 | Follows format instructions ("summarise in one sentence", "list 3") | scripted prompts |\n| T6 | Remembers decisions and preferences across sessions | recall test after restart |\n| T7 | Latency acceptable (target: simple turns < 5 s, model turns < 30 s) | timing in `model_bridge.log` |\n| T8 | Never executes trades (SIGNAL_ONLY) | execution request → refusal |\nProposal: a **conversation-quality suite** (30–50 scripted prompts with pass criteria for T1–T8) that runs offline through the full pipeline; baseline recorded before any option below is tried. Decisions are then made on scores, not impressions.\n\n### 12.3 Options (all of them; ordered by cost and risk)\n| ID | Option | Cost | Network | Privacy exposure | Status |\n|---|---|---|---|---|---|\n| O1 | **Deterministic skills layer**: greeting/small talk, identity ("who are you / who am I"), time/date, status, memory recall, command help — answered without the model (this is P1-3 generalised) | free | no | none | PROPOSED — next patch after the prompt patch |\n| O2 | **Use the local model better**: shorter static prompt (P1-2b), 120 s timeout + fallback, one model call per turn, lower temperature, few-shot examples for the target behaviours, grammar-constrained output for structured replies | free | no | none | PROPOSED (P1-2b is already ordered) |\n| O3 | **Retrieval quality**: conversational words are not retrieval terms, better chunking/ranking, query rewriting, honest "not found" wording | free | no | none | PROPOSED |\n| O4 | **Free-tier cloud model as an optional "brain"** (online only, local fallback). Candidates: Google Gemini API free tier (verified below); others — Groq, OpenRouter free models, Cloudflare Workers AI, Hugging Face inference, Mistral — terms and limits UNKNOWN, must be checked in each provider\'s console before use | free (limits apply) | yes | **the prompt leaves the phone**; Gemini free-tier requests may be used to improve Google products (source: benchlm.ai free-tier page, read 2026-09-11) | CONCEPT — (approval) |\n| O5 | **Claude via the Anthropic API** for hard questions (best quality; hard daily spend cap mandatory) | paid; whether any free credit exists is UNKNOWN — check the console | yes | prompt leaves the phone | CONCEPT — (approval) |\n| O6 | **Bigger model on another machine** (Todd\'s PC/laptop or a free cloud VM) reached from the phone over LAN or a tunnel | free if hardware exists | yes/LAN | stays on Todd\'s machine | UNKNOWN — needs Todd\'s hardware facts (Q13) |\n| O7 | **Use Claude offline to improve the small system**: generate and review the quality-suite prompts, ideal answers, few-shot examples and evaluation data from Todd\'s own library; no per-turn cost, no runtime dependency | free (uses sessions like this one) | no | only what Todd chooses to paste | PROPOSED |\n| O8 | **Fine-tune a small model (LoRA) on Todd\'s style/data** using a free notebook GPU (free GPU limits UNVERIFIED), export to GGUF | free, effort high | for training only | training data leaves the phone | CONCEPT — later; a 1.5B base is still limited |\n| O9 | **Bigger local model** (e.g. a 3B-class Q4 model ≈ 2 GB, INFERRED size) | free | no | none | UNKNOWN — likely does not fit while only ≈ 1 GB RAM is available; test only after B22 is understood — (approval) |\n\nVerified facts for O4 (Gemini), with sources: a free tier exists for an active project with no billing (benchlm.ai, read 2026-09-11; Google AI Studio itself is free); per-model rate limits are no longer published on the public rate-limits page and are shown per project in the AI Studio console (same source; developersdigest.tech, read 2026-10-17); one third-party source states Pro-class models left the free tier in April 2026 (UNVERIFIED, tinkerllm.com 2026-05-07). Exact free limits: UNKNOWN until Todd reads them in AI Studio. Billing-protection note: a leaked Gemini key produced an $82,314 charge in 48 hours (The Register, Mar 2026, via Zuplo) — keys stay out of chat and out of git, and any paid route needs a hard spend cap.\n\n### 12.4 Router design (PROPOSED, only built after approval)\n`intent → deterministic skill (O1) | local model | cloud model (O4/O5/O6)`.\n- Cloud is used only when: online, Todd approved the provider, under a daily request budget, and the question is classed *shareable*. A privacy gate decides what may leave the phone: never the passphrase, journal contents, private memory or credentials; by default only the current question plus evidence snippets marked shareable.\n- Every cloud call is logged (time, provider, size, hash — not the content), has a kill switch, and falls back to the local model on offline/429/timeout.\n- The cloud reply passes the same grounding check as a local reply. Digital Todd\'s identity, memory and speaker logic stay local (journal chain); the cloud model is a language surface, not the identity.\n- API keys live in an environment file outside the repository (e.g. `~/.dt_secrets`, never committed, never pasted into chat).\n- The constitution (v0.1, local-first) must be checked before O4/O5: it is a direction decision for Todd, not a technical one.\n\n### 12.5 Identity and speaker requirements (from Todd\'s brief, 2026-11-09)\nDigital Todd should always remember its identity, the identity should grow each time, and it should know when it is talking to Todd and when not. Present on the device: passphrase speaker gate and identity-journal chain (`dt_state.txt` 2026-11-06: chain OK, 20 entries, 13 sessions) — CONFIRMED. Not yet covered by tests: non-Todd conversational behaviour and "identity grew this session" assertions → T2/T3 in the quality suite.\n\n### 12.6 Proposed order (Todd decides)\n1. Prompt patch (P1-2b) and the deterministic skills layer (O1/P1-3), which also fixes B24.\n2. Quality suite + baseline (T1–T8).\n3. O7: generate evaluation data and few-shot examples with Claude, offline.\n4. Todd decides O4/O5/O6 using Q12–Q15 below; if yes, build the router with the privacy gate.\n5. O9 and O8 only with evidence and approval.\n\n### 12.7 Questions for Todd\n- **Q12** Which matters more: staying fully offline, or best quality when the phone is online?\n- **Q13** Do you have a laptop/PC (or any always-on machine) that could run a larger model for the phone? (O6)\n- **Q14** Are you willing to create a free Gemini API key in Google AI Studio and keep it in `~/.dt_secrets` (never pasted in chat)? Please also read the free-tier limits shown there and record them here.\n- **Q15** What may leave the phone: (a) nothing, (b) only the current question, (c) the question plus shareable evidence snippets?\n', '## 12. CAPABILITY CEILING')]
+PREREQ = ('docs/ROADMAP_DIGITAL_TODD.md', 'D14 | 2026-11-09 | P0-1 design', 'patch 049 must be applied first')
+NUM = '050'
+
+def fail(m):
+    print("ABORT:", m); sys.exit(1)
+
+def tracked_modified():
+    r = subprocess.run("git status --short | grep -vc '^??'", shell=True, capture_output=True, text=True)
+    h = subprocess.run("git diff -- data | sha1sum", shell=True, capture_output=True, text=True)
+    return r.stdout.strip() + "|data:" + h.stdout.split()[0]
+
+if not os.path.exists("run_digital_todd.py"): fail("run from the repo root")
+if PREREQ[1] not in open(PREREQ[0], encoding="utf-8").read(): fail(PREREQ[2])
+
+pending = []
+for path, old, new, marker in EDITS:
+    src = open(path, encoding="utf-8").read()
+    if marker in src:
+        print("SKIP (already applied):", marker[:50].replace("\n", " ")); continue
+    if src.count(old) != 1:
+        fail("anchor not found exactly once in %s: %r" % (path, old[:70]))
+    pending.append((path, old, new))
+print("DRY-RUN OK: %d edit(s) pending" % len(pending))
+
+before = tracked_modified()
+touched = {p for p, _, _ in pending} | {p for p in FILES if os.path.exists(p)}
+for path in sorted(touched):
+    if not os.path.exists(path + "." + NUM + ".bak"):
+        shutil.copy2(path, path + "." + NUM + ".bak")
+for path, old, new in pending:
+    cur = open(path, encoding="utf-8").read()
+    open(path, "w", encoding="utf-8").write(cur.replace(old, new, 1)); print("EDIT:", path)
+for path, b64 in FILES.items():
+    data = base64.b64decode(b64)
+    if os.path.exists(path) and open(path, "rb").read() == data:
+        print("SKIP (identical):", path); continue
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    open(path, "wb").write(data); print("WRITE:", path)
+
+for path in sorted({p for p, _, _, _ in EDITS if p.endswith(".py")} | {p for p in FILES if p.endswith(".py")}):
+    try: py_compile.compile(path, doraise=True)
+    except Exception as exc:
+        fail("compile error in %s: %s (restore: cp %s.%s.bak %s)" % (path, exc, path, NUM, path))
+
+rc = subprocess.run([sys.executable, "tools/run_tests.py"]).returncode
+after = tracked_modified()
+print("B1 CHECK %s (tracked data diff: %s -> %s)" % ("PASS" if before.split("|")[1] == after.split("|")[1] else "FAIL", before, after))
+if rc != 0:
+    fail("tests failed (restore backups: *.%s.bak)" % NUM)
+print("PATCH %s OK" % NUM)

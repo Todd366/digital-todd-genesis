@@ -4,6 +4,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from uuid import uuid4
+from core.paths import dt_path
 
 
 def utc_now():
@@ -44,7 +45,7 @@ class PredictionEngine:
 
     def __init__(
         self,
-        storage_path="data/predictions/predictions.jsonl"
+        storage_path=dt_path("data/predictions/predictions.jsonl")
     ):
 
         self.storage_path = Path(

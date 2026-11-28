@@ -23,6 +23,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List
+from core.paths import dt_path
 
 
 _QUERY_STOPWORDS = {
@@ -43,10 +44,10 @@ class KnowledgeLibraryIndex:
     def __init__(
         self,
         library_index_path: str = (
-            "data/library/library_index.json"
+            dt_path("data/library/library_index.json")
         ),
         knowledge_index_path: str = (
-            "data/library/knowledge_index.json"
+            dt_path("data/library/knowledge_index.json")
         ),
         chunk_size: int = 1200
     ):

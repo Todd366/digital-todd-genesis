@@ -42,11 +42,12 @@ from core.epistemic.learning import (
     KnowledgeGapDetector,
     ResearchTask,
 )
+from core.paths import dt_path
 
 _GAP_DETECTOR = KnowledgeGapDetector()
 _VALUE_ENGINE = InformationValueEngine()
 
-_INQUIRY_LOG_PATH = Path("data/epistemic/pending_inquiries.jsonl")
+_INQUIRY_LOG_PATH = Path(dt_path("data/epistemic/pending_inquiries.jsonl"))
 
 _ALREADY_HEDGED_MARKERS = (
     "is unknown",

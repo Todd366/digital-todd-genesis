@@ -1,12 +1,13 @@
 import json
 from pathlib import Path
+from core.paths import dt_path
 
 
 class StrategyMemory:
 
     def __init__(
         self,
-        path="data/strategy_memory.jsonl"
+        path=dt_path("data/strategy_memory.jsonl")
     ):
 
         self.path = Path(path)

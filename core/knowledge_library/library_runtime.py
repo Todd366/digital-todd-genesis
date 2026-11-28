@@ -35,6 +35,7 @@ from core.knowledge_library.document_ingestor import (
 from core.knowledge_library.library_index import (
     KnowledgeLibraryIndex
 )
+from core.paths import dt_path
 
 
 class KnowledgeLibraryRuntime:
@@ -42,19 +43,19 @@ class KnowledgeLibraryRuntime:
     def __init__(
         self,
         incoming_path: str = (
-            "data/library/incoming"
+            dt_path("data/library/incoming")
         ),
         processed_path: str = (
-            "data/library/processed"
+            dt_path("data/library/processed")
         ),
         failed_path: str = (
-            "data/library/failed"
+            dt_path("data/library/failed")
         ),
         library_index_path: str = (
-            "data/library/library_index.json"
+            dt_path("data/library/library_index.json")
         ),
         knowledge_index_path: str = (
-            "data/library/knowledge_index.json"
+            dt_path("data/library/knowledge_index.json")
         )
     ):
 

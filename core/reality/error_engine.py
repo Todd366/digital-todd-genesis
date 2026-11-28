@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone
 from uuid import uuid4
+from core.paths import dt_path
 
 
 def utc_now():
@@ -17,7 +18,7 @@ class ErrorEngine:
 
     def __init__(
         self,
-        storage_path="data/errors/errors.jsonl"
+        storage_path=dt_path("data/errors/errors.jsonl")
     ):
 
         self.storage_path = Path(

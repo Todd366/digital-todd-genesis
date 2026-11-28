@@ -13,13 +13,14 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List
+from core.paths import dt_path
 
 
 class PersistentMemory:
 
     def __init__(
         self,
-        base_path: str = "data/memory"
+        base_path: str = dt_path("data/memory")
     ):
 
         self.base_path = Path(base_path)

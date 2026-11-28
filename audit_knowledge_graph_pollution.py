@@ -29,8 +29,9 @@ import pathlib
 import shutil
 import sys
 from datetime import datetime, timezone
+from core.paths import dt_path
 
-GRAPH_PATH = pathlib.Path("data/knowledge/knowledge_graph.json")
+GRAPH_PATH = pathlib.Path(dt_path("data/knowledge/knowledge_graph.json"))
 
 
 def is_polluted(fact, scan_subjects):

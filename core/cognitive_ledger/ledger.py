@@ -5,6 +5,7 @@ from pathlib import Path
 from typing import List, Optional
 
 from .entries import CognitiveEntry
+from core.paths import dt_path
 
 
 class CognitiveLedger:
@@ -15,7 +16,7 @@ class CognitiveLedger:
     overwriting previous states.
     """
 
-    def __init__(self, storage_path: str = "data/cognitive_ledger/ledger.jsonl"):
+    def __init__(self, storage_path: str = dt_path("data/cognitive_ledger/ledger.jsonl")):
         self.storage_path = Path(storage_path)
         self.storage_path.parent.mkdir(parents=True, exist_ok=True)
 

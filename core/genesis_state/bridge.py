@@ -30,13 +30,14 @@ from typing import Optional
 
 from core.genesis_state.genesis_state import GenesisState
 from core.genesis_state.persistence import GenesisStatePersistence
+from core.paths import dt_path
 
-_GENESIS_ID_PATH = Path("data/genesis_state/genesis_id.txt")
-_INSTANCE_ID_PATH = Path("data/genesis_state/instance_id.txt")
-_STATE_PATH = Path("data/genesis_state/current_state.json")
+_GENESIS_ID_PATH = Path(dt_path("data/genesis_state/genesis_id.txt"))
+_INSTANCE_ID_PATH = Path(dt_path("data/genesis_state/instance_id.txt"))
+_STATE_PATH = Path(dt_path("data/genesis_state/current_state.json"))
 
 _LEGACY_IDENTITY_PATH = Path(
-    "data/identity/genesis_identity.json"
+    dt_path("data/identity/genesis_identity.json")
 )
 
 

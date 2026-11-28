@@ -6,6 +6,7 @@ import socket
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
+from core.paths import dt_path
 
 
 def utc_now() -> str:
@@ -16,7 +17,7 @@ class GenesisIdentity:
 
     def __init__(
         self,
-        storage_path: str = "data/identity/genesis_identity.json"
+        storage_path: str = dt_path("data/identity/genesis_identity.json")
     ):
 
         self.storage_path = Path(storage_path)

@@ -16,13 +16,14 @@ import json
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
+from core.paths import dt_path
 
 
 class GoalMemory:
 
     def __init__(
         self,
-        path="data/goals/goals.json"
+        path=dt_path("data/goals/goals.json")
     ):
 
         self.path = Path(

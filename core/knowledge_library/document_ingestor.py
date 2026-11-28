@@ -23,6 +23,7 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+from core.paths import dt_path
 
 
 class DocumentIngestor:
@@ -40,10 +41,10 @@ class DocumentIngestor:
 
     def __init__(
         self,
-        incoming_path: str = "data/library/incoming",
-        processed_path: str = "data/library/processed",
-        failed_path: str = "data/library/failed",
-        index_path: str = "data/library/library_index.json",
+        incoming_path: str = dt_path("data/library/incoming"),
+        processed_path: str = dt_path("data/library/processed"),
+        failed_path: str = dt_path("data/library/failed"),
+        index_path: str = dt_path("data/library/library_index.json"),
     ):
 
         self.incoming_path = Path(

@@ -17,6 +17,7 @@ from runtime.self_dialogue.debate import (
 from runtime.research.research_loop import (
     ResearchLoop,
 )
+from core.paths import dt_path
 
 
 class DigitalToddRuntime:
@@ -52,23 +53,23 @@ class DigitalToddRuntime:
     def __init__(self):
 
         self.ledger = CognitiveLedger(
-            "data/cognitive_ledger/runtime_ledger.jsonl"
+            dt_path("data/cognitive_ledger/runtime_ledger.jsonl")
         )
 
         self.hypothesis_file = Path(
-            "data/hypotheses/hypotheses.jsonl"
+            dt_path("data/hypotheses/hypotheses.jsonl")
         )
 
         self.reflection_file = Path(
-            "data/self_reflections/reflections.jsonl"
+            dt_path("data/self_reflections/reflections.jsonl")
         )
 
         self.correction_file = Path(
-            "data/corrections/corrections.jsonl"
+            dt_path("data/corrections/corrections.jsonl")
         )
 
         self.cycle_file = Path(
-            "data/autonomous_runtime/cycles.jsonl"
+            dt_path("data/autonomous_runtime/cycles.jsonl")
         )
 
         for path in (

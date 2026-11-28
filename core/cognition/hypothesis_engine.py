@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone
 from uuid import uuid4
+from core.paths import dt_path
 
 
 def utc_now():
@@ -34,7 +35,7 @@ class HypothesisEngine:
 
     def __init__(
         self,
-        storage_path="data/hypotheses/hypotheses.jsonl"
+        storage_path=dt_path("data/hypotheses/hypotheses.jsonl")
     ):
 
         self.storage_path = Path(

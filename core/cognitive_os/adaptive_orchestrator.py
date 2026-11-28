@@ -66,6 +66,7 @@ from core.cognitive_ledger.entries import (
 from core.knowledge_library.library_runtime import (
     KnowledgeLibraryRuntime
 )
+from core.paths import dt_path
 
 
 def classify_evidence_level(source):
@@ -102,8 +103,10 @@ class AdaptiveGroundedOrchestrator(
         self.ledger = (
             CognitiveLedger(
                 storage_path=(
-                    "data/cognitive_ledger/"
-                    "runtime_ledger.jsonl"
+                    dt_path(
+                        "data/cognitive_ledger/"
+                        "runtime_ledger.jsonl"
+                    )
                 )
             )
         )

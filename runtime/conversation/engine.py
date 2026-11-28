@@ -45,6 +45,7 @@ from core.identity.identity_loader import (
     load_identity_snapshot,
     identity_as_prompt_line,
 )
+from core.paths import dt_path
 
 
 class ConversationEngine:
@@ -71,6 +72,7 @@ class ConversationEngine:
 
         self.model_bridge.connect()
         self.model_bridge.set_speaker(speaker_name, is_todd)
+        self.model_bridge.warm_up_async()
 
         self.cognitive_broadcast = CognitiveBroadcast()
 
@@ -145,11 +147,11 @@ class ConversationEngine:
         )
 
         self.ledger = CognitiveLedger(
-            "data/cognitive_ledger/runtime_ledger.jsonl"
+            dt_path("data/cognitive_ledger/runtime_ledger.jsonl")
         )
 
         self.states = CognitiveStateStore(
-            "data/cognitive_state/states.jsonl"
+            dt_path("data/cognitive_state/states.jsonl")
         )
 
         # Real modules that already existed in the codebase but
@@ -228,7 +230,7 @@ class ConversationEngine:
         from pathlib import Path
         from datetime import datetime, timezone
 
-        log_path = Path('logs/empty_generation_debug.jsonl')
+        log_path = Path(dt_path('logs/empty_generation_debug.jsonl'))
         log_path.parent.mkdir(parents=True, exist_ok=True)
 
         entry = {
@@ -432,6 +434,63 @@ class ConversationEngine:
             confidence=1.0, source="identity"
         )
 
+
+    def _answer_who_am_i(self):
+        """Who the current speaker is to Digital Todd (no model)."""
+
+        if not self._speaker_is_todd():
+            _name = self._speaker_name()
+            return (
+                f"You are {_name}, a guest in this session. I do not "
+                "treat you as Todd, so I do not share his private "
+                "memory or run Todd-only actions for you. I can still "
+                "answer questions about BSTM and what is publicly "
+                "recorded."
+            )
+
+        _facts = []
+
+        try:
+            from core.identity.identity_journal import IdentityJournal
+            _s = IdentityJournal().stats()
+            if _s["entries"]:
+                _line = (
+                    f"my identity journal holds {_s['entries']} entries "
+                    f"since {_s['first_ts'][:10]}"
+                )
+                if _s["sessions"]:
+                    _line += (
+                        f", including {_s['sessions']} sessions with you"
+                    )
+                _facts.append(_line)
+        except Exception as _exc:
+            import sys as _sys
+            print(f"[who_am_i] journal read failed: {_exc}",
+                  file=_sys.stderr)
+
+        try:
+            from core.identity.todd_profile import ToddProfile
+            _n = len(ToddProfile().recent_ideas(limit=200))
+            if _n:
+                _facts.append(f"I have {_n} ideas on record that you raised")
+        except Exception as _exc:
+            import sys as _sys
+            print(f"[who_am_i] profile read failed: {_exc}",
+                  file=_sys.stderr)
+
+        _tail = (
+            " What I can verify about us: " + "; ".join(_facts) + "."
+            if _facts else ""
+        )
+
+        return (
+            "You are Todd (Thobo Atlang Mosanako), the founder of BSTM "
+            "and the person who builds me, Digital Todd Genesis. You "
+            "own my direction: you decide, I build and keep the record "
+            "of why decisions were made. I treat this session as "
+            "yours only while you are the speaker I was started for."
+            + _tail
+        )
 
     def _answer_who_is_todd(self):
 
@@ -649,11 +708,11 @@ class ConversationEngine:
                 .retrieve_library_knowledge(term, limit=2)
             )
 
-            related = [
-                h.get("content", "")[:200]
-                for h in library_hits
-                if isinstance(h, dict) and h.get("content")
-            ]
+            from core.precision import evidence_first as _pf
+            _rp = _pf.build_pack(term, [
+                h for h in library_hits if isinstance(h, dict)
+            ])
+            related = [i.text for i in _rp.items]
 
             section = f"{term.upper()} — KNOWN:\n{known}\n"
 
@@ -668,6 +727,59 @@ class ConversationEngine:
 
         return "\n".join(sections)
 
+
+    def _precision_extra_sources(self):
+        """Todd-visible sources searched besides the library."""
+        out = []
+
+        if self._speaker_is_todd():
+
+            try:
+                from core.identity.todd_profile import ToddProfile
+                for _i in ToddProfile().recent_ideas(limit=50):
+                    _c = (_i.get("content") or "").strip()
+                    if _c:
+                        out.append({
+                            "source": "profile",
+                            "label": "profile:idea",
+                            "content": _c,
+                        })
+            except Exception as _exc:
+                import sys as _s
+                print(f"[precision] profile source failed: {_exc}",
+                      file=_s.stderr)
+
+            try:
+                from core.identity.identity_journal import (
+                    IdentityJournal
+                )
+                for _e in IdentityJournal()._read():
+                    if _e.get("kind") != "session":
+                        out.append({
+                            "source": "journal",
+                            "label": f"journal#{_e.get('seq')}",
+                            "content": _e.get("text", ""),
+                        })
+            except Exception as _exc:
+                import sys as _s
+                print(f"[precision] journal source failed: {_exc}",
+                      file=_s.stderr)
+
+        for _m in list(getattr(self, "history", []))[-10:]:
+            out.append({
+                "source": "session",
+                "label": "this session",
+                "content": str(_m),
+            })
+
+        return out
+
+    def _precision_searched(self):
+        _s = ["knowledge library"]
+        if self._speaker_is_todd():
+            _s += ["your recorded ideas", "my identity journal"]
+        _s.append("this session")
+        return _s
 
     def _answer_department(self, number: str):
 
@@ -947,6 +1059,26 @@ class ConversationEngine:
             + list(trace.get("library_evidence", []))
         )
 
+        from core.precision import evidence_first as _pf
+
+        _bypass = getattr(self, "_precision_bypass", False)
+
+        _pack = _pf.build_pack(
+            message,
+            real_workspace["evidence"],
+            self._precision_extra_sources(),
+        )
+
+        if _pack.phrase_item is not None and not _bypass:
+            return _pf.phrase_reply(_pack)
+
+        if _pack.terms and not _pack.items and not _bypass:
+            return _pf.unknown_reply(
+                _pack, self._precision_searched()
+            )
+
+        _use_pack = bool(_pack.items) and not _bypass
+
         model_prompt = self.build_model_prompt(
             message,
             {
@@ -992,6 +1124,34 @@ class ConversationEngine:
 
         
         response = model_result
+
+        _ok = (
+            model_response_raw.get("success", True)
+            if isinstance(model_response_raw, dict)
+            else True
+        )
+        _why = ""
+
+        if not _ok:
+            response = ""
+            _why = str(model_response_raw.get("response", ""))
+
+        elif response and _use_pack and not _pf.is_grounded(
+            response, _pack, message
+        ):
+            response = ""
+            _why = "the model answer was not supported by my sources"
+
+        if not response and _use_pack:
+            if not self._show_sources():
+                return _pf.plain_reply(_pack)
+            return _pf.extractive_reply(_pack, note=_why)
+
+        if not response and not _ok:
+            return _pf.model_down_reply(_why)
+
+        if response and _use_pack and self._show_sources():
+            response = response + "\n\n" + _pf.provenance_line(_pack)
 
         if not response:
 
@@ -1221,14 +1381,110 @@ class ConversationEngine:
                 )
 
 
+    def _thread(self):
+        """Verbatim session transcript (B25): every turn, nothing truncated."""
+        t = getattr(self, "_thread_mem", None)
+        if t is None:
+            import os as _os
+            from core.conversation.thread_memory import ThreadMemory
+            t = ThreadMemory(
+                persist=_os.environ.get("DT_NO_THREAD_LOG") != "1"
+            )
+            self._thread_mem = t
+        return t
+
+    def _prefs(self):
+        p = getattr(self, "_prefs_obj", None)
+        if p is None:
+            from core.conversation.preferences import ConversationPrefs
+            p = ConversationPrefs(persist=self._speaker_is_todd())
+            self._prefs_obj = p
+        return p
+
+    def _show_sources(self):
+        try:
+            return bool(self._prefs().get("show_sources", True))
+        except Exception:
+            return True
+
+    def _dialogue_act(self, message):
+        """Greetings, thanks, feedback, preferences: answered without model or retrieval."""
+        try:
+            import time as _time
+            from core.conversation import dialogue_acts as _da
+            act = _da.classify(message)
+            if act is None:
+                return None
+            _is_todd = self._speaker_is_todd()
+            _last = self._thread().last()
+            _stats = None
+            if _is_todd and act == "status":
+                try:
+                    from core.identity.identity_journal import IdentityJournal
+                    _stats = IdentityJournal().stats()
+                except Exception:
+                    _stats = None
+            text, effects = _da.build_reply(act, {
+                "name": getattr(self.model_bridge.speaker, "name", None),
+                "is_todd": _is_todd,
+                "message": message,
+                "thread": self._thread(),
+                "journal_stats": _stats,
+                "last_assistant": _last["assistant"] if _last else "",
+                "hour": _time.localtime().tm_hour,
+            })
+        except Exception:
+            return None
+        if not text:
+            return None
+        _pref = effects.get("pref")
+        if _pref:
+            try:
+                self._prefs().set(_pref[0], _pref[1])
+            except Exception:
+                pass
+        _jr = effects.get("journal")
+        if _jr and self._speaker_is_todd():
+            try:
+                from core.identity.identity_journal import IdentityJournal
+                IdentityJournal().record(_jr[0], _jr[1])
+            except Exception as _jexc:
+                print(f"[journal] write failed: {_jexc}", file=__import__("sys").stderr)
+        self._thread_route = "act:" + act
+        return text
+
+    def _thread_recall(self, message):
+        """Deterministic answer about the conversation itself, or None."""
+        try:
+            from core.conversation.recall_skills import answer_recall
+            out = answer_recall(
+                message, self._thread(),
+                allow_previous=self._speaker_is_todd(),
+            )
+        except Exception:
+            return None
+        if out is not None:
+            self._thread_route = "recall"
+        return out
+
     def answer(
         self,
         message: str
     ):
 
+        self._thread_route = ""
+
         response = self._answer_impl(message)
 
         self.remember_turn(message, response)
+
+        try:
+            self._thread().add(
+                message, response, getattr(self, "_thread_route", ""),
+                is_todd=self._speaker_is_todd(),
+            )
+        except Exception:
+            pass
 
         return response
 
@@ -1242,6 +1498,10 @@ class ConversationEngine:
         )
 
         text = message.lower().strip()
+
+        _recalled = self._thread_recall(message)
+        if _recalled is not None:
+            return _recalled
 
         # --------------------------------
         # IDENTITY GROWTH -- LIVE WRITE PATH
@@ -1285,6 +1545,18 @@ class ConversationEngine:
                 profile = ToddProfile()
                 profile.record_idea(fact, tag="remembered_fact")
 
+                try:
+                    from core.identity.identity_journal import (
+                        IdentityJournal
+                    )
+                    IdentityJournal().record("fact", fact)
+                except Exception as _jexc:
+                    import sys as _jsys
+                    print(
+                        f"[journal] write failed: {_jexc}",
+                        file=_jsys.stderr,
+                    )
+
                 total = len(profile.recent_ideas(limit=10000))
 
                 return (
@@ -1293,6 +1565,70 @@ class ConversationEngine:
                     f"logged in passing. I have {total} "
                     f"remembered items on record now."
                 )
+
+        # --------------------------------
+        # EXPLICIT UNVERIFIED MODEL ANSWER
+        # --------------------------------
+
+        if text.startswith("model:"):
+
+            _q = message.strip()[len("model:"):].strip()
+
+            if not _q:
+                return "Nothing after model: -- ask the question."
+
+            self._precision_bypass = True
+            try:
+                _out = self.cognitive_response(_q)
+            finally:
+                self._precision_bypass = False
+
+            return (
+                "[unverified local-model answer -- not checked "
+                "against my sources]\n" + str(_out)
+            )
+
+        # --------------------------------
+        # IDENTITY JOURNAL -- TODD-ONLY ENTRIES
+        # --------------------------------
+
+        if self._speaker_is_todd():
+
+            for _prefix, _kind in (
+                ("decision:", "decision"),
+                ("lesson:", "lesson"),
+                ("milestone:", "milestone"),
+            ):
+
+                if text.startswith(_prefix):
+
+                    _entry = message[len(_prefix):].strip()
+
+                    if not _entry:
+                        return (
+                            f"Nothing after '{_prefix}' -- "
+                            "say what to log."
+                        )
+
+                    try:
+                        from core.identity.identity_journal import (
+                            IdentityJournal
+                        )
+                        _row = IdentityJournal().record(
+                            _kind, _entry
+                        )
+                    except Exception as _jexc:
+                        return f"Could not write to my journal: {_jexc}"
+
+                    return (
+                        f"Logged as a {_kind} (entry #{_row['seq']}). "
+                        "It is part of my identity journal now and "
+                        "carries into future sessions."
+                    )
+
+        _act = self._dialogue_act(message)
+        if _act is not None:
+            return _act
 
         # --------------------------------
         # LIVE GOLD TRADING REQUESTS
@@ -1406,6 +1742,19 @@ class ConversationEngine:
                 "it is."
             )
 
+
+        # --------------------------------
+        # WHO AM I TO YOU (speaker relationship)
+        # --------------------------------
+
+        if (
+            "who am i" in text
+            or "what am i to you" in text
+            or "do you know who i am" in text
+            or "do you know me" in text
+        ):
+
+            return self._answer_who_am_i()
 
         # --------------------------------
         # IDENTITY QUESTIONS ABOUT TODD

@@ -156,7 +156,14 @@ class DigitalToddHandler(BaseHTTPRequestHandler):
 
 def main():
 
-    DigitalToddHandler.engine = ConversationEngine()
+    from core.identity.speaker_auth import resolve_cli_speaker
+    from core.identity.identity_journal import record_session
+
+    speaker_name, is_todd, verified = resolve_cli_speaker("Todd")
+    DigitalToddHandler.engine = ConversationEngine(
+        speaker_name=speaker_name, is_todd=is_todd
+    )
+    record_session(is_todd, verified, "web")
 
     server = ThreadingHTTPServer((HOST, PORT), DigitalToddHandler)
 
