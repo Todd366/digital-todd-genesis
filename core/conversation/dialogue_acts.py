@@ -35,8 +35,11 @@ _THANKS = re.compile(
     r"^(?:ok(?:ay)?[ ,]*)?(?:thanks?|thank you|thx|cheers|ke a leboga|"
     r"much appreciated|appreciate it)(?: (?:a lot|so much|buddy|man|todd))*\W*$")
 _ACK = re.compile(
-    r"^(?:ok+(?:ay)?|cool|alright|all right|nice|great|fine|got it|understood|"
-    r"sounds good|sweet|noted)\W*$")
+    r"^(?:(?:ok+(?:ay)?|alright|yeah|yes|so)[ ,]*)?(?:ok+(?:ay)?|cool|alright|all right|nice|"
+    r"great|fine|got it|understood|sounds good|sweet|noted|good|yes|yeah|yep|yup|right|"
+    r"correct|exactly|true|perfect|excellent|awesome|hmm+|mm+|mhm+|interesting|i see|"
+    r"makes sense|fair enough|good job|well done|great job|that'?s good|nice one)"
+    r"(?: (?:buddy|man|todd|then|one))?\W*$")
 
 # ---- source-citation preference --------------------------------------------
 _HIDE_SOURCES = re.compile(

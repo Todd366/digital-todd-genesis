@@ -27,7 +27,7 @@ class ThreadMemory:
     def path(self):
         return os.path.join(self.directory, self.session_id + ".jsonl")
 
-    def add(self, user, assistant, route="", is_todd=None):
+    def add(self, user, assistant, route="", is_todd=None, notes=None):
         row = {
             "seq": len(self.turns) + 1,
             "ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
@@ -37,6 +37,8 @@ class ThreadMemory:
         }
         if is_todd is not None:
             row["is_todd"] = bool(is_todd)
+        if notes:
+            row["notes"] = [str(n) for n in notes][:8]
         self.turns.append(row)
         if self.persist:
             try:

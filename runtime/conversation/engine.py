@@ -652,7 +652,7 @@ class ConversationEngine:
 
         remembered = [
             i for i in profile.recent_ideas(limit=10000)
-            if i.get("tag") == "remembered_fact"
+            if i.get("tag") in ("remembered_fact", "remembered_preference")
         ]
         if remembered:
             recorded_parts.append(
@@ -1069,15 +1069,29 @@ class ConversationEngine:
             self._precision_extra_sources(),
         )
 
-        if _pack.phrase_item is not None and not _bypass:
+        from core.conversation import routing as _rt
+
+        _decision = _rt.decide(message, _pack)
+        _chat = _decision["route"] == "chat" and not _bypass
+        self._turn_notes = (
+            ["read your message", "route: " + _decision["route"]]
+            + list(_decision["reasons"])
+        )
+
+        if _pack.phrase_item is not None and not _bypass and not _chat:
             return _pf.phrase_reply(_pack)
 
-        if _pack.terms and not _pack.items and not _bypass:
+        if _pack.terms and not _pack.items and not _bypass and not _chat:
             return _pf.unknown_reply(
                 _pack, self._precision_searched()
             )
 
-        _use_pack = bool(_pack.items) and not _bypass
+        _use_pack = bool(_pack.items) and not _bypass and not _chat
+
+        _prompt_ws = real_workspace
+        if _chat and _pack.coverage < 0.5:
+            _prompt_ws = dict(real_workspace)
+            _prompt_ws["evidence"] = []
 
         model_prompt = self.build_model_prompt(
             message,
@@ -1088,7 +1102,7 @@ class ConversationEngine:
                     broadcast_trace,
 
                 "workspace":
-                    real_workspace
+                    _prompt_ws
             }
         )
 
@@ -1113,6 +1127,17 @@ class ConversationEngine:
         if self._is_echo(model_result, message):
             model_result = ""
 
+        _guard = ""
+        if model_result:
+            from core.conversation import output_guard as _og
+            _guard = _og.check(model_result, message)
+            if _guard:
+                self._last_guard = _guard
+                model_result = ""
+                self._turn_notes.append(
+                    "the model's draft was rejected (" + _guard + ")"
+                )
+
         trace["model_bridge"] = {
             "connected": self.model_bridge.connected,
             "model_name": self.model_bridge.model_name,
@@ -1130,7 +1155,7 @@ class ConversationEngine:
             if isinstance(model_response_raw, dict)
             else True
         )
-        _why = ""
+        _why = ("guard:" + _guard) if _guard else ""
 
         if not _ok:
             response = ""
@@ -1145,7 +1170,12 @@ class ConversationEngine:
         if not response and _use_pack:
             if not self._show_sources():
                 return _pf.plain_reply(_pack)
-            return _pf.extractive_reply(_pack, note=_why)
+            from core.conversation import reply_policy as _rp
+            return _rp.non_answer(_pack, _why, message)
+
+        if not response and _guard and not _use_pack:
+            from core.conversation import reply_policy as _rp
+            return _rp.non_answer(None, _why, message)
 
         if not response and not _ok:
             return _pf.model_down_reply(_why)
@@ -1453,6 +1483,28 @@ class ConversationEngine:
         self._thread_route = "act:" + act
         return text
 
+    def _continuation_reply(self, message):
+        """Bare follow-ups (why / how / do it) resolved from the thread record (B32)."""
+        try:
+            from core.conversation.continuations import answer as _ans
+            out = _ans(message, self._thread())
+        except Exception:
+            return None
+        if out is not None:
+            self._thread_route = "continuation"
+        return out
+
+    def _capability_reply(self, message):
+        """What Digital Todd can and cannot do, from the written capability list (B31, B38)."""
+        try:
+            from core.identity.capabilities import answer as _ans
+            out = _ans(message)
+        except Exception:
+            return None
+        if out is not None:
+            self._thread_route = "capability"
+        return out
+
     def _thread_recall(self, message):
         """Deterministic answer about the conversation itself, or None."""
         try:
@@ -1473,6 +1525,7 @@ class ConversationEngine:
     ):
 
         self._thread_route = ""
+        self._turn_notes = []
 
         response = self._answer_impl(message)
 
@@ -1482,6 +1535,7 @@ class ConversationEngine:
             self._thread().add(
                 message, response, getattr(self, "_thread_route", ""),
                 is_todd=self._speaker_is_todd(),
+                notes=getattr(self, "_turn_notes", None),
             )
         except Exception:
             pass
@@ -1542,14 +1596,20 @@ class ConversationEngine:
                     ToddProfile
                 )
 
+                from core.conversation.memory_typing import (
+                    classify as _classify_memory
+                )
+
+                _mkind = _classify_memory(fact)
                 profile = ToddProfile()
-                profile.record_idea(fact, tag="remembered_fact")
+                profile.record_idea(fact, tag="remembered_" + _mkind)
 
                 try:
                     from core.identity.identity_journal import (
                         IdentityJournal
                     )
-                    IdentityJournal().record("fact", fact)
+                    if _mkind != "task":
+                        IdentityJournal().record(_mkind, fact)
                 except Exception as _jexc:
                     import sys as _jsys
                     print(
@@ -1558,6 +1618,13 @@ class ConversationEngine:
                     )
 
                 total = len(profile.recent_ideas(limit=10000))
+
+                if _mkind == "task":
+                    return (
+                        "Noted as a task, not a fact. I cannot carry out "
+                        "tasks yet, so nothing was done. "
+                        f"I have {total} remembered items on record now."
+                    )
 
                 return (
                     f"Noted -- that's now part of what I "
@@ -1629,6 +1696,14 @@ class ConversationEngine:
         _act = self._dialogue_act(message)
         if _act is not None:
             return _act
+
+        _cont = self._continuation_reply(message)
+        if _cont is not None:
+            return _cont
+
+        _cap = self._capability_reply(message)
+        if _cap is not None:
+            return _cap
 
         # --------------------------------
         # LIVE GOLD TRADING REQUESTS
@@ -1818,6 +1893,8 @@ class ConversationEngine:
             or "who are you" in text
             or "what are you" in text
             or "tell me about yourself" in text
+            or "tell me about your self" in text
+            or "describe your self" in text
             or "describe yourself" in text
             or "what can you do" in text
         ):

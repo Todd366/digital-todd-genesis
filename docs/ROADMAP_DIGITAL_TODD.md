@@ -673,3 +673,56 @@ Literal 100 % of the hardware is NOT the target: about 1.3 GB free RAM is the ce
 ### 15.11 Questions (Todd)
 - Still open: **Q13** (hardware), **Q14** (free API key, only if the teacher route is built), **Q16** (pick up to three of X1-X9). Todd also asked for the character styles (15.9) to be listed for confirmation when built.
 
+### 15.12 Patch 055 - conversation behaviour (2026-11-25) - FIX BUILT, sandbox-tested, NOT yet device-verified
+| Defect | What 055 does | Test |
+|---|---|---|
+| B30 role-play / identity claims | `core/conversation/output_guard.py` rejects model text with speaker labels, "I am Todd / founder", invented first-person life, truncation, echo of the prompt; rejected text is never shown | `GuardTests` |
+| B31 echo / self-description | echo rejected; `tell me about your self` and `describe your self` routed to the identity answer; `what can you do` / abilities / limitations answered from the capability list | `GuardTests`, `CapabilityTests` |
+| B32 bare continuations | `core/conversation/continuations.py`: `why`, `how`, `justify yourself`, `are you sure` explain the previous real exchange from the thread record and its route; `do it`, `proceed`, `continue` say what they refer to and that task execution is not built; acknowledgement turns and earlier continuation answers are skipped when finding the referent; with no earlier exchange `why` falls through to the old path | `ContinuationTests`, `EngineTests` |
+| B33 internal marker / source dump | `core/conversation/reply_policy.py`: no internal note is ever shown; a weak evidence pack (coverage < 0.6) is not dumped, a plain `I don't have a reliable answer` is given instead | `PolicyTests` |
+| B38 capability question | `core/identity/capabilities.py`: 16 entries with status BUILT / PARTIAL / NOT_BUILT / DISABLED; `do you have the ability to ...`, `can you <not-built thing>`, and imperative requests for something not built answer from the list and never reach the model; leading greetings ignored; polite requests for built skills (`can you give me a gold signal`) pass through | `CapabilityTests`, `EngineTests` |
+| B39 acknowledgements | `good`, `yes`, `yeah`, `perfect`, `makes sense`, `ok good` ... are acknowledgements | `AckAndTypingTests` |
+| B41 memory typing | `remember that <x>` classed fact / task / preference (`core/conversation/memory_typing.py`); a task is stored with tag `remembered_task`, not journalled as a fact, and the reply says nothing was done | `AckAndTypingTests`, `EngineTests` |
+
+Evidence: sandbox suite 214 tests OK (193 + 21 new), yfinance stubbed; replay of the 2026-11-24 inputs with a model patched to return `You: I don't know.` gave honest answers for the capability question, the bare imperative, `why`, `ok justify yourself`, `good`, `ok do it`, `tell me about your self`, `what can you do`.
+Not covered, still OPEN: B34 until commit_054.sh is run and pushed; B35-B37; B40 (120 s timeout, patch 057); named threads (M-15), people profiles (M-7), humor/character (M-16), sandbox (M-14). Known rough edge: the existing identity answer for `tell me about your self` begins with the label `KNOWN:`.
+Device check Todd runs after applying: the 2026-11-24 session again - the capability question, `create profiles of other people and save it for later use`, `why`, `ok justify yourself`, `good`, `ok do it`, `tell me about your self`, `what can you do`.
+
+**Device result of 055 (Todd's session, 2026-11-29): VERIFIED.** Capability question, bare imperative, `why`, `ok justify yourself`, `good`, `ok do it`, `tell me about your self`, `what can you do` all answered as designed; the model did not run in that session, so the output guard (B30, B33) is still tested in the sandbox only. Suite on the phone: 214 tests OK in 45.3 s (B36 still open).
+
+### 15.13 Patch 056 - routing decision, reasoning notes, model settings (2026-11-29) - FIX BUILT, sandbox-tested, NOT yet device-verified
+Todd's direction: Digital Todd must not answer from hand-written replies or print the source library every time; it should decide when to use the library, reason in stages, and think for itself within the small model's limits.
+| Part | What it does | Test |
+|---|---|---|
+| Routing decision (`core/conversation/routing.py`) | Before anything is shown, each model-path message is classed `recall` (explicit recall cue, strong library coverage, factual lookup such as `what is ...`, `show me ...`, or Todd's own recognised phrase) or `chat` (everything else). `chat` goes to the model with the last three turns and quiet background only; weak library matches (coverage < 0.5) are left out of the prompt; no source list, no `nothing recorded` message; a rejected model draft gives a plain non-answer. `recall` keeps the evidence-first behaviour of 043-052 | `RoutingTests`, `EngineRoutingTests`; the 043-052 precision tests pass unchanged |
+| Reasoning notes | Each model-path turn stores short notes (route, why, library count, draft rejected) in the thread; `why` / `how` show them as `What I did: ...` | `ContinuationNotesTests`, engine test |
+| Model settings (`core/intelligence/model_settings.py`) | `DT_CTX` (512-4096) and `DT_MAX_TOKENS` (32-400) per run; defaults unchanged (768 / 80); a larger context is refused and the default used when free RAM is below 800 MB + cache; `llama-server` reads `-c` only at start, so it must be restarted after a change | `SettingsTests` |
+| Speed tool (`tools/model_speed.py`) | Measures read and write tokens/second on the device and recommends the largest context that keeps a reply under 60 s | `SpeedToolTests` (fake server) |
+Facts behind the settings (INFERRED, not measured on the device): context 768 tokens with 80 reply tokens leaves about 690 tokens for system prompt, history and evidence, and the budget trimmer cuts the middle (history, evidence) first; the cache for a 2048 context is about 57 MB (Qwen2.5-1.5B shape), so the cost of a larger context is mainly reading speed, not RAM. The 242 s timeout of 2026-11-24 happened on a prompt of about 700 tokens, so reading speed on this phone may already be the limit: run `tools/model_speed.py` before raising the default.
+Not done: the default context is NOT changed (needs the measured numbers); staged `thinking... checking intent... searching memory` display; named threads; quality suite T1-T8; reorganisation.
+
+**Device result of 056 (Todd, 2026-12-02): PARTLY VERIFIED.** Applied on the phone; 229 of 230 tests OK; 1 failed: `test_chat_with_rejected_model_text_shows_no_sources`. Cause (VERIFIED from the failure text): the phone's memory holds Todd's earlier `create profiles of other people ...` entries, so library coverage was strong and routing rule 2 turned a conversational message into a lookup. Fixed in 056b: strong coverage no longer overrides a conversational cue.
+
+### 15.14 B42 (P0) - phone model speed, measured (VERIFIED, device 2026-12-02, `tools/model_speed.py`)
+| Run | Prompt tokens | Read tok/s | Write tok/s | RAM available |
+|---|---|---|---|---|
+| 1 | 55 / 161 / 310 | 8.6 / 5.2 / 6.2 | 5.5 / 1.9 / 0.2 | 1214 MB before, 1381 MB after |
+| 2 (straight after the test suite) | 55 / 161 / (timed out at 300 s) | 0.9 / 1.5 / - | 0.1 / 0.1 / - | 1292 MB before |
+Reading, INFERRED: at best the phone reads about 6 tokens a second, so a 600-token prompt costs about 100 s before a single word is written, and several minutes when the phone is slower; this, not the model's intelligence, explains the 242 s timeout of 2026-11-24. Speed fell run after run and with longer prompts (thermal throttling or competing load; cause UNKNOWN). A larger context is therefore rejected for now (the tool recommends 768). The bridge starts the server with 6 threads; fewer threads on phones with mixed fast and slow cores is a common speed-up (PROPOSED test, enabled by `DT_THREADS` in 056b: `pkill llama-server; DT_THREADS=4 python3 tools/model_speed.py`, then 3). Other levers, all PROPOSED and unbuilt: shorter fixed system prompt, stable prompt prefix so the cache holds, a smaller model (0.5B) for chat, a rest between runs, closing other apps, measure cold vs warm.
+Effect on the phone exit rule (15.7): item 1 cannot pass until the speed cause is understood; quality work on the small model waits on these measurements.
+
+**Device result of 056b (Todd, 2026-12-03): VERIFIED.** 232 tests OK in 38.9 s, B1 PASS; the routing failure is fixed.
+
+### 15.15 B42 follow-up - why the phone is slow (device measurements 2026-12-03)
+| Measure | Value | Status |
+|---|---|---|
+| Threads 6 / 4 / 3, read tok/s | 8.6, 5.2, 6.2 / 6.3, 7.5, 5.5 / 3.2, 3.4, 4.6 | VERIFIED |
+| Threads 6 / 4 / 3, write tok/s | 5.5, 1.9, 0.2 / 7.1, 1.1, 0.8 / 2.2, 1.8, 1.6 | VERIFIED |
+| Model file | `qwen2.5-1.5b-instruct-q4_k_m.gguf`, 1,117,320,736 bytes, on internal storage (`/data`), not the SD card | VERIFIED |
+| Internal storage | 53 GB, 93 % used, 3.9 GB free | VERIFIED (B43, P1) |
+| RAM | 3.8 GB total, 977 MB available, 810 MB cached; swap 2.29 GB total, 817 MB free (about 1.5 GB in use) | VERIFIED |
+| `llama-server` resident memory while idle | 15.6 MB | VERIFIED |
+| Battery temperature | 33 C (CPU temperature and load average not readable on this phone) | VERIFIED / UNKNOWN |
+Reading, INFERRED, not proven: the phone is short of RAM, not hot. Free RAM is about the size of the model and heavy swap is in use, so the model's memory-mapped pages are evicted between turns and read back from flash storage; that fits the low and erratic reading speed and the 15.6 MB idle footprint. Threads are not the lever (4 about equals 6; 3 is slower).
+Experiments, PROPOSED in order (Todd runs them; each is one command): (1) restart the phone, open only Termux, run `python3 tools/model_speed.py` for a clean baseline; (2) `pkill llama-server; DT_LLAMA_ARGS="--no-mmap" python3 tools/model_speed.py`, then `--mlock` (flags enabled in 056c; whitelist: `--no-mmap`, `--mlock`, `-b N`, `-ub N`); (3) a smaller model (Qwen2.5-0.5B) for chat, Todd's decision; (4) free internal storage (moving files to the SD card helps flash speed and swap, not RAM; the model stays on internal storage).
+

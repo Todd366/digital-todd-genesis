@@ -1,6 +1,7 @@
 import glob
 import json
 import os
+import sys
 import threading
 import time
 import subprocess
@@ -27,9 +28,13 @@ class ModelBridge:
             "Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M"
         )
 
-        self.threads = 6
-        self.context_size = 768
-        self.max_tokens = 80
+        from core.intelligence import model_settings as _mst
+        self.threads = _mst.threads()
+        from core.intelligence import model_settings as _ms
+        (self.context_size, self.max_tokens,
+         self.settings_note) = _ms.resolve(avail_mb=self._mem_available_mb())
+        if self.settings_note:
+            sys.stderr.write("[model] " + self.settings_note + "\n")
         self.timeout = 240
 
         self.server_port = int(os.environ.get("DT_LLAMA_PORT", "8090"))
@@ -110,6 +115,8 @@ class ModelBridge:
         if not self.model_path:
             return False
 
+        from core.intelligence import model_settings as _mst
+
         command = [
             self.llama_server,
             "-m", self.model_path,
@@ -117,7 +124,7 @@ class ModelBridge:
             "-t", str(self.threads),
             "-np", "1",
             "--port", str(self.server_port),
-        ]
+        ] + _mst.llama_extra()
 
         try:
 
