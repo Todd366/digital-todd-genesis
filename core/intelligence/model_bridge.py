@@ -216,6 +216,18 @@ class ModelBridge:
         from core.identity.personality import VOICE
         voice_line = VOICE
 
+        if os.environ.get("DT_PROMPT", "compact").lower() != "full":
+            from core.identity import compact_prompt as _cp
+
+            return _cp.build(
+                identity_line,
+                self.speaker.is_todd,
+                getattr(self.speaker, "name", ""),
+                voice_line,
+                profile_line,
+                journal_line,
+            )
+
         return f"""{identity_line}
 
 {speaker_line}

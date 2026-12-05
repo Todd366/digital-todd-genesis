@@ -37,10 +37,17 @@ class PromptCachePrefixTests(unittest.TestCase):
         self.assertGreaterEqual(common, int(len(a) * 0.9))
 
     def test_cycle_kept_but_moved_to_end(self):
-        a = self._prompt(100)
+        with mock.patch.dict(os.environ, {"DT_PROMPT": "full"}):
+            a = self._prompt(100)
         self.assertNotIn("on cycle", a)
         self.assertIn("Cycle: 100.", a)
         self.assertGreater(a.index("Cycle: 100."), len(a) - 40)
+
+    def test_compact_prompt_has_no_cycle_at_all(self):
+        with mock.patch.dict(os.environ, {"DT_PROMPT": "compact"}):
+            a = self._prompt(100)
+        self.assertNotIn("Cycle", a)
+        self.assertNotIn("on cycle", a)
 
     def test_guest_prompt_has_no_cycle_prefix_problem(self):
         a = self._prompt(100, is_todd=False)
