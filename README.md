@@ -2,6 +2,8 @@
 
 ## Future Digital Continuity Architecture
 
+Status: [DEVELOPED] — code exists; not yet tested end-to-end.
+
 Digital Todd Genesis is the foundational layer for a future Digital Todd system.
 
 The project does not attempt to create a complete Digital Todd immediately.
