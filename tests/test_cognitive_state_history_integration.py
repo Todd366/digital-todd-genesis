@@ -21,6 +21,29 @@ class _StateStore:
 
 
 class CognitiveStateHistoryIntegrationTests(unittest.TestCase):
+    def test_subject_extraction_prefers_longest_matching_entity(self):
+        class _Ledger:
+            def all_entries(self):
+                return [
+                    SimpleNamespace(subject="Digital Todd", context=None),
+                    SimpleNamespace(subject="Digital Todd Genesis", context=None),
+                ]
+
+        class _States:
+            def all_states(self):
+                return []
+
+        engine = ConversationEngine.__new__(ConversationEngine)
+        engine.ledger = _Ledger()
+        engine.states = _States()
+
+        self.assertEqual(
+            engine.extract_subject(
+                "what do you know about Digital Todd Genesis?"
+            ),
+            "Digital Todd Genesis",
+        )
+
     def test_cycle_persists_provisional_state_for_extracted_subject(self):
         previous = SimpleNamespace(
             state_id="previous-state",
