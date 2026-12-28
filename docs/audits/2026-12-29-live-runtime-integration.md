@@ -24,7 +24,7 @@ This document records source-level wiring observed in the repository. It does no
 - The adaptive orchestrator restores the last valid ledger entry ID at startup, preserving parent linkage across restarts.
 - Previously recorded corrections are loaded into the contradiction de-duplication set, preventing the same correction from being re-recorded after every restart.
 - Conversation memory recall searches ledger subjects, contexts and evidence as well as persistent episodic memory, with normalized token matching and surfaced read errors.
-- The conversation engine now writes provisional `CognitiveState` records for extracted entities (or a concept/input fallback), linking each revision to the previous state and retaining evidence, unresolved questions and confidence.
+- The conversation engine now writes provisional `CognitiveState` records for extracted entities (or a concept fallback), linking each revision to the previous state and retaining evidence, unresolved questions and confidence. Generic prompts without a meaningful subject are not persisted as topic states.
 - Storage integrity warnings are included in cycle traces and the adaptive heartbeat.
 - Blocked or unavailable state, self-model, graph, learning, ledger, correction and episodic/trace persistence paths now have guarded degraded-operation handling where the live cycle can safely continue.
 
