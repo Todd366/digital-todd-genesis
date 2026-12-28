@@ -102,7 +102,7 @@ class KnowledgeGraph:
         try:
             with self.path.open("r", encoding="utf-8") as file:
                 data = json.load(file)
-        except (json.JSONDecodeError, OSError) as exc:
+        except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
             self.load_errors.append(str(exc))
             self.write_blocked = True
             return self._default()
