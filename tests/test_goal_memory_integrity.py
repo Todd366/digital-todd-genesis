@@ -23,6 +23,18 @@ class GoalMemoryIntegrityTests(unittest.TestCase):
             self.assertEqual(path.read_bytes(), original)
             self.assertEqual(goals.goals, [])
 
+    def test_invalid_utf8_goal_store_blocks_mutation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "goals.json"
+            original = b'{"description": "\xff"}'
+            path.write_bytes(original)
+
+            goals = GoalMemory(str(path))
+            self.assertTrue(goals.write_blocked)
+            with self.assertRaises(RuntimeError):
+                goals.add_goal("new goal")
+            self.assertEqual(path.read_bytes(), original)
+
     def test_invalid_goal_shape_blocks_status_updates(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "goals.json"
