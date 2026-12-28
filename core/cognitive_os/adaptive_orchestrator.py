@@ -415,7 +415,8 @@ class AdaptiveGroundedOrchestrator(
 
         trace = (
             super().cycle(
-                text
+                text,
+                persist_trace=False
             )
         )
 
