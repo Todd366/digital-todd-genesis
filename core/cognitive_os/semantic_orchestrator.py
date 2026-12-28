@@ -81,6 +81,44 @@ class SemanticCognitiveOrchestrator:
             KnowledgeGraph()
         )
 
+        self.persistence_warnings = {}
+
+    def _safe_state_update(self, **changes):
+        try:
+            self.state.update(**changes)
+            return True
+        except RuntimeError:
+            if not getattr(self.state, "write_blocked", False):
+                raise
+            self.persistence_warnings["cognitive_state"] = list(
+                getattr(self.state, "load_errors", [])
+            )
+            return False
+
+    def _safe_self_model_update(self, **changes):
+        try:
+            self.self_model.update(**changes)
+            return True
+        except RuntimeError:
+            if not getattr(self.self_model, "write_blocked", False):
+                raise
+            self.persistence_warnings["self_model"] = list(
+                getattr(self.self_model, "load_errors", [])
+            )
+            return False
+
+    def _safe_self_model_increment(self):
+        try:
+            self.self_model.increment_cycles()
+            return True
+        except RuntimeError:
+            if not getattr(self.self_model, "write_blocked", False):
+                raise
+            self.persistence_warnings["self_model"] = list(
+                getattr(self.self_model, "load_errors", [])
+            )
+            return False
+
     def timestamp(self):
 
         return datetime.now(
@@ -981,13 +1019,15 @@ class SemanticCognitiveOrchestrator:
         persist_trace=True
     ):
 
+        self.persistence_warnings = {}
+
         intent = (
             self.detect_intent(
                 text
             )
         )
 
-        self.state.update(
+        self._safe_state_update(
             state="cognitive_workspace",
             attention=text
         )
@@ -1026,35 +1066,20 @@ class SemanticCognitiveOrchestrator:
             response
         )
 
-        self.self_model.update(
-
+        self._safe_self_model_update(
             state="idle",
-
-            confidence=
-                workspace.confidence,
-
-            uncertainty=
-                workspace.uncertainty
+            confidence=workspace.confidence,
+            uncertainty=workspace.uncertainty
         )
 
-        self.self_model.increment_cycles()
+        self._safe_self_model_increment()
 
-        self.state.update(
-
+        self._safe_state_update(
             state="idle",
-
             attention=None,
-
-            working_memory=[
-                workspace.snapshot()
-            ],
-
-            uncertainties=[
-                workspace.uncertainty
-            ],
-
-            hypotheses=
-                workspace.hypotheses
+            working_memory=[workspace.snapshot()],
+            uncertainties=[workspace.uncertainty],
+            hypotheses=workspace.hypotheses
         )
 
         trace = {
@@ -1078,7 +1103,10 @@ class SemanticCognitiveOrchestrator:
                 reflection,
 
             "response":
-                response
+                response,
+
+            "persistence_warnings":
+                dict(self.persistence_warnings)
         }
 
         if persist_trace:
