@@ -49,21 +49,42 @@ def _digest(entry: dict) -> str:
 class IdentityJournal:
     def __init__(self, path: Optional[str] = None):
         self.path = path or _default_path()
+        self.read_errors = []
 
     def _read(self) -> List[dict]:
+        self.read_errors = []
         entries: List[dict] = []
         try:
-            with open(self.path, "r", encoding="utf-8") as fh:
-                for line in fh:
-                    line = line.strip()
+            with open(self.path, "rb") as fh:
+                for line_number, raw_line in enumerate(fh, start=1):
+                    try:
+                        line = raw_line.decode("utf-8").strip()
+                    except UnicodeDecodeError as exc:
+                        self.read_errors.append({
+                            "line": line_number,
+                            "error": f"invalid UTF-8: {exc}",
+                        })
+                        continue
+
                     if not line:
                         continue
                     try:
-                        entries.append(json.loads(line))
-                    except ValueError:
-                        continue
-        except OSError:
+                        entry = json.loads(line)
+                        if not isinstance(entry, dict):
+                            raise ValueError("record must be a JSON object")
+                        entries.append(entry)
+                    except (ValueError, TypeError) as exc:
+                        self.read_errors.append({
+                            "line": line_number,
+                            "error": str(exc),
+                        })
+        except FileNotFoundError:
             pass
+        except OSError as exc:
+            self.read_errors.append({
+                "line": None,
+                "error": str(exc),
+            })
         return entries
 
     def record(self, kind: str, text: str, source: str = "todd") -> dict:
@@ -73,6 +94,11 @@ class IdentityJournal:
         if not text:
             raise ValueError("Empty journal text.")
         entries = self._read()
+        if self.read_errors:
+            raise RuntimeError(
+                "Identity journal writes are blocked because existing records "
+                "could not be read safely. Original data was preserved."
+            )
         last = entries[-1] if entries else None
         entry = {
             "seq": (last["seq"] + 1) if last else 1,
@@ -90,6 +116,10 @@ class IdentityJournal:
 
     def verify_chain(self) -> Tuple[bool, int, str]:
         entries = self._read()
+        if self.read_errors:
+            return False, len(entries), (
+                f"invalid journal records: {len(self.read_errors)}"
+            )
         prev = "GENESIS"
         for i, e in enumerate(entries, start=1):
             try:
