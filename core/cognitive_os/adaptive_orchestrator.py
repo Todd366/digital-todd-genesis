@@ -280,13 +280,19 @@ class AdaptiveGroundedOrchestrator(
                 )
 
             return learning_record
-        except RuntimeError:
-            if not getattr(self.learning, "write_blocked", False):
+        except (RuntimeError, OSError) as exc:
+            if (
+                isinstance(exc, RuntimeError)
+                and not getattr(self.learning, "write_blocked", False)
+            ):
                 raise
             return {
-                "write_blocked": True,
-                "load_errors": list(
-                    getattr(self.learning, "load_errors", [])
+                "write_blocked": bool(
+                    getattr(self.learning, "write_blocked", False)
+                ),
+                "load_errors": (
+                    list(getattr(self.learning, "load_errors", []))
+                    or [str(exc)]
                 ),
                 "learning_cycles": self.learning.state.get(
                     "learning_cycles", 0
