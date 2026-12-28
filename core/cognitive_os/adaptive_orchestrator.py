@@ -118,6 +118,20 @@ class AdaptiveGroundedOrchestrator(
         )
 
         self._processed_contradictions = set()
+        self._load_processed_contradictions()
+
+    def _load_processed_contradictions(self):
+        """Restore correction de-duplication across process restarts."""
+        try:
+            records = self.corrections.load_corrections()
+        except OSError:
+            return
+
+        for record in records:
+            original = record.get("original_belief")
+            corrected = record.get("corrected_belief")
+            if isinstance(original, str) and isinstance(corrected, str):
+                self._processed_contradictions.add((original, corrected))
 
     def timestamp(self):
 
@@ -312,25 +326,24 @@ class AdaptiveGroundedOrchestrator(
                 else (second, first)
             )
 
-            signature = (
-                older.get('subject', ''), older.get('predicate', ''),
-                older.get('value', ''), newer.get('value', ''),
+            existing_belief = (
+                f"{older.get('subject','')} "
+                f"{older.get('predicate','')} "
+                f"{older.get('value','')}"
             )
+            incoming_belief = (
+                f"{newer.get('subject','')} "
+                f"{newer.get('predicate','')} "
+                f"{newer.get('value','')}"
+            )
+            signature = (existing_belief, incoming_belief)
             if signature in self._processed_contradictions:
                 continue
             self._processed_contradictions.add(signature)
 
             bridged.append({
-                'existing': (
-                    f"{older.get('subject','')} "
-                    f"{older.get('predicate','')} "
-                    f"{older.get('value','')}"
-                ),
-                'incoming': (
-                    f"{newer.get('subject','')} "
-                    f"{newer.get('predicate','')} "
-                    f"{newer.get('value','')}"
-                ),
+                'existing': existing_belief,
+                'incoming': incoming_belief,
                 'existing_confidence': older.get('confidence', 0.0),
                 'incoming_confidence': newer.get('confidence', 0.0),
                 'evidence_level': classify_evidence_level(
