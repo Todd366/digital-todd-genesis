@@ -58,7 +58,7 @@ class GenesisBridgeIdentityTests(unittest.TestCase):
                 json.dumps({"genesis_id": "canonical-genesis-id"}),
                 encoding="utf-8",
             )
-            genesis_id.write_bytes(b"\\xff")
+            genesis_id.write_bytes(b"\xff")
 
             with (
                 patch.object(bridge, "_LEGACY_IDENTITY_PATH", legacy),
