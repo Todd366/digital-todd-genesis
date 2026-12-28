@@ -55,15 +55,27 @@ def _read_legacy_identity():
         return None
 
     try:
-
         with _LEGACY_IDENTITY_PATH.open(
             "r", encoding="utf-8"
-        ) as f:
+        ) as file:
+            identity = json.load(file)
+    except (OSError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+        raise RuntimeError(
+            "Legacy genesis identity exists but cannot be read safely. "
+            "A new genesis ID will not be generated."
+        ) from exc
 
-            return json.load(f)
+    if (
+        not isinstance(identity, dict)
+        or not isinstance(identity.get("genesis_id"), str)
+        or not identity["genesis_id"].strip()
+    ):
+        raise RuntimeError(
+            "Legacy genesis identity is missing a valid genesis_id. "
+            "A new genesis ID will not be generated."
+        )
 
-    except Exception:
-        return None
+    return identity
 
 
 def _read_or_create(path: Path) -> str:
@@ -75,14 +87,19 @@ def _read_or_create(path: Path) -> str:
     """
 
     if path.exists():
-        return path.read_text(encoding="utf-8").strip()
+        existing = path.read_text(encoding="utf-8").strip()
+        if not existing:
+            raise RuntimeError(
+                f"Existing identity ID file is empty: {path}. "
+                "A replacement ID was not generated."
+            )
+        return existing
 
     path.parent.mkdir(parents=True, exist_ok=True)
-
     new_id = str(uuid.uuid4())
-
-    path.write_text(new_id, encoding="utf-8")
-
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(new_id, encoding="utf-8")
+    temporary.replace(path)
     return new_id
 
 
@@ -111,12 +128,18 @@ def get_genesis_id() -> str:
         encoding="utf-8"
     ).strip()
 
-    if legacy_id and current != legacy_id:
-
-        _GENESIS_ID_PATH.write_text(
-            legacy_id, encoding="utf-8"
+    if not current and not legacy_id:
+        raise RuntimeError(
+            "Existing genesis ID file is empty and no valid legacy ID exists. "
+            "A replacement ID was not generated."
         )
 
+    if legacy_id and current != legacy_id:
+        temporary = _GENESIS_ID_PATH.with_suffix(
+            _GENESIS_ID_PATH.suffix + ".tmp"
+        )
+        temporary.write_text(legacy_id, encoding="utf-8")
+        temporary.replace(_GENESIS_ID_PATH)
         return legacy_id
 
     return current
