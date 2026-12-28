@@ -144,7 +144,15 @@ class KnowledgeGraph:
         normalized.setdefault("contradictions", [])
         return normalized
 
+    def _ensure_writable(self):
+        if getattr(self, "write_blocked", False):
+            raise RuntimeError(
+                "Knowledge graph writes are blocked because the existing "
+                "graph file could not be loaded safely. Original data was preserved."
+            )
+
     def _save(self):
+        self._ensure_writable()
         if getattr(self, "write_blocked", False):
             raise RuntimeError(
                 "Knowledge graph writes are blocked because the existing "
@@ -237,6 +245,7 @@ class KnowledgeGraph:
         confidence=1.0,
         source=None
     ):
+        self._ensure_writable()
         """
         Add a semantic relationship.
 
@@ -323,6 +332,7 @@ class KnowledgeGraph:
         confidence=0.5,
         source="internal"
     ):
+        self._ensure_writable()
 
         # Identical facts are observations of the same
         # semantic assertion. Preserve the original record
@@ -491,6 +501,7 @@ class KnowledgeGraph:
     def detect_contradictions(
         self
     ):
+        self._ensure_writable()
 
         contradictions = []
 
