@@ -33,7 +33,12 @@ This document records source-level wiring observed in the repository. It does no
 - Cognitive state manager, knowledge graph and knowledge engine: unsafe-load write blocking; atomic replacement where supported.
 - Adaptive learning state, persistent self-model and goal memory: schema checks and write blocking after unsafe loads.
 - Self-correction history, prediction ledger, identity journal, thread memory, Todd profile and strategy memory: damaged-record diagnostics and valid-record recovery.
-- Prediction and hypothesis engines: atomic history rewrites; updates/merges are blocked when source history contains unreadable records.
+- Prediction and hypothesis engines: atomic history rewrites; updates/merges are blocked when source history contains unreadable records. Legacy hypothesis migration also uses atomic replacement.
+- Entity registry and conversation preferences: invalid JSON/schema blocks persistent updates; normal writes use atomic replacement.
+- Knowledge-library ingestion and index files: unsafe source/index loads block rebuilds and preserve both source and derived indexes.
+- Document ingestion: duplicate files are moved to the processed directory; failed moves are retried on the next duplicate scan without re-ingesting content.
+- Genesis identity and genesis-ID bridge: corrupt existing identity records do not silently generate a new lineage ID; a valid legacy ID can restore a damaged local ID file.
+- Speaker authentication: corrupt credential state fails closed to Guest rather than being treated as an unenrolled account.
 - Identity journal: append operations verify the existing hash chain before adding a new entry.
 
 ## Components not treated as active in the conversation cycle
@@ -50,7 +55,7 @@ These are integration observations, not deletion proposals. Do not connect them 
 
 ## Verification still required
 
-- Complete the current GitHub Actions run after the latest storage and runtime changes.
+- Complete the current GitHub Actions run after the latest storage and runtime changes. A prior combined run passed 329 regression tests; that result predates the newest knowledge-library and identity hardening.
 - Exercise a full conversation cycle with healthy stores and confirm one enriched trace and one ledger entry per turn.
 - Exercise a full conversation cycle with each persistence layer deliberately made read-only and verify that response generation continues with explicit integrity warnings.
 - Verify on the intended Android/Termux environment; GitHub Actions is Linux/Python CI, not a device-level test.
