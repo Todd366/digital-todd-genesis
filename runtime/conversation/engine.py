@@ -443,9 +443,6 @@ class ConversationEngine:
                             content=str(episode.get("response", "")),
                             context=str(episode.get("interpretation", "")),
                             confidence=episode.get("confidence"),
-                            created_at=str(
-                                episode.get("timestamp", "")
-                            ) or CognitiveEntry.__dataclass_fields__["created_at"].default_factory(),
                             metadata={
                                 "source": "persistent_memory",
                                 "retrieval_score": retrieval_score,
