@@ -109,6 +109,14 @@ class IdentityJournal:
                 "Identity journal writes are blocked because existing records "
                 "could not be read safely. Original data was preserved."
             )
+
+        valid, _, reason = self.verify_chain()
+        if not valid:
+            raise RuntimeError(
+                "Identity journal writes are blocked because the existing "
+                f"hash chain is invalid ({reason}). Original data was preserved."
+            )
+
         last = entries[-1] if entries else None
         entry = {
             "seq": (last["seq"] + 1) if last else 1,
