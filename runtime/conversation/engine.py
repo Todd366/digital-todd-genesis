@@ -168,7 +168,10 @@ class ConversationEngine:
             SelfCorrectionEngine
         )
 
-        self.knowledge_graph = KnowledgeGraph()
+        # Reuse the orchestrator's live graph instance. Creating a second
+        # KnowledgeGraph against the same file leaves two stale in-memory
+        # snapshots that can overwrite each other's updates.
+        self.knowledge_graph = self.orchestrator.graph
         self.correction_engine = SelfCorrectionEngine()
 
         self._seed_knowledge_graph()
