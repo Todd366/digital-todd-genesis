@@ -352,12 +352,20 @@ class ConversationEngine:
         message: str
     ):
 
+        stop_words = {
+            "what", "do", "you", "remember", "know", "about",
+            "tell", "me", "the", "and", "for", "with", "that",
+            "this", "have", "been", "from", "can",
+        }
         words = set(
             re.findall(
-                r"\b[a-zA-Z0-9]+\b",
+                r"\\b[a-zA-Z0-9]+\\b",
                 message.lower()
             )
-        )
+        ) - stop_words
+
+        if not words:
+            return []
 
         results = []
 
