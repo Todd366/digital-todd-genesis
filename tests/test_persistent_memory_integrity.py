@@ -78,6 +78,23 @@ class PersistentMemoryIntegrityTests(unittest.TestCase):
                 memory.read_errors[str(episodes)][0]["error"],
             )
 
+    def test_episode_search_uses_normalized_context_and_response_tokens(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            memory = PersistentMemory(tmp)
+            memory.save_episode(
+                content="Digital Mall planning",
+                interpretation={"intent": "launch"},
+                response="Seller onboarding and payment settlement were discussed.",
+                confidence=0.8,
+                uncertainty=0.2,
+            )
+
+            results = memory.search_episodes("seller onboarding")
+
+            self.assertEqual(len(results), 1)
+            self.assertEqual(results[0]["content"], "Digital Mall planning")
+            self.assertGreater(results[0]["retrieval_score"], 0)
+
     def test_jsonl_read_errors_are_exposed_without_dropping_valid_records(self):
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)
