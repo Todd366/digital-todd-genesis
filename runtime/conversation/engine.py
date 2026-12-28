@@ -171,7 +171,7 @@ class ConversationEngine:
         # Reuse the orchestrator's live graph instance. Creating a second
         # KnowledgeGraph against the same file leaves two stale in-memory
         # snapshots that can overwrite each other's updates.
-        self.knowledge_graph = self.orchestrator.graph
+        self._bind_knowledge_graph()
         self.correction_engine = SelfCorrectionEngine()
 
         self._seed_knowledge_graph()
@@ -418,6 +418,10 @@ class ConversationEngine:
         return []
 
 
+
+    def _bind_knowledge_graph(self):
+        """Share one graph object across the live conversation layers."""
+        self.knowledge_graph = self.orchestrator.graph
 
     def _seed_knowledge_graph(self):
         # A damaged graph is kept read-only. Do not let startup seeding
