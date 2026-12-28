@@ -23,6 +23,18 @@ class PersistentSelfModelIntegrityTests(unittest.TestCase):
             self.assertEqual(path.read_bytes(), original)
             self.assertEqual(model.state["state"], "idle")
 
+    def test_invalid_utf8_self_model_blocks_mutation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "self_model.json"
+            original = b'{"state": "\xff"}'
+            path.write_bytes(original)
+
+            model = PersistentSelfModel(str(path))
+            self.assertTrue(model.write_blocked)
+            with self.assertRaises(RuntimeError):
+                model.increment_cycles()
+            self.assertEqual(path.read_bytes(), original)
+
     def test_invalid_self_model_shape_blocks_mutation(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "self_model.json"
