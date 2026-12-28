@@ -918,88 +918,96 @@ class SemanticCognitiveOrchestrator:
         response
     ):
 
-        relationships = (
-            self.infer_relationships(
-                text,
-                workspace.entities
+        try:
+            relationships = (
+                self.infer_relationships(
+                    text,
+                    workspace.entities
+                )
             )
-        )
-
-        for subject, relation, object_ in (
-            relationships
-        ):
-
-            self.graph.add_relationship(
-                subject,
-                relation,
-                object_,
-                confidence=0.85,
-                source="user_input"
-            )
-
-        # Add a high-confidence fact
-        # for explicit identity.
-
-        if (
-            "my name is todd"
-            in text.lower()
-        ):
-
-            self.graph.add_fact(
-                "Todd",
-                "is",
-                "the creator of Digital Todd Genesis",
-                confidence=0.95,
-                source="explicit_user_statement"
-            )
-
-        # Project relationship.
-
-        if (
-            "building digital todd genesis"
-            in text.lower()
-        ):
-
-            self.graph.add_relationship(
-                "Todd",
-                "building",
-                "Digital Todd Genesis",
-                confidence=0.95,
-                source="explicit_user_statement"
-            )
-
-        # System relationship.
-
-        if (
-            "digital todd"
-            in text.lower()
-            and "cognitive system"
-            in text.lower()
-        ):
-
-            self.graph.add_relationship(
-                "Digital Todd",
-                "intended_to_be",
-                "cognitive system",
-                confidence=0.9,
-                source="user_goal"
-            )
-
-        # Learning goal.
-
-        if (
-            "can learn"
-            in text.lower()
-            or "to learn"
-            in text.lower()
-        ):
-
-            self.graph.add_relationship(
-                "Digital Todd",
-                "goal",
-                "learning",
-                confidence=0.9,
-                source="user_goal"
+    
+            for subject, relation, object_ in (
+                relationships
+            ):
+    
+                self.graph.add_relationship(
+                    subject,
+                    relation,
+                    object_,
+                    confidence=0.85,
+                    source="user_input"
+                )
+    
+            # Add a high-confidence fact
+            # for explicit identity.
+    
+            if (
+                "my name is todd"
+                in text.lower()
+            ):
+    
+                self.graph.add_fact(
+                    "Todd",
+                    "is",
+                    "the creator of Digital Todd Genesis",
+                    confidence=0.95,
+                    source="explicit_user_statement"
+                )
+    
+            # Project relationship.
+    
+            if (
+                "building digital todd genesis"
+                in text.lower()
+            ):
+    
+                self.graph.add_relationship(
+                    "Todd",
+                    "building",
+                    "Digital Todd Genesis",
+                    confidence=0.95,
+                    source="explicit_user_statement"
+                )
+    
+            # System relationship.
+    
+            if (
+                "digital todd"
+                in text.lower()
+                and "cognitive system"
+                in text.lower()
+            ):
+    
+                self.graph.add_relationship(
+                    "Digital Todd",
+                    "intended_to_be",
+                    "cognitive system",
+                    confidence=0.9,
+                    source="user_goal"
+                )
+    
+            # Learning goal.
+    
+            if (
+                "can learn"
+                in text.lower()
+                or "to learn"
+                in text.lower()
+            ):
+    
+                self.graph.add_relationship(
+                    "Digital Todd",
+                    "goal",
+                    "learning",
+                    confidence=0.9,
+                    source="user_goal"
+                )
+    
+            except RuntimeError:
+            if not getattr(self.graph, "write_blocked", False):
+                raise
+            self.persistence_warnings["knowledge_graph"] = list(
+                getattr(self.graph, "load_errors", [])
             )
 
         self.memory.save_episode(
