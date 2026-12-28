@@ -92,10 +92,13 @@ def _load() -> Optional[dict]:
         return {"_integrity_error": "authentication record contains invalid field types"}
 
     try:
-        base64.b64decode(data["salt"], validate=True)
-        base64.b64decode(data["hash"], validate=True)
+        salt = base64.b64decode(data["salt"], validate=True)
+        digest = base64.b64decode(data["hash"], validate=True)
     except (ValueError, TypeError) as exc:
         return {"_integrity_error": f"authentication hash encoding is invalid: {exc}"}
+
+    if len(salt) != 16 or len(digest) != 32 or data["failed"] < 0:
+        return {"_integrity_error": "authentication record contains invalid credential lengths or counters"}
 
     return data
 
