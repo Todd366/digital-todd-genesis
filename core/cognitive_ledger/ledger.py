@@ -56,12 +56,21 @@ class CognitiveLedger:
                         raise ValueError("record must be a JSON object")
 
                     for field in (
-                        "entry_id", "entry_type", "subject", "content",
-                        "created_at",
+                        "entry_id", "entry_type", "content", "created_at",
+                        "status",
                     ):
                         if field in data and not isinstance(data[field], str):
                             raise ValueError(
                                 f"ledger field '{field}' must be a string"
+                            )
+
+                    for field in (
+                        "subject", "context", "source_type",
+                        "source_reference", "previous_entry_id",
+                    ):
+                        if field in data and data[field] is not None and not isinstance(data[field], str):
+                            raise ValueError(
+                                f"ledger field '{field}' must be a string or null"
                             )
 
                     confidence = data.get("confidence")
