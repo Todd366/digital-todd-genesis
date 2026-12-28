@@ -321,7 +321,11 @@ class ConversationEngine:
         for entry in self.ledger.all_entries():
             if entry.subject:
                 known_subjects.append(entry.subject)
-            if entry.context and len(entry.context) <= 120:
+            if (
+                entry.context
+                and len(entry.context.split()) <= 5
+                and len(entry.context) <= 120
+            ):
                 known_subjects.append(entry.context)
 
         for state in self.states.all_states():
