@@ -87,11 +87,14 @@ class SemanticCognitiveOrchestrator:
         try:
             self.state.update(**changes)
             return True
-        except RuntimeError:
-            if not getattr(self.state, "write_blocked", False):
+        except (RuntimeError, OSError) as exc:
+            if (
+                isinstance(exc, RuntimeError)
+                and not getattr(self.state, "write_blocked", False)
+            ):
                 raise
-            self.persistence_warnings["cognitive_state"] = list(
-                getattr(self.state, "load_errors", [])
+            self.persistence_warnings["cognitive_state"] = (
+                list(getattr(self.state, "load_errors", [])) or [str(exc)]
             )
             return False
 
@@ -99,11 +102,14 @@ class SemanticCognitiveOrchestrator:
         try:
             self.self_model.update(**changes)
             return True
-        except RuntimeError:
-            if not getattr(self.self_model, "write_blocked", False):
+        except (RuntimeError, OSError) as exc:
+            if (
+                isinstance(exc, RuntimeError)
+                and not getattr(self.self_model, "write_blocked", False)
+            ):
                 raise
-            self.persistence_warnings["self_model"] = list(
-                getattr(self.self_model, "load_errors", [])
+            self.persistence_warnings["self_model"] = (
+                list(getattr(self.self_model, "load_errors", [])) or [str(exc)]
             )
             return False
 
@@ -111,11 +117,14 @@ class SemanticCognitiveOrchestrator:
         try:
             self.self_model.increment_cycles()
             return True
-        except RuntimeError:
-            if not getattr(self.self_model, "write_blocked", False):
+        except (RuntimeError, OSError) as exc:
+            if (
+                isinstance(exc, RuntimeError)
+                and not getattr(self.self_model, "write_blocked", False)
+            ):
                 raise
-            self.persistence_warnings["self_model"] = list(
-                getattr(self.self_model, "load_errors", [])
+            self.persistence_warnings["self_model"] = (
+                list(getattr(self.self_model, "load_errors", [])) or [str(exc)]
             )
             return False
 
