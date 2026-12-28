@@ -7,6 +7,7 @@ from core.cognitive_ledger import CognitiveLedger
 from core.cognitive_ledger.entries import CognitiveEntry
 
 from core.cognitive_state import CognitiveStateStore
+from core.cognitive_state.state import CognitiveState
 
 
 
@@ -469,6 +470,85 @@ class ConversationEngine:
             for _, entry in results[:10]
         ]
 
+
+    def _persist_cognitive_states(self, message, trace):
+        """Persist the orchestrator's provisional understanding per subject."""
+        workspace = trace.get("workspace", {})
+        entities = workspace.get("entities", []) or []
+        subjects = []
+
+        for entity in entities:
+            if not isinstance(entity, dict):
+                continue
+            name = str(entity.get("name", "")).strip()
+            if name and name not in subjects:
+                subjects.append(name)
+
+        if not subjects:
+            concepts = workspace.get("concepts", []) or []
+            for concept in concepts:
+                name = str(concept).strip()
+                if name:
+                    subjects.append(name)
+                    break
+
+        if not subjects:
+            fallback = str(message).strip()[:120]
+            if fallback:
+                subjects.append(fallback)
+
+        evidence = workspace.get("evidence", []) or []
+        supporting_claims = [
+            str(item.get("content", ""))
+            for item in evidence
+            if isinstance(item, dict) and item.get("content")
+        ]
+        evidence_ids = [
+            str(item["id"])
+            for item in evidence
+            if isinstance(item, dict) and item.get("id") is not None
+        ]
+        contradictions = workspace.get("contradictions", []) or []
+        contradicting_claims = [
+            str(item.get("description", item))
+            if isinstance(item, dict)
+            else str(item)
+            for item in contradictions
+        ]
+
+        for subject in subjects:
+            try:
+                previous = self.states.latest_for(subject)
+                state = CognitiveState(
+                    subject=subject,
+                    current_understanding=str(trace.get("response", "")),
+                    epistemic_status="provisional",
+                    confidence=workspace.get("confidence"),
+                    evidence_ids=evidence_ids,
+                    supporting_claims=supporting_claims,
+                    contradicting_claims=contradicting_claims,
+                    unresolved_questions=list(
+                        workspace.get("internal_questions", []) or []
+                    ),
+                    previous_state_id=(
+                        previous.state_id if previous else None
+                    ),
+                    revision_count=(
+                        previous.revision_count + 1 if previous else 0
+                    ),
+                    metadata={
+                        "cycle_id": trace.get("cycle_id"),
+                        "source": "adaptive_grounded_orchestrator",
+                        "input": str(message),
+                        "uncertainty": workspace.get("uncertainty"),
+                    },
+                )
+                self.states.save(state)
+            except (OSError, RuntimeError) as exc:
+                warnings = trace.setdefault("persistence_warnings", {})
+                warnings.setdefault("cognitive_state_history", []).append(
+                    str(exc)
+                )
 
     def search_states(
         self,
@@ -1125,6 +1205,7 @@ class ConversationEngine:
             .cycle(message)
         )
 
+        self._persist_cognitive_states(message, trace)
 
         broadcast_trace = (
             self.cognitive_broadcast.broadcast(
