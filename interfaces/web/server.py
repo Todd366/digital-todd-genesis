@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import json
 import re
+import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -40,6 +41,9 @@ PORT = 8420
 # see the note on _send_streamed_text below for why.
 STREAM_WORD_DELAY = 0.012
 MAX_REQUEST_BYTES = 64 * 1024
+# The handler shares one mutable conversation engine across request threads.
+# Serialize turns so history, routing state, and persistence stay ordered.
+_ENGINE_LOCK = threading.RLock()
 
 
 def _parse_chat_request(raw: bytes):
@@ -170,7 +174,8 @@ class DigitalToddHandler(BaseHTTPRequestHandler):
             return
 
         try:
-            response = self.engine.answer(message)
+            with _ENGINE_LOCK:
+                response = self.engine.answer(message)
         except Exception as e:
             self._send_json(500, {"error": f"Engine error: {e}"})
             return
