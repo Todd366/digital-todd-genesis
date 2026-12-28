@@ -1,0 +1,74 @@
+import unittest
+
+from core.cognitive_os.adaptive_orchestrator import AdaptiveGroundedOrchestrator
+from core.cognitive_os.semantic_orchestrator import SemanticCognitiveOrchestrator
+
+
+class _BlockedStore:
+    write_blocked = True
+    load_errors = ["damaged source file"]
+
+    def update(self, **changes):
+        raise RuntimeError("writes are blocked")
+
+    def increment_cycles(self):
+        raise RuntimeError("writes are blocked")
+
+
+class _BlockedLearning:
+    write_blocked = True
+    load_errors = ["damaged learning state"]
+    state = {"learning_cycles": 4}
+
+    def record_learning_cycle(self, **kwargs):
+        raise RuntimeError("writes are blocked")
+
+    def add_unresolved_question(self, *args):
+        raise RuntimeError("writes are blocked")
+
+
+class PersistenceDegradedModeTests(unittest.TestCase):
+    def test_semantic_cycle_helpers_record_blocked_state_stores(self):
+        orchestrator = SemanticCognitiveOrchestrator.__new__(
+            SemanticCognitiveOrchestrator
+        )
+        orchestrator.state = _BlockedStore()
+        orchestrator.self_model = _BlockedStore()
+        orchestrator.persistence_warnings = {}
+
+        self.assertFalse(orchestrator._safe_state_update(state="active"))
+        self.assertFalse(orchestrator._safe_self_model_update(state="active"))
+        self.assertFalse(orchestrator._safe_self_model_increment())
+
+        self.assertEqual(
+            orchestrator.persistence_warnings,
+            {
+                "cognitive_state": ["damaged source file"],
+                "self_model": ["damaged source file"],
+            },
+        )
+
+    def test_adaptive_learning_block_does_not_abort_cognitive_cycle(self):
+        orchestrator = AdaptiveGroundedOrchestrator.__new__(
+            AdaptiveGroundedOrchestrator
+        )
+        orchestrator.learning = _BlockedLearning()
+        trace = {
+            "cycle_id": "cycle-1",
+            "workspace": {
+                "concepts": [],
+                "confidence": 0.5,
+                "uncertainty": 0.5,
+                "internal_questions": ["what remains unknown"],
+            },
+        }
+
+        result = orchestrator.learn_adaptively(trace)
+
+        self.assertTrue(result["write_blocked"])
+        self.assertEqual(result["learning_cycles"], 4)
+        self.assertEqual(result["load_errors"], ["damaged learning state"])
+
+
+if __name__ == "__main__":
+    unittest.main()
