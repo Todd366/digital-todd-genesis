@@ -62,23 +62,49 @@ def _append_jsonl(path: Path, record: dict):
         f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
 
-def _read_jsonl(path: Path) -> List[dict]:
+def _read_jsonl(path: Path, read_errors=None) -> List[dict]:
+    key = str(path)
+    if read_errors is not None:
+        read_errors[key] = []
+
     if not path.exists():
         return []
+
     records = []
-    with open(path, "r", encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
+    with open(path, "rb") as file:
+        for line_number, raw_line in enumerate(file, start=1):
+            try:
+                line = raw_line.decode("utf-8").strip()
+            except UnicodeDecodeError as exc:
+                if read_errors is not None:
+                    read_errors[key].append({
+                        "line": line_number,
+                        "error": f"invalid UTF-8: {exc}",
+                    })
+                continue
+
             if not line:
                 continue
             try:
-                records.append(json.loads(line))
-            except json.JSONDecodeError:
-                continue
+                record = json.loads(line)
+                if not isinstance(record, dict):
+                    raise ValueError("record must be a JSON object")
+                records.append(record)
+            except (json.JSONDecodeError, ValueError) as exc:
+                if read_errors is not None:
+                    read_errors[key].append({
+                        "line": line_number,
+                        "error": str(exc),
+                    })
+
     return records
 
 
+
 class ToddProfile:
+
+    def __init__(self):
+        self.read_errors = {}
 
     def record_idea(self, text: str, tag: str = None):
         _append_jsonl(IDEAS_PATH, {
@@ -95,10 +121,10 @@ class ToddProfile:
         })
 
     def recent_ideas(self, limit: int = 5) -> List[dict]:
-        return _read_jsonl(IDEAS_PATH)[-limit:]
+        return _read_jsonl(IDEAS_PATH, self.read_errors)[-limit:]
 
     def self_created_skills(self) -> List[dict]:
-        records = _read_jsonl(SKILLS_PATH)
+        records = _read_jsonl(SKILLS_PATH, self.read_errors)
 
         seen = set()
         deduped = []
@@ -113,7 +139,7 @@ class ToddProfile:
         return deduped
 
     def _ledger_subjects(self) -> List[str]:
-        entries = _read_jsonl(LEDGER_PATH)
+        entries = _read_jsonl(LEDGER_PATH, self.read_errors)
         return [
             e.get("subject", "") for e in entries
             if e.get("subject")
