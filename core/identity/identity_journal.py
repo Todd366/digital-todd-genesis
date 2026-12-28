@@ -137,6 +137,7 @@ class IdentityJournal:
             "entries": len(entries),
             "sessions": sum(1 for e in entries if e.get("kind") == "session"),
             "first_ts": entries[0]["ts"] if entries else None,
+            "read_errors": list(self.read_errors),
         }
 
     def prompt_line(self, n: int = 2, max_chars: int = 260) -> str:
