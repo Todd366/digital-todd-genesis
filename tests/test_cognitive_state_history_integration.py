@@ -88,6 +88,28 @@ class CognitiveStateHistoryIntegrationTests(unittest.TestCase):
             ["What remains unverified?"],
         )
 
+    def test_generic_prompt_without_subject_is_not_persisted(self):
+        store = _StateStore()
+        engine = ConversationEngine.__new__(ConversationEngine)
+        engine.states = store
+
+        engine._persist_cognitive_states(
+            "what do you remember",
+            {
+                "cycle_id": "cycle-generic",
+                "response": "No subject identified.",
+                "workspace": {
+                    "entities": [],
+                    "concepts": [],
+                    "evidence": [],
+                    "contradictions": [],
+                    "internal_questions": [],
+                },
+            },
+        )
+
+        self.assertEqual(store.saved, [])
+
     def test_state_history_write_failure_is_recorded_not_raised(self):
         store = _StateStore(fail=True)
         engine = ConversationEngine.__new__(ConversationEngine)
