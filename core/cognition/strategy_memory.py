@@ -16,6 +16,7 @@ class StrategyMemory:
             parents=True,
             exist_ok=True
         )
+        self.read_errors = []
 
 
     def record(
@@ -35,16 +36,35 @@ class StrategyMemory:
 
 
     def history(self):
+        self.read_errors = []
 
         if not self.path.exists():
             return []
 
-        with self.path.open(
-            encoding="utf-8"
-        ) as f:
+        records = []
+        with self.path.open("rb") as file:
+            for line_number, raw_line in enumerate(file, start=1):
+                try:
+                    line = raw_line.decode("utf-8").strip()
+                except UnicodeDecodeError as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": f"invalid UTF-8: {exc}",
+                    })
+                    continue
 
-            return [
-                json.loads(line)
-                for line in f
-                if line.strip()
-            ]
+                if not line:
+                    continue
+
+                try:
+                    record = json.loads(line)
+                    if not isinstance(record, dict):
+                        raise ValueError("strategy record must be a JSON object")
+                    records.append(record)
+                except (json.JSONDecodeError, ValueError) as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": str(exc),
+                    })
+
+        return records
