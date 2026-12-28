@@ -25,6 +25,7 @@ import getpass
 import hashlib
 import hmac
 import json
+import math
 import os
 import sys
 import time
@@ -88,6 +89,8 @@ def _load() -> Optional[dict]:
         or not isinstance(data["failed"], int)
         or isinstance(data["failed"], bool)
         or not isinstance(data["locked_until"], (int, float))
+        or isinstance(data["locked_until"], bool)
+        or not math.isfinite(data["locked_until"])
     ):
         return {"_integrity_error": "authentication record contains invalid field types"}
 
