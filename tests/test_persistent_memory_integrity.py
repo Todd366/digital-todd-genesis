@@ -60,9 +60,9 @@ class PersistentMemoryIntegrityTests(unittest.TestCase):
             base = Path(tmp)
             episodes = base / "episodic_memory.jsonl"
             episodes.write_bytes(
-                b'{"content": "first"}\\n'
-                + b"\\xff\\n"
-                + b'{"content": "second"}\\n'
+                b'{"content": "first"}\n'
+                + b"\xff\n"
+                + b'{"content": "second"}\n'
             )
 
             memory = PersistentMemory(str(base))
