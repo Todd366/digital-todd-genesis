@@ -1,0 +1,78 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from core.cognitive_ledger import CognitiveEntry, CognitiveLedger
+from core.cognitive_state import CognitiveState, CognitiveStateStore
+
+
+class AppendOnlyStoreRecoveryTests(unittest.TestCase):
+    def test_ledger_skips_malformed_records_and_preserves_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "ledger.jsonl"
+            first = CognitiveEntry(entry_type="observation", content="first")
+            second = CognitiveEntry(entry_type="observation", content="second")
+            original = (
+                json.dumps(first.to_dict()) + "\n"
+                "{malformed json\n"
+                + json.dumps(second.to_dict()) + "\n"
+            )
+            path.write_text(original, encoding="utf-8")
+
+            ledger = CognitiveLedger(str(path))
+            entries = ledger.all_entries()
+
+            self.assertEqual([item.content for item in entries], ["first", "second"])
+            self.assertEqual(ledger.read_errors[0]["line"], 2)
+            self.assertEqual(path.read_text(encoding="utf-8"), original)
+
+    def test_ledger_reports_non_object_and_incomplete_records(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "ledger.jsonl"
+            path.write_text('[]\n{"entry_type":"observation"}\n', encoding="utf-8")
+
+            ledger = CognitiveLedger(str(path))
+            self.assertEqual(ledger.all_entries(), [])
+            self.assertEqual([item["line"] for item in ledger.read_errors], [1, 2])
+
+    def test_state_store_skips_malformed_records_and_preserves_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "states.jsonl"
+            first = CognitiveState(subject="BSTM", current_understanding="first")
+            second = CognitiveState(subject="BSTM", current_understanding="second")
+            original = (
+                json.dumps(first.to_dict()) + "\n"
+                "not-json\n"
+                + json.dumps(second.to_dict()) + "\n"
+            )
+            path.write_text(original, encoding="utf-8")
+
+            store = CognitiveStateStore(str(path))
+            states = store.all_states()
+
+            self.assertEqual(
+                [item.current_understanding for item in states],
+                ["first", "second"],
+            )
+            self.assertEqual(store.read_errors[0]["line"], 2)
+            self.assertEqual(path.read_text(encoding="utf-8"), original)
+
+    def test_latest_state_uses_last_valid_record(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "states.jsonl"
+            first = CognitiveState(subject="BSTM", current_understanding="first")
+            path.write_text(
+                json.dumps(first.to_dict()) + "\ninvalid\n",
+                encoding="utf-8",
+            )
+
+            store = CognitiveStateStore(str(path))
+            latest = store.latest_for("BSTM")
+
+            self.assertEqual(latest.current_understanding, "first")
+            self.assertEqual(store.read_errors[0]["line"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
