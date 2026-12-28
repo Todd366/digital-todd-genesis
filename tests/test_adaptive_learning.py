@@ -88,6 +88,21 @@ class TestAdaptiveLearning(unittest.TestCase):
                 self.assertEqual(file.read(), original)
             self.assertEqual(engine.state["learning_cycles"], 0)
 
+    def test_invalid_utf8_learning_state_blocks_mutation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = f"{tmp}/learning.json"
+            original = b'{"learning_cycles": "\xff"}'
+            with open(path, "wb") as file:
+                file.write(original)
+
+            engine = AdaptiveLearningEngine(path)
+            self.assertTrue(engine.write_blocked)
+            with self.assertRaises(RuntimeError):
+                engine.update_concept("cognition", 0.8)
+
+            with open(path, "rb") as file:
+                self.assertEqual(file.read(), original)
+
     def test_invalid_learning_state_shape_blocks_mutation(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = f"{tmp}/learning.json"
