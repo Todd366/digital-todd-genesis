@@ -36,6 +36,23 @@ class IdentityJournalIntegrityTests(unittest.TestCase):
             self.assertIn("invalid journal records", message)
             self.assertEqual(path.read_bytes(), original)
 
+    def test_hash_chain_tampering_blocks_future_append(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "journal.jsonl"
+            journal = IdentityJournal(str(path))
+            journal.record("fact", "original")
+            journal.record("lesson", "second")
+
+            original = path.read_bytes()
+            tampered = original.replace(b"original", b"tampered", 1)
+            path.write_bytes(tampered)
+
+            with self.assertRaisesRegex(RuntimeError, "hash chain is invalid"):
+                journal.record("fact", "must not append")
+
+            self.assertFalse(journal.verify_chain()[0])
+            self.assertEqual(path.read_bytes(), tampered)
+
     def test_invalid_utf8_is_reported_and_preserved(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "journal.jsonl"
