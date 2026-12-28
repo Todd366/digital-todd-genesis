@@ -55,6 +55,18 @@ class StatefulJsonStoreSafetyTests(unittest.TestCase):
                 engine.assimilate("new observation")
             self.assertEqual(path.read_bytes(), original)
 
+    def test_invalid_utf8_knowledge_store_blocks_assimilation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "knowledge.json"
+            original = b'{"observation": "\xff"}'
+            path.write_bytes(original)
+
+            engine = KnowledgeEngine(str(path))
+            self.assertTrue(engine.write_blocked)
+            with self.assertRaises(RuntimeError):
+                engine.assimilate("new observation")
+            self.assertEqual(path.read_bytes(), original)
+
     def test_valid_knowledge_store_still_assimilates(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "knowledge.json"
