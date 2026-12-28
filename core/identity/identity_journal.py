@@ -151,11 +151,14 @@ class IdentityJournal:
 
     def stats(self) -> dict:
         entries = self._read()
+        chain_valid, _, chain_status = self.verify_chain()
         return {
             "entries": len(entries),
             "sessions": sum(1 for e in entries if e.get("kind") == "session"),
             "first_ts": entries[0]["ts"] if entries else None,
             "read_errors": list(self.read_errors),
+            "chain_valid": chain_valid,
+            "chain_status": chain_status,
         }
 
     def prompt_line(self, n: int = 2, max_chars: int = 260) -> str:
