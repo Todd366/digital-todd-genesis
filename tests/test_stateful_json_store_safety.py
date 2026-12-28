@@ -62,9 +62,9 @@ class StatefulJsonStoreSafetyTests(unittest.TestCase):
             path.write_bytes(original)
 
             engine = KnowledgeEngine(str(path))
-            self.assertTrue(engine.write_blocked)
             with self.assertRaises(RuntimeError):
                 engine.assimilate("new observation")
+            self.assertTrue(engine.write_blocked)
             self.assertEqual(path.read_bytes(), original)
 
     def test_valid_knowledge_store_still_assimilates(self):
