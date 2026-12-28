@@ -26,6 +26,37 @@ class MemorySearchRelevanceTests(unittest.TestCase):
         self.assertEqual(engine.search_memory("pricing strategy"), [relevant])
         self.assertEqual(engine.search_memory("creation intention"), [])
 
+    def test_search_includes_persistent_episodic_memory(self):
+        class _Memory:
+            read_errors = {}
+
+            def search_episodes(self, query):
+                self.query = query
+                return [{
+                    "content": "Digital Mall seller onboarding",
+                    "response": "Seller onboarding was part of the launch planning.",
+                    "interpretation": {"intent": "planning"},
+                    "confidence": 0.8,
+                    "retrieval_score": 1.0,
+                }]
+
+        memory = _Memory()
+        engine = ConversationEngine.__new__(ConversationEngine)
+        engine.ledger = _Ledger([])
+        engine.orchestrator = SimpleNamespace(memory=memory)
+
+        results = engine.search_memory(
+            "what do you remember about Digital Mall"
+        )
+
+        self.assertEqual(len(results), 1)
+        self.assertEqual(results[0].entry_type, "episodic_memory")
+        self.assertEqual(
+            results[0].subject,
+            "Digital Mall seller onboarding",
+        )
+        self.assertEqual(memory.query, "digital mall")
+
     def test_generic_recall_prompt_does_not_match_common_words(self):
         entry = SimpleNamespace(
             subject="What we discussed about BSTM",
