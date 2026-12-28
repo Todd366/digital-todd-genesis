@@ -112,6 +112,8 @@ class AdaptiveGroundedOrchestrator(
         )
 
         self.last_entry_id = None
+        self.ledger_read_errors = []
+        self._restore_ledger_head()
 
         self.knowledge_library = (
             KnowledgeLibraryRuntime()
@@ -119,6 +121,14 @@ class AdaptiveGroundedOrchestrator(
 
         self._processed_contradictions = set()
         self._load_processed_contradictions()
+
+    def _restore_ledger_head(self):
+        """Continue the append-only entry chain after a process restart."""
+        entries = self.ledger.all_entries()
+        self.last_entry_id = entries[-1].entry_id if entries else None
+        self.ledger_read_errors = list(
+            getattr(self.ledger, "read_errors", [])
+        )
 
     def _load_processed_contradictions(self):
         """Restore correction de-duplication across process restarts."""
