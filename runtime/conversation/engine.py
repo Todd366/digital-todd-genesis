@@ -315,44 +315,38 @@ class ConversationEngine:
         self,
         message: str
     ) -> Optional[str]:
-
         text = message.lower()
-
         known_subjects = []
 
         for entry in self.ledger.all_entries():
-
             if entry.subject:
-
-                known_subjects.append(
-                    entry.subject
-                )
-
-            if entry.context:
-
-                known_subjects.append(
-                    entry.context
-                )
-
-
-        for subject in known_subjects:
-
-            if subject.lower() in text:
-
-                return subject
-
+                known_subjects.append(entry.subject)
+            if entry.context and len(entry.context) <= 120:
+                known_subjects.append(entry.context)
 
         for state in self.states.all_states():
+            if state.subject:
+                known_subjects.append(state.subject)
 
+        matches = []
+        seen = set()
+        for subject in known_subjects:
+            normalized = str(subject).strip()
+            key = normalized.lower()
             if (
-                state.subject
-                and state.subject.lower() in text
+                normalized
+                and key not in seen
+                and key in text
             ):
+                seen.add(key)
+                matches.append(normalized)
 
-                return state.subject
+        if not matches:
+            return None
 
-
-        return None
+        # Prefer the most specific known subject when names overlap,
+        # e.g. "Digital Todd Genesis" over "Digital Todd".
+        return max(matches, key=len)
 
 
     def search_memory(
