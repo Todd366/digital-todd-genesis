@@ -1,6 +1,8 @@
 import io
 import json
 import sys
+import threading
+import time
 import types
 import unittest
 from unittest.mock import patch
@@ -72,6 +74,49 @@ class ChatHandlerBoundaryTests(unittest.TestCase):
         handler = self.make_handler(len(body), body)
         handler.do_POST()
         self.assertEqual(self.responses[0][0], 400)
+
+    def test_shared_engine_turns_are_serialized(self):
+        class ConcurrentEngine:
+            def __init__(self):
+                self.active = 0
+                self.max_active = 0
+                self.guard = threading.Lock()
+
+            def answer(self, message):
+                with self.guard:
+                    self.active += 1
+                    self.max_active = max(self.max_active, self.active)
+                time.sleep(0.03)
+                with self.guard:
+                    self.active -= 1
+                return message
+
+        engine = ConcurrentEngine()
+        barrier = threading.Barrier(2)
+        errors = []
+
+        def send(message):
+            body = json.dumps({"message": message}).encode("utf-8")
+            handler = self.make_handler(len(body), body)
+            handler.engine = engine
+            handler._send_streamed_text = lambda response: None
+            barrier.wait()
+            try:
+                handler.do_POST()
+            except Exception as exc:
+                errors.append(exc)
+
+        workers = [
+            threading.Thread(target=send, args=("first",)),
+            threading.Thread(target=send, args=("second",)),
+        ]
+        for worker in workers:
+            worker.start()
+        for worker in workers:
+            worker.join()
+
+        self.assertEqual(errors, [])
+        self.assertEqual(engine.max_active, 1)
 
 
 if __name__ == "__main__":
