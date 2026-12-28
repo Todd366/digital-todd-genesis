@@ -36,6 +36,33 @@ class AppendOnlyStoreRecoveryTests(unittest.TestCase):
             self.assertEqual(ledger.all_entries(), [])
             self.assertEqual([item["line"] for item in ledger.read_errors], [1, 2])
 
+    def test_ledger_skips_records_with_invalid_field_types(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "ledger.jsonl"
+            first = CognitiveEntry(entry_type="observation", content="first")
+            second = CognitiveEntry(entry_type="observation", content="second")
+            invalid = {
+                "entry_type": "observation",
+                "content": "invalid confidence",
+                "confidence": "high",
+            }
+            path.write_text(
+                json.dumps(first.to_dict()) + "\n"
+                + json.dumps(invalid) + "\n"
+                + json.dumps(second.to_dict()) + "\n",
+                encoding="utf-8",
+            )
+
+            ledger = CognitiveLedger(str(path))
+            entries = ledger.all_entries()
+
+            self.assertEqual(
+                [entry.content for entry in entries],
+                ["first", "second"],
+            )
+            self.assertEqual(ledger.read_errors[0]["line"], 2)
+            self.assertIn("confidence", ledger.read_errors[0]["error"])
+
     def test_state_store_skips_malformed_records_and_preserves_file(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "states.jsonl"
