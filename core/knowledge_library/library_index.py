@@ -170,6 +170,11 @@ class KnowledgeLibraryIndex:
         self.library_read_blocked = False
 
         if not self.library_index_path.exists():
+            if self.knowledge_index_path.exists():
+                self.library_load_errors.append(
+                    "Source library index is missing while a knowledge index exists"
+                )
+                self.library_read_blocked = True
             return {"documents": {}}
 
         try:
