@@ -359,7 +359,7 @@ class ConversationEngine:
         }
         words = set(
             re.findall(
-                r"\\b[a-zA-Z0-9]+\\b",
+                r"\b[a-zA-Z0-9]+\b",
                 message.lower()
             )
         ) - stop_words
