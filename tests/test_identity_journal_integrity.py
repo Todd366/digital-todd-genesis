@@ -40,7 +40,7 @@ class IdentityJournalIntegrityTests(unittest.TestCase):
     def test_unreadable_only_journal_still_surfaces_warning(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "journal.jsonl"
-            path.write_bytes(b"\\xff\\n")
+            path.write_bytes(b"\xff\n")
 
             journal = IdentityJournal(str(path))
 
