@@ -22,13 +22,11 @@ class IdentityJournalIntegrityTests(unittest.TestCase):
     def test_malformed_record_blocks_append_and_invalidates_chain(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "journal.jsonl"
-            original = (
-                b'{"seq": 1, "kind": "fact", "text": "kept"}\n'
-                b'{malformed}\n'
-            )
+            journal = IdentityJournal(str(path))
+            journal.record("fact", "kept")
+            original = path.read_bytes() + b"{malformed}\\n"
             path.write_bytes(original)
 
-            journal = IdentityJournal(str(path))
             with self.assertRaisesRegex(RuntimeError, "writes are blocked"):
                 journal.record("lesson", "new record")
 
