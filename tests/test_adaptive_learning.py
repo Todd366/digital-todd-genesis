@@ -65,6 +65,47 @@ class TestAdaptiveLearning(unittest.TestCase):
             )
 
 
+    def test_corrupt_learning_state_blocks_mutation_and_preserves_bytes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = f"{tmp}/learning.json"
+            original = b'{"learning_cycles": broken'
+            with open(path, "wb") as file:
+                file.write(original)
+
+            engine = AdaptiveLearningEngine(path)
+            self.assertTrue(engine.write_blocked)
+            self.assertTrue(engine.load_errors)
+
+            with self.assertRaisesRegex(RuntimeError, "writes are blocked"):
+                engine.record_learning_cycle(
+                    cycle_id="blocked",
+                    concepts=["cognition"],
+                    confidence=0.8,
+                    uncertainty=0.2,
+                )
+
+            with open(path, "rb") as file:
+                self.assertEqual(file.read(), original)
+            self.assertEqual(engine.state["learning_cycles"], 0)
+
+    def test_invalid_learning_state_shape_blocks_mutation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = f"{tmp}/learning.json"
+            with open(path, "w", encoding="utf-8") as file:
+                file.write('{"learning_history": []}')
+
+            engine = AdaptiveLearningEngine(path)
+            self.assertFalse(engine.write_blocked)
+
+            with open(path, "w", encoding="utf-8") as file:
+                file.write('{"learning_history": {}, "concept_updates": "bad"}')
+
+            engine = AdaptiveLearningEngine(path)
+            self.assertTrue(engine.write_blocked)
+            with self.assertRaises(RuntimeError):
+                engine.add_unresolved_question("question", "cycle")
+            self.assertEqual(engine.state["question_updates"], 0)
+
     def test_unresolved_question(self):
 
         with tempfile.TemporaryDirectory() as tmp:
