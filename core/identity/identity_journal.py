@@ -172,6 +172,11 @@ class IdentityJournal:
             f"{s['sessions']} sessions and {s['entries']} entries since "
             f"{s['first_ts'][:10]}."
         )
+        if not s["chain_valid"]:
+            head += (
+                " INTEGRITY WARNING: the journal hash chain is invalid; "
+                "new writes are blocked pending repair."
+            )
         if not notable:
             return head
         lines = [
