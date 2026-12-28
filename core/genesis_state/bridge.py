@@ -124,9 +124,17 @@ def get_genesis_id() -> str:
 
         return _read_or_create(_GENESIS_ID_PATH)
 
-    current = _GENESIS_ID_PATH.read_text(
-        encoding="utf-8"
-    ).strip()
+    try:
+        current = _GENESIS_ID_PATH.read_text(
+            encoding="utf-8"
+        ).strip()
+    except (OSError, UnicodeDecodeError) as exc:
+        if not legacy_id:
+            raise RuntimeError(
+                "Existing genesis ID is unreadable and no valid legacy ID exists. "
+                "A replacement ID was not generated."
+            ) from exc
+        current = None
 
     if not current and not legacy_id:
         raise RuntimeError(
