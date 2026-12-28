@@ -64,14 +64,40 @@ def _pick_kdf() -> str:
 
 
 def _load() -> Optional[dict]:
+    path = _path()
+    if not os.path.exists(path):
+        return None
+
     try:
-        with open(_path(), "r", encoding="utf-8") as fh:
-            data = json.load(fh)
-        if isinstance(data, dict) and "hash" in data and "salt" in data:
-            return data
-    except (OSError, ValueError):
-        pass
-    return None
+        with open(path, "r", encoding="utf-8") as file:
+            data = json.load(file)
+    except (OSError, ValueError, UnicodeDecodeError) as exc:
+        return {"_integrity_error": str(exc)}
+
+    if not isinstance(data, dict):
+        return {"_integrity_error": "authentication record root must be an object"}
+
+    required = {"hash", "salt", "kdf", "failed", "locked_until"}
+    if not required.issubset(data):
+        return {"_integrity_error": "authentication record is missing required fields"}
+
+    if (
+        not isinstance(data["hash"], str)
+        or not isinstance(data["salt"], str)
+        or data["kdf"] not in ("scrypt", "pbkdf2")
+        or not isinstance(data["failed"], int)
+        or isinstance(data["failed"], bool)
+        or not isinstance(data["locked_until"], (int, float))
+    ):
+        return {"_integrity_error": "authentication record contains invalid field types"}
+
+    try:
+        base64.b64decode(data["salt"], validate=True)
+        base64.b64decode(data["hash"], validate=True)
+    except (ValueError, TypeError) as exc:
+        return {"_integrity_error": f"authentication hash encoding is invalid: {exc}"}
+
+    return data
 
 
 def _save(state: dict) -> None:
@@ -98,8 +124,10 @@ def is_enrolled() -> bool:
 
 def lock_remaining() -> int:
     state = _load()
-    if not state:
+    if state is None:
         return 0
+    if state.get("_integrity_error"):
+        return MAX_LOCK_SECONDS
     return max(0, int(state.get("locked_until", 0) - time.time()))
 
 
@@ -126,7 +154,7 @@ def enroll(passphrase: str) -> None:
 
 def verify(passphrase: str) -> bool:
     state = _load()
-    if not state:
+    if state is None or state.get("_integrity_error"):
         return False
     now = time.time()
     if state.get("locked_until", 0) > now:
@@ -176,12 +204,20 @@ def resolve_cli_speaker(
     if name.lower() != "todd":
         return name, False, False
 
-    if not is_enrolled():
+    auth_state = _load()
+    if auth_state is None:
         out(
             "[speaker] No passphrase enrolled -- this Todd session is "
             "UNVERIFIED. Run: python3 -m core.identity.speaker_auth enroll"
         )
         return "Todd", True, False
+
+    if auth_state.get("_integrity_error"):
+        out(
+            "[speaker] Authentication record integrity failure. "
+            "Failing closed; continuing as Guest."
+        )
+        return "Guest", False, False
 
     for _ in range(CLI_ATTEMPTS):
         wait = lock_remaining()
