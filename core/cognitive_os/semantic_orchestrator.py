@@ -272,6 +272,44 @@ class SemanticCognitiveOrchestrator:
 
         return "statement"
 
+    def _safe_create_entity(
+        self,
+        name,
+        entity_type,
+        description="",
+        confidence=0.8,
+        source="user_input",
+    ):
+        try:
+            return self.entities.create_or_update(
+                name,
+                entity_type=entity_type,
+                description=description,
+                confidence=confidence,
+                source=source,
+            )
+        except (RuntimeError, OSError) as exc:
+            if (
+                isinstance(exc, RuntimeError)
+                and not getattr(self.entities, "write_blocked", False)
+            ):
+                raise
+            self.persistence_warnings["entity_registry"] = (
+                list(getattr(self.entities, "load_errors", [])) or [str(exc)]
+            )
+            return {
+                "id": None,
+                "name": name,
+                "normalized_name": self.entities.normalize(name),
+                "type": entity_type,
+                "confidence": confidence,
+                "source": source,
+                "observations": 1,
+                "first_seen": None,
+                "last_seen": None,
+                "description": description,
+            }
+
     def identify_entities(
         self,
         text,
@@ -312,14 +350,11 @@ class SemanticCognitiveOrchestrator:
                 .group(1)
             )
 
-            entity = (
-                self.entities
-                .create_or_update(
-                    name,
-                    entity_type="PERSON",
-                    confidence=0.95,
-                    source="explicit_user_statement"
-                )
+            entity = self._safe_create_entity(
+                name,
+                entity_type="PERSON",
+                confidence=0.95,
+                source="explicit_user_statement",
             )
 
             if entity not in found:
@@ -335,18 +370,12 @@ class SemanticCognitiveOrchestrator:
             in text.lower()
         ):
 
-            entity = (
-                self.entities
-                .create_or_update(
-                    "Digital Todd",
-                    entity_type="SYSTEM",
-                    description=(
-                        "A cognitive system "
-                        "under development."
-                    ),
-                    confidence=0.95,
-                    source="user_project_context"
-                )
+            entity = self._safe_create_entity(
+                "Digital Todd",
+                entity_type="SYSTEM",
+                description="A cognitive system under development.",
+                confidence=0.95,
+                source="user_project_context",
             )
 
             if entity not in found:
@@ -362,18 +391,12 @@ class SemanticCognitiveOrchestrator:
             in text.lower()
         ):
 
-            entity = (
-                self.entities
-                .create_or_update(
-                    "Digital Todd Genesis",
-                    entity_type="PROJECT",
-                    description=(
-                        "The project for "
-                        "building Digital Todd."
-                    ),
-                    confidence=0.95,
-                    source="user_project_context"
-                )
+            entity = self._safe_create_entity(
+                "Digital Todd Genesis",
+                entity_type="PROJECT",
+                description="The project for building Digital Todd.",
+                confidence=0.95,
+                source="user_project_context",
             )
 
             if entity not in found:
