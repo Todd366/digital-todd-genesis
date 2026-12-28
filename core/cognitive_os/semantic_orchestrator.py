@@ -528,49 +528,22 @@ class SemanticCognitiveOrchestrator:
         entities,
         concepts
     ):
+        try:
+            memories = self.memory.search_episodes(text)
+        except OSError as exc:
+            memories = []
+            self.persistence_warnings["episodic_memory_read"] = [str(exc)]
 
-        memories = (
-            self.memory.search_episodes(
-                text
+        try:
+            graph_results = self.graph.find_about(
+                text,
+                limit=10
             )
-        )
+        except OSError as exc:
+            graph_results = []
+            self.persistence_warnings["knowledge_graph_read"] = [str(exc)]
 
-        graph_results = []
-
-        for entity in entities:
-
-            graph_results.extend(
-                self.graph.find_about(
-                    entity[
-                        "name"
-                    ]
-                )
-            )
-
-        # Search known concepts.
-
-        for concept in concepts:
-
-            entity = (
-                self.entities.get(
-                    concept
-                )
-            )
-
-            if entity:
-
-                graph_results.extend(
-                    self.graph.find_about(
-                        entity[
-                            "name"
-                        ]
-                    )
-                )
-
-        return (
-            memories,
-            graph_results
-        )
+        return memories, graph_results
 
     def build_workspace(
         self,
