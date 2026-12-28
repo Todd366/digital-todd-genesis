@@ -21,6 +21,18 @@ class KnowledgeGraphIntegrityTests(unittest.TestCase):
                 graph.add_fact("Digital Todd", "status", "active")
             self.assertEqual(path.read_bytes(), original)
 
+    def test_invalid_utf8_graph_blocks_writes_without_overwriting(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "knowledge_graph.json"
+            original = b'{"facts": "\xff"}'
+            path.write_bytes(original)
+
+            graph = KnowledgeGraph(str(path))
+            self.assertTrue(graph.write_blocked)
+            with self.assertRaises(RuntimeError):
+                graph.add_fact("Todd", "status", "active")
+            self.assertEqual(path.read_bytes(), original)
+
     def test_invalid_graph_shape_blocks_writes_without_overwriting(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "knowledge_graph.json"
