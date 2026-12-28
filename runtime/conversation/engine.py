@@ -362,11 +362,23 @@ class ConversationEngine:
         results = []
 
         for entry in self.ledger.all_entries():
+            # Ledger content is the orchestrator's internal response,
+            # not the original user observation. Search the recorded
+            # subject/context/evidence instead of template wording.
+            searchable_parts = [
+                getattr(entry, "subject", None) or "",
+                getattr(entry, "context", None) or "",
+            ]
+            searchable_parts.extend(
+                str(item)
+                for item in (getattr(entry, "evidence", None) or [])
+            )
+            searchable_text = " ".join(searchable_parts).lower()
 
             content_words = set(
                 re.findall(
-                    r"\b[a-zA-Z0-9]+\b",
-                    entry.content.lower()
+                    r"\\b[a-zA-Z0-9]+\\b",
+                    searchable_text
                 )
             )
 
