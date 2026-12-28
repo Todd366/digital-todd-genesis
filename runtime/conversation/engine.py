@@ -174,7 +174,13 @@ class ConversationEngine:
         self._bind_knowledge_graph()
         self.correction_engine = SelfCorrectionEngine()
 
-        self._seed_knowledge_graph()
+        try:
+            self._seed_knowledge_graph()
+        except OSError as exc:
+            self._knowledge_graph_seed_status = {
+                "status": "write_failed",
+                "errors": [str(exc)],
+            }
 
         self.history: List[str] = []
 
