@@ -1,0 +1,80 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from core.memory.persistent_memory import PersistentMemory
+
+
+class PersistentMemoryIntegrityTests(unittest.TestCase):
+    def test_corrupt_semantic_store_blocks_writes_and_preserves_bytes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            semantic = base / "semantic_memory.json"
+            original = b'{"concepts": broken'
+            semantic.write_bytes(original)
+
+            memory = PersistentMemory(str(base))
+            self.assertTrue(memory.semantic_write_blocked)
+            self.assertTrue(memory.semantic_load_errors)
+
+            with self.assertRaisesRegex(RuntimeError, "writes are blocked"):
+                memory.add_concept("new concept")
+
+            self.assertEqual(semantic.read_bytes(), original)
+
+    def test_invalid_semantic_shape_blocks_writes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            semantic = base / "semantic_memory.json"
+            original = json.dumps({
+                "concepts": [],
+                "relationships": []
+            }).encode("utf-8")
+            semantic.write_bytes(original)
+
+            memory = PersistentMemory(str(base))
+            with self.assertRaises(RuntimeError):
+                memory.add_concept("new concept")
+            self.assertEqual(semantic.read_bytes(), original)
+
+    def test_valid_semantic_store_preserves_extra_metadata(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            semantic = base / "semantic_memory.json"
+            semantic.write_text(json.dumps({
+                "concepts": {},
+                "relationships": [],
+                "metadata": {"owner": "Digital Todd"}
+            }), encoding="utf-8")
+
+            memory = PersistentMemory(str(base))
+            memory.add_concept("evidence")
+
+            saved = json.loads(semantic.read_text(encoding="utf-8"))
+            self.assertEqual(saved["metadata"], {"owner": "Digital Todd"})
+            self.assertIn("evidence", saved["concepts"])
+
+    def test_jsonl_read_errors_are_exposed_without_dropping_valid_records(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            episodes = base / "episodic_memory.jsonl"
+            episodes.write_text(
+                '{"content": "valid episode"}\nnot-json\n',
+                encoding="utf-8"
+            )
+
+            memory = PersistentMemory(str(base))
+            loaded = memory.load_episodes()
+
+            self.assertEqual(len(loaded), 1)
+            self.assertEqual(loaded[0]["content"], "valid episode")
+            self.assertEqual(
+                memory.read_errors[str(episodes)][0]["line"],
+                2
+            )
+            self.assertIn("not-json", episodes.read_text(encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    unittest.main()
