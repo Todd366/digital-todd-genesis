@@ -18,6 +18,7 @@ class IdentityJournalIntegrityTests(unittest.TestCase):
             self.assertTrue(valid, message)
             self.assertEqual(count, 2)
             self.assertEqual(journal.stats()["read_errors"], [])
+            self.assertTrue(journal.stats()["chain_valid"])
 
     def test_malformed_record_blocks_append_and_invalidates_chain(self):
         with tempfile.TemporaryDirectory() as tmp:
