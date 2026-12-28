@@ -4,6 +4,7 @@ import re
 from typing import List, Optional
 
 from core.cognitive_ledger import CognitiveLedger
+from core.cognitive_ledger.entries import CognitiveEntry
 
 from core.cognitive_state import CognitiveStateStore
 
@@ -409,6 +410,55 @@ class ConversationEngine:
                     )
                 )
 
+
+        self.memory_search_errors = []
+        memory = getattr(
+            getattr(self, "orchestrator", None),
+            "memory",
+            None,
+        )
+        if memory is not None and hasattr(memory, "search_episodes"):
+            try:
+                episodes = memory.search_episodes(
+                    " ".join(sorted(words))
+                )
+                for episode in episodes:
+                    subject = str(episode.get("content", "")).strip()
+                    if not subject:
+                        continue
+                    if any(
+                        getattr(existing, "subject", None) == subject
+                        for _, existing in results
+                    ):
+                        continue
+
+                    retrieval_score = float(
+                        episode.get("retrieval_score", 0)
+                    )
+                    results.append((
+                        int(round(retrieval_score * len(words))),
+                        CognitiveEntry(
+                            entry_type="episodic_memory",
+                            subject=subject,
+                            content=str(episode.get("response", "")),
+                            context=str(episode.get("interpretation", "")),
+                            confidence=episode.get("confidence"),
+                            created_at=str(
+                                episode.get("timestamp", "")
+                            ) or CognitiveEntry.__dataclass_fields__["created_at"].default_factory(),
+                            metadata={
+                                "source": "persistent_memory",
+                                "retrieval_score": retrieval_score,
+                            },
+                        ),
+                    ))
+                self.memory_search_errors = [
+                    error
+                    for errors in getattr(memory, "read_errors", {}).values()
+                    for error in errors
+                ]
+            except OSError as exc:
+                self.memory_search_errors.append(str(exc))
 
         results.sort(
             key=lambda x: x[0],
