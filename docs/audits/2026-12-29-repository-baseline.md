@@ -94,3 +94,5 @@ Regression coverage was added for valid trimming, malformed JSON, invalid UTF-8,
 
 **Status:** IMPLEMENTED; test cases added.  
 **Test status:** The CI syntax job passed for the immediately preceding workflow revision (363/363 Python files compiled). The regression job was cancelled by a newer branch update before completion. The latest application-code revision still requires a completed regression run.
+
+The web server also uses a shared `ConversationEngine` behind `ThreadingHTTPServer`. Requests are now serialized around `engine.answer()` so simultaneous requests cannot interleave mutable conversation state. A concurrency regression test was added to assert only one turn enters the shared engine at a time.
