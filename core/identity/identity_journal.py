@@ -72,6 +72,9 @@ class IdentityJournal:
                         entry = json.loads(line)
                         if not isinstance(entry, dict):
                             raise ValueError("record must be a JSON object")
+                        required = {"seq", "ts", "kind", "text", "source", "prev", "hash"}
+                        if not required.issubset(entry):
+                            raise ValueError("record is missing required journal fields")
                         entries.append(entry)
                     except (ValueError, TypeError) as exc:
                         self.read_errors.append({
