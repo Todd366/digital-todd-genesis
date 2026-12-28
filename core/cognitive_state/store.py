@@ -54,6 +54,47 @@ class CognitiveStateStore:
                     data = json.loads(line)
                     if not isinstance(data, dict):
                         raise ValueError("record must be a JSON object")
+
+                    text_fields = (
+                        "state_id", "subject", "current_understanding",
+                        "epistemic_status", "last_updated",
+                    )
+                    for field in text_fields:
+                        if field in data and not isinstance(data[field], str):
+                            raise ValueError(
+                                f"state field '{field}' must be a string"
+                            )
+
+                    for field in (
+                        "evidence_ids", "supporting_claims",
+                        "contradicting_claims", "unresolved_questions",
+                    ):
+                        if field in data and (
+                            not isinstance(data[field], list)
+                            or any(not isinstance(item, str) for item in data[field])
+                        ):
+                            raise ValueError(
+                                f"state field '{field}' must be a string list"
+                            )
+
+                    confidence = data.get("confidence")
+                    if confidence is not None and (
+                        not isinstance(confidence, (int, float))
+                        or isinstance(confidence, bool)
+                    ):
+                        raise ValueError("state confidence must be numeric or null")
+
+                    revision_count = data.get("revision_count", 0)
+                    if (
+                        not isinstance(revision_count, int)
+                        or isinstance(revision_count, bool)
+                    ):
+                        raise ValueError("state revision_count must be an integer")
+
+                    metadata = data.get("metadata", {})
+                    if not isinstance(metadata, dict):
+                        raise ValueError("state metadata must be an object")
+
                     results.append(CognitiveState(**data))
                 except (json.JSONDecodeError, TypeError, ValueError) as exc:
                     self.read_errors.append({
