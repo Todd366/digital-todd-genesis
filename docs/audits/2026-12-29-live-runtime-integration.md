@@ -23,6 +23,7 @@ This document records source-level wiring observed in the repository. It does no
 - The semantic base cycle accepts `persist_trace`; the adaptive cycle defers that write and persists the enriched trace once.
 - The adaptive orchestrator restores the last valid ledger entry ID at startup, preserving parent linkage across restarts.
 - Previously recorded corrections are loaded into the contradiction de-duplication set, preventing the same correction from being re-recorded after every restart.
+- Conversation memory recall searches ledger subjects, contexts and evidence as well as persistent episodic memory, with normalized token matching and surfaced read errors.
 - Storage integrity warnings are included in cycle traces and the adaptive heartbeat.
 - Blocked or unavailable state, self-model, graph, learning, ledger, correction and episodic/trace persistence paths now have guarded degraded-operation handling where the live cycle can safely continue.
 
@@ -35,7 +36,7 @@ This document records source-level wiring observed in the repository. It does no
 - Self-correction history, prediction ledger, identity journal, thread memory, Todd profile and strategy memory: damaged-record diagnostics and valid-record recovery.
 - Prediction and hypothesis engines: atomic history rewrites; updates/merges are blocked when source history contains unreadable records. Legacy hypothesis migration also uses atomic replacement.
 - Entity registry and conversation preferences: invalid JSON/schema blocks persistent updates; normal writes use atomic replacement.
-- Knowledge-library ingestion and index files: unsafe source/index loads block rebuilds and preserve both source and derived indexes.
+- Knowledge-library ingestion and index files: unsafe source/index loads block rebuilds and preserve both source and derived indexes; failed processed-file moves are retried without re-ingesting content.
 - Document ingestion: duplicate files are moved to the processed directory; failed moves are retried on the next duplicate scan without re-ingesting content.
 - Genesis identity and genesis-ID bridge: corrupt existing identity records do not silently generate a new lineage ID; a valid legacy ID can restore a damaged local ID file.
 - Speaker authentication: corrupt credential state fails closed to Guest rather than being treated as an unenrolled account.
