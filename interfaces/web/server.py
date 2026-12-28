@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import json
 import re
+import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -39,6 +40,31 @@ PORT = 8420
 # The model call itself is still fully blocking underneath --
 # see the note on _send_streamed_text below for why.
 STREAM_WORD_DELAY = 0.012
+MAX_REQUEST_BYTES = 64 * 1024
+# The handler shares one mutable conversation engine across request threads.
+# Serialize turns so history, routing state, and persistence stay ordered.
+_ENGINE_LOCK = threading.RLock()
+
+
+def _parse_chat_request(raw: bytes):
+    """Return (status, message) for a bounded JSON chat request."""
+    try:
+        payload = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return 400, ""
+
+    if not isinstance(payload, dict):
+        return 400, ""
+
+    message = payload.get("message")
+    if not isinstance(message, str):
+        return 400, ""
+
+    message = message.strip()
+    if not message:
+        return 400, ""
+
+    return 200, message
 
 
 class DigitalToddHandler(BaseHTTPRequestHandler):
@@ -128,20 +154,28 @@ class DigitalToddHandler(BaseHTTPRequestHandler):
             return
 
         try:
-            length = int(self.headers.get("Content-Length", 0))
-            raw = self.rfile.read(length)
-            data = json.loads(raw.decode("utf-8"))
-            message = str(data.get("message", "")).strip()
-        except (ValueError, json.JSONDecodeError):
-            self._send_json(400, {"error": "Invalid request body."})
+            length_header = self.headers.get("Content-Length")
+            length = int(length_header) if length_header is not None else -1
+        except (TypeError, ValueError):
+            self._send_json(400, {"error": "Invalid Content-Length."})
             return
 
-        if not message:
-            self._send_json(400, {"error": "Empty message."})
+        if length < 0:
+            self._send_json(400, {"error": "Invalid Content-Length."})
+            return
+        if length > MAX_REQUEST_BYTES:
+            self._send_json(413, {"error": "Request body is too large."})
+            return
+
+        raw = self.rfile.read(length)
+        status, message = _parse_chat_request(raw)
+        if status != 200:
+            self._send_json(status, {"error": "Invalid request body or message."})
             return
 
         try:
-            response = self.engine.answer(message)
+            with _ENGINE_LOCK:
+                response = self.engine.answer(message)
         except Exception as e:
             self._send_json(500, {"error": f"Engine error: {e}"})
             return
