@@ -153,11 +153,6 @@ class KnowledgeGraph:
 
     def _save(self):
         self._ensure_writable()
-        if getattr(self, "write_blocked", False):
-            raise RuntimeError(
-                "Knowledge graph writes are blocked because the existing "
-                "graph file could not be loaded safely. Original data was preserved."
-            )
 
         temporary = (
             self.path.with_suffix(
