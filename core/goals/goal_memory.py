@@ -44,61 +44,59 @@ class GoalMemory:
         ).isoformat()
 
     def load(self):
+        self.load_errors = []
+        self.write_blocked = False
 
         if not self.path.exists():
-
             return []
 
         try:
-
-            with self.path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
-
-                data = json.load(
-                    file
-                )
-
-                if isinstance(
-                    data,
-                    list
-                ):
-
-                    return data
-
-                return []
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-
+            with self.path.open("r", encoding="utf-8") as file:
+                data = json.load(file)
+        except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+            self.load_errors.append(str(exc))
+            self.write_blocked = True
             return []
 
-    def save(self):
+        if not isinstance(data, list):
+            self.load_errors.append("Goal store root must be a JSON list")
+            self.write_blocked = True
+            return []
 
-        temporary = (
-            self.path.with_suffix(
-                ".tmp"
+        required = {"id", "description", "status", "source", "confidence",
+                    "observations", "created_at", "last_seen"}
+        for index, goal in enumerate(data):
+            if not isinstance(goal, dict) or not required.issubset(goal):
+                self.load_errors.append(
+                    f"Goal record {index} is missing required fields"
+                )
+                self.write_blocked = True
+
+        if self.write_blocked:
+            return []
+
+        return data
+
+    def _ensure_writable(self):
+        if self.write_blocked:
+            raise RuntimeError(
+                "Goal memory writes are blocked because the existing "
+                "goal file could not be loaded safely. Original data was preserved."
             )
-        )
 
-        with temporary.open(
-            "w",
-            encoding="utf-8"
-        ) as file:
-
+    def save(self):
+        self._ensure_writable()
+        temporary = self.path.with_suffix(self.path.suffix + ".tmp")
+        with temporary.open("w", encoding="utf-8") as file:
             json.dump(
                 self.goals,
                 file,
                 indent=2,
                 ensure_ascii=False
             )
+            file.flush()
+        temporary.replace(self.path)
 
-        temporary.replace(
-            self.path
-        )
 
     def add_goal(
         self,
@@ -106,6 +104,7 @@ class GoalMemory:
         source="user_input",
         confidence=0.8
     ):
+        self._ensure_writable()
 
         normalized = (
             description
@@ -272,6 +271,7 @@ class GoalMemory:
         goal_id,
         status
     ):
+        self._ensure_writable()
 
         valid = {
 
