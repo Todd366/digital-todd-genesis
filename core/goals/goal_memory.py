@@ -354,5 +354,11 @@ class GoalMemory:
                     ]
                     == "ABANDONED"
 
-                ])
+                ]),
+
+            "write_blocked":
+                self.write_blocked,
+
+            "load_errors":
+                list(self.load_errors)
         }
