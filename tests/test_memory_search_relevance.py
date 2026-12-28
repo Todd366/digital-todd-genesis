@@ -26,6 +26,18 @@ class MemorySearchRelevanceTests(unittest.TestCase):
         self.assertEqual(engine.search_memory("pricing strategy"), [relevant])
         self.assertEqual(engine.search_memory("creation intention"), [])
 
+    def test_generic_recall_prompt_does_not_match_common_words(self):
+        entry = SimpleNamespace(
+            subject="What we discussed about BSTM",
+            context="general conversation",
+            evidence=[],
+            content="internal response",
+        )
+        engine = ConversationEngine.__new__(ConversationEngine)
+        engine.ledger = _Ledger([entry])
+
+        self.assertEqual(engine.search_memory("what do you remember"), [])
+
     def test_search_can_match_recorded_context_and_evidence(self):
         entry = SimpleNamespace(
             subject="Digital Mall",
