@@ -411,7 +411,9 @@ class ConversationEngine:
                 )
 
 
-        self.memory_search_errors = []
+        self.memory_search_errors = list(
+            getattr(self.ledger, "read_errors", [])
+        )
         memory = getattr(
             getattr(self, "orchestrator", None),
             "memory",
@@ -449,11 +451,11 @@ class ConversationEngine:
                             },
                         ),
                     ))
-                self.memory_search_errors = [
+                self.memory_search_errors.extend(
                     error
                     for errors in getattr(memory, "read_errors", {}).values()
                     for error in errors
-                ]
+                )
             except OSError as exc:
                 self.memory_search_errors.append(str(exc))
 
