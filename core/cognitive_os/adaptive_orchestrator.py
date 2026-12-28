@@ -556,17 +556,20 @@ class AdaptiveGroundedOrchestrator(
             }
         )
 
-        self.ledger.append(
-            entry
-        )
+        try:
+            self.ledger.append(entry)
+            self.last_entry_id = entry.entry_id
+        except OSError as exc:
+            trace.setdefault("persistence_warnings", {})[
+                "cognitive_ledger"
+            ] = [str(exc)]
 
-        self.last_entry_id = (
-            entry.entry_id
-        )
-
-        self.memory.save_trace(
-            trace
-        )
+        try:
+            self.memory.save_trace(trace)
+        except OSError as exc:
+            trace.setdefault("persistence_warnings", {})[
+                "cognitive_trace"
+            ] = [str(exc)]
 
         return trace
 
