@@ -519,6 +519,14 @@ class ConversationEngine:
         for subject in subjects:
             try:
                 previous = self.states.latest_for(subject)
+                state_read_errors = list(
+                    getattr(self.states, "read_errors", [])
+                )
+                if state_read_errors:
+                    trace.setdefault("persistence_warnings", {})[
+                        "cognitive_state_history_read"
+                    ] = state_read_errors
+
                 state = CognitiveState(
                     subject=subject,
                     current_understanding=str(trace.get("response", "")),
