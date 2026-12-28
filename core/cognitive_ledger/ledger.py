@@ -54,6 +54,31 @@ class CognitiveLedger:
                     data = json.loads(line)
                     if not isinstance(data, dict):
                         raise ValueError("record must be a JSON object")
+
+                    for field in (
+                        "entry_id", "entry_type", "subject", "content",
+                        "created_at",
+                    ):
+                        if field in data and not isinstance(data[field], str):
+                            raise ValueError(
+                                f"ledger field '{field}' must be a string"
+                            )
+
+                    confidence = data.get("confidence")
+                    if confidence is not None and (
+                        not isinstance(confidence, (int, float))
+                        or isinstance(confidence, bool)
+                    ):
+                        raise ValueError("ledger confidence must be numeric or null")
+
+                    evidence = data.get("evidence", [])
+                    if not isinstance(evidence, list):
+                        raise ValueError("ledger evidence must be a list")
+
+                    metadata = data.get("metadata", {})
+                    if not isinstance(metadata, dict):
+                        raise ValueError("ledger metadata must be an object")
+
                     entries.append(CognitiveEntry.from_dict(data))
                 except (json.JSONDecodeError, TypeError, ValueError) as exc:
                     self.read_errors.append({
