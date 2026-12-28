@@ -70,58 +70,67 @@ class AdaptiveLearningEngine:
         }
 
     def _load(self):
+        self.load_errors = []
+        self.write_blocked = False
 
         if not self.path.exists():
-
             return self._default()
 
         try:
-
-            with self.path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
-
+            with self.path.open("r", encoding="utf-8") as file:
                 data = json.load(file)
-
-                default = self._default()
-
-                default.update(
-                    data
-                )
-
-                return default
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-
+        except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+            self.load_errors.append(str(exc))
+            self.write_blocked = True
             return self._default()
 
-    def save(self):
+        if not isinstance(data, dict):
+            self.load_errors.append("Learning state root must be a JSON object")
+            self.write_blocked = True
+            return self._default()
 
-        temporary = (
-            self.path.with_suffix(
-                ".tmp"
+        default = self._default()
+        for key, default_value in default.items():
+            if key not in data:
+                continue
+            value = data[key]
+            if isinstance(default_value, int):
+                valid = isinstance(value, int) and not isinstance(value, bool)
+            else:
+                valid = isinstance(value, type(default_value))
+            if not valid:
+                self.load_errors.append(
+                    f"Learning state field '{key}' has an invalid type"
+                )
+                self.write_blocked = True
+
+        if self.write_blocked:
+            return default
+
+        default.update(data)
+        return default
+
+    def _ensure_writable(self):
+        if self.write_blocked:
+            raise RuntimeError(
+                "Adaptive learning writes are blocked because the existing "
+                "learning state could not be loaded safely. Original data was preserved."
             )
-        )
 
-        with temporary.open(
-            "w",
-            encoding="utf-8"
-        ) as file:
+    def save(self):
+        self._ensure_writable()
 
+        temporary = self.path.with_suffix(self.path.suffix + ".tmp")
+        with temporary.open("w", encoding="utf-8") as file:
             json.dump(
                 self.state,
                 file,
                 indent=2,
                 ensure_ascii=False
             )
+            file.flush()
 
-        temporary.replace(
-            self.path
-        )
+        temporary.replace(self.path)
 
     def record_learning_cycle(
         self,
@@ -130,6 +139,7 @@ class AdaptiveLearningEngine:
         confidence: float,
         uncertainty: float
     ):
+        self._ensure_writable()
 
         self.state[
             "learning_cycles"
@@ -184,6 +194,7 @@ class AdaptiveLearningEngine:
         concept: str,
         confidence: float
     ):
+        self._ensure_writable()
 
         key = (
             concept
@@ -279,6 +290,7 @@ class AdaptiveLearningEngine:
         question: str,
         cycle_id: str
     ):
+        self._ensure_writable()
 
         key = (
             question
@@ -343,6 +355,7 @@ class AdaptiveLearningEngine:
         resolution: str,
         confidence: float
     ):
+        self._ensure_writable()
 
         key = (
             question
@@ -388,6 +401,7 @@ class AdaptiveLearningEngine:
         prediction: str,
         confidence: float
     ):
+        self._ensure_writable()
 
         self.state[
             "prediction_history"
@@ -416,6 +430,7 @@ class AdaptiveLearningEngine:
         correct: bool,
         evidence: str = ""
     ):
+        self._ensure_writable()
 
         prediction = (
             self.state[
