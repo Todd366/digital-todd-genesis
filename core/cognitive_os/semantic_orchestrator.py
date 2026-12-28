@@ -978,13 +978,16 @@ class SemanticCognitiveOrchestrator:
                 getattr(self.graph, "load_errors", [])
             )
 
-        self.memory.save_episode(
-            content=text,
-            interpretation={"intent": intent},
-            response=response,
-            confidence=workspace.confidence,
-            uncertainty=workspace.uncertainty
-        )
+        try:
+            self.memory.save_episode(
+                content=text,
+                interpretation={"intent": intent},
+                response=response,
+                confidence=workspace.confidence,
+                uncertainty=workspace.uncertainty
+            )
+        except OSError as exc:
+            self.persistence_warnings["episodic_memory"] = [str(exc)]
 
     def cycle(
         self,
@@ -1083,9 +1086,13 @@ class SemanticCognitiveOrchestrator:
         }
 
         if persist_trace:
-            self.memory.save_trace(
-                trace
-            )
+            try:
+                self.memory.save_trace(trace)
+            except OSError as exc:
+                self.persistence_warnings["cognitive_trace"] = [str(exc)]
+                trace["persistence_warnings"] = dict(
+                    self.persistence_warnings
+                )
 
         return trace
 
