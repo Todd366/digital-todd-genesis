@@ -448,16 +448,7 @@ class HypothesisEngine:
             return None
 
 
-        self.storage_path.unlink(
-            missing_ok=True
-        )
-
-
-        for hypothesis in hypotheses:
-
-            self._save(
-                hypothesis
-            )
+        self._rewrite_all(hypotheses)
 
 
         return self.get(
@@ -608,16 +599,7 @@ class HypothesisEngine:
             )
 
 
-        self.storage_path.unlink(
-            missing_ok=True
-        )
-
-
-        for hypothesis in merged:
-
-            self._save(
-                hypothesis
-            )
+        self._rewrite_all(merged)
 
 
         return merged
