@@ -25,6 +25,10 @@ class CorrectionHistoryRecoveryTests(unittest.TestCase):
             self.assertEqual(corrections, [first, second])
             self.assertEqual(engine.read_errors[0]["line"], 2)
             self.assertIn("invalid UTF-8", engine.read_errors[0]["error"])
+            self.assertEqual(
+                engine.statistics()["read_errors"][0]["line"],
+                2,
+            )
 
 
 if __name__ == "__main__":
