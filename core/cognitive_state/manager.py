@@ -24,49 +24,35 @@ class CognitiveStateManager:
         self.state = self.load()
 
     def load(self):
+        self.load_errors = []
+        self.write_blocked = False
+
+        default_state = {
+            "state": "idle",
+            "attention": None,
+            "active_goal": None,
+            "working_memory": [],
+            "uncertainties": [],
+            "hypotheses": [],
+        }
 
         if not self.path.exists():
-
-            return {
-
-                "state":
-                    "idle",
-
-                "attention":
-                    None,
-
-                "active_goal":
-                    None,
-
-                "working_memory":
-                    [],
-
-                "uncertainties":
-                    [],
-
-                "hypotheses":
-                    []
-            }
+            return default_state
 
         try:
+            with self.path.open("r", encoding="utf-8") as file:
+                loaded = json.load(file)
+        except (json.JSONDecodeError, OSError) as exc:
+            self.load_errors.append(str(exc))
+            self.write_blocked = True
+            return default_state
 
-            with self.path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
+        if not isinstance(loaded, dict):
+            self.load_errors.append("Cognitive state root must be a JSON object")
+            self.write_blocked = True
+            return default_state
 
-                return json.load(file)
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-
-            return {
-
-                "state":
-                    "idle"
-            }
+        return loaded
 
     def update(
         self,
@@ -80,15 +66,15 @@ class CognitiveStateManager:
         self.save()
 
     def save(self):
-
-        with self.path.open(
-            "w",
-            encoding="utf-8"
-        ) as file:
-
-            json.dump(
-                self.state,
-                file,
-                indent=2,
-                ensure_ascii=False
+        if self.write_blocked:
+            raise RuntimeError(
+                "Cognitive state writes are blocked because the existing "
+                "state file could not be loaded safely. Original data was preserved."
             )
+
+        temporary = self.path.with_suffix(self.path.suffix + ".tmp")
+        with temporary.open("w", encoding="utf-8") as file:
+            json.dump(self.state, file, indent=2, ensure_ascii=False)
+            file.flush()
+
+        temporary.replace(self.path)
