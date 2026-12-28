@@ -58,11 +58,12 @@ class CognitiveStateManager:
         self,
         **changes
     ):
+        # Reject before changing the in-memory snapshot as well as before
+        # touching disk when the source file was not safely recoverable.
+        if self.write_blocked:
+            self.save()
 
-        self.state.update(
-            changes
-        )
-
+        self.state.update(changes)
         self.save()
 
     def save(self):
