@@ -88,37 +88,68 @@ class KnowledgeGraph:
         }
 
     def _load(self):
+        """
+        Load graph data without silently converting damaged files into
+        writable empty graphs. A failed load blocks writes until the
+        underlying file is repaired explicitly by an operator.
+        """
+        self.load_errors = []
+        self.write_blocked = False
 
         if not self.path.exists():
-
             return self._default()
 
         try:
-
-            with self.path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
-
+            with self.path.open("r", encoding="utf-8") as file:
                 data = json.load(file)
-
-            if not isinstance(
-                data,
-                dict
-            ):
-
-                return self._default()
-
-            return data
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-
+        except (json.JSONDecodeError, OSError) as exc:
+            self.load_errors.append(str(exc))
+            self.write_blocked = True
             return self._default()
 
+        if not isinstance(data, dict):
+            self.load_errors.append("Graph root must be a JSON object")
+            self.write_blocked = True
+            return self._default()
+
+        required = {
+            "relationships": {"subject", "relation", "object"},
+            "facts": {"subject", "predicate", "value"},
+        }
+        for key, fields in required.items():
+            records = data.get(key, [])
+            if not isinstance(records, list):
+                self.load_errors.append(f"'{key}' must be a list")
+                self.write_blocked = True
+                continue
+            for index, record in enumerate(records):
+                if not isinstance(record, dict) or not fields.issubset(record):
+                    self.load_errors.append(
+                        f"'{key}' record {index} is missing required fields"
+                    )
+                    self.write_blocked = True
+
+        contradictions = data.get("contradictions", [])
+        if not isinstance(contradictions, list):
+            self.load_errors.append("'contradictions' must be a list")
+            self.write_blocked = True
+
+        if self.write_blocked:
+            return self._default()
+
+        # Preserve additional top-level fields for forward compatibility.
+        normalized = dict(data)
+        normalized.setdefault("relationships", [])
+        normalized.setdefault("facts", [])
+        normalized.setdefault("contradictions", [])
+        return normalized
+
     def _save(self):
+        if getattr(self, "write_blocked", False):
+            raise RuntimeError(
+                "Knowledge graph writes are blocked because the existing "
+                "graph file could not be loaded safely. Original data was preserved."
+            )
 
         temporary = (
             self.path.with_suffix(
