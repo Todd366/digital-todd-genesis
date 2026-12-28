@@ -75,6 +75,13 @@ class IdentityJournal:
                         required = {"seq", "ts", "kind", "text", "source", "prev", "hash"}
                         if not required.issubset(entry):
                             raise ValueError("record is missing required journal fields")
+                        if not isinstance(entry["seq"], int) or isinstance(entry["seq"], bool):
+                            raise ValueError("journal sequence must be an integer")
+                        if any(
+                            not isinstance(entry[field], str)
+                            for field in ("ts", "kind", "text", "source", "prev", "hash")
+                        ):
+                            raise ValueError("journal text fields must be strings")
                         entries.append(entry)
                     except (ValueError, TypeError) as exc:
                         self.read_errors.append({
