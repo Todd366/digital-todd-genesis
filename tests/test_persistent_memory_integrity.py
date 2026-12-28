@@ -55,6 +55,29 @@ class PersistentMemoryIntegrityTests(unittest.TestCase):
             self.assertEqual(saved["metadata"], {"owner": "Digital Todd"})
             self.assertIn("evidence", saved["concepts"])
 
+    def test_jsonl_recovers_valid_records_around_invalid_utf8(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            episodes = base / "episodic_memory.jsonl"
+            episodes.write_bytes(
+                b'{"content": "first"}\\n'
+                + b"\\xff\\n"
+                + b'{"content": "second"}\\n'
+            )
+
+            memory = PersistentMemory(str(base))
+            loaded = memory.load_episodes()
+
+            self.assertEqual(
+                [item["content"] for item in loaded],
+                ["first", "second"],
+            )
+            self.assertEqual(memory.read_errors[str(episodes)][0]["line"], 2)
+            self.assertIn(
+                "invalid UTF-8",
+                memory.read_errors[str(episodes)][0]["error"],
+            )
+
     def test_jsonl_read_errors_are_exposed_without_dropping_valid_records(self):
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)
