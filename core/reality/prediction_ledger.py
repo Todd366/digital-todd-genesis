@@ -41,6 +41,7 @@ class PredictionLedger:
             parents=True,
             exist_ok=True
         )
+        self.read_errors = []
 
 
     # ========================================================
@@ -370,42 +371,38 @@ class PredictionLedger:
     def all(
         self
     ):
+        self.read_errors = []
 
         if not self.storage_path.exists():
-
             return []
 
-
         results = []
-
-
-        with self.storage_path.open(
-            "r",
-            encoding="utf-8"
-        ) as f:
-
-            for line in f:
-
-                if not line.strip():
-
+        with self.storage_path.open("rb") as file:
+            for line_number, raw_line in enumerate(file, start=1):
+                try:
+                    line = raw_line.decode("utf-8").strip()
+                except UnicodeDecodeError as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": f"invalid UTF-8: {exc}",
+                    })
                     continue
 
+                if not line:
+                    continue
 
                 try:
-
-                    results.append(
-                        json.loads(
-                            line
-                        )
-                    )
-
-                except json.JSONDecodeError:
-
-                    continue
-
+                    record = json.loads(line)
+                    if not isinstance(record, dict):
+                        raise ValueError("record must be a JSON object")
+                    results.append(record)
+                except (json.JSONDecodeError, ValueError) as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": str(exc),
+                    })
 
         return results
-
 
     # ========================================================
     # ACCURACY
