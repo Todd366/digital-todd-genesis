@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import os
+import tempfile
 from pathlib import Path
 from datetime import datetime, timezone
 from uuid import uuid4
@@ -46,6 +48,8 @@ class HypothesisEngine:
             parents=True,
             exist_ok=True
         )
+        self.read_errors = []
+        self.write_blocked = False
 
 
     # ========================================================
@@ -388,6 +392,11 @@ class HypothesisEngine:
     ):
 
         hypotheses = self.all()
+        if self.write_blocked:
+            raise RuntimeError(
+                "Hypothesis updates are blocked because existing records "
+                "could not be read safely. Original data was preserved."
+            )
 
         updated = False
 
@@ -476,6 +485,11 @@ class HypothesisEngine:
         """
 
         hypotheses = self.all()
+        if self.write_blocked:
+            raise RuntimeError(
+                "Hypothesis merging is blocked because existing records "
+                "could not be read safely. Original data was preserved."
+            )
 
         groups = {}
 
@@ -614,109 +628,110 @@ class HypothesisEngine:
     # ========================================================
 
     def all(self):
+        self.read_errors = []
+        self.write_blocked = False
 
         if not self.storage_path.exists():
-
             return []
 
-
         results = []
-
         needs_migration = False
 
-
-        with self.storage_path.open(
-            "r",
-            encoding="utf-8"
-        ) as f:
-
-            for line in f:
-
-                line = line.strip()
-
+        with self.storage_path.open("rb") as file:
+            for line_number, raw_line in enumerate(file, start=1):
+                try:
+                    line = raw_line.decode("utf-8").strip()
+                except UnicodeDecodeError as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": f"invalid UTF-8: {exc}",
+                    })
+                    continue
 
                 if not line:
-
                     continue
-
 
                 try:
-
-                    raw = json.loads(
-                        line
-                    )
-
-                except json.JSONDecodeError:
-
-                    # Ignore malformed historical
-                    # lines rather than crashing the
-                    # entire cognitive runtime.
-
+                    raw = json.loads(line)
+                except json.JSONDecodeError as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": str(exc),
+                    })
                     continue
 
+                if not isinstance(raw, dict):
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": "record must be a JSON object",
+                    })
+                    continue
 
-                normalized = self._normalize(
-                    raw
-                )
-
-
+                normalized = self._normalize(raw)
                 if normalized is None:
-
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": "record could not be normalized",
+                    })
                     continue
-
 
                 if (
-                    "id"
-                    not in raw
-                    or "revision"
-                    not in raw
-                    or "status"
-                    not in raw
-                    or "evidence_ids"
-                    not in raw
+                    "id" not in raw
+                    or "revision" not in raw
+                    or "status" not in raw
+                    or "evidence_ids" not in raw
                 ):
-
                     needs_migration = True
 
+                results.append(normalized)
 
-                results.append(
-                    normalized
-                )
-
-
-        # ----------------------------------------------------
-        # SELF-HEAL LEGACY STORAGE
-        # ----------------------------------------------------
-
-        if needs_migration:
-
-            self._rewrite_all(
-                results
-            )
-
+        if self.read_errors:
+            self.write_blocked = True
+        elif needs_migration:
+            self._rewrite_all(results)
 
         return results
 
-
-    # ========================================================
-    # REWRITE STORAGE
-    # ========================================================
 
     def _rewrite_all(
         self,
         hypotheses
     ):
-
-        self.storage_path.unlink(
-            missing_ok=True
-        )
-
-
-        for hypothesis in hypotheses:
-
-            self._save(
-                hypothesis
+        if self.write_blocked:
+            raise RuntimeError(
+                "Hypothesis rewrites are blocked because existing records "
+                "could not be read safely. Original data was preserved."
             )
+
+        self.storage_path.parent.mkdir(parents=True, exist_ok=True)
+        temporary_path = None
+        try:
+            with tempfile.NamedTemporaryFile(
+                mode="w",
+                encoding="utf-8",
+                dir=str(self.storage_path.parent),
+                prefix=f".{self.storage_path.name}.",
+                suffix=".tmp",
+                delete=False,
+            ) as file:
+                temporary_path = Path(file.name)
+                for hypothesis in hypotheses:
+                    normalized = self._normalize(hypothesis)
+                    if normalized is not None:
+                        file.write(
+                            json.dumps(normalized, ensure_ascii=False) + "\n"
+                        )
+                file.flush()
+                os.fsync(file.fileno())
+
+            temporary_path.replace(self.storage_path)
+            temporary_path = None
+        finally:
+            if temporary_path is not None:
+                try:
+                    temporary_path.unlink()
+                except FileNotFoundError:
+                    pass
 
 
     # ========================================================
