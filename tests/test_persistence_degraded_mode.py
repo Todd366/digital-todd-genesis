@@ -80,6 +80,45 @@ class PersistenceDegradedModeTests(unittest.TestCase):
             },
         )
 
+    def test_entity_extraction_uses_ephemeral_entities_when_registry_is_blocked(self):
+        class _BlockedEntities:
+            write_blocked = True
+            load_errors = ["damaged entity registry"]
+
+            def all(self):
+                return []
+
+            def create_or_update(self, *args, **kwargs):
+                raise RuntimeError("writes are blocked")
+
+            def normalize(self, name):
+                return name.lower().strip()
+
+        orchestrator = SemanticCognitiveOrchestrator.__new__(
+            SemanticCognitiveOrchestrator
+        )
+        orchestrator.entities = _BlockedEntities()
+        orchestrator.persistence_warnings = {}
+
+        entities = orchestrator.identify_entities(
+            "Todd is building Digital Todd Genesis for Digital Todd",
+            [],
+        )
+        relationships = orchestrator.infer_relationships(
+            "Todd is building Digital Todd Genesis for Digital Todd",
+            entities,
+        )
+
+        self.assertEqual(
+            {entity["name"] for entity in entities},
+            {"Digital Todd", "Digital Todd Genesis"},
+        )
+        self.assertTrue(relationships)
+        self.assertEqual(
+            orchestrator.persistence_warnings["entity_registry"],
+            ["damaged entity registry"],
+        )
+
     def test_semantic_learning_skips_blocked_graph_but_keeps_episode(self):
         class _Graph:
             write_blocked = True
