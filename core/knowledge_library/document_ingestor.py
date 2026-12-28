@@ -83,6 +83,8 @@ class DocumentIngestor:
             exist_ok=True
         )
 
+        self.load_errors = []
+        self.write_blocked = False
         self.index = self._load_index()
 
     def _timestamp(self):
@@ -107,62 +109,79 @@ class DocumentIngestor:
         }
 
     def _load_index(self):
+        self.load_errors = []
+        self.write_blocked = False
 
         if not self.index_path.exists():
-
             return self._default_index()
 
         try:
-
-            with self.index_path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
-
-                data = json.load(
-                    file
-                )
-
-                default = (
-                    self._default_index()
-                )
-
-                default.update(
-                    data
-                )
-
-                return default
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-
+            with self.index_path.open("r", encoding="utf-8") as file:
+                data = json.load(file)
+        except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+            self.load_errors.append(str(exc))
+            self.write_blocked = True
             return self._default_index()
 
-    def _save_index(self):
+        if not isinstance(data, dict):
+            self.load_errors.append("Library index root must be a JSON object")
+            self.write_blocked = True
+            return self._default_index()
 
-        temporary = (
-            self.index_path.with_suffix(
-                ".tmp"
+        documents = data.get("documents", {})
+        if not isinstance(documents, dict):
+            self.load_errors.append("'documents' must be a JSON object")
+            self.write_blocked = True
+        for key, document in (
+            documents.items() if isinstance(documents, dict) else []
+        ):
+            if not isinstance(document, dict):
+                self.load_errors.append(
+                    f"Library document '{key}' must be a JSON object"
+                )
+                self.write_blocked = True
+
+        for field in (
+            "total_ingested", "total_duplicates", "total_failed"
+        ):
+            if field in data and (
+                not isinstance(data[field], int)
+                or isinstance(data[field], bool)
+            ):
+                self.load_errors.append(
+                    f"Library index field '{field}' must be an integer"
+                )
+                self.write_blocked = True
+
+        if self.write_blocked:
+            return self._default_index()
+
+        default = self._default_index()
+        default.update(data)
+        return default
+
+    def _ensure_writable(self):
+        if self.write_blocked:
+            raise RuntimeError(
+                "Document ingestion is blocked because the existing library "
+                "index could not be loaded safely. Original data was preserved."
             )
+
+    def _save_index(self):
+        self._ensure_writable()
+        temporary = self.index_path.with_suffix(
+            self.index_path.suffix + ".tmp"
         )
-
-        with temporary.open(
-            "w",
-            encoding="utf-8"
-        ) as file:
-
+        with temporary.open("w", encoding="utf-8") as file:
             json.dump(
                 self.index,
                 file,
                 indent=2,
                 ensure_ascii=False
             )
+            file.flush()
+        temporary.replace(self.index_path)
 
-        temporary.replace(
-            self.index_path
-        )
 
     def _hash_content(
         self,
@@ -237,6 +256,7 @@ class DocumentIngestor:
         }
 
     def scan(self):
+        self._ensure_writable()
 
         self.index[
             "last_scan"
@@ -271,6 +291,7 @@ class DocumentIngestor:
         self,
         path: Path
     ):
+        self._ensure_writable()
 
         try:
 
@@ -460,5 +481,11 @@ class DocumentIngestor:
             "last_scan":
                 self.index[
                     "last_scan"
-                ]
+                ],
+
+            "write_blocked":
+                self.write_blocked,
+
+            "load_errors":
+                list(self.load_errors)
         }
