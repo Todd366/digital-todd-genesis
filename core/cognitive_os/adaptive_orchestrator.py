@@ -615,4 +615,18 @@ class AdaptiveGroundedOrchestrator(
             .statistics()
         )
 
+        heartbeat["knowledge_graph_integrity"] = {
+            "write_blocked": bool(
+                getattr(self.graph, "write_blocked", False)
+            ),
+            "load_errors": list(
+                getattr(self.graph, "load_errors", [])
+            ),
+        }
+
+        heartbeat["ledger_integrity"] = {
+            "read_errors": list(self.ledger_read_errors),
+            "last_entry_id": self.last_entry_id,
+        }
+
         return heartbeat
