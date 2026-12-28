@@ -594,6 +594,10 @@ class AdaptiveGroundedOrchestrator(
             self.metacognition.statistics()
         )
 
+        heartbeat["persistence_warnings"] = dict(
+            getattr(self, "persistence_warnings", {})
+        )
+
         heartbeat[
             "knowledge_library"
         ] = (
