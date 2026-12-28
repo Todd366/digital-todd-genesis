@@ -535,10 +535,7 @@ class SemanticCognitiveOrchestrator:
             self.persistence_warnings["episodic_memory_read"] = [str(exc)]
 
         try:
-            graph_results = self.graph.find_about(
-                text,
-                limit=10
-            )
+            graph_results = self.graph.find_about(text)
         except OSError as exc:
             graph_results = []
             self.persistence_warnings["knowledge_graph_read"] = [str(exc)]
