@@ -626,5 +626,11 @@ class AdaptiveLearningEngine:
                     self.state[
                         "concept_learning"
                     ]
-                )
+                ),
+
+            "write_blocked":
+                self.write_blocked,
+
+            "load_errors":
+                list(self.load_errors)
         }
