@@ -37,6 +37,15 @@ class IdentityJournalIntegrityTests(unittest.TestCase):
             self.assertIn("invalid journal records", message)
             self.assertEqual(path.read_bytes(), original)
 
+    def test_unreadable_only_journal_still_surfaces_warning(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "journal.jsonl"
+            path.write_bytes(b"\\xff\\n")
+
+            journal = IdentityJournal(str(path))
+
+            self.assertIn("INTEGRITY WARNING", journal.prompt_line())
+
     def test_hash_chain_tampering_blocks_future_append(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "journal.jsonl"
