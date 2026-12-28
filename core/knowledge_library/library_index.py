@@ -125,6 +125,13 @@ class KnowledgeLibraryIndex:
                     f"Knowledge index field '{field}' must be an object"
                 )
                 self.write_blocked = True
+            elif isinstance(data.get(field), dict):
+                for record_id, record in data[field].items():
+                    if not isinstance(record, dict):
+                        self.load_errors.append(
+                            f"Knowledge index {field} record '{record_id}' must be an object"
+                        )
+                        self.write_blocked = True
 
         for field in ("total_chunks", "total_concepts"):
             if field in data and (
