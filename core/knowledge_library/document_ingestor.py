@@ -20,6 +20,7 @@ autonomous evolution system.
 import hashlib
 import json
 import shutil
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -85,6 +86,7 @@ class DocumentIngestor:
 
         self.load_errors = []
         self.write_blocked = False
+        self.move_errors = []
         self.index = self._load_index()
 
     def _timestamp(self):
@@ -182,6 +184,24 @@ class DocumentIngestor:
             file.flush()
         temporary.replace(self.index_path)
 
+
+    def _move_to_processed(self, path: Path, content_hash: str):
+        if not path.exists():
+            return None
+
+        destination = self.processed_path / path.name
+        if destination.exists():
+            destination = self.processed_path / (
+                f"{content_hash[:8]}_{uuid.uuid4().hex[:8]}_{path.name}"
+            )
+
+        try:
+            shutil.move(str(path), str(destination))
+            return None
+        except OSError as exc:
+            error = {"filename": path.name, "error": str(exc)}
+            self.move_errors.append(error)
+            return error
 
     def _hash_content(
         self,
@@ -306,28 +326,20 @@ class DocumentIngestor:
             )
 
             if content_hash in (
-                self.index[
-                    "documents"
-                ]
+                self.index["documents"]
             ):
-
-                self.index[
-                    "total_duplicates"
-                ] += 1
-
+                self.index["total_duplicates"] += 1
                 self._save_index()
+                move_error = self._move_to_processed(path, content_hash)
 
-                return {
-
-                    "status":
-                        "duplicate",
-
-                    "document_id":
-                        content_hash,
-
-                    "filename":
-                        path.name
+                result = {
+                    "status": "duplicate",
+                    "document_id": content_hash,
+                    "filename": path.name,
                 }
+                if move_error:
+                    result["move_error"] = move_error["error"]
+                return result
 
             record = (
                 self._build_document_record(
@@ -353,45 +365,17 @@ class DocumentIngestor:
 
             self._save_index()
 
-            # This was the missing piece: processed_path was
-            # created as a directory in __init__ but nothing
-            # ever moved a file into it, so incoming/ grew
-            # forever and every scan re-discovered the same
-            # already-ingested files. Move it now that it's
-            # safely recorded in the index -- content-hash
-            # dedup above means even a partial/duplicate move
-            # can't cause double-ingestion.
-            try:
+            # Commit the index before moving the source. If the move fails,
+            # the next scan recognizes a duplicate and retries the move.
+            move_error = self._move_to_processed(path, content_hash)
 
-                destination = (
-                    self.processed_path / path.name
-                )
-
-                if destination.exists():
-
-                    destination = (
-                        self.processed_path
-                        / f"{content_hash[:8]}_{path.name}"
-                    )
-
-                shutil.move(str(path), str(destination))
-
-            except Exception:
-                # Moving the file is a bonus, not a
-                # requirement -- the document is already
-                # safely indexed above even if this fails
-                # (e.g. permissions), so don't let a move
-                # failure look like an ingestion failure.
-                pass
-
-            return {
-
-                "status":
-                    "ingested",
-
-                "document":
-                    record
+            result = {
+                "status": "ingested",
+                "document": record,
             }
+            if move_error:
+                result["move_error"] = move_error["error"]
+            return result
 
         except Exception as error:
 
@@ -487,5 +471,8 @@ class DocumentIngestor:
                 self.write_blocked,
 
             "load_errors":
-                list(self.load_errors)
+                list(self.load_errors),
+
+            "move_errors":
+                list(self.move_errors)
         }
