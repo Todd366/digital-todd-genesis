@@ -417,6 +417,19 @@ class ConversationEngine:
 
 
     def _seed_knowledge_graph(self):
+        # A damaged graph is kept read-only. Do not let startup seeding
+        # turn a recoverable storage warning into an application failure.
+        if getattr(self.knowledge_graph, "write_blocked", False):
+            self._knowledge_graph_seed_status = {
+                "status": "blocked",
+                "errors": list(
+                    getattr(self.knowledge_graph, "load_errors", [])
+                ),
+            }
+            return
+
+        self._knowledge_graph_seed_status = {"status": "ready"}
+
         # Idempotent: add_fact() itself de-dupes identical
         # (subject, predicate, value) triples, so calling this
         # every startup is safe and just confirms the facts
@@ -545,10 +558,12 @@ class ConversationEngine:
             if lines:
                 graph_text = "\n".join(lines)
 
-        contradictions = [
-            c for c in self.knowledge_graph.detect_contradictions()
-            if c["first"]["subject"].lower() == "todd"
-        ]
+        contradictions = []
+        if not getattr(self.knowledge_graph, "write_blocked", False):
+            contradictions = [
+                c for c in self.knowledge_graph.detect_contradictions()
+                if c["first"]["subject"].lower() == "todd"
+            ]
 
         semantic_contradictions = []
         try:
