@@ -176,7 +176,7 @@ class PersistentMemory:
             "this", "have", "been", "from", "can",
         }
         query_tokens = set(
-            re.findall(r"\\b[a-zA-Z0-9]+\\b", query.lower())
+            re.findall(r"\b[a-zA-Z0-9]+\b", query.lower())
         ) - stop_words
         if not query_tokens:
             return []
@@ -191,7 +191,7 @@ class PersistentMemory:
             ]
             searchable_text = " ".join(searchable_parts).lower()
             content_tokens = set(
-                re.findall(r"\\b[a-zA-Z0-9]+\\b", searchable_text)
+                re.findall(r"\b[a-zA-Z0-9]+\b", searchable_text)
             )
             overlap = query_tokens & content_tokens
             if overlap:
