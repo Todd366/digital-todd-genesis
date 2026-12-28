@@ -152,11 +152,24 @@ class AdaptiveGroundedOrchestrator(
     def synchronize_knowledge_library(
         self
     ):
-
-        return (
-            self.knowledge_library
-            .synchronize()
-        )
+        self.knowledge_library_warnings = {}
+        try:
+            return self.knowledge_library.synchronize()
+        except (RuntimeError, OSError) as exc:
+            self.knowledge_library_warnings = {
+                "status": "degraded",
+                "error": str(exc),
+                "ingestor_errors": list(
+                    getattr(self.knowledge_library.ingestor, "load_errors", [])
+                ),
+                "index_errors": list(
+                    getattr(self.knowledge_library.index, "load_errors", [])
+                ),
+                "library_errors": list(
+                    getattr(self.knowledge_library.index, "library_load_errors", [])
+                ),
+            }
+            return dict(self.knowledge_library_warnings)
 
     def retrieve_library_knowledge(
         self,
@@ -468,6 +481,10 @@ class AdaptiveGroundedOrchestrator(
             "knowledge_library_sync"
         ] = library_sync
 
+        trace["knowledge_library_warnings"] = dict(
+            getattr(self, "knowledge_library_warnings", {})
+        )
+
 
         learning_record = (
             self.learn_adaptively(
@@ -615,6 +632,10 @@ class AdaptiveGroundedOrchestrator(
 
         heartbeat["persistence_warnings"] = dict(
             getattr(self, "persistence_warnings", {})
+        )
+
+        heartbeat["knowledge_library_warnings"] = dict(
+            getattr(self, "knowledge_library_warnings", {})
         )
 
         heartbeat[
