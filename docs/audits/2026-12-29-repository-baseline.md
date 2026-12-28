@@ -82,3 +82,15 @@ Use four separate statuses:
 | OUTSTANDING | Evidence or implementation is still missing. |
 
 No deployment is part of this work. No historical status should be upgraded without new evidence.
+
+
+## Additive web request hardening
+
+**Files changed:** `interfaces/web/server.py`, `tests/test_web_server_validation.py`
+
+The existing `POST /api/chat` route now rejects missing, malformed, or negative Content-Length values; rejects request bodies above 64 KiB before reading them; and accepts only a JSON object containing a non-empty string `message`. The route and conversation-engine integration remain in place.
+
+Regression coverage was added for valid trimming, malformed JSON, invalid UTF-8, non-object JSON, non-string/blank messages, negative lengths, and oversized bodies.
+
+**Status:** IMPLEMENTED; test cases added.  
+**Test status:** The CI syntax job passed for the immediately preceding workflow revision (363/363 Python files compiled). The regression job was cancelled by a newer branch update before completion. The latest application-code revision still requires a completed regression run.
