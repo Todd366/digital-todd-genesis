@@ -28,6 +28,38 @@ class _BlockedLearning:
 
 
 class PersistenceDegradedModeTests(unittest.TestCase):
+    def test_knowledge_library_failure_is_reported_without_raising(self):
+        class _FailingLibrary:
+            class _Ingestor:
+                load_errors = ["damaged source index"]
+
+            class _Index:
+                load_errors = ["damaged knowledge index"]
+                library_load_errors = ["source library unreadable"]
+
+            ingestor = _Ingestor()
+            index = _Index()
+
+            def synchronize(self):
+                raise RuntimeError("library writes are blocked")
+
+        orchestrator = AdaptiveGroundedOrchestrator.__new__(
+            AdaptiveGroundedOrchestrator
+        )
+        orchestrator.knowledge_library = _FailingLibrary()
+
+        result = orchestrator.synchronize_knowledge_library()
+
+        self.assertEqual(result["status"], "degraded")
+        self.assertEqual(
+            result["ingestor_errors"],
+            ["damaged source index"],
+        )
+        self.assertEqual(
+            result["index_errors"],
+            ["damaged knowledge index"],
+        )
+
     def test_semantic_cycle_helpers_record_blocked_state_stores(self):
         orchestrator = SemanticCognitiveOrchestrator.__new__(
             SemanticCognitiveOrchestrator
