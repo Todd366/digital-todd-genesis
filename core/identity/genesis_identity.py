@@ -32,13 +32,30 @@ class GenesisIdentity:
     def _load_or_create(self):
 
         if self.storage_path.exists():
+            try:
+                with self.storage_path.open(
+                    "r",
+                    encoding="utf-8"
+                ) as file:
+                    identity = json.load(file)
+            except (OSError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+                raise RuntimeError(
+                    "Existing genesis identity could not be read safely. "
+                    "A replacement identity was not generated."
+                ) from exc
 
-            with self.storage_path.open(
-                "r",
-                encoding="utf-8"
-            ) as f:
+            required = {
+                "system_name", "genesis_id", "instance_id",
+                "genesis_timestamp", "origin_repository",
+                "canonical_identity",
+            }
+            if not isinstance(identity, dict) or not required.issubset(identity):
+                raise RuntimeError(
+                    "Existing genesis identity has an invalid structure. "
+                    "A replacement identity was not generated."
+                )
 
-                return json.load(f)
+            return identity
 
 
         identity = {
@@ -89,17 +106,19 @@ class GenesisIdentity:
 
     def _save(self, identity):
 
-        with self.storage_path.open(
-            "w",
-            encoding="utf-8"
-        ) as f:
-
+        temporary = self.storage_path.with_suffix(
+            self.storage_path.suffix + ".tmp"
+        )
+        with temporary.open("w", encoding="utf-8") as file:
             json.dump(
                 identity,
-                f,
+                file,
                 indent=2,
                 ensure_ascii=False
             )
+            file.flush()
+
+        temporary.replace(self.storage_path)
 
 
     def get(self, key):
