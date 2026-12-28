@@ -80,6 +80,35 @@ class PersistenceDegradedModeTests(unittest.TestCase):
             },
         )
 
+    def test_memory_read_failure_does_not_abort_workspace_retrieval(self):
+        class _Memory:
+            def search_episodes(self, text):
+                raise OSError("episodic store unavailable")
+
+        class _Graph:
+            def find_about(self, text, limit=10):
+                return [{"content": "graph evidence"}]
+
+        orchestrator = SemanticCognitiveOrchestrator.__new__(
+            SemanticCognitiveOrchestrator
+        )
+        orchestrator.memory = _Memory()
+        orchestrator.graph = _Graph()
+        orchestrator.persistence_warnings = {}
+
+        memories, graph_results = orchestrator.retrieve_relevant_knowledge(
+            "Digital Todd",
+            [],
+            [],
+        )
+
+        self.assertEqual(memories, [])
+        self.assertEqual(graph_results, [{"content": "graph evidence"}])
+        self.assertEqual(
+            orchestrator.persistence_warnings["episodic_memory_read"],
+            ["episodic store unavailable"],
+        )
+
     def test_entity_extraction_uses_ephemeral_entities_when_registry_is_blocked(self):
         class _BlockedEntities:
             write_blocked = True
