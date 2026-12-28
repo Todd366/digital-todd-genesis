@@ -23,7 +23,11 @@ class AppendOnlyStoreRecoveryTests(unittest.TestCase):
             ledger = CognitiveLedger(str(path))
             entries = ledger.all_entries()
 
-            self.assertEqual([item.content for item in entries], ["first", "second"])
+            self.assertEqual(
+                [item.content for item in entries],
+                ["first", "second"],
+                ledger.read_errors,
+            )
             self.assertEqual(ledger.read_errors[0]["line"], 2)
             self.assertEqual(path.read_text(encoding="utf-8"), original)
 
