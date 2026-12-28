@@ -471,6 +471,14 @@ class ConversationEngine:
 
     def _persist_cognitive_states(self, message, trace):
         """Persist the orchestrator's provisional understanding per subject."""
+        state_store = getattr(self, "states", None)
+        if (
+            state_store is None
+            or not hasattr(state_store, "latest_for")
+            or not hasattr(state_store, "save")
+        ):
+            return
+
         workspace = trace.get("workspace", {})
         entities = workspace.get("entities", []) or []
         subjects = []
@@ -514,9 +522,9 @@ class ConversationEngine:
 
         for subject in subjects:
             try:
-                previous = self.states.latest_for(subject)
+                previous = state_store.latest_for(subject)
                 state_read_errors = list(
-                    getattr(self.states, "read_errors", [])
+                    getattr(state_store, "read_errors", [])
                 )
                 if state_read_errors:
                     trace.setdefault("persistence_warnings", {})[
@@ -547,7 +555,7 @@ class ConversationEngine:
                         "uncertainty": workspace.get("uncertainty"),
                     },
                 )
-                self.states.save(state)
+                state_store.save(state)
             except (OSError, RuntimeError) as exc:
                 warnings = trace.setdefault("persistence_warnings", {})
                 warnings.setdefault("cognitive_state_history", []).append(
