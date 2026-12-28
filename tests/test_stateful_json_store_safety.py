@@ -21,6 +21,18 @@ class StatefulJsonStoreSafetyTests(unittest.TestCase):
                 manager.update(state="active")
             self.assertEqual(path.read_bytes(), original)
 
+    def test_invalid_utf8_cognitive_state_blocks_update(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "state.json"
+            original = b'{"state": "\xff"}'
+            path.write_bytes(original)
+
+            manager = CognitiveStateManager(str(path))
+            self.assertTrue(manager.write_blocked)
+            with self.assertRaises(RuntimeError):
+                manager.update(state="active")
+            self.assertEqual(path.read_bytes(), original)
+
     def test_non_object_cognitive_state_blocks_update(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "state.json"
