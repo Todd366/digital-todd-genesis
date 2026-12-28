@@ -302,10 +302,18 @@ class AdaptiveGroundedOrchestrator(
     def populate_contradictions(self, trace):
         try:
             found = self.graph.detect_contradictions()
-        except RuntimeError:
-            if not getattr(self.graph, "write_blocked", False):
+        except (RuntimeError, OSError) as exc:
+            if (
+                isinstance(exc, RuntimeError)
+                and not getattr(self.graph, "write_blocked", False)
+            ):
                 raise
             found = []
+            trace.setdefault("persistence_warnings", {})[
+                "knowledge_graph"
+            ] = (
+                list(getattr(self.graph, "load_errors", [])) or [str(exc)]
+            )
 
         trace["knowledge_graph_integrity"] = {
             "write_blocked": bool(
