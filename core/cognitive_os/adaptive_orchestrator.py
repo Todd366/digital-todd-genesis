@@ -463,11 +463,13 @@ class AdaptiveGroundedOrchestrator(
 
         trace = self.populate_contradictions(trace)
 
-        corrections = (
-            self.detect_self_correction(
-                trace
-            )
-        )
+        try:
+            corrections = self.detect_self_correction(trace)
+        except OSError as exc:
+            corrections = []
+            trace.setdefault("persistence_warnings", {})[
+                "self_correction"
+            ] = [str(exc)]
 
         monitoring = (
             self.metacognition.evaluate(
