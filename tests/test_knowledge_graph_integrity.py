@@ -60,4 +60,5 @@ class KnowledgeGraphIntegrityTests(unittest.TestCase):
             self.assertFalse(graph.write_blocked)
 
 
-if __(!)
+if __name__ == "__main__":
+    unittest.main()
