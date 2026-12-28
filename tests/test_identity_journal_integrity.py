@@ -24,7 +24,7 @@ class IdentityJournalIntegrityTests(unittest.TestCase):
             path = Path(tmp) / "journal.jsonl"
             journal = IdentityJournal(str(path))
             journal.record("fact", "kept")
-            original = path.read_bytes() + b"{malformed}\\n"
+            original = path.read_bytes() + b"{malformed}\n"
             path.write_bytes(original)
 
             with self.assertRaisesRegex(RuntimeError, "writes are blocked"):
