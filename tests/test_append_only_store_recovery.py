@@ -65,7 +65,7 @@ class AppendOnlyStoreRecoveryTests(unittest.TestCase):
             second = CognitiveEntry(entry_type="observation", content="second")
             path.write_bytes(
                 json.dumps(first.to_dict()).encode("utf-8")
-                + b"\\n\\xff\\n"
+                + b"\n\xff\n"
                 + json.dumps(second.to_dict()).encode("utf-8")
                 + b"\\n"
             )
@@ -84,7 +84,7 @@ class AppendOnlyStoreRecoveryTests(unittest.TestCase):
             second = CognitiveState(subject="BSTM", current_understanding="second")
             path.write_bytes(
                 json.dumps(first.to_dict()).encode("utf-8")
-                + b"\\n\\xff\\n"
+                + b"\n\xff\n"
                 + json.dumps(second.to_dict()).encode("utf-8")
                 + b"\\n"
             )
