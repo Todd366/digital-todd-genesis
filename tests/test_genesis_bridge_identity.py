@@ -49,6 +49,31 @@ class GenesisBridgeIdentityTests(unittest.TestCase):
                 "canonical-genesis-id",
             )
 
+    def test_corrupt_local_genesis_id_recovers_from_valid_legacy(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            legacy = root / "legacy.json"
+            genesis_id = root / "genesis_id.txt"
+            legacy.write_text(
+                json.dumps({"genesis_id": "canonical-genesis-id"}),
+                encoding="utf-8",
+            )
+            genesis_id.write_bytes(b"\\xff")
+
+            with (
+                patch.object(bridge, "_LEGACY_IDENTITY_PATH", legacy),
+                patch.object(bridge, "_GENESIS_ID_PATH", genesis_id),
+            ):
+                self.assertEqual(
+                    bridge.get_genesis_id(),
+                    "canonical-genesis-id",
+                )
+
+            self.assertEqual(
+                genesis_id.read_text(encoding="utf-8"),
+                "canonical-genesis-id",
+            )
+
     def test_empty_existing_genesis_id_is_not_replaced_without_legacy(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
