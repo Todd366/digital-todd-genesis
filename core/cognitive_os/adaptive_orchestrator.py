@@ -263,49 +263,35 @@ class AdaptiveGroundedOrchestrator(
         self,
         trace
     ):
+        workspace = trace["workspace"]
 
-        workspace = (
-            trace[
-                "workspace"
-            ]
-        )
-
-        learning_record = (
-            self.learning
-            .record_learning_cycle(
-
-                cycle_id=trace[
-                    "cycle_id"
-                ],
-
-                concepts=workspace[
-                    "concepts"
-                ],
-
-                confidence=workspace[
-                    "confidence"
-                ],
-
-                uncertainty=workspace[
-                    "uncertainty"
-                ]
-            )
-        )
-
-        for question in workspace[
-            "internal_questions"
-        ]:
-
-            self.learning.add_unresolved_question(
-
-                question,
-
-                trace[
-                    "cycle_id"
-                ]
+        try:
+            learning_record = self.learning.record_learning_cycle(
+                cycle_id=trace["cycle_id"],
+                concepts=workspace["concepts"],
+                confidence=workspace["confidence"],
+                uncertainty=workspace["uncertainty"],
             )
 
-        return learning_record
+            for question in workspace["internal_questions"]:
+                self.learning.add_unresolved_question(
+                    question,
+                    trace["cycle_id"],
+                )
+
+            return learning_record
+        except RuntimeError:
+            if not getattr(self.learning, "write_blocked", False):
+                raise
+            return {
+                "write_blocked": True,
+                "load_errors": list(
+                    getattr(self.learning, "load_errors", [])
+                ),
+                "learning_cycles": self.learning.state.get(
+                    "learning_cycles", 0
+                ),
+            }
 
     def populate_contradictions(self, trace):
         try:
