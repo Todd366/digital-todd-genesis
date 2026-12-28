@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import os
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from uuid import uuid4
@@ -56,6 +58,7 @@ class PredictionEngine:
             parents=True,
             exist_ok=True
         )
+        self.read_errors = []
 
 
     # ========================================================
@@ -145,6 +148,11 @@ class PredictionEngine:
     ):
 
         predictions = self.all()
+        if self.read_errors:
+            raise RuntimeError(
+                "Prediction updates are blocked because existing records "
+                "could not be read safely. Original data was preserved."
+            )
 
         updated_prediction = None
 
@@ -366,84 +374,41 @@ class PredictionEngine:
     def all(
         self
     ):
+        self.read_errors = []
 
         if not self.storage_path.exists():
-
             return []
 
-
         results = []
-
-
-        with self.storage_path.open(
-
-            "r",
-
-            encoding="utf-8"
-
-        ) as f:
-
-            for line in f:
-
-                if not line.strip():
-
+        with self.storage_path.open("rb") as file:
+            for line_number, raw_line in enumerate(file, start=1):
+                try:
+                    line = raw_line.decode("utf-8").strip()
+                except UnicodeDecodeError as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": f"invalid UTF-8: {exc}",
+                    })
                     continue
 
+                if not line:
+                    continue
 
                 try:
-
-                    results.append(
-
-                        json.loads(
-                            line
-                        )
-
-                    )
-
-                except json.JSONDecodeError:
-
-                    # Ignore malformed historical
-                    # prediction records.
-
-                    continue
-
+                    record = json.loads(line)
+                    if not isinstance(record, dict):
+                        raise ValueError("record must be a JSON object")
+                    results.append(record)
+                except (json.JSONDecodeError, ValueError) as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": str(exc),
+                    })
 
         return results
 
 
     # ========================================================
-    # INTERNAL APPEND
-    # ========================================================
-
-    def _append(
-        self,
-        record
-    ):
-
-        with self.storage_path.open(
-
-            "a",
-
-            encoding="utf-8"
-
-        ) as f:
-
-            f.write(
-
-                json.dumps(
-
-                    record,
-
-                    ensure_ascii=False
-
-                )
-
-                + "\n"
-
-            )
-
-
-    # ========================================================
     # INTERNAL REWRITE
     # ========================================================
 
@@ -451,57 +416,36 @@ class PredictionEngine:
         self,
         predictions
     ):
-
-        self.storage_path.unlink(
-            missing_ok=True
-        )
-
-
-        for prediction in predictions:
-
-            self._append(
-                prediction
+        if self.read_errors:
+            raise RuntimeError(
+                "Prediction rewrites are blocked because existing records "
+                "could not be read safely. Original data was preserved."
             )
 
+        self.storage_path.parent.mkdir(parents=True, exist_ok=True)
+        temporary_path = None
+        try:
+            with tempfile.NamedTemporaryFile(
+                mode="w",
+                encoding="utf-8",
+                dir=str(self.storage_path.parent),
+                prefix=f".{self.storage_path.name}.",
+                suffix=".tmp",
+                delete=False,
+            ) as file:
+                temporary_path = Path(file.name)
+                for prediction in predictions:
+                    file.write(
+                        json.dumps(prediction, ensure_ascii=False) + "\n"
+                    )
+                file.flush()
+                os.fsync(file.fileno())
 
-    # ========================================================
-    # INTERNAL REWRITE
-    # ========================================================
-
-    def _rewrite(
-        self,
-        predictions
-    ):
-
-        self.storage_path.unlink(
-            missing_ok=True
-        )
-
-        for prediction in predictions:
-
-            self._append(
-                prediction
-            )
-
-
-    # ========================================================
-    # INTERNAL APPEND
-    # ========================================================
-
-    def _append(
-        self,
-        record
-    ):
-
-        with self.storage_path.open(
-            "a",
-            encoding="utf-8"
-        ) as f:
-
-            f.write(
-                json.dumps(
-                    record,
-                    ensure_ascii=False
-                )
-                + "\n"
-            )
+            temporary_path.replace(self.storage_path)
+            temporary_path = None
+        finally:
+            if temporary_path is not None:
+                try:
+                    temporary_path.unlink()
+                except FileNotFoundError:
+                    pass
