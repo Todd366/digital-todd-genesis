@@ -47,50 +47,75 @@ class EntityRegistry:
         ).isoformat()
 
     def _load(self):
+        self.load_errors = []
+        self.write_blocked = False
 
         if not self.path.exists():
-
             return {}
 
         try:
-
-            with self.path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
-
-                return json.load(file)
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-
+            with self.path.open("r", encoding="utf-8") as file:
+                data = json.load(file)
+        except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+            self.load_errors.append(str(exc))
+            self.write_blocked = True
             return {}
 
-    def _save(self):
+        if not isinstance(data, dict):
+            self.load_errors.append("Entity registry root must be a JSON object")
+            self.write_blocked = True
+            return {}
 
-        temporary = (
-            self.path.with_suffix(
-                ".tmp"
+        required = {
+            "id", "name", "normalized_name", "type", "confidence",
+            "source", "observations", "first_seen", "last_seen",
+        }
+        for key, entity in data.items():
+            if not isinstance(entity, dict) or not required.issubset(entity):
+                self.load_errors.append(
+                    f"Entity record '{key}' is missing required fields"
+                )
+                self.write_blocked = True
+                continue
+            if (
+                not isinstance(entity["name"], str)
+                or not isinstance(entity["normalized_name"], str)
+                or not isinstance(entity["type"], str)
+                or not isinstance(entity["confidence"], (int, float))
+                or isinstance(entity["confidence"], bool)
+                or not isinstance(entity["observations"], int)
+                or isinstance(entity["observations"], bool)
+            ):
+                self.load_errors.append(
+                    f"Entity record '{key}' contains invalid field types"
+                )
+                self.write_blocked = True
+
+        if self.write_blocked:
+            return {}
+
+        return data
+
+    def _ensure_writable(self):
+        if self.write_blocked:
+            raise RuntimeError(
+                "Entity registry writes are blocked because the existing "
+                "file could not be loaded safely. Original data was preserved."
             )
-        )
 
-        with temporary.open(
-            "w",
-            encoding="utf-8"
-        ) as file:
-
+    def _save(self):
+        self._ensure_writable()
+        temporary = self.path.with_suffix(self.path.suffix + ".tmp")
+        with temporary.open("w", encoding="utf-8") as file:
             json.dump(
                 self.entities,
                 file,
                 indent=2,
                 ensure_ascii=False
             )
+            file.flush()
+        temporary.replace(self.path)
 
-        temporary.replace(
-            self.path
-        )
 
     def normalize(
         self,
@@ -111,6 +136,8 @@ class EntityRegistry:
         confidence=0.5,
         source="internal"
     ):
+
+        self._ensure_writable()
 
         key = self.normalize(
             name
@@ -296,5 +323,11 @@ class EntityRegistry:
                 ),
 
             "types":
-                types
+                types,
+
+            "write_blocked":
+                self.write_blocked,
+
+            "load_errors":
+                list(self.load_errors)
         }
