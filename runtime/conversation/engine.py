@@ -377,7 +377,7 @@ class ConversationEngine:
 
             content_words = set(
                 re.findall(
-                    r"\\b[a-zA-Z0-9]+\\b",
+                    r"\b[a-zA-Z0-9]+\b",
                     searchable_text
                 )
             )
