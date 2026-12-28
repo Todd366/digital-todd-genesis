@@ -493,9 +493,7 @@ class ConversationEngine:
                     break
 
         if not subjects:
-            fallback = str(message).strip()[:120]
-            if fallback:
-                subjects.append(fallback)
+            return
 
         evidence = workspace.get("evidence", []) or []
         supporting_claims = [
