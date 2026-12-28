@@ -980,11 +980,14 @@ class SemanticCognitiveOrchestrator:
                     source="user_goal"
                 )
 
-        except RuntimeError:
-            if not getattr(self.graph, "write_blocked", False):
+        except (RuntimeError, OSError) as exc:
+            if (
+                isinstance(exc, RuntimeError)
+                and not getattr(self.graph, "write_blocked", False)
+            ):
                 raise
-            self.persistence_warnings["knowledge_graph"] = list(
-                getattr(self.graph, "load_errors", [])
+            self.persistence_warnings["knowledge_graph"] = (
+                list(getattr(self.graph, "load_errors", [])) or [str(exc)]
             )
 
         try:
