@@ -977,7 +977,8 @@ class SemanticCognitiveOrchestrator:
 
     def cycle(
         self,
-        text
+        text,
+        persist_trace=True
     ):
 
         intent = (
@@ -1080,9 +1081,10 @@ class SemanticCognitiveOrchestrator:
                 response
         }
 
-        self.memory.save_trace(
-            trace
-        )
+        if persist_trace:
+            self.memory.save_trace(
+                trace
+            )
 
         return trace
 
