@@ -164,6 +164,11 @@ class IdentityJournal:
     def prompt_line(self, n: int = 2, max_chars: int = 260) -> str:
         entries = self._read()
         if not entries:
+            if self.read_errors:
+                return (
+                    "IDENTITY JOURNAL INTEGRITY WARNING: "
+                    "records could not be read safely; writes are blocked."
+                )[:max_chars]
             return ""
         s = self.stats()
         notable = [e for e in entries if e.get("kind") != "session"][-n:]
