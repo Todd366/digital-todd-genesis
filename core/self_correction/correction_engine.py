@@ -32,6 +32,7 @@ class SelfCorrectionEngine:
             parents=True,
             exist_ok=True
         )
+        self.read_errors = []
 
     def _timestamp(self):
 
@@ -93,37 +94,36 @@ class SelfCorrectionEngine:
         return correction
 
     def load_corrections(self):
+        self.read_errors = []
 
         if not self.path.exists():
-
             return []
 
         corrections = []
-
-        with self.path.open(
-            "r",
-            encoding="utf-8"
-        ) as file:
-
-            for line in file:
-
-                line = line.strip()
+        with self.path.open("rb") as file:
+            for line_number, raw_line in enumerate(file, start=1):
+                try:
+                    line = raw_line.decode("utf-8").strip()
+                except UnicodeDecodeError as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": f"invalid UTF-8: {exc}",
+                    })
+                    continue
 
                 if not line:
-
                     continue
 
                 try:
-
-                    corrections.append(
-                        json.loads(
-                            line
-                        )
-                    )
-
-                except json.JSONDecodeError:
-
-                    continue
+                    record = json.loads(line)
+                    if not isinstance(record, dict):
+                        raise ValueError("record must be a JSON object")
+                    corrections.append(record)
+                except (json.JSONDecodeError, ValueError) as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": str(exc),
+                    })
 
         return corrections
 
