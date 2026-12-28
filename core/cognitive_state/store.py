@@ -1,9 +1,7 @@
 from __future__ import annotations
 
 import json
-
 from pathlib import Path
-
 from typing import List, Optional
 
 from .state import CognitiveState
@@ -11,94 +9,54 @@ from core.paths import dt_path
 
 
 class CognitiveStateStore:
+    """
+    Append-only cognitive state history.
 
+    Invalid JSONL records are skipped during reads and exposed through
+    read_errors. The original history file is never rewritten automatically.
+    """
 
     def __init__(
         self,
-        storage_path: str =
-        dt_path("data/cognitive_state/states.jsonl")
+        storage_path: str = dt_path("data/cognitive_state/states.jsonl")
     ):
+        self.storage_path = Path(storage_path)
+        self.storage_path.parent.mkdir(parents=True, exist_ok=True)
+        self.read_errors = []
 
-        self.storage_path = Path(
-            storage_path
-        )
-
-        self.storage_path.parent.mkdir(
-            parents=True,
-            exist_ok=True
-        )
-
-
-    def save(
-        self,
-        state: CognitiveState
-    ):
-
-        with self.storage_path.open(
-            "a",
-            encoding="utf-8"
-        ) as f:
-
-            f.write(
-                json.dumps(
-                    state.to_dict(),
-                    ensure_ascii=False
-                )
-                + "\n"
-            )
-
+    def save(self, state: CognitiveState):
+        with self.storage_path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(state.to_dict(), ensure_ascii=False) + "\n")
         return state
 
-
-    def all_states(
-        self
-    ) -> List[CognitiveState]:
-
+    def all_states(self) -> List[CognitiveState]:
+        self.read_errors = []
         if not self.storage_path.exists():
-
             return []
 
         results = []
-
-        with self.storage_path.open(
-            "r",
-            encoding="utf-8"
-        ) as f:
-
-            for line in f:
-
+        with self.storage_path.open("r", encoding="utf-8") as f:
+            for line_number, line in enumerate(f, start=1):
                 line = line.strip()
-
                 if not line:
-
                     continue
-
-                data = json.loads(
-                    line
-                )
-
-                results.append(
-                    CognitiveState(
-                        **data
-                    )
-                )
+                try:
+                    data = json.loads(line)
+                    if not isinstance(data, dict):
+                        raise ValueError("record must be a JSON object")
+                    results.append(CognitiveState(**data))
+                except (json.JSONDecodeError, TypeError, ValueError) as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": str(exc),
+                    })
 
         return results
 
-
-    def latest_for(
-        self,
-        subject: str
-    ) -> Optional[CognitiveState]:
-
+    def latest_for(self, subject: str) -> Optional[CognitiveState]:
         states = [
-            s
-            for s in self.all_states()
-            if s.subject == subject
+            state
+            for state in self.all_states()
+            if state.subject == subject
         ]
-
-        if not states:
-
-            return None
-
-        return states[-1]
+        return states[-1] if states else None
