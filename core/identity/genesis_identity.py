@@ -47,7 +47,8 @@ class GenesisIdentity:
             required = {
                 "system_name", "genesis_id", "instance_id",
                 "genesis_timestamp", "origin_repository",
-                "canonical_identity",
+                "canonical_identity", "current_host", "lineage_depth",
+                "status",
             }
             if not isinstance(identity, dict) or not required.issubset(identity):
                 raise RuntimeError(
