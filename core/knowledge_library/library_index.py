@@ -70,6 +70,10 @@ class KnowledgeLibraryIndex:
             exist_ok=True
         )
 
+        self.load_errors = []
+        self.write_blocked = False
+        self.library_load_errors = []
+        self.library_read_blocked = False
         self.index = self._load_index()
 
     def _timestamp(self):
@@ -96,92 +100,116 @@ class KnowledgeLibraryIndex:
         }
 
     def _load_index(self):
+        self.load_errors = []
+        self.write_blocked = False
 
         if not self.knowledge_index_path.exists():
-
             return self._default_index()
 
         try:
-
-            with self.knowledge_index_path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
-
-                data = json.load(
-                    file
-                )
-
-                default = (
-                    self._default_index()
-                )
-
-                default.update(
-                    data
-                )
-
-                return default
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-
+            with self.knowledge_index_path.open("r", encoding="utf-8") as file:
+                data = json.load(file)
+        except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+            self.load_errors.append(str(exc))
+            self.write_blocked = True
             return self._default_index()
 
-    def _save_index(self):
+        if not isinstance(data, dict):
+            self.load_errors.append("Knowledge index root must be a JSON object")
+            self.write_blocked = True
+            return self._default_index()
 
-        temporary = (
-            self.knowledge_index_path.with_suffix(
-                ".tmp"
+        for field in ("documents", "chunks", "concepts"):
+            if field in data and not isinstance(data[field], dict):
+                self.load_errors.append(
+                    f"Knowledge index field '{field}' must be an object"
+                )
+                self.write_blocked = True
+
+        for field in ("total_chunks", "total_concepts"):
+            if field in data and (
+                not isinstance(data[field], int)
+                or isinstance(data[field], bool)
+            ):
+                self.load_errors.append(
+                    f"Knowledge index field '{field}' must be an integer"
+                )
+                self.write_blocked = True
+
+        if self.write_blocked:
+            return self._default_index()
+
+        default = self._default_index()
+        default.update(data)
+        return default
+
+    def _ensure_writable(self):
+        if self.write_blocked:
+            raise RuntimeError(
+                "Knowledge index writes are blocked because the existing "
+                "index could not be loaded safely. Original data was preserved."
             )
+
+    def _save_index(self):
+        self._ensure_writable()
+        temporary = self.knowledge_index_path.with_suffix(
+            self.knowledge_index_path.suffix + ".tmp"
         )
-
-        with temporary.open(
-            "w",
-            encoding="utf-8"
-        ) as file:
-
+        with temporary.open("w", encoding="utf-8") as file:
             json.dump(
                 self.index,
                 file,
                 indent=2,
                 ensure_ascii=False
             )
-
-        temporary.replace(
-            self.knowledge_index_path
-        )
+            file.flush()
+        temporary.replace(self.knowledge_index_path)
 
     def _load_library(self):
+        self.library_load_errors = []
+        self.library_read_blocked = False
 
         if not self.library_index_path.exists():
-
-            return {
-
-                "documents": {}
-            }
+            return {"documents": {}}
 
         try:
+            with self.library_index_path.open("r", encoding="utf-8") as file:
+                data = json.load(file)
+        except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+            self.library_load_errors.append(str(exc))
+            self.library_read_blocked = True
+            return {"documents": {}}
 
-            with self.library_index_path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
+        if not isinstance(data, dict):
+            self.library_load_errors.append(
+                "Source library index root must be a JSON object"
+            )
+            self.library_read_blocked = True
+            return {"documents": {}}
 
-                return json.load(
-                    file
+        documents = data.get("documents")
+        if not isinstance(documents, dict):
+            self.library_load_errors.append(
+                "Source library index 'documents' must be an object"
+            )
+            self.library_read_blocked = True
+            return {"documents": {}}
+
+        for document_id, document in documents.items():
+            if (
+                not isinstance(document, dict)
+                or not isinstance(document.get("content"), str)
+            ):
+                self.library_load_errors.append(
+                    f"Source document '{document_id}' is invalid"
                 )
+                self.library_read_blocked = True
 
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
+        if self.library_read_blocked:
+            return {"documents": {}}
 
-            return {
+        return data
 
-                "documents": {}
-            }
 
     def _tokenize(
         self,
@@ -347,10 +375,14 @@ class KnowledgeLibraryIndex:
         )
 
     def rebuild(self):
+        self._ensure_writable()
 
-        library = (
-            self._load_library()
-        )
+        library = self._load_library()
+        if self.library_read_blocked:
+            raise RuntimeError(
+                "Knowledge rebuild is blocked because the source library "
+                "index could not be loaded safely. Existing indexes were preserved."
+            )
 
         new_documents = {}
 
@@ -722,5 +754,17 @@ class KnowledgeLibraryIndex:
             "last_rebuild":
                 self.index[
                     "last_rebuild"
-                ]
+                ],
+
+            "write_blocked":
+                self.write_blocked,
+
+            "load_errors":
+                list(self.load_errors),
+
+            "library_read_blocked":
+                self.library_read_blocked,
+
+            "library_load_errors":
+                list(self.library_load_errors)
         }
