@@ -72,59 +72,77 @@ class PersistentSelfModel:
         }
 
     def _load(self):
+        self.load_errors = []
+        self.write_blocked = False
 
         if not self.path.exists():
-
             return self._default()
 
         try:
-
-            with self.path.open(
-                "r",
-                encoding="utf-8"
-            ) as file:
-
-                return json.load(file)
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-
+            with self.path.open("r", encoding="utf-8") as file:
+                data = json.load(file)
+        except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+            self.load_errors.append(str(exc))
+            self.write_blocked = True
             return self._default()
 
-    def save(self):
+        if not isinstance(data, dict):
+            self.load_errors.append("Self-model root must be a JSON object")
+            self.write_blocked = True
+            return self._default()
 
-        self.state[
-            "last_updated"
-        ] = datetime.now(
+        default = self._default()
+        expected_types = {
+            "identity": str,
+            "version": str,
+            "state": str,
+            "confidence": (int, float),
+            "uncertainty": (int, float),
+            "total_cycles": int,
+            "capabilities": list,
+            "known_limitations": list,
+        }
+        for key, expected in expected_types.items():
+            if key in data and (
+                not isinstance(data[key], expected)
+                or (key == "total_cycles" and isinstance(data[key], bool))
+            ):
+                self.load_errors.append(
+                    f"Self-model field '{key}' has an invalid type"
+                )
+                self.write_blocked = True
+
+        if self.write_blocked:
+            return default
+
+        default.update(data)
+        return default
+
+    def _ensure_writable(self):
+        if self.write_blocked:
+            raise RuntimeError(
+                "Self-model writes are blocked because the existing "
+                "state file could not be loaded safely. Original data was preserved."
+            )
+
+    def save(self):
+        self._ensure_writable()
+        self.state["last_updated"] = datetime.now(
             timezone.utc
         ).isoformat()
 
-        temporary = (
-            self.path.with_suffix(
-                ".tmp"
-            )
-        )
-
-        with temporary.open(
-            "w",
-            encoding="utf-8"
-        ) as file:
-
+        temporary = self.path.with_suffix(self.path.suffix + ".tmp")
+        with temporary.open("w", encoding="utf-8") as file:
             json.dump(
                 self.state,
                 file,
                 indent=2,
                 ensure_ascii=False
             )
+            file.flush()
 
-        temporary.replace(
-            self.path
-        )
-
+        temporary.replace(self.path)
         self._sync_to_neon()
-
         self._sync_genesis_state()
 
     def _sync_genesis_state(self):
@@ -200,17 +218,11 @@ class PersistentSelfModel:
         self,
         **changes
     ):
-
-        self.state.update(
-            changes
-        )
-
+        self._ensure_writable()
+        self.state.update(changes)
         self.save()
 
     def increment_cycles(self):
-
-        self.state[
-            "total_cycles"
-        ] += 1
-
+        self._ensure_writable()
+        self.state["total_cycles"] += 1
         self.save()
