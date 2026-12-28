@@ -71,6 +71,28 @@ class GoalMemory:
                     f"Goal record {index} is missing required fields"
                 )
                 self.write_blocked = True
+                continue
+
+            text_fields = (
+                "id", "description", "status", "source",
+                "created_at", "last_seen",
+            )
+            if any(not isinstance(goal[field], str) for field in text_fields):
+                self.load_errors.append(
+                    f"Goal record {index} contains invalid text fields"
+                )
+                self.write_blocked = True
+
+            if (
+                not isinstance(goal["observations"], int)
+                or isinstance(goal["observations"], bool)
+                or not isinstance(goal["confidence"], (int, float))
+                or isinstance(goal["confidence"], bool)
+            ):
+                self.load_errors.append(
+                    f"Goal record {index} contains invalid numeric fields"
+                )
+                self.write_blocked = True
 
         if self.write_blocked:
             return []
