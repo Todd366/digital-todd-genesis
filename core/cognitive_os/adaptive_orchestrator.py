@@ -284,7 +284,21 @@ class AdaptiveGroundedOrchestrator(
         return learning_record
 
     def populate_contradictions(self, trace):
-        found = self.graph.detect_contradictions()
+        try:
+            found = self.graph.detect_contradictions()
+        except RuntimeError:
+            if not getattr(self.graph, "write_blocked", False):
+                raise
+            found = []
+
+        trace["knowledge_graph_integrity"] = {
+            "write_blocked": bool(
+                getattr(self.graph, "write_blocked", False)
+            ),
+            "load_errors": list(
+                getattr(self.graph, "load_errors", [])
+            ),
+        }
 
         bridged = []
         for item in found:
