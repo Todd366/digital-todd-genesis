@@ -35,9 +35,19 @@ class CognitiveLedger:
             return []
 
         entries = []
-        with self.storage_path.open("r", encoding="utf-8") as f:
-            for line_number, line in enumerate(f, start=1):
-                line = line.strip()
+        # Decode each JSONL record independently so one invalid UTF-8
+        # sequence cannot hide later valid records in the append-only file.
+        with self.storage_path.open("rb") as f:
+            for line_number, raw_line in enumerate(f, start=1):
+                try:
+                    line = raw_line.decode("utf-8").strip()
+                except UnicodeDecodeError as exc:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": f"invalid UTF-8: {exc}",
+                    })
+                    continue
+
                 if not line:
                     continue
                 try:
