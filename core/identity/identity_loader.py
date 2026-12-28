@@ -44,9 +44,11 @@ _FALLBACK_IDENTITY = {
 def _safe_load_json(path: str) -> Dict[str, Any]:
     try:
         with open(path, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except (OSError, json.JSONDecodeError):
+            data = json.load(f)
+    except (OSError, json.JSONDecodeError, UnicodeDecodeError):
         return {}
+
+    return data if isinstance(data, dict) else {}
 
 
 def load_identity_snapshot() -> Dict[str, Any]:
