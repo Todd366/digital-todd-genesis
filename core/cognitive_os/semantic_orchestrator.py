@@ -917,19 +917,13 @@ class SemanticCognitiveOrchestrator:
         workspace,
         response
     ):
-
         try:
-            relationships = (
-                self.infer_relationships(
-                    text,
-                    workspace.entities
-                )
+            relationships = self.infer_relationships(
+                text,
+                workspace.entities
             )
-    
-            for subject, relation, object_ in (
-                relationships
-            ):
-    
+
+            for subject, relation, object_ in relationships:
                 self.graph.add_relationship(
                     subject,
                     relation,
@@ -937,15 +931,8 @@ class SemanticCognitiveOrchestrator:
                     confidence=0.85,
                     source="user_input"
                 )
-    
-            # Add a high-confidence fact
-            # for explicit identity.
-    
-            if (
-                "my name is todd"
-                in text.lower()
-            ):
-    
+
+            if "my name is todd" in text.lower():
                 self.graph.add_fact(
                     "Todd",
                     "is",
@@ -953,14 +940,8 @@ class SemanticCognitiveOrchestrator:
                     confidence=0.95,
                     source="explicit_user_statement"
                 )
-    
-            # Project relationship.
-    
-            if (
-                "building digital todd genesis"
-                in text.lower()
-            ):
-    
+
+            if "building digital todd genesis" in text.lower():
                 self.graph.add_relationship(
                     "Todd",
                     "building",
@@ -968,16 +949,11 @@ class SemanticCognitiveOrchestrator:
                     confidence=0.95,
                     source="explicit_user_statement"
                 )
-    
-            # System relationship.
-    
+
             if (
-                "digital todd"
-                in text.lower()
-                and "cognitive system"
-                in text.lower()
+                "digital todd" in text.lower()
+                and "cognitive system" in text.lower()
             ):
-    
                 self.graph.add_relationship(
                     "Digital Todd",
                     "intended_to_be",
@@ -985,16 +961,8 @@ class SemanticCognitiveOrchestrator:
                     confidence=0.9,
                     source="user_goal"
                 )
-    
-            # Learning goal.
-    
-            if (
-                "can learn"
-                in text.lower()
-                or "to learn"
-                in text.lower()
-            ):
-    
+
+            if "can learn" in text.lower() or "to learn" in text.lower():
                 self.graph.add_relationship(
                     "Digital Todd",
                     "goal",
@@ -1002,8 +970,8 @@ class SemanticCognitiveOrchestrator:
                     confidence=0.9,
                     source="user_goal"
                 )
-    
-            except RuntimeError:
+
+        except RuntimeError:
             if not getattr(self.graph, "write_blocked", False):
                 raise
             self.persistence_warnings["knowledge_graph"] = list(
@@ -1012,10 +980,7 @@ class SemanticCognitiveOrchestrator:
 
         self.memory.save_episode(
             content=text,
-            interpretation={
-                "intent":
-                    intent
-            },
+            interpretation={"intent": intent},
             response=response,
             confidence=workspace.confidence,
             uncertainty=workspace.uncertainty
