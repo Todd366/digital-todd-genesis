@@ -170,18 +170,29 @@ class PersistentMemory:
         return self._read_jsonl(self.episodic_file)
 
     def search_episodes(self, query: str):
-        query_tokens = {
-            token.lower()
-            for token in query.split()
-            if len(token) > 3
+        stop_words = {
+            "what", "do", "you", "remember", "know", "about",
+            "tell", "me", "the", "and", "for", "with", "that",
+            "this", "have", "been", "from", "can",
         }
+        query_tokens = set(
+            re.findall(r"\\b[a-zA-Z0-9]+\\b", query.lower())
+        ) - stop_words
         if not query_tokens:
             return []
 
         results = []
         for episode in self.load_episodes():
-            content = str(episode.get("content", "")).lower()
-            content_tokens = set(content.split())
+            searchable_parts = [
+                str(episode.get("content", "")),
+                str(episode.get("response", "")),
+                str(episode.get("interpretation", "")),
+                str(episode.get("context", "")),
+            ]
+            searchable_text = " ".join(searchable_parts).lower()
+            content_tokens = set(
+                re.findall(r"\\b[a-zA-Z0-9]+\\b", searchable_text)
+            )
             overlap = query_tokens & content_tokens
             if overlap:
                 result = dict(episode)
