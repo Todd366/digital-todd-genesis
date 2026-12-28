@@ -67,7 +67,7 @@ class AppendOnlyStoreRecoveryTests(unittest.TestCase):
                 json.dumps(first.to_dict()).encode("utf-8")
                 + b"\n\xff\n"
                 + json.dumps(second.to_dict()).encode("utf-8")
-                + b"\\n"
+                + b"\n"
             )
 
             ledger = CognitiveLedger(str(path))
@@ -86,7 +86,7 @@ class AppendOnlyStoreRecoveryTests(unittest.TestCase):
                 json.dumps(first.to_dict()).encode("utf-8")
                 + b"\n\xff\n"
                 + json.dumps(second.to_dict()).encode("utf-8")
-                + b"\\n"
+                + b"\n"
             )
 
             store = CognitiveStateStore(str(path))
