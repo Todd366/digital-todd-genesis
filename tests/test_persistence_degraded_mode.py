@@ -101,11 +101,11 @@ class PersistenceDegradedModeTests(unittest.TestCase):
         orchestrator.persistence_warnings = {}
 
         entities = orchestrator.identify_entities(
-            "Todd is building Digital Todd Genesis for Digital Todd",
+            "Digital Todd Genesis describes Digital Todd as a cognitive system with learning",
             [],
         )
         relationships = orchestrator.infer_relationships(
-            "Todd is building Digital Todd Genesis for Digital Todd",
+            "Digital Todd Genesis describes Digital Todd as a cognitive system with learning",
             entities,
         )
 
