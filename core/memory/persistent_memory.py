@@ -49,9 +49,19 @@ class PersistentMemory:
             return []
 
         records = []
-        with path.open("r", encoding="utf-8") as file:
-            for line_number, line in enumerate(file, start=1):
-                line = line.strip()
+        # Decode each JSONL record independently. A damaged byte sequence
+        # should be reported without hiding valid records after it.
+        with path.open("rb") as file:
+            for line_number, raw_line in enumerate(file, start=1):
+                try:
+                    line = raw_line.decode("utf-8").strip()
+                except UnicodeDecodeError as exc:
+                    self.read_errors[key].append({
+                        "line": line_number,
+                        "error": f"invalid UTF-8: {exc}",
+                    })
+                    continue
+
                 if not line:
                     continue
                 try:
