@@ -141,5 +141,8 @@ class SelfCorrectionEngine:
             "latest_correction":
                 corrections[-1]
                 if corrections
-                else None
+                else None,
+
+            "read_errors":
+                list(self.read_errors)
         }
