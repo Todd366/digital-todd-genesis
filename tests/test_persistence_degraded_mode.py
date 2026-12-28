@@ -48,6 +48,53 @@ class PersistenceDegradedModeTests(unittest.TestCase):
             },
         )
 
+    def test_semantic_learning_skips_blocked_graph_but_keeps_episode(self):
+        class _Graph:
+            write_blocked = True
+            load_errors = ["damaged graph"]
+
+            def add_relationship(self, *args, **kwargs):
+                raise RuntimeError("writes are blocked")
+
+        class _Memory:
+            def __init__(self):
+                self.episodes = []
+
+            def save_episode(self, **kwargs):
+                self.episodes.append(kwargs)
+
+        orchestrator = SemanticCognitiveOrchestrator.__new__(
+            SemanticCognitiveOrchestrator
+        )
+        orchestrator.graph = _Graph()
+        orchestrator.memory = _Memory()
+        orchestrator.persistence_warnings = {}
+        orchestrator.infer_relationships = lambda text, entities: [
+            ("Todd", "building", "Digital Todd")
+        ]
+        workspace = type(
+            "Workspace",
+            (),
+            {
+                "entities": [],
+                "confidence": 0.7,
+                "uncertainty": 0.3,
+            },
+        )()
+
+        orchestrator.learn(
+            "Todd is building Digital Todd",
+            "creation",
+            workspace,
+            "internal response",
+        )
+
+        self.assertEqual(len(orchestrator.memory.episodes), 1)
+        self.assertEqual(
+            orchestrator.persistence_warnings["knowledge_graph"],
+            ["damaged graph"],
+        )
+
     def test_adaptive_learning_block_does_not_abort_cognitive_cycle(self):
         orchestrator = AdaptiveGroundedOrchestrator.__new__(
             AdaptiveGroundedOrchestrator
