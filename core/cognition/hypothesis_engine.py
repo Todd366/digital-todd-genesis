@@ -649,14 +649,6 @@ class HypothesisEngine:
                     })
                     continue
 
-                normalized = self._normalize(raw)
-                if normalized is None:
-                    self.read_errors.append({
-                        "line": line_number,
-                        "error": "record could not be normalized",
-                    })
-                    continue
-
                 if (
                     "id" not in raw
                     or "revision" not in raw
@@ -664,6 +656,14 @@ class HypothesisEngine:
                     or "evidence_ids" not in raw
                 ):
                     needs_migration = True
+
+                normalized = self._normalize(raw)
+                if normalized is None:
+                    self.read_errors.append({
+                        "line": line_number,
+                        "error": "record could not be normalized",
+                    })
+                    continue
 
                 results.append(normalized)
 
