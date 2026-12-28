@@ -187,7 +187,10 @@ class PredictionLedger:
                     None,
 
                 "calibration_gap":
-                    None
+                    None,
+
+                "read_errors":
+                    list(self.read_errors)
 
             }
 
@@ -359,7 +362,10 @@ class PredictionLedger:
                     )
                     if calibration_gap is not None
                     else None
-                )
+                ),
+
+            "read_errors":
+                list(self.read_errors)
 
         }
 
