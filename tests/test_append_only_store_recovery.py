@@ -58,6 +58,47 @@ class AppendOnlyStoreRecoveryTests(unittest.TestCase):
             self.assertEqual(store.read_errors[0]["line"], 2)
             self.assertEqual(path.read_text(encoding="utf-8"), original)
 
+    def test_ledger_recovers_valid_records_around_invalid_utf8(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "ledger.jsonl"
+            first = CognitiveEntry(entry_type="observation", content="first")
+            second = CognitiveEntry(entry_type="observation", content="second")
+            path.write_bytes(
+                json.dumps(first.to_dict()).encode("utf-8")
+                + b"\\n\\xff\\n"
+                + json.dumps(second.to_dict()).encode("utf-8")
+                + b"\\n"
+            )
+
+            ledger = CognitiveLedger(str(path))
+            entries = ledger.all_entries()
+
+            self.assertEqual([item.content for item in entries], ["first", "second"])
+            self.assertEqual(ledger.read_errors[0]["line"], 2)
+            self.assertIn("invalid UTF-8", ledger.read_errors[0]["error"])
+
+    def test_state_store_recovers_valid_records_around_invalid_utf8(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "states.jsonl"
+            first = CognitiveState(subject="BSTM", current_understanding="first")
+            second = CognitiveState(subject="BSTM", current_understanding="second")
+            path.write_bytes(
+                json.dumps(first.to_dict()).encode("utf-8")
+                + b"\\n\\xff\\n"
+                + json.dumps(second.to_dict()).encode("utf-8")
+                + b"\\n"
+            )
+
+            store = CognitiveStateStore(str(path))
+            states = store.all_states()
+
+            self.assertEqual(
+                [item.current_understanding for item in states],
+                ["first", "second"],
+            )
+            self.assertEqual(store.read_errors[0]["line"], 2)
+            self.assertIn("invalid UTF-8", store.read_errors[0]["error"])
+
     def test_latest_state_uses_last_valid_record(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "states.jsonl"
