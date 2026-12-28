@@ -22,6 +22,8 @@ class ThreadMemory:
         self.directory = directory or dt_path("data/conversations")
         self.persist = persist
         self.turns = []
+        self.read_errors = []
+        self.write_errors = []
 
     @property
     def path(self):
@@ -45,8 +47,8 @@ class ThreadMemory:
                 os.makedirs(self.directory, exist_ok=True)
                 with open(self.path, "a", encoding="utf-8") as fh:
                     fh.write(json.dumps(row, ensure_ascii=False) + "\n")
-            except Exception:
-                pass
+            except OSError as exc:
+                self.write_errors.append(str(exc))
         return row
 
     def substantive(self):
@@ -77,22 +79,53 @@ class ThreadMemory:
 
     def previous_session_turns(self, limit=6):
         """Last turns of the most recent earlier session on disk (or [], date)."""
+        self.read_errors = []
         try:
             files = sorted(glob.glob(os.path.join(self.directory, "*.jsonl")))
-            files = [f for f in files if os.path.basename(f) != self.session_id + ".jsonl"]
-            for f in reversed(files):
+            files = [
+                path for path in files
+                if os.path.basename(path) != self.session_id + ".jsonl"
+            ]
+            for path in reversed(files):
                 rows = []
-                with open(f, encoding="utf-8") as fh:
-                    for line in fh:
+                with open(path, "rb") as file:
+                    for line_number, raw_line in enumerate(file, start=1):
                         try:
-                            rows.append(json.loads(line))
-                        except Exception:
+                            line = raw_line.decode("utf-8").strip()
+                        except UnicodeDecodeError as exc:
+                            self.read_errors.append({
+                                "file": os.path.basename(path),
+                                "line": line_number,
+                                "error": f"invalid UTF-8: {exc}",
+                            })
                             continue
-                rows = [r for r in rows
-                        if r.get("route") != "recall"
-                        and r.get("is_todd") is not False]
+
+                        if not line:
+                            continue
+                        try:
+                            row = json.loads(line)
+                            if not isinstance(row, dict):
+                                raise ValueError("record must be a JSON object")
+                            rows.append(row)
+                        except (json.JSONDecodeError, ValueError) as exc:
+                            self.read_errors.append({
+                                "file": os.path.basename(path),
+                                "line": line_number,
+                                "error": str(exc),
+                            })
+
+                rows = [
+                    row for row in rows
+                    if row.get("route") != "recall"
+                    and row.get("is_todd") is not False
+                ]
                 if rows:
-                    return rows[-limit:], os.path.basename(f)[:-6]
-        except Exception:
-            pass
+                    return rows[-limit:], os.path.basename(path)[:-6]
+        except OSError as exc:
+            self.read_errors.append({
+                "file": None,
+                "line": None,
+                "error": str(exc),
+            })
         return [], None
+
