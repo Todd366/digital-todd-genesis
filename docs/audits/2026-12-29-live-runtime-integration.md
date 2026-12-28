@@ -15,7 +15,7 @@ This document records source-level wiring observed in the repository. It does no
 4. `core/cognitive_os/semantic_orchestrator.py` performs intent detection, workspace construction, reasoning, reflection, response synthesis, learning, state updates and episodic persistence.
 5. The adaptive layer adds knowledge-library evidence, adaptive-learning updates, contradiction handling, self-correction and metacognitive evaluation.
 6. The adaptive layer appends the cognitive ledger entry and persists the enriched trace.
-7. The conversation engine continues through its broadcast, prompt/model and response-routing layers.
+7. The conversation engine persists provisional per-subject cognitive states, then continues through its broadcast, prompt/model and response-routing layers.
 
 ## Integration corrections
 
@@ -24,6 +24,7 @@ This document records source-level wiring observed in the repository. It does no
 - The adaptive orchestrator restores the last valid ledger entry ID at startup, preserving parent linkage across restarts.
 - Previously recorded corrections are loaded into the contradiction de-duplication set, preventing the same correction from being re-recorded after every restart.
 - Conversation memory recall searches ledger subjects, contexts and evidence as well as persistent episodic memory, with normalized token matching and surfaced read errors.
+- The conversation engine now writes provisional `CognitiveState` records for extracted entities (or a concept/input fallback), linking each revision to the previous state and retaining evidence, unresolved questions and confidence.
 - Storage integrity warnings are included in cycle traces and the adaptive heartbeat.
 - Blocked or unavailable state, self-model, graph, learning, ledger, correction and episodic/trace persistence paths now have guarded degraded-operation handling where the live cycle can safely continue.
 
@@ -47,7 +48,7 @@ This document records source-level wiring observed in the repository. It does no
 These components exist in the repository but were not found to be part of the current `ConversationEngine.cognitive_response()` execution path during this audit:
 
 - `CognitiveModuleCoordinator` is constructed by the conversation engine, but no active execute call was identified there. It was not force-connected because its execution path can invoke another orchestrator cycle and duplicate side effects.
-- `CognitiveStateStore` is read by the conversation engine's state-search path, but no active writer was identified in the inspected conversation path. It remains separate from `CognitiveStateManager` and its current-state JSON file.
+- `CognitiveStateStore` is now an active append-only state-history layer, separate from `CognitiveStateManager`'s current-state JSON file.
 - `KnowledgeEngine` and `MemoryEngine` are not used by the inspected live conversation cycle.
 - `GoalMemory` belongs to the separate grounded orchestrator path.
 - `PredictionEngine` and `HypothesisEngine` belong to the research/prediction path rather than the current conversation cycle.
