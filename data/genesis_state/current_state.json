@@ -9,7 +9,7 @@
     "uncertainty_detection"
   ],
   "active_goals": [],
-  "created_at": "2026-10-04T11:37:46.943658+00:00",
+  "created_at": "2027-01-02T12:47:25.462179+00:00",
   "epistemic_state": {
     "confidence": 0.95,
     "uncertainty": 0.05
@@ -18,11 +18,11 @@
   "instance_id": "25330c00-7795-4f14-8efa-f2da9b573265",
   "known_facts": [],
   "learning_events": [],
-  "previous_state_id": "827c237b-eb48-4292-b8e3-69a2e883d11a",
-  "state_fingerprint": "19ce24b6a119178a0269c22677b680b4feb840d8e5423c9840a60478931c4cb4",
-  "state_id": "2c5c52b0-8cb4-4274-b32e-7cdc5b452e8b",
+  "previous_state_id": "c8d7b232-74fd-4dac-8caf-c9a1240a2860",
+  "state_fingerprint": "e0efd2505a4a05ed4ec69f6251aa7b7a4d866e57381ee24766ba3ed3750df150",
+  "state_id": "2eac3cfa-306f-41bb-b217-de61ec3b89e9",
   "uncertainties": [
-    "no_foundation_model",
+    "small_local_model_1_5b",
     "limited_semantic_reasoning",
     "limited_world_knowledge"
   ]
