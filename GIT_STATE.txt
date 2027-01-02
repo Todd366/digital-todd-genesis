@@ -1,0 +1,139 @@
+== BRANCH ==
+main
+== LOG ==
+9251e27 fix: precision routing (patch 036) -- whole-word department/ecosystem matching, relational questions reach the cognitive engine, uncertainty trigger no longer hijacks analytical questions
+cdd2e72 feat: contradiction detection, evidence-tagged corrections, unresolved staleness, voice, wordnet fix (031-035)
+f2081ca chore: clean production knowledge graph of bookkeeping noise
+7f5eceb fix: third instance of the entry.content bug (patch 030)
+216506c chore: remove accidentally-committed repo zip, add to gitignore
+4064b85 feat: real conversational continuity + natural prompt format (025-029)
+699e291 fix: crash + two more instances of the entry.content bug (021, 022, 023)
+0fb18cc fix: root-cause the 'generic fallback' bug + RAG context overflow
+5b81832 test: robustness coverage for BSTM-X 8-module analysis stack
+4a92ce7 chore: move patch scripts into scripts/patches/
+bd30720 chore: archive 39 confirmed-orphan subsystems (patches 009+010)
+c53085b feat: live identity-growth write path (patches 007, 008)
+a013281 test: regression coverage for the live conversation chain
+745d238 fix: speaker-aware fastpaths + trading gate + ChatML/memory fixes
+bd4271b fix status command crash: KnowledgeGraph has no all_records() method, uses statistics() instead
+== STATUS ==
+ M .gitignore
+ M audit_knowledge_graph_pollution.py
+ M core/cognition/contradiction_engine.py
+ M core/cognition/curiosity_engine.py
+ M core/cognition/hypothesis_engine.py
+ M core/cognition/hypothesis_evolution.py
+ M core/cognition/strategy_memory.py
+ M core/cognition/uncertainty_engine.py
+ M core/cognitive_ledger/ledger.py
+ M core/cognitive_os/adaptive_orchestrator.py
+ M core/cognitive_state/manager.py
+ M core/cognitive_state/store.py
+ M core/decision/decision_registry.py
+ M core/epistemic/conversation_gate.py
+ M core/genesis_state/bridge.py
+ M core/goals/goal_memory.py
+ M core/identity/genesis_identity.py
+ M core/identity/identity_integrity.py
+ M core/identity/todd_profile.py
+ M core/intelligence/model_bridge.py
+ M core/knowledge/entities/entity_registry.py
+ M core/knowledge/graph/knowledge_graph.py
+ M core/knowledge_library/document_ingestor.py
+ M core/knowledge_library/library_index.py
+ M core/knowledge_library/library_runtime.py
+ M core/learning/adaptive_learning.py
+ M core/lineage/genesis_beacon.py
+ M core/memory/context_manager.py
+ M core/memory/persistent_memory.py
+ M core/reality/error_engine.py
+ M core/reality/health_history.py
+ M core/reality/prediction_engine.py
+ M core/reality/prediction_ledger.py
+ M core/self_correction/correction_engine.py
+ M core/self_model/persistent_self_model.py
+ M data/cognition/current_state.json
+ M data/cognitive_ledger/runtime_ledger.jsonl
+ M data/epistemic/pending_inquiries.jsonl
+ M data/genesis_state/current_state.json
+ M data/knowledge/entities.json
+ M data/knowledge/knowledge_graph.json
+ M data/learning/learning_state.json
+ M data/library/knowledge_index.json
+ M data/library/library_index.json
+ M data/memory/cognitive_traces.jsonl
+ M data/memory/episodic_memory.jsonl
+ M data/self/self_model.json
+ M data/todd_profile/ideas.jsonl
+ M engines/bstm_x/core/data_engine.py
+ M interfaces/cli/digital_todd.py
+ M interfaces/web/server.py
+ M run_digital_todd.py
+ M runtime/autonomous_cycle/cycle.py
+ M runtime/conversation/engine.py
+ M runtime/digital_todd_runtime.py
+ M runtime/portal/data_portal.py
+ M runtime/research/research_loop.py
+?? GIT_STATE.txt
+?? benchmarks/digital_todd_baseline_results_post036_20261008_1156.txt
+?? benchmarks/digital_todd_baseline_results_post036_20261008_1250.txt
+?? benchmarks/digital_todd_baseline_results_post036_20261008_1328.txt
+?? benchmarks/digital_todd_baseline_results_post036_20261008_1412.txt
+?? benchmarks/digital_todd_baseline_results_post036_20261008_1511.txt
+?? benchmarks/digital_todd_baseline_results_post036_20261009_0609.txt
+?? benchmarks/digital_todd_baseline_results_post036_20261009_1159.txt
+?? core/conversation/dialogue_acts.py
+?? core/conversation/preferences.py
+?? core/conversation/recall_skills.py
+?? core/conversation/thread_memory.py
+?? core/identity/identity_journal.py
+?? core/identity/speaker_auth.py
+?? core/intelligence/bridge_diag.py
+?? core/paths.py
+?? core/precision/
+?? data/conversations/
+?? data/library/processed/teach_20261011_075726.md
+?? data/library/processed/teach_20261011_080515.md
+?? data/library/processed/teach_20261011_080612.md
+?? data/library/processed/teach_20261011_080838.md
+?? data/library/processed/teach_20261011_081038.md
+?? data/library/processed/teach_20261011_081254.md
+?? data/library/processed/teach_20261011_081528.md
+?? data/library/processed/teach_20261011_081758.md
+?? data/library/processed/teach_20261011_081912.md
+?? data/library/processed/teach_20261011_082009.md
+?? data/library/processed/teach_20261011_082151.md
+?? data/library/processed/teach_20261011_082634.md
+?? data/library/processed/teach_20261011_082645.md
+?? data/library/processed/todd_precision_continuity_v2.md
+?? data/preferences/
+?? docs/ROADMAP_DIGITAL_TODD.md
+?? patch_037_speaker_auth_identity_journal.py
+?? patch_038_bridge_observability.py
+?? patch_039_prompt_cache_prefix.py
+?? patch_040_evidence_first.py
+?? patch_041_speaker_relationship.py
+?? patch_042_recover_phrases.py
+?? patch_043_roadmap_and_tools.py
+?? patch_044_isolated_tests_latency_probe.py
+?? patch_045_prewarm_latency_logging.py
+?? patch_046_bridge_contention_diag.py
+?? patch_047_stopwords_instruction_words.py
+?? patch_048_test_isolation_bridge_contention.py
+?? patch_049_paths_dt_root.py
+?? patch_050_roadmap_capability_ceiling.py
+?? patch_051_thread_memory_recall.py
+?? patch_052_dialogue_acts_prefs.py
+?? patch_053_roadmap_sequence.py
+?? tests/test_bridge_contention_diag.py
+?? tests/test_dialogue_acts.py
+?? tests/test_paths_p0_1.py
+?? tests/test_precision_evidence_first.py
+?? tests/test_precision_phrase.py
+?? tests/test_prompt_cache_prefix.py
+?? tests/test_speaker_auth_and_journal.py
+?? tests/test_stopwords_instruction_words.py
+?? tests/test_thread_memory_recall.py
+?? tests/test_warmup_and_log.py
+?? tests/test_who_am_i.py
+?? tools/

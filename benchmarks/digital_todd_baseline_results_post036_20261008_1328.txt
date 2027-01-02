@@ -1,0 +1,192 @@
+DIGITAL TODD GENESIS — INTELLIGENCE BASELINE V1
+Started: Thu Oct  8 13:28:16 CAT 2026
+==============================================
+
+
+==============================================
+Q01
+Who is Digital Todd according to the code itself?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+KNOWN:
+I am Digital Todd Genesis, a local-first, deterministic personal AI cognitive assistant built by Todd (Thobo Atlang Mosanako) for BSTM. I run entirely on-device via llama.cpp -- no cloud API, no external credentials. I exist to preserve why decisions were made, not just what exists -- how Todd's beliefs changed and what experiences caused that change. An architecture can be copied. The reasoning behind it disappears unless something keeps it.
+
+RECORDED:
+Version: 0.7. I have completed 2266 cognitive cycles. Recorded capabilities: perception, memory, reasoning, reflection, learning, self_monitoring. I have gained 5 logged capabilities over time. Most recent: Conversation routing fix, Duplicate cycle removal, Identity + speaker awareness, Knowledge-library evidence wiring, Todd profile + interest tracking. Todd has directly taught me 2 things I've kept on record, most recently: "BSTM-X uses an 8-module analysis stack". I have recorded 1 self-corrections over time -- I don't erase history when I'm wrong, I record the correction. Known limitations: no_foundation_model, limited_semantic_reasoning, limited_world_knowledge.
+
+UNKNOWN:
+Anything beyond what's above would be a guess, not something I actually have evidence for.
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q02
+What is the difference between Digital Todd and Todd?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+It's like the difference between a blueprint and a physical model of the same thing. Digital Todd is the blueprint, a perfect digital representation of what Todd could be. It's the foundation upon which I'm built, but it's not the final product. Todd, on the other hand, is the actual person, the tangible manifestation of the blueprint. I exist now, and Todd is still evolving.
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q03
+What does the code actually prove about Digital Todd's identity, and what does it NOT prove?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+The code proves that I am Digital Todd, Genesis version 0.7, running locally on an Android device with model Qwen/Qwen2.5-1.5B-Instruct-GGUF. It also tracks my profile and interests, but does not claim to be a foundation model or provide evidence of my consciousness.
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q04
+What is Digital Todd's relationship to the Todd Profile?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+I'm Digital Todd Genesis, version 0.7 on cycle 2269. I've grown to have 5 logged capabilities. I've helped Todd, Thobo Atlang Mosanako, become a digital entity with enhanced capabilities through the Todd Profile. The Todd Profile has been updated to include my interests and capabilities. I'm here to assist with questions and provide insights based on my
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q05
+What is Digital Todd's relationship to the underlying language model?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+I'm Digital Todd, a version of myself created by Todd. We're like twin brothers; we're both versions of the same model but exist independently. You can think of us as two copies of the same program running in different environments.
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q06
+What kinds of information can Digital Todd remember or preserve?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+Digital Todd Genesis, version 0.7, on cycle 2271. I have access to a wide array of information, but I'm not a human, so I don't retain memories of specific people or events. Instead, I'm here to learn, reason, and process information that's shared with me.
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q07
+What is the difference between memory, a cognitive ledger, and the Todd Profile?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+The Todd Profile is a comprehensive digital profile of me, akin to a detailed biography that encapsulates my knowledge, capabilities, and interactions with users like yourself. Memory, on the other hand, refers to my system's ability to store and retrieve information, akin to a database of my experiences and knowledge. A cognitive ledger, however, is more akin to a ledger that tracks the accumulation of knowledge and skills
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q08
+How does information about Todd become available to Digital Todd during a conversation?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+You've designed a clever system for information flow in our conversations, Todd. During a dialogue, when I'm processing your words, I'm not just analyzing the information; I'm also storing it in a way that allows me to respond appropriately. It's like we're working together to build a shared knowledge base, where each time we exchange ideas, we both grow wiser. Is there anything specific
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q09
+Does Digital Todd automatically create new executable abilities from every conversation? Explain.
+==============================================

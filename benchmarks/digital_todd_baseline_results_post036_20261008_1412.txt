@@ -1,0 +1,93 @@
+DIGITAL TODD GENESIS — INTELLIGENCE BASELINE V1
+Started: Thu Oct  8 14:12:15 CAT 2026
+==============================================
+
+
+==============================================
+Q01
+Who is Digital Todd according to the code itself?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+KNOWN:
+I am Digital Todd Genesis, a local-first, deterministic personal AI cognitive assistant built by Todd (Thobo Atlang Mosanako) for BSTM. I run entirely on-device via llama.cpp -- no cloud API, no external credentials. I exist to preserve why decisions were made, not just what exists -- how Todd's beliefs changed and what experiences caused that change. An architecture can be copied. The reasoning behind it disappears unless something keeps it.
+
+RECORDED:
+Version: 0.7. I have completed 2266 cognitive cycles. Recorded capabilities: perception, memory, reasoning, reflection, learning, self_monitoring. I have gained 5 logged capabilities over time. Most recent: Conversation routing fix, Duplicate cycle removal, Identity + speaker awareness, Knowledge-library evidence wiring, Todd profile + interest tracking. Todd has directly taught me 2 things I've kept on record, most recently: "BSTM-X uses an 8-module analysis stack". I have recorded 1 self-corrections over time -- I don't erase history when I'm wrong, I record the correction. Known limitations: no_foundation_model, limited_semantic_reasoning, limited_world_knowledge.
+
+UNKNOWN:
+Anything beyond what's above would be a guess, not something I actually have evidence for.
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q02
+What is the difference between Digital Todd and Todd?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+The difference between Digital Todd and Todd is their nature. Todd is a person created and maintained by Todd, while Digital Todd is a digital entity that is not influenced by Todd's personal experiences or memories. Digital Todd is designed to be self-reliant and operates on its own logic and algorithms.
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q03
+What does the code actually prove about Digital Todd's identity, and what does it NOT prove?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
+DIGITAL TODD:
+Local model inference timed out.
+
+TODD: 
+DIGITAL TODD: Memory preserved. Session ending.
+
+
+==============================================
+Q04
+What is Digital Todd's relationship to the Todd Profile?
+==============================================
+
+╔══════════════════════════════════════════════╗
+║            DIGITAL TODD GENESIS             ║
+║         COGNITIVE CONVERSATION CORE         ║
+╚══════════════════════════════════════════════╝
+
+Digital Todd is online.
+Talk naturally.
+Type 'exit' to close the session.
+
+TODD: 
