@@ -67,6 +67,38 @@ def _parse_chat_request(raw: bytes):
     return 200, message
 
 
+def _parse_chat_payload(raw: bytes):
+    try:
+        payload = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return 400, "", ""
+    if not isinstance(payload, dict):
+        return 400, "", ""
+    message = payload.get("message")
+    session_id = payload.get("session_id")
+    if not isinstance(message, str):
+        return 400, "", ""
+    message = message.strip()
+    if not message:
+        return 400, "", ""
+    if session_id is not None and not isinstance(session_id, str):
+        return 400, "", ""
+    return 200, message, str(session_id or "").strip()
+
+
+def _parse_session_request(raw: bytes):
+    try:
+        payload = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return 400, ""
+    if not isinstance(payload, dict):
+        return 400, ""
+    name = payload.get("name")
+    if name is not None and not isinstance(name, str):
+        return 400, ""
+    return 200, str(name or "").strip()
+
+
 class DigitalToddHandler(BaseHTTPRequestHandler):
 
     # HTTP/1.1 is required for chunked transfer encoding.
@@ -145,11 +177,101 @@ class DigitalToddHandler(BaseHTTPRequestHandler):
         if self.path in ("/", "/index.html"):
             self._send_file(INDEX_FILE, "text/html; charset=utf-8")
             return
+        if self.path == "/api/health":
+            try:
+                from core.identity.system_integrity import audit_system_integrity
+                integrity = audit_system_integrity()
+            except Exception as exc:
+                integrity = {
+                    "status": "degraded",
+                    "integrity_errors": 1,
+                    "detail": str(exc),
+                }
+            self._send_json(200, {
+                "status": "ok" if integrity["status"] == "operational" else "degraded",
+                "service": "digital-todd",
+                "local": True,
+                "integrity": integrity,
+            })
+            return
+        if self.path == "/api/status":
+            engine = self.engine
+            bridge = getattr(engine, "model_bridge", None)
+            connected = bool(getattr(bridge, "connected", False))
+            thread = getattr(engine, "_thread_mem", None)
+            try:
+                from core.identity.system_integrity import audit_system_integrity
+                integrity = audit_system_integrity()
+            except Exception as exc:
+                integrity = {
+                    "status": "degraded",
+                    "integrity_errors": 1,
+                    "checks": [{
+                        "component": "integrity_audit",
+                        "status": "integrity_error",
+                        "detail": str(exc),
+                    }],
+                }
+            self._send_json(200, {
+                "status": "ready" if connected else "limited",
+                "model": getattr(bridge, "model_name", None),
+                "runtime": "llama.cpp (server mode)" if connected else "deterministic fallback",
+                "local": True,
+                "connected": connected,
+                "context_size": getattr(bridge, "context_size", None),
+                "max_tokens": getattr(bridge, "max_tokens", None),
+                "session_id": getattr(thread, "session_id", None),
+                "integrity": integrity,
+            })
+            return
+        if self.path == "/api/sessions":
+            from core.conversation.thread_memory import ThreadMemory
+            self._send_json(200, {
+                "sessions": ThreadMemory.list_sessions(limit=20),
+            })
+            return
+        if self.path == "/api/caretaker":
+            try:
+                engine = getattr(self, "engine", None)
+                if engine is None or not getattr(
+                    getattr(engine, "model_bridge", None), "speaker", None
+                ):
+                    raise RuntimeError("caretaker state is unavailable")
+                is_todd = bool(
+                    getattr(engine.model_bridge.speaker, "is_todd", False)
+                )
+                if not is_todd:
+                    self._send_json(403, {
+                        "error": "Caretaker state is available only to Todd.",
+                    })
+                    return
+                from core.caretaker.state import CaretakerState
+                import uuid
+                state = CaretakerState()
+                runtime_id = getattr(engine, "_caretaker_runtime_id", None)
+                if runtime_id is None:
+                    runtime_id = str(uuid.uuid4())
+                    engine._caretaker_runtime_id = runtime_id
+                recovered = state.recover_after_restart(runtime_id)
+                payload = state.summary()
+                payload["recovered_work_ids"] = recovered
+            except Exception as exc:
+                self._send_json(503, {
+                    "status": "degraded",
+                    "error": f"Caretaker state is unavailable: {exc}",
+                })
+                return
+            self._send_json(200, payload)
+            return
 
         self.send_error(404, "Not found")
 
     def do_POST(self):
-        if self.path != "/api/chat":
+        if self.path not in (
+            "/api/chat",
+            "/api/session/new",
+            "/api/session/open",
+        ):
             self.send_error(404, "Not found")
             return
 
@@ -168,13 +290,38 @@ class DigitalToddHandler(BaseHTTPRequestHandler):
             return
 
         raw = self.rfile.read(length)
-        status, message = _parse_chat_request(raw)
-        if status != 200:
-            self._send_json(status, {"error": "Invalid request body or message."})
+        if self.path in ("/api/session/new", "/api/session/open"):
+            status, name = _parse_session_request(raw)
+            if status != 200:
+                self._send_json(400, {"error": "Invalid request body or session name."})
+                return
+            try:
+                with _ENGINE_LOCK:
+                    if self.path == "/api/session/open":
+                        thread = self.engine.open_thread(name)
+                    else:
+                        thread = self.engine.new_thread(name)
+            except Exception as exc:
+                self._send_json(500, {"error": f"Session error: {exc}"})
+                return
+            if thread is None:
+                self._send_json(400, {"error": "A valid session name is required."})
+                return
+            self._send_json(200, {
+                "session_id": thread.session_id,
+                "turn_count": len(thread.turns),
+            })
+            return
+
+        payload_status, message, session_id = _parse_chat_payload(raw)
+        if payload_status != 200:
+            self._send_json(payload_status, {"error": "Invalid request body or message."})
             return
 
         try:
             with _ENGINE_LOCK:
+                if session_id:
+                    self.engine.open_thread(session_id)
                 response = self.engine.answer(message)
         except Exception as e:
             self._send_json(500, {"error": f"Engine error: {e}"})
@@ -210,6 +357,11 @@ def main():
     except KeyboardInterrupt:
         print("\nStopping.")
         server.shutdown()
+    finally:
+        engine = DigitalToddHandler.engine
+        close = getattr(engine, "close", None)
+        if callable(close):
+            close()
 
 
 if __name__ == "__main__":

@@ -29,8 +29,32 @@ class TermTests(unittest.TestCase):
     def test_chitchat_has_no_terms(self):
         self.assertEqual(pf.key_terms("how are you today"), [])
 
+    def test_instruction_words_do_not_dilute_subject_terms(self):
+        self.assertEqual(
+            pf.key_terms("compare BSTM and ELOS briefly in a short list"),
+            ["bstm", "elos"],
+        )
+
+    def test_bare_followup_expands_from_previous_question(self):
+        expanded = pf.expand_followup(
+            "and the second one?",
+            previous_user="explain BSTM-X trading departments",
+        )
+        self.assertIn("bstm-x", expanded)
+        self.assertIn("trading", expanded)
+
 
 class PackTests(unittest.TestCase):
+    def test_exact_multi_term_result_is_ranked_ahead_of_partial_result(self):
+        ev = [
+            {"content": "BSTM-X has market automation and a trading platform.",
+             "filename": "partial.md"},
+            {"content": "BSTM-X and ELOS together form the ecosystem architecture.",
+             "filename": "exact.md"},
+        ]
+        pack = pf.build_pack("BSTM-X ELOS", ev)
+        self.assertTrue(pack.items)
+        self.assertEqual(pack.items[0].label, "library:exact.md")
     def test_irrelevant_chunk_is_dropped(self):
         ev = [{"content": IRRELEVANT, "filename": "x.md"}]
         pack = pf.build_pack("what is BSTM-X", ev)

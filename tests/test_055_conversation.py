@@ -18,6 +18,9 @@ from core.conversation.preferences import ConversationPrefs
 from core.conversation.thread_memory import ThreadMemory
 from core.identity import capabilities as cap
 from core.precision import evidence_first as ef
+from core.self_correction.correction_engine import (
+    SelfCorrectionEngine as RealSelfCorrectionEngine,
+)
 
 
 class GuardTests(unittest.TestCase):
@@ -85,28 +88,41 @@ class CapabilityTests(unittest.TestCase):
     def test_logged_capability_question(self):
         out = cap.answer("do you have the ability to create profiles of other people "
                          "and save it for later use?")
-        self.assertTrue(out.startswith("Not yet."))
-        self.assertIn("profiles of other people", out)
+        self.assertTrue(out.startswith("Yes."))
+        self.assertIn("profile fact", out)
 
     def test_imperative_request_is_not_faked(self):
         out = cap.answer("create profiles of other people and save it for later use")
-        self.assertTrue(out.startswith("I did not do that."))
+        self.assertTrue(out.startswith("I did not create"))
+        self.assertIn("profile: Name | fact", out)
 
     def test_polite_request_for_a_built_skill_passes_through(self):
         for m in ["can you give me a gold signal", "can you tell me about gold",
-                  "what is the gold price", "write me a poem", "buy gold now"]:
+                  "what is the gold price", "write me a poem"]:
             self.assertIsNone(cap.answer(m), m)
 
     def test_leading_greeting_is_ignored(self):
         out = cap.answer("hi buddy do you have the ability to create profiles of other "
                          "people and save it for later use?")
-        self.assertTrue(out.startswith("Not yet."))
+        self.assertTrue(out.startswith("Yes."))
 
     def test_overview_and_feelings_and_unknown(self):
         self.assertIn("Not built yet", cap.answer("what can you do"))
         self.assertIn("no verified feelings", cap.answer("do you have feelings?"))
         self.assertIn("not on my list", cap.answer("do you have the ability to fly?"))
         self.assertTrue(cap.answer("are you able to talk by voice").startswith("Not yet."))
+
+    def test_trade_execution_requests_are_never_treated_as_analysis(self):
+        for message in (
+            "buy gold now",
+            "sell gold",
+            "execute a buy order",
+            "place a trade",
+        ):
+            out = cap.answer(message)
+            self.assertIsNotNone(out, message)
+            self.assertIn("I did not do that", out, message)
+            self.assertIn("switched off", out, message)
 
     def test_registry_is_well_formed(self):
         for cid, status, title, detail, kw in cap.CAPS:
@@ -126,6 +142,22 @@ class AckAndTypingTests(unittest.TestCase):
         self.assertEqual(mt.classify("create profiles of other people and save it"), "task")
         self.assertEqual(mt.classify("my favourite colour is teal"), "fact")
         self.assertEqual(mt.classify("I like tea in the morning"), "preference")
+
+    def test_time_date_and_help_are_deterministic_dialogue_acts(self):
+        for message, act in (
+            ("what is the time?", "time"),
+            ("what is today's date?", "date"),
+            ("help", "help"),
+            ("show me your commands", "help"),
+        ):
+            self.assertEqual(da.classify(message), act, message)
+
+        time_text, _ = da.build_reply("time", {"name": "Todd", "is_todd": True})
+        date_text, _ = da.build_reply("date", {"name": "Todd", "is_todd": True})
+        help_text, _ = da.build_reply("help", {"name": "Todd", "is_todd": True})
+        self.assertIn("local time", time_text.lower())
+        self.assertIn("local date", date_text.lower())
+        self.assertIn("recall exact conversation turns", help_text.lower())
 
 
 class PolicyTests(unittest.TestCase):
@@ -163,8 +195,32 @@ class EngineTests(unittest.TestCase):
                           side_effect=AssertionError("model must not run")):
             out = e.answer("do you have the ability to create profiles of other people "
                            "and save it for later use?")
-        self.assertTrue(out.startswith("Not yet."))
+        self.assertTrue(out.startswith("Yes."))
         self.assertEqual(e._thread().turns[-1]["route"], "capability")
+
+    def test_correction_command_preserves_original_and_never_reaches_model(self):
+        e = self._engine()
+        d = tempfile.mkdtemp()
+        correction_path = os.path.join(d, "corrections.jsonl")
+        with patch(
+            "core.self_correction.correction_engine.SelfCorrectionEngine",
+            lambda *args, **kwargs: RealSelfCorrectionEngine(correction_path),
+        ), patch.object(
+            type(e.model_bridge),
+            "generate",
+            side_effect=AssertionError("model must not run"),
+        ):
+            out = e.answer(
+                "correction: it waits for one timeframe || "
+                "it waits when timeframe agreement is low || "
+                "The earlier statement omitted low agreement."
+            )
+        self.assertIn("Correction recorded", out)
+        import json
+        with open(correction_path, encoding="utf-8") as fh:
+            record = json.loads(fh.readline())
+        self.assertEqual(record["record_type"], "CORRECTION")
+        self.assertIn("it waits for one timeframe", record["original_belief"])
 
     def test_why_and_do_it_use_the_thread_not_the_model(self):
         e = self._engine()

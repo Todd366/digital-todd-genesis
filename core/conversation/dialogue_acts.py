@@ -41,6 +41,18 @@ _ACK = re.compile(
     r"makes sense|fair enough|good job|well done|great job|that'?s good|nice one)"
     r"(?: (?:buddy|man|todd|then|one))?\W*$")
 
+# ---- time / date / command help --------------------------------------------
+_TIME = re.compile(
+    r"^(?:what(?:'s| is| s)? (?:the )?time|what time (?:is it|do we have)"
+    r"|tell me the time|current time)\W*$")
+_DATE = re.compile(
+    r"^(?:what(?:'s| is| s)? (?:the )?(?:date|day)|what day (?:is it|of the week)"
+    r"|tell me (?:the )?date|current date|what(?:'s| is| s)? today"
+    r"|what is today(?:'s)? date)\W*$")
+_HELP = re.compile(
+    r"^(?:help|commands?|what can i (?:ask|say|do)"
+    r"|how (?:do i|can i) use you|show (?:me )?(?:your )?(?:commands?|capabilities|options))\W*$")
+
 # ---- source-citation preference --------------------------------------------
 _HIDE_SOURCES = re.compile(
     r"(?:\b(?:stop|don'?t|do not|dont|no need (?:to|for)|no more|quit|enough)\b.*"
@@ -92,6 +104,12 @@ def classify(message):
     text = _norm(message)
     if not text or len(text) > _MAX_LEN:
         return None
+    if _TIME.search(text):
+        return "time"
+    if _DATE.search(text):
+        return "date"
+    if _HELP.search(text):
+        return "help"
     if _HIDE_SOURCES.search(text):
         return "pref_hide_sources"
     if _SHOW_SOURCES.search(text) and not _INTERROGATIVE.match(text):
@@ -131,6 +149,29 @@ def build_reply(act, ctx):
     is_todd = bool(ctx.get("is_todd"))
     msg = ctx.get("message", "")
     effects = {}
+
+    if act in ("time", "date"):
+        from datetime import datetime
+        now = datetime.now().astimezone()
+        if act == "time":
+            return "The local time is %s %s." % (
+                now.strftime("%H:%M"),
+                now.strftime("%Z") or "with no timezone name",
+            ), effects
+        return "The local date is %s." % now.strftime("%A, %d %B %Y"), effects
+
+    if act == "help":
+        return (
+            "I can answer greetings and this chat's status without the model, "
+            "recall exact conversation turns, remember Todd-approved facts, "
+            "search the knowledge library, explain capabilities, analyse gold "
+            "in SIGNAL_ONLY mode, run a co-pilot sync, track approved work, save "
+            "your focus and quiet "
+            "topics, keep Todd-approved people profiles, store unverified sandbox "
+            "thoughts, and keep sources on or off. I do not execute external tasks. "
+            "Try \"what did you say\", \"who am I to you\", \"what can you do\", "
+            "\"search the library for ...\", \"my work\", or \"what is the time\"."
+        ), effects
 
     if act == "pref_hide_sources":
         effects["pref"] = ("show_sources", False)
@@ -183,8 +224,11 @@ def build_reply(act, ctx):
                     "How can I help you?" % (salute, name)), effects
         parts = ["%s, %s." % (salute, name)]
         if act == "status":
-            parts.append("I'm running fine. I only exist while we talk, so nothing runs "
-                         "between sessions.")
+            parts.append(
+                "I'm running fine as a chat process. No background cycle runs "
+                "between sessions. "
+                "My saved preferences and work queue persist on this device."
+            )
             stats = ctx.get("journal_stats") or {}
             if stats.get("entries"):
                 parts.append("On record: %d sessions and %d journal entries." % (

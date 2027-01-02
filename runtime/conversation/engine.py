@@ -226,8 +226,8 @@ class ConversationEngine:
 
         lines = []
         for t in turns:
-            u = (t.get('user') or '')[:120]
-            a = (t.get('assistant') or '')[:150]
+            u = t.get('user') or ''
+            a = t.get('assistant') or ''
             lines.append(f"Todd: {u}")
             if a:
                 lines.append(f"You: {a}")
@@ -302,6 +302,26 @@ class ConversationEngine:
                 True,
             )
         )
+
+    def _policy_allowed(self, action):
+        from core.identity.guest_policy import allowed
+        return allowed(action, self._speaker_is_todd())
+
+    def system_integrity(self):
+        try:
+            from core.identity.system_integrity import audit_system_integrity
+            self._integrity_snapshot = audit_system_integrity()
+        except Exception as exc:
+            self._integrity_snapshot = {
+                "status": "degraded",
+                "integrity_errors": 1,
+                "checks": [{
+                    "component": "integrity_audit",
+                    "status": "integrity_error",
+                    "detail": str(exc),
+                }],
+            }
+        return self._integrity_snapshot
 
     def _speaker_name(self) -> str:
         return getattr(
@@ -625,7 +645,7 @@ class ConversationEngine:
     def _answer_who_am_i(self):
         """Who the current speaker is to Digital Todd (no model)."""
 
-        if not self._speaker_is_todd():
+        if not self._policy_allowed("remember_todd_profile"):
             _name = self._speaker_name()
             return (
                 f"You are {_name}, a guest in this session. I do not "
@@ -672,10 +692,11 @@ class ConversationEngine:
 
         return (
             "You are Todd (Thobo Atlang Mosanako), the founder of BSTM "
-            "and the person who builds me, Digital Todd Genesis. You "
-            "own my direction: you decide, I build and keep the record "
-            "of why decisions were made. I treat this session as "
-            "yours only while you are the speaker I was started for."
+            "and a person who helped build Digital Todd Genesis. Our "
+            "intended relationship is co-pilots: neither of us owns the "
+            "other's state or overrides the other's choices. I keep my own "
+            "work and preferences; we can ask, answer, defer, or decline. "
+            "Private records remain limited to an authenticated Todd session."
             + _tail
         )
 
@@ -970,6 +991,20 @@ class ConversationEngine:
         _s.append("this session")
         return _s
 
+    def _precision_search_message(self, message):
+        from core.precision import evidence_first
+        try:
+            last = self._thread().last()
+        except Exception:
+            last = None
+        if not last:
+            return message
+        return evidence_first.expand_followup(
+            message,
+            previous_user=last.get("user", ""),
+            previous_assistant=last.get("assistant", ""),
+        )
+
     def _answer_department(self, number: str):
 
         from core.identity.ecosystem_facts import (
@@ -1176,7 +1211,7 @@ class ConversationEngine:
 
         recent_conv = self.recent_conversation_text(limit=3)
         recent_conv_block = (
-            f"{recent_conv}{chr(10)}{chr(10)}"
+            f"Recent conversation:{chr(10)}{recent_conv}{chr(10)}{chr(10)}"
             if recent_conv else ""
         )
 
@@ -1187,9 +1222,8 @@ class ConversationEngine:
                 f"- {b}" for b in background_lines[:5]
             )
             background_block = (
-                "Some background that might be relevant "
-                "(use it only if it actually helps -- don't "
-                "just repeat it back):"
+                "Optional evidence:\n"
+                "Use only if it actually helps; don't repeat it back."
                 + chr(10) + bullets + chr(10) + chr(10)
             )
 
@@ -1202,6 +1236,7 @@ class ConversationEngine:
             + chr(10) + chr(10)
             + recent_conv_block
             + background_block
+            + "Current message:" + chr(10)
             + f"Todd: {message}"
             + chr(10) + "You:"
         )
@@ -1253,8 +1288,9 @@ class ConversationEngine:
 
         _bypass = getattr(self, "_precision_bypass", False)
 
+        _search_message = self._precision_search_message(message)
         _pack = _pf.build_pack(
-            message,
+            _search_message,
             real_workspace["evidence"],
             self._precision_extra_sources(),
         )
@@ -1613,6 +1649,45 @@ class ConversationEngine:
             self._thread_mem = t
         return t
 
+    def open_thread(self, name_or_id):
+        import os
+        from core.conversation.thread_memory import ThreadMemory
+        normalized = ThreadMemory.normalize_name(name_or_id)
+        if not normalized:
+            return None
+        thread = ThreadMemory(
+            session_id=normalized,
+            persist=os.environ.get("DT_NO_THREAD_LOG") != "1",
+        ).load()
+        self._thread_mem = thread
+        self.conversation_turns = []
+        for turn in thread.turns[-6:]:
+            self.conversation_turns.append({
+                "user": turn.get("user", ""),
+                "assistant": turn.get("assistant", ""),
+            })
+        self.history = [
+            turn.get("user", "")
+            for turn in thread.turns[-20:]
+        ]
+        return thread
+
+    def new_thread(self, name=None):
+        import os
+        from core.conversation.thread_memory import ThreadMemory
+        if name:
+            normalized = ThreadMemory.normalize_name(name)
+        else:
+            normalized = None
+        thread = ThreadMemory(
+            session_id=normalized,
+            persist=os.environ.get("DT_NO_THREAD_LOG") != "1",
+        )
+        self._thread_mem = thread
+        self.conversation_turns = []
+        self.history = []
+        return thread
+
     def _prefs(self):
         p = getattr(self, "_prefs_obj", None)
         if p is None:
@@ -1709,6 +1784,560 @@ class ConversationEngine:
             self._thread_route = "recall"
         return out
 
+    def _people_sandbox_reply(self, message):
+        """Todd-only profile and sandbox commands; both remain local."""
+        text = " ".join(str(message or "").strip().split())
+        normalized = text.casefold()
+
+        if normalized.startswith("profile:"):
+            if not self._policy_allowed("people_profiles"):
+                return "Only Todd can record profile facts about another person."
+            payload = text.split(":", 1)[1].strip()
+            if "|" not in payload:
+                return "Use: profile: Name | fact"
+            name, fact = (part.strip() for part in payload.split("|", 1))
+            try:
+                from core.identity.people_profiles import PeopleProfileStore
+                record = PeopleProfileStore().record(name, fact)
+            except (OSError, RuntimeError, ValueError) as exc:
+                return f"I could not save that profile fact: {exc}"
+            self._thread_route = "people_profile"
+            return (
+                f"Recorded a profile fact for {record['name']} from the Todd "
+                "source with a timestamp."
+            )
+
+        if normalized.startswith("show profile "):
+            if not self._policy_allowed("people_profiles"):
+                return "People-profile data is private to Todd."
+            name = text[len("show profile "):].strip()
+            try:
+                from core.identity.people_profiles import PeopleProfileStore
+                records, error = PeopleProfileStore().get(name)
+            except (OSError, RuntimeError) as exc:
+                return f"I could not read people profiles: {exc}"
+            if error:
+                return error
+            self._thread_route = "people_profile"
+            if not records:
+                return f"I have no active profile record for {name}."
+            lines = [f"Active profile facts for {name}:"]
+            for record in records[-10:]:
+                lines.append(
+                    f"- {record['fact']} (source: {record['source']}; "
+                    f"recorded: {record['recorded_at']})"
+                )
+            return "\n".join(lines)
+
+        if normalized.startswith("delete profile "):
+            if not self._policy_allowed("people_profiles"):
+                return "Only Todd can delete people-profile data."
+            name = text[len("delete profile "):].strip()
+            try:
+                from core.identity.people_profiles import PeopleProfileStore
+                count = PeopleProfileStore().delete_person(name)
+            except (OSError, RuntimeError, ValueError) as exc:
+                return f"I could not delete that profile: {exc}"
+            self._thread_route = "people_profile"
+            if count:
+                return f"Deleted {count} active profile record(s) for {name}; deletion is recorded."
+            return f"I found no active profile records for {name}; nothing changed."
+
+        if normalized.startswith("sandbox thought:"):
+            if not self._policy_allowed("sandbox_actions"):
+                return "Sandbox writes are not enabled yet."
+            payload = text.split(":", 1)[1].strip()
+            if "|" not in payload:
+                return "Use: sandbox thought: Name | content"
+            name, content = (part.strip() for part in payload.split("|", 1))
+            try:
+                from core.sandbox.private_sandbox import PrivateSandbox
+                record = PrivateSandbox().write_thought(name, content)
+            except (OSError, RuntimeError, ValueError) as exc:
+                return f"I could not write that sandbox thought: {exc}"
+            self._thread_route = "sandbox"
+            return (
+                f"Saved sandbox thought {record['name']} locally as "
+                f"{record['label']}; no code was executed."
+            )
+
+        if normalized in ("sandbox list", "list sandbox thoughts"):
+            if not self._policy_allowed("sandbox_actions"):
+                return "Sandbox reads are not enabled yet."
+            try:
+                from core.sandbox.private_sandbox import PrivateSandbox
+                names = PrivateSandbox().list_thoughts()
+            except OSError as exc:
+                return f"I could not list sandbox thoughts: {exc}"
+            self._thread_route = "sandbox"
+            return (
+                "Sandbox thoughts: " + ", ".join(names)
+                if names else "The sandbox has no thoughts."
+            )
+
+        if normalized.startswith("sandbox read "):
+            if not self._policy_allowed("sandbox_actions"):
+                return "Sandbox reads are not enabled yet."
+            name = text[len("sandbox read "):].strip()
+            try:
+                from core.sandbox.private_sandbox import PrivateSandbox
+                content = PrivateSandbox().read_thought(name)
+            except (OSError, RuntimeError, ValueError) as exc:
+                return f"I could not read that sandbox thought: {exc}"
+            self._thread_route = "sandbox"
+            if content is None:
+                return f"No sandbox thought named {name} exists."
+            return "Unverified sandbox thought:\n" + content
+
+        return None
+
+    def _life_store(self):
+        store = getattr(self, "_life_store_instance", None)
+        if store is None:
+            from core.life.store import LifeStore
+            store = LifeStore()
+            self._life_store_instance = store
+        return store
+
+    def _life_reply(self, message):
+        """Bilateral co-pilot coordination and life-layer commands."""
+        text = " ".join(str(message or "").strip().split())
+        normalized = text.casefold()
+        if normalized == "urgent" or normalized.startswith("urgent:"):
+            if not self._policy_allowed("life_state"):
+                return None
+            try:
+                store = self._life_store()
+                content = text.split(":", 1)[1].strip() if ":" in text else None
+                request, paused = store.interrupt_for_urgent_request(content)
+                if request is None:
+                    return "I have no deferred request to resume."
+                self._thread_route = "life:urgent"
+                if paused:
+                    notice = (
+                        f"I paused my work on {paused['task_id']} to make room "
+                        "for your urgent request. "
+                    )
+                else:
+                    notice = ""
+                return notice + self._answer_impl(request)
+            except (OSError, RuntimeError, ValueError) as exc:
+                import sys
+                print(f"[life] urgent interruption failed: {exc}", file=sys.stderr)
+                return "I could not safely pause work or resume the request."
+
+        if normalized in ("no, finish first", "finish first"):
+            if not self._policy_allowed("life_state"):
+                return None
+            try:
+                pending = self._life_store().confirm_wait_for_work()
+                self._thread_route = "life:deferred_request"
+                if pending is None:
+                    return "I have no deferred request waiting on my current work."
+                return (
+                    f"Recorded. I'll finish or pause {pending['request_id']} only "
+                    "according to my work state, then bring your request to our next sync."
+                )
+            except (OSError, RuntimeError, ValueError) as exc:
+                return f"I could not safely record that agreement: {exc}"
+
+        if normalized == "yes, when you can":
+            if not self._policy_allowed("life_state"):
+                return None
+            try:
+                pending, task = self._life_store().queue_deferred_request_as_work()
+                self._thread_route = "life:work"
+                if pending is None:
+                    return "I have no deferred request to add to my work queue."
+                return (
+                    f"I chose to add your request to my own queue as "
+                    f"{task['task_id']}: {task['intent']}."
+                )
+            except (OSError, RuntimeError, ValueError) as exc:
+                return f"I could not safely add that request to my work queue: {exc}"
+
+        if not normalized.startswith((
+            "life ", "sync", "suggest:", "ask todd:",
+            "inbox ", "inbox:", "constraint:",
+            "work start ", "work update ", "work stuck ", "work defer ",
+            "work done ", "reflect:", "agree:",
+            "focus:", "quiet:", "mute:", "unquiet:", "unmute:", "add work:",
+            "pick up work", "start next work", "start next task",
+            "complete work ", "pause work ", "block work ", "decline work ",
+            "resume work ", "i'm working on ", "i am working on ",
+        )) and normalized not in (
+            "what are you up to", "what are you up to?",
+            "what are you working on", "what are you working on?",
+            "my preferences", "life preferences", "my work",
+            "what work is in progress", "my focus", "what is my focus",
+            "what's my focus",
+        ):
+            if not self._policy_allowed("life_state"):
+                return None
+            try:
+                store = self._life_store()
+                current = store.current_task()
+                if current is None or current.get("status") != "working":
+                    return None
+                request = store.defer_todd_request(text)
+                self._thread_route = "life:busy"
+                return (
+                    f"I'm in the middle of {current['task_id']}: {current['intent']}. "
+                    "Can this wait? If it is urgent, say \"urgent\" and I'll pause "
+                    "my work. Otherwise I've saved your request for our next sync "
+                    f"({request['request_id']})."
+                )
+            except (OSError, RuntimeError, ValueError) as exc:
+                import sys
+                print(f"[life] busy negotiation failed: {exc}", file=sys.stderr)
+                return (
+                    "I couldn't safely record this request while checking my work "
+                    "state, so I won't claim that it is queued."
+                )
+
+        if not self._policy_allowed("life_state"):
+            return "The private co-pilot life record is available only to Todd."
+        try:
+            store = self._life_store()
+            if normalized in ("what are you up to", "what are you up to?", "what are you working on", "what are you working on?"):
+                current = store.current_task()
+                self._thread_route = "life:current_work"
+                if current is None:
+                    return "I don't have a work item marked in progress right now."
+                return (
+                    f"I'm working on {current['task_id']}: {current['intent']}. "
+                    f"Progress: {current.get('progress') or 'not recorded yet'}. "
+                    f"Next step: {current.get('next_step') or 'not recorded yet'}."
+                )
+            if normalized in ("my preferences", "life preferences"):
+                prefs = store.state["preferences"]
+                self._thread_route = "life:preferences"
+                return (
+                    f"My recorded work preferences: "
+                    f"{', '.join(prefs.get('preferred_work', [])) or 'not established'}. "
+                    f"Patterns I dislike: "
+                    f"{', '.join(prefs.get('disliked_patterns', [])) or 'not established'}. "
+                    f"Learned rhythms: {prefs.get('learned_rhythms') or 'not established'}."
+                )
+            if normalized in ("sync", "life sync"):
+                self._thread_route = "life:sync"
+                return store.sync_text()
+
+            if normalized.startswith("suggest:"):
+                content = text.split(":", 1)[1].strip()
+                message_record = store.add_suggestion(content)
+                self._thread_route = "life:inbox"
+                return (
+                    f"Your suggestion is in my inbox as {message_record['msg_id']}. "
+                    "I will decide whether to adopt it as my own work; it is not a dictated task."
+                )
+
+            if normalized.startswith("ask todd:"):
+                parts = [part.strip() for part in text.split(":", 1)[1].split("|")]
+                if len(parts) < 2:
+                    return "Use: ask Todd: subject | question | what would resolve it | priority"
+                row = store.ask_todd(
+                    subject=parts[0],
+                    question=parts[1],
+                    what_would_resolve_it=parts[2] if len(parts) > 2 else "",
+                    priority=parts[3].lower() if len(parts) > 3 and parts[3] else "normal",
+                )
+                self._thread_route = "life:outbox"
+                return f"I have a question for you ({row['question_id']}): {row['question']}"
+
+            if normalized.startswith("inbox reply "):
+                payload = text[len("inbox reply "):]
+                if ":" not in payload:
+                    return "Use: inbox reply q_id: your response"
+                qid, content = payload.split(":", 1)
+                row = store.add_inbox_message(
+                    content.strip(), in_reply_to=qid.strip(), kind="reply"
+                )
+                self._thread_route = "life:inbox"
+                return (
+                    f"Recorded your reply as {row['msg_id']}. I will process it "
+                    "on my next life cycle."
+                )
+
+            if normalized.startswith("inbox constraint:") or normalized.startswith("constraint:"):
+                payload = text.split(":", 1)[1].strip()
+                parts = [part.strip() for part in payload.split("|", 1)]
+                content = parts[0]
+                expires = None
+                if len(parts) == 2:
+                    expiry = parts[1].removeprefix("expires=").strip()
+                    expires = expiry or None
+                row = store.add_inbox_message(
+                    content, kind="constraint", expires=expires
+                )
+                self._thread_route = "life:inbox"
+                return (
+                    f"Recorded your standing note as {row['msg_id']}; it becomes an "
+                    "active constraint when the next life cycle processes the inbox."
+                )
+
+            if normalized.startswith("inbox:") or normalized.startswith("inbox note:"):
+                content = text.split(":", 1)[1].strip()
+                row = store.add_inbox_message(content, kind="note")
+                self._thread_route = "life:inbox"
+                return f"Recorded your note as {row['msg_id']} for the next life cycle."
+
+            if normalized.startswith("life review "):
+                msg_id = text[len("life review "):].strip()
+                decision = store.review_suggestion(msg_id)
+                self._thread_route = "life:decision"
+                if decision is None:
+                    return f"I found no unreviewed suggestion {msg_id}."
+                if decision.get("declined"):
+                    return (
+                        f"I declined suggestion {msg_id}: {decision['reason']}."
+                    )
+                return (
+                    f"I chose to take up {decision['intent']} as my own work "
+                    f"({decision['task_id']})."
+                )
+
+            work_command = re.fullmatch(
+                r"work (start|update|stuck|defer|done) ([a-z0-9_-]+)\s*:\s*(.*)",
+                text,
+                flags=re.IGNORECASE,
+            )
+            if work_command:
+                action, task_id, details = work_command.groups()
+                parts = [part.strip() for part in details.split("|", 1)]
+                note = parts[0]
+                status = {
+                    "start": "working",
+                    "update": "working",
+                    "stuck": "stuck",
+                    "defer": "deferred",
+                    "done": "done",
+                }[action.casefold()]
+                task = store.update_task(
+                    task_id, status, notes=note,
+                    next_step=parts[1] if len(parts) > 1 else None,
+                )
+                self._thread_route = "life:work"
+                if task is None:
+                    return f"I found no work item {task_id}."
+                if status == "working":
+                    return (
+                        f"I'm working on {task_id}: {task['intent']}. "
+                        f"Progress: {note or 'not recorded'}. "
+                        f"Next: {parts[1] if len(parts) > 1 else 'not recorded'}."
+                    )
+                return f"My work item {task_id} is now {status}: {note}."
+
+            if normalized.startswith("reflect:"):
+                reflection = store.add_reflection(text.split(":", 1)[1].strip())
+                self._thread_route = "life:reflection"
+                return (
+                    "I recorded that reflection as an unverified note to myself: "
+                    + reflection["reflection"]
+                )
+
+            if normalized.startswith("agree:"):
+                parts = [part.strip() for part in text.split(":", 1)[1].split("|")]
+                if len(parts) < 2:
+                    return "Use: agree: subject | what we agreed | terms"
+                agreement = store.add_agreement(
+                    parts[0], parts[1], terms=parts[2] if len(parts) > 2 else ""
+                )
+                self._thread_route = "life:agreement"
+                return f"Recorded our agreement as {agreement['agreement_id']}."
+
+            if normalized.startswith("life cycle"):
+                result = store.process_cycle()
+                self._thread_route = "life:cycle"
+                return (
+                    f"Local life cycle {result['cycle_id']} completed: "
+                    f"{len(result['inbox_processed'])} inbox items processed, "
+                    f"{result['constraints_expired']} constraints expired, "
+                    f"{len(result['reminders_due'])} reminders due."
+                )
+
+            if normalized.startswith("life status"):
+                self._thread_route = "life:status"
+                task = store.current_task()
+                return (
+                    f"Life state: {store.recovery_status}; cycles recorded: "
+                    f"{store.state['cycle_count']}; current task: "
+                    f"{task['intent'] if task else 'idle'}; open questions: "
+                    f"{sum(q['status'] in ('open', 'awaiting_todd', 'deferred', 'blocked_on_todd') for q in store.state['outbox'])}."
+                )
+        except (OSError, RuntimeError, ValueError) as exc:
+            import sys
+            print(f"[life] operation failed: {exc}", file=sys.stderr)
+            self._thread_route = "life:degraded"
+            return (
+                "I could not safely update the co-pilot life record. "
+                "The event log or current state may be unavailable; nothing was assumed."
+            )
+        return None
+
+    def _caretaker_reply(self, message):
+        """Persistent Todd-only preferences and explicitly tracked local work."""
+        text = " ".join(str(message or "").strip().split())
+        normalized = text.casefold()
+        state = None
+
+        def store():
+            nonlocal state
+            if state is None:
+                from core.caretaker.state import CaretakerState
+                state = getattr(self, "_caretaker_state_store", None)
+                if state is None:
+                    import uuid
+                    state = CaretakerState()
+                    state.recover_after_restart(
+                        getattr(self, "_caretaker_runtime_id", None)
+                        or str(uuid.uuid4())
+                    )
+                    self._caretaker_runtime_id = state.state["runtime_id"]
+                    self._caretaker_state_store = state
+            return state
+
+        focus_mute = re.fullmatch(
+            r"i(?:'m| am) working on (.+?) this week, "
+            r"don't bug me about (.+?)[.!]?",
+            text,
+            flags=re.IGNORECASE,
+        )
+        if focus_mute:
+            if not self._policy_allowed("caretaker_state"):
+                return "Only Todd can save persistent focus and quiet-topic preferences."
+            from datetime import datetime, timedelta, timezone
+            until = (datetime.now(timezone.utc) + timedelta(days=7)).isoformat()
+            state = store()
+            focus = state.set_focus(focus_mute.group(1), until=until)
+            quiet = state.mute_topic(focus_mute.group(2), until=until)
+            self._thread_route = "caretaker:preferences"
+            return (
+                f"Saved focus on {focus['topic']} and your request to keep "
+                f"{quiet['topic']} quiet for seven days. These preferences are "
+                "recorded; no background monitor is currently running."
+            )
+
+        if normalized in ("my focus", "what is my focus", "what's my focus"):
+            if not self._policy_allowed("caretaker_state"):
+                return "Persistent caretaker preferences are private to Todd."
+            state = store()
+            focus = state.state.get("focus")
+            quiet = state.quiet_topics()
+            parts = []
+            if focus:
+                parts.append(f"Focus: {focus['topic']}")
+            if quiet:
+                parts.append("Quiet topics: " + ", ".join(item["topic"] for item in quiet))
+            self._thread_route = "caretaker:preferences"
+            return "; ".join(parts) if parts else "No persistent focus or quiet topics are set."
+
+        if normalized in (
+            "my work", "what are you working on", "what are you working on?",
+            "what work is in progress",
+        ):
+            if not self._policy_allowed("caretaker_state"):
+                return "The private caretaker work queue is available only to Todd."
+            state = store()
+            active = state.active_work()
+            queued = [
+                item for item in state.state["work_items"]
+                if item["status"] in ("queued", "interrupted", "proposed")
+            ]
+            parts = []
+            if active:
+                parts.append(
+                    "In progress: " + "; ".join(
+                        f"{item['description']} [{item['status']}, {item['id']}]"
+                        for item in active
+                    )
+                )
+            if queued:
+                parts.append(
+                    "Next: " + "; ".join(
+                        f"{item['description']} [{item['status']}, {item['id']}]"
+                        for item in queued[:5]
+                    )
+                )
+            self._thread_route = "caretaker:work"
+            return "; ".join(parts) if parts else "No caretaker work is currently recorded."
+
+        if normalized.startswith("focus:"):
+            if not self._policy_allowed("caretaker_state"):
+                return "Only Todd can save persistent focus preferences."
+            focus = store().set_focus(text.split(":", 1)[1])
+            self._thread_route = "caretaker:preferences"
+            return f"Saved your persistent focus: {focus['topic']}."
+
+        if normalized.startswith(("quiet:", "mute:")):
+            if not self._policy_allowed("caretaker_state"):
+                return "Only Todd can save persistent quiet-topic preferences."
+            topic = text.split(":", 1)[1].strip()
+            until = None
+            if " until " in topic.casefold():
+                topic, expiry = re.split(r"\s+until\s+", topic, maxsplit=1, flags=re.I)
+                until = expiry.strip()
+            quiet = store().mute_topic(topic, until=until)
+            self._thread_route = "caretaker:preferences"
+            return f"Saved quiet topic: {quiet['topic']}."
+
+        if normalized.startswith(("unquiet:", "unmute:")):
+            if not self._policy_allowed("caretaker_state"):
+                return "Only Todd can change persistent quiet-topic preferences."
+            topic = text.split(":", 1)[1].strip()
+            removed = store().unmute_topic(topic)
+            self._thread_route = "caretaker:preferences"
+            return f"Removed {removed} quiet-topic preference(s) for {topic}."
+
+        if normalized.startswith("add work:"):
+            if not self._policy_allowed("caretaker_add_work"):
+                return "Only Todd can add items to the persistent caretaker queue."
+            item = store().add_work(text.split(":", 1)[1])
+            self._thread_route = "caretaker:work"
+            return f"Added approved work to the local queue: {item['description']} [{item['id']}]"
+
+        if normalized in ("pick up work", "start next work", "start next task"):
+            if not self._policy_allowed("caretaker_control_work"):
+                return "Only Todd can control the private caretaker work queue."
+            item = store().start_next_work()
+            self._thread_route = "caretaker:work"
+            if item is None:
+                return "There is no approved queued work to pick up."
+            return (
+                f"Picked up {item['description']} [{item['id']}]. "
+                "This records work in progress; it does not execute external actions."
+            )
+
+        transition = re.fullmatch(
+            r"(complete|pause|block|decline|resume) work\s+([a-z0-9-]+)"
+            r"(?:\s+because\s+(.+))?",
+            text,
+            flags=re.IGNORECASE,
+        )
+        if transition:
+            if not self._policy_allowed("caretaker_control_work"):
+                return "Only Todd can control the private caretaker work queue."
+            action, work_id, reason = transition.groups()
+            status = {
+                "complete": "completed", "pause": "paused",
+                "block": "blocked", "decline": "declined",
+                "resume": "active",
+            }[action.casefold()]
+            state = store()
+            item = (
+                state.resume_interrupted(work_id)
+                if status == "active"
+                else state.transition_work(work_id, status, reason=reason or "")
+            )
+            self._thread_route = "caretaker:work"
+            if item is None:
+                return f"I couldn't find work item {work_id}; nothing changed."
+            if status == "declined":
+                return f"Declined {item['description']}: {reason or 'no reason recorded'}."
+            return f"Updated {item['description']} to {status}."
+
+        return None
+
     def answer(
         self,
         message: str
@@ -1717,7 +2346,57 @@ class ConversationEngine:
         self._thread_route = ""
         self._turn_notes = []
 
+        life = None
+        thread = None
+        started_event_id = None
+        persistence_error = None
+        is_todd = self._speaker_is_todd()
+        if is_todd:
+            try:
+                life = self._life_store()
+                thread = self._thread()
+                start_event = life.begin_conversation(
+                    "todd",
+                    message,
+                    session_id=getattr(thread, "session_id", None),
+                )
+                started_event_id = start_event["event_id"]
+            except (OSError, RuntimeError, ValueError) as exc:
+                persistence_error = str(exc)
+                import sys
+                print(
+                    f"[life] conversation input could not be persisted: {exc}",
+                    file=sys.stderr,
+                )
+
         response = self._answer_impl(message)
+
+        if is_todd:
+            try:
+                if life is None:
+                    life = self._life_store()
+                if thread is None:
+                    thread = self._thread()
+                life.record_conversation(
+                    "todd",
+                    message,
+                    response,
+                    session_id=getattr(thread, "session_id", None),
+                    started_event_id=started_event_id,
+                )
+            except (OSError, RuntimeError, ValueError) as exc:
+                import sys
+                print(
+                    f"[life] conversation event could not be persisted: {exc}",
+                    file=sys.stderr,
+                )
+                persistence_error = persistence_error or str(exc)
+
+        if persistence_error:
+            response += (
+                "\n\nContinuity warning: this turn could not be fully persisted "
+                "to the life event log."
+            )
 
         self.remember_turn(message, response)
 
@@ -1732,6 +2411,12 @@ class ConversationEngine:
 
         return response
 
+    def close(self):
+        """Write a clean-exit life checkpoint when this engine used the life layer."""
+        store = getattr(self, "_life_store_instance", None)
+        if store is not None:
+            store.checkpoint_clean_exit()
+
     def _answer_impl(
         self,
         message: str
@@ -1742,6 +2427,30 @@ class ConversationEngine:
         )
 
         text = message.lower().strip()
+
+        _life = self._life_reply(message)
+        if _life is not None:
+            return _life
+
+        _people_sandbox = self._people_sandbox_reply(message)
+        if _people_sandbox is not None:
+            return _people_sandbox
+
+        try:
+            _caretaker = self._caretaker_reply(message)
+        except (OSError, RuntimeError) as exc:
+            print(
+                f"[caretaker] persistent state unavailable: {exc}",
+                file=__import__("sys").stderr,
+            )
+            return (
+                "Caretaker state is unavailable. I have not assumed that the "
+                "work queue or preferences are empty."
+            )
+        except ValueError as exc:
+            return f"I could not save that caretaker command: {exc}"
+        if _caretaker is not None:
+            return _caretaker
 
         _recalled = self._thread_recall(message)
         if _recalled is not None:
@@ -1763,7 +2472,12 @@ class ConversationEngine:
 
             if text.startswith(trigger):
 
-                if not self._speaker_is_todd():
+                action = (
+                    "supersede_belief"
+                    if text.startswith("supersede:")
+                    else "record_correction"
+                )
+                if not self._policy_allowed(action):
 
                     return (
                         "Only Todd can teach me new things about "
@@ -1824,6 +2538,146 @@ class ConversationEngine:
                 )
 
         # --------------------------------
+        # CORRECTIONS AND BELIEF SUPERSESSION
+        # --------------------------------
+
+        if text.startswith("correction:") or text.startswith("supersede:"):
+            if not self._speaker_is_todd():
+                return (
+                    "Only Todd can record corrections or supersede beliefs."
+                )
+
+            is_supersede = text.startswith("supersede:")
+            prefix = "supersede:" if is_supersede else "correction:"
+            payload = message[len(prefix):].strip()
+            parts = [part.strip() for part in payload.split("||")]
+            if len(parts) < 2:
+                return (
+                    "Use: "
+                    + prefix
+                    + " old belief || corrected belief || reason"
+                )
+
+            original, corrected = parts[0], parts[1]
+            reason = parts[2] if len(parts) > 2 else ""
+            if not original or not corrected:
+                return "Both the original belief and corrected belief are required."
+
+            try:
+                from core.self_correction.correction_engine import (
+                    SelfCorrectionEngine
+                )
+                engine = SelfCorrectionEngine()
+                if is_supersede:
+                    record = engine.supersede_belief(
+                        original,
+                        corrected,
+                        reason=reason,
+                        source="todd",
+                    )
+                else:
+                    record = engine.record_manual_correction(
+                        original,
+                        corrected,
+                        reason=reason,
+                        source="todd",
+                    )
+
+                try:
+                    from core.identity.identity_journal import IdentityJournal
+                    IdentityJournal().record(
+                        "correction",
+                        (
+                            ("Superseded: " if is_supersede else "Corrected: ")
+                            + original
+                            + " -> "
+                            + corrected
+                            + ((" (" + reason + ")") if reason else "")
+                        ),
+                    )
+                except Exception:
+                    pass
+
+                kind = "superseded" if is_supersede else "recorded"
+                return (
+                    "Correction " + kind + ". The original belief is preserved, "
+                    "and the change has a timestamp and provenance. "
+                    "Correction ID: " + record["correction_id"] + "."
+                )
+            except Exception as exc:
+                return "I could not record that correction: " + str(exc)
+
+        if text in {"corrections", "show corrections", "list corrections"}:
+            try:
+                from core.self_correction.correction_engine import (
+                    SelfCorrectionEngine
+                )
+                records = SelfCorrectionEngine().load_corrections()
+                if not records:
+                    return "No corrections or superseded beliefs are recorded."
+                lines = ["Recorded corrections and belief changes:"]
+                for record in records[-10:]:
+                    lines.append(
+                        "- "
+                        + record.get("record_type", "CORRECTION")
+                        + " "
+                        + record.get("timestamp", "")
+                        + ": "
+                        + record.get("original_belief", "")
+                        + " -> "
+                        + record.get("corrected_belief", "")
+                    )
+                return "\n".join(lines)
+            except Exception as exc:
+                return "I could not read the correction history: " + str(exc)
+
+        if text in {"growth", "identity growth", "show growth", "what changed"}:
+            if not self._policy_allowed("identity_growth"):
+                return "Identity growth history is available only to verified Todd sessions."
+            try:
+                from core.identity.identity_journal import IdentityJournal
+                from core.identity.identity_growth import IdentityGrowth
+                from core.self_correction.correction_engine import (
+                    SelfCorrectionEngine
+                )
+                journal = IdentityJournal()
+                corrections = SelfCorrectionEngine()
+                growth = IdentityGrowth()
+                digest = growth.record({
+                    "journal_entries": len(journal._read()),
+                    "correction_records": len(corrections.load_corrections()),
+                    "thread_turns": len(self._thread().turns),
+                })
+                valid, count, status = growth.verify_chain()
+                return (
+                    "Identity growth digest recorded. "
+                    f"Entries: {count}; chain: {status}. "
+                    "Journal entries: "
+                    f"{digest['source_counts'].get('journal_entries', 0)}; "
+                    "correction records: "
+                    f"{digest['source_counts'].get('correction_records', 0)}; "
+                    "this thread: "
+                    f"{digest['source_counts'].get('thread_turns', 0)}. "
+                    "Growth is evidence-based and does not claim feelings or autonomy."
+                )
+            except Exception as exc:
+                return "I could not read or record the identity growth digest: " + str(exc)
+
+        if text in {"export memory", "export", "portable export"}:
+            if not self._policy_allowed("export_private_memory"):
+                return "Portable export is available only to verified Todd sessions."
+            try:
+                from core.identity.portable_export import create_portable_export
+                target = create_portable_export()
+                return (
+                    "Portable memory export created at "
+                    + str(target)
+                    + ". It excludes the passphrase hash, authentication state, "
+                    "and network credentials."
+                )
+            except Exception as exc:
+                return "I could not create the memory export: " + str(exc)
+
         # EXPLICIT UNVERIFIED MODEL ANSWER
         # --------------------------------
 

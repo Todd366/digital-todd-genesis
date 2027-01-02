@@ -4,8 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>Digital Todd</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#FAF9F5; --panel:#F0EEE6; --border:#E3E0D6;
@@ -16,7 +14,7 @@
   html,body{height:100%;}
   body{
     background:var(--bg);color:var(--ink);
-    font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;
+    font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;
     font-size:15px;
     display:flex;flex-direction:column;
     overflow:hidden;
@@ -34,9 +32,26 @@
     background:var(--panel);border:1px solid var(--border);
     border-radius:99px;padding:4px 10px;white-space:nowrap;
   }
+  .topbar .model-pill[data-state="limited"]{color:#8A5A35;}
+  .topbar .model-pill[data-state="ready"]::before,
+  .topbar .model-pill[data-state="limited"]::before{
+    content:"";display:inline-block;width:7px;height:7px;border-radius:50%;
+    background:#8A9A5B;margin-right:6px;
+  }
+  .topbar .model-pill[data-state="limited"]::before{background:#C1633A;}
   .topbar .clear-btn{
     background:none;border:none;color:var(--ink-faint);
     font-size:13px;padding:6px 8px;cursor:pointer;
+  }
+  .topbar .session-select{
+    max-width:150px;border:1px solid var(--border);border-radius:8px;
+    background:var(--panel);color:var(--ink-dim);font:inherit;font-size:12px;
+    padding:5px 7px;
+  }
+  .topbar .caretaker-pill{
+    font-size:11.5px;font-weight:500;color:var(--ink-dim);
+    background:var(--panel);border:1px solid var(--border);
+    border-radius:99px;padding:4px 10px;white-space:nowrap;
   }
 
   .messages{
@@ -89,7 +104,7 @@
   }
   .composer textarea{
     flex:1;background:transparent;border:none;outline:none;
-    color:var(--ink);font-size:14.5px;font-family:'Inter',sans-serif;
+    color:var(--ink);font-size:14.5px;font-family:inherit;
     padding:8px 0;resize:none;max-height:100px;line-height:1.4;
   }
   .composer textarea::placeholder{color:var(--ink-faint);}
@@ -109,18 +124,20 @@
 <body>
   <div class="topbar">
     <span class="title">Digital Todd</span>
-    <span class="model-pill">Qwen2.5 · local</span>
-    <button class="clear-btn" onclick="newChat()">Clear</button>
+    <select id="sessionSelect" class="session-select" aria-label="Conversation thread"></select>
+    <span class="caretaker-pill" id="caretakerStatus" aria-live="polite">Caretaker: checking...</span>
+    <span class="model-pill" id="modelStatus" data-state="limited" aria-live="polite">Checking local model...</span>
+    <button class="clear-btn" onclick="newChat()" aria-label="Clear visible chat history">Clear</button>
   </div>
 
   <div class="messages" id="messages"></div>
 
   <div class="composer-wrap">
     <div class="composer">
-      <textarea id="input" rows="1" placeholder="Message Digital Todd..."
+      <textarea id="input" rows="1" aria-label="Message Digital Todd" placeholder="Message Digital Todd..."
         onkeydown="if(event.key==='Enter' && !event.shiftKey){event.preventDefault();send();}"
         oninput="autoGrow(this)"></textarea>
-      <button id="sendBtn" onclick="send()">↑</button>
+      <button id="sendBtn" onclick="send()" aria-label="Send message">↑</button>
     </div>
     <div class="hint">Local only — nothing leaves this device</div>
   </div>
@@ -129,6 +146,9 @@
   const messages = document.getElementById('messages');
   const input = document.getElementById('input');
   const sendBtn = document.getElementById('sendBtn');
+  const modelStatus = document.getElementById('modelStatus');
+  const caretakerStatus = document.getElementById('caretakerStatus');
+  const sessionSelect = document.getElementById('sessionSelect');
 
   const STORAGE_KEY = 'digitalTodd_chatHistory';
   const DEFAULT_GREETING = "I'm here, Todd. Ask me anything, or ask about gold and I'll route through the BSTM-X 8-module stack.";
@@ -228,7 +248,82 @@
     }
   }
 
-  function newChat(){
+  async function refreshStatus(){
+    try {
+      const res = await fetch('/api/status');
+      if (!res.ok) throw new Error('status unavailable');
+      const status = await res.json();
+      modelStatus.textContent = status.connected
+        ? 'Local model ready'
+        : 'Grounded fallback';
+      modelStatus.dataset.state = status.status || 'limited';
+      modelStatus.title = status.connected
+        ? `${status.model || 'Local model'} · ${status.context_size || '?'} context`
+        : 'The local model is unavailable; deterministic and evidence-first replies remain active';
+    } catch (err) {
+      modelStatus.textContent = 'Server status unavailable';
+      modelStatus.dataset.state = 'limited';
+    }
+  }
+
+  async function refreshCaretaker(){
+    try {
+      const res = await fetch('/api/caretaker');
+      if (!res.ok) throw new Error('caretaker status unavailable');
+      const state = await res.json();
+      const active = (state.active_work || []).length;
+      const queued = (state.work_items || []).filter(
+        item => item.status === 'queued' || item.status === 'proposed'
+      ).length;
+      const focus = state.focus && state.focus.topic
+        ? ` · Focus: ${state.focus.topic}`
+        : '';
+      caretakerStatus.textContent =
+        `${active} active · ${queued} queued${focus}`;
+      caretakerStatus.title = state.status === 'ok'
+        ? 'Local caretaker state is readable'
+        : 'Local caretaker state is degraded';
+    } catch (err) {
+      caretakerStatus.textContent = 'Caretaker: private/unavailable';
+      caretakerStatus.title = 'Caretaker state is hidden or unavailable';
+    }
+  }
+
+  async function refreshSessions(){
+    try {
+      const res = await fetch('/api/sessions');
+      if (!res.ok) throw new Error('sessions unavailable');
+      const data = await res.json();
+      sessionSelect.innerHTML = '';
+      for (const session of data.sessions || []) {
+        const option = document.createElement('option');
+        option.value = session.id;
+        option.textContent = session.id.replaceAll('-', ' ');
+        sessionSelect.appendChild(option);
+      }
+      const statusRes = await fetch('/api/status');
+      if (statusRes.ok) {
+        const status = await statusRes.json();
+        if (status.session_id) sessionSelect.value = status.session_id;
+      }
+    } catch (err) {
+      sessionSelect.innerHTML = '<option value="">Current session</option>';
+    }
+  }
+
+  async function newChat(){
+    try {
+      const res = await fetch('/api/session/new', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({name: ''})
+      });
+      if (res.ok) {
+        const data = await res.json();
+        await refreshSessions();
+        sessionSelect.value = data.session_id;
+      }
+    } catch (err) {}
     messages.innerHTML = '';
     localStorage.removeItem(STORAGE_KEY);
     addMsg('todd', "New screen -- I still remember our conversation history and everything in my ledger, that's by design and doesn't reset. This just clears what's shown here.");
@@ -256,7 +351,10 @@
       const res = await fetch('/api/chat', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({message: text})
+        body: JSON.stringify({
+          message: text,
+          session_id: sessionSelect.value || undefined
+        })
       });
 
       if (!res.ok) {
@@ -294,6 +392,21 @@
   }
 
   restoreHistory();
+  refreshStatus();
+  refreshCaretaker();
+  refreshSessions();
+
+  sessionSelect.addEventListener('change', async () => {
+    const sessionId = sessionSelect.value;
+    if (!sessionId) return;
+    try {
+      await fetch('/api/session/open', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({name: sessionId})
+      });
+    } catch (err) {}
+  });
 </script>
 </body>
 </html>

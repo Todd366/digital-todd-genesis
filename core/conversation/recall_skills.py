@@ -98,11 +98,27 @@ def answer_recall(message, thread, allow_previous=True):
         terms = _topic_terms(m.group(2))
         if not terms:
             return None
+        if not allow_previous:
+            return ("I only share earlier sessions with Todd, so I can't "
+                    "search another thread for that topic.")
         hits = thread.find(terms, limit=3)
         label = " ".join(terms)
         if not hits:
+            if allow_previous:
+                cross = thread.search_other_sessions(terms, limit=3)
+                if cross:
+                    lines = ["About \"%s\" in other recorded threads:" % label]
+                    for hit in cross:
+                        lines.append(
+                            "#%s You: %s" %
+                            (hit["session_id"], _clip(hit["user"], 140))
+                        )
+                        lines.append(
+                            "   Me: %s" % _clip(hit["assistant"], 200)
+                        )
+                    return "\n".join(lines)
             return ("I don't have anything about \"%s\" in this conversation "
-                    "so far." % label)
+                    "or in another thread I may read." % label)
         lines = ["About \"%s\" in this conversation:" % label]
         for t in hits:
             lines.append("#%d You: %s" % (thread.number_of(t), _clip(t["user"], 140)))

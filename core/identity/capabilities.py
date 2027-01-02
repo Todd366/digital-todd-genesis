@@ -28,28 +28,50 @@ CAPS = [
     ("trade_execution", "DISABLED", "place or execute trades",
      "Execution is disabled. I run in SIGNAL_ONLY mode and I never place orders.",
      "execute execution order broker place invest"),
-    ("conversation_threads", "PARTIAL", "keep several named conversations",
-     "I keep this session and can read the latest earlier session. Named threads you can "
-     "list and reopen are not built yet.",
+    ("conversation_threads", "BUILT", "keep several named conversations",
+     "I keep this session verbatim and can create, list, and reopen named threads.",
      "thread chat chats reopen history session"),
-    ("people_profiles", "NOT_BUILT", "keep profiles of other people",
-     "I have no store for profiles of other people yet. It is planned, with privacy rules "
-     "first, and nothing is saved about anyone but Todd.",
+    ("correction_history", "BUILT", "correct and supersede recorded beliefs",
+     "Todd can record corrections or supersede beliefs; originals remain preserved.",
+     "correction supersede correct belief misinterpretation"),
+    ("portable_export", "BUILT", "export memory as a portable bundle",
+     "Todd can create a hash-manifest export of approved local memory; authentication "
+     "and credentials are excluded.",
+     "export portable bundle memory backup"),
+    ("people_profiles", "BUILT", "keep Todd-approved profiles of other people",
+     "Todd only can record or delete a profile fact. Records include source, date and a "
+     "deletion marker; guests receive no profile data.",
      "profile people person someone contact"),
-    ("sandbox", "NOT_BUILT", "run my own code in a safe space",
-     "I have no sandbox yet. It is planned with a 1 GB cap and a hard wall around core code.",
+    ("sandbox", "PARTIAL", "store thoughts in an isolated 1 GB sandbox",
+     "I can store sandboxed thoughts with a 1 GB cap and plain-file-only writes. I cannot "
+     "execute code or read live memory and secrets inside this sandbox.",
      "sandbox code script program"),
     ("voice", "NOT_BUILT", "talk by voice",
      "I have no voice input or output yet.",
      "voice speech hear microphone sound audio"),
     ("time_awareness", "PARTIAL", "know the time and my environment",
-     "I read the clock only to choose a greeting. I have no awareness of my surroundings yet.",
+     "I can report the local time and date and use the clock for greeting context. "
+     "I have no awareness of my surroundings yet.",
      "time clock date aware awareness environment"),
-    ("tasks_actions", "NOT_BUILT", "carry out tasks and actions",
-     "I cannot carry out tasks or actions yet. I can only answer and remember.",
-     "task tasks action actions remind schedule email send automate book"),
-    ("feelings_character", "NOT_BUILT", "feelings, humor and character",
-     "I have no verified feelings. A character and humor profile is planned, not built.",
+    ("tasks_actions", "PARTIAL", "track a persistent local work queue",
+     "I can record approved work, pick up a queued item, resume it after interruption, "
+     "and pause, block or decline it. I do not execute external actions.",
+     "task tasks work queue action actions remind schedule email send automate book "
+     "defer decline"),
+    ("caretaker_continuity", "PARTIAL", "save focus and quiet-topic preferences",
+     "I can persist Todd-approved focus and quiet-topic preferences and a local work queue. "
+     "I have no background wake cycle or live system monitors yet.",
+     "focus preference preferences quiet mute topics caretaker continuity persistent "
+     "work queue resume restart"),
+    ("copilot_life_layer", "PARTIAL", "keep a co-pilot life record and sync",
+     "I can preserve a hash-chained local event log, checkpoints, work state, "
+     "questions, replies, constraints and sync briefs. Work is recorded, not "
+     "autonomously executed; I have no installed wake schedule or live system monitors.",
+     "life event log checkpoint autobiography copilot co-pilot sync inbox outbox "
+     "question constraint reflection current work"),
+    ("feelings_character", "PARTIAL", "use a deterministic character style",
+     "I have no verified feelings. I can select a written dry-wry or serious style from "
+     "context, and serious mode is used for risk, errors and trading.",
      "feel feeling feelings emotion emotions humor humour joke personality character desire"),
     ("cloud_help", "NOT_BUILT", "ask a bigger cloud model for help",
      "I run locally only. An optional cloud teacher is proposed, not built.",
@@ -72,7 +94,11 @@ _ACTION = re.compile(
     r"^(?:please\s+)?(?:(?:create|build|make|add|save|write|set up|start|run)\s+.*|"
     r"(?:delete|send|email|schedule|buy|sell|book|install|deploy|upload|download|register)\b.*)$")
 _STRICT = re.compile(r"^(?:please\s+)?(?:delete|send|email|schedule|book|install|deploy|"
-                     r"upload|download|register)\b")
+                     r"upload|download|register|buy|sell|invest)\b")
+_TRADE_ACTION = re.compile(
+    r"^(?:please\s+)?(?:(?:buy|sell|purchase|short|execute)\b.*\bgold\b|"
+    r"(?:buy|sell|purchase)\b.*\b(?:stock|stocks|shares|crypto|btc|bitcoin|asset)\b|"
+    r"(?:execute|place|submit)\b.*\b(?:buy|sell|trade|order)\b)")
 _HAVE_Q = re.compile(r"^(?:do you (?:have|feel|experience|get)|are you (?:capable of|able to feel))\s+(.+?)\W*$")
 _FEEL_Q = re.compile(r"^(?:how do you feel|are you (?:conscious|sentient|alive|self[- ]aware)|"
                      r"can you (?:feel|think for yourself)|do you (?:feel|have feelings|have emotions))\W*$")
@@ -139,12 +165,17 @@ def answer(message):
     m = _CAN_Q.match(t)
     if m:
         cap = match(m.group(1))
-        if cap and cap[1] in ("NOT_BUILT", "DISABLED"):
+        if cap and cap[1] != "BUILT":
             return _status_reply(cap)
         return None
+    if _TRADE_ACTION.match(t):
+        return "I did not do that. " + _status_reply(_BY_ID["trade_execution"])
     # imperative requests that need a capability that does not exist
     if _ACTION.match(t):
         cap = match(t)
+        if cap and cap[0] == "people_profiles":
+            return ("I did not create those profiles from that sentence. "
+                    "Use \"profile: Name | fact\" to record one local, Todd-approved fact.")
         if cap and cap[1] in ("NOT_BUILT", "DISABLED"):
             return "I did not do that. " + _status_reply(cap)
         if _STRICT.match(t) and not (cap and cap[1] == "BUILT"):

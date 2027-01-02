@@ -13,6 +13,9 @@ Corrections become part of the learning history.
 """
 
 import json
+import os
+import tempfile
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict
@@ -23,15 +26,17 @@ class SelfCorrectionEngine:
 
     def __init__(
         self,
-        path: str = dt_path("data/corrections/corrections.jsonl")
+        path: str = dt_path("data/corrections/corrections.jsonl"),
+        create_parent: bool = True,
     ):
 
         self.path = Path(path)
 
-        self.path.parent.mkdir(
-            parents=True,
-            exist_ok=True
-        )
+        if create_parent:
+            self.path.parent.mkdir(
+                parents=True,
+                exist_ok=True
+            )
         self.read_errors = []
 
     def _timestamp(self):
@@ -126,6 +131,88 @@ class SelfCorrectionEngine:
                     })
 
         return corrections
+
+    def record_manual_correction(
+        self,
+        original_belief,
+        corrected_belief,
+        reason="",
+        source="todd",
+        supersedes=None,
+        record_type="CORRECTION",
+    ):
+        original_belief = str(original_belief or "").strip()
+        corrected_belief = str(corrected_belief or "").strip()
+        if not original_belief or not corrected_belief:
+            raise ValueError("Both the original and corrected beliefs are required.")
+
+        existing = self.load_corrections()
+        if self.read_errors:
+            raise RuntimeError(
+                "Correction writes are blocked because existing records "
+                "could not be read safely. Original data was preserved."
+            )
+
+        record = {
+            "correction_id": str(uuid.uuid4()),
+            "timestamp": self._timestamp(),
+            "record_type": record_type,
+            "original_belief": original_belief,
+            "corrected_belief": corrected_belief,
+            "reason": str(reason or "").strip(),
+            "source": str(source),
+            "supersedes": supersedes,
+            "status": "active",
+        }
+        self._append_record(record)
+        return record
+
+    def record_misinterpretation(
+        self,
+        mistaken_statement,
+        corrected_belief,
+        source="todd",
+    ):
+        return self.record_manual_correction(
+            original_belief=mistaken_statement,
+            corrected_belief=corrected_belief,
+            reason="The system misinterpreted the statement.",
+            source=source,
+            record_type="MISINTERPRETATION",
+        )
+
+    def supersede_belief(self, original_belief, corrected_belief, reason="", source="todd"):
+        return self.record_manual_correction(
+            original_belief=original_belief,
+            corrected_belief=corrected_belief,
+            reason=reason,
+            source=source,
+            record_type="BELIEF_SUPERSESSION",
+        )
+
+    def _append_record(self, record):
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        line = json.dumps(record, ensure_ascii=False) + "\n"
+        fd, temp_path = tempfile.mkstemp(
+            dir=str(self.path.parent),
+            prefix=".corrections.",
+            text=True,
+        )
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as fh:
+                if self.path.exists():
+                    with self.path.open("rb") as original:
+                        fh.write(original.read().decode("utf-8"))
+                fh.write(line)
+                fh.flush()
+                os.fsync(fh.fileno())
+            os.replace(temp_path, self.path)
+        except Exception:
+            try:
+                os.unlink(temp_path)
+            except OSError:
+                pass
+            raise
 
     def statistics(self):
 

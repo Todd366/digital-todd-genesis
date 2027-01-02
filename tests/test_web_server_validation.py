@@ -5,6 +5,9 @@ import threading
 import time
 import types
 import unittest
+import os
+import tempfile
+from pathlib import Path
 from unittest.mock import patch
 
 if "yfinance" not in sys.modules:
@@ -14,10 +17,25 @@ from interfaces.web.server import (
     DigitalToddHandler,
     MAX_REQUEST_BYTES,
     _parse_chat_request,
+    _parse_chat_payload,
+    _parse_session_request,
 )
 
 
 class ChatRequestParserTests(unittest.TestCase):
+    def test_chat_payload_accepts_optional_session_id(self):
+        status, message, session_id = _parse_chat_payload(
+            b'{"message":"hello","session_id":"market-plan"}'
+        )
+        self.assertEqual(status, 200)
+        self.assertEqual(message, "hello")
+        self.assertEqual(session_id, "market-plan")
+
+    def test_session_request_requires_string_name_when_present(self):
+        self.assertEqual(_parse_session_request(b'{"name":"Market Plan"}'),
+                         (200, "Market Plan"))
+        self.assertEqual(_parse_session_request(b'{"name":42}')[0], 400)
+
     def test_valid_message_is_trimmed(self):
         status, message = _parse_chat_request(
             b'{"message":"  hello Digital Todd  "}'
@@ -75,6 +93,22 @@ class ChatHandlerBoundaryTests(unittest.TestCase):
         handler.do_POST()
         self.assertEqual(self.responses[0][0], 400)
 
+    def test_new_session_endpoint_returns_session_id(self):
+        class SessionEngine:
+            def new_thread(self, name):
+                class Thread:
+                    session_id = "market-plan"
+                    turns = []
+                return Thread()
+
+        body = json.dumps({"name": "Market Plan"}).encode("utf-8")
+        handler = self.make_handler(len(body), body)
+        handler.path = "/api/session/new"
+        handler.engine = SessionEngine()
+        handler.do_POST()
+        self.assertEqual(self.responses[0][0], 200)
+        self.assertEqual(self.responses[0][1]["session_id"], "market-plan")
+
     def test_shared_engine_turns_are_serialized(self):
         class ConcurrentEngine:
             def __init__(self):
@@ -117,6 +151,41 @@ class ChatHandlerBoundaryTests(unittest.TestCase):
 
         self.assertEqual(errors, [])
         self.assertEqual(engine.max_active, 1)
+
+
+class CaretakerHandlerTests(unittest.TestCase):
+    def make_handler(self, is_todd):
+        handler = DigitalToddHandler.__new__(DigitalToddHandler)
+        handler.path = "/api/caretaker"
+        handler.responses = []
+        handler._send_json = lambda status, payload: handler.responses.append(
+            (status, payload)
+        )
+        handler.engine = type("Engine", (), {})()
+        handler.engine.model_bridge = type("Bridge", (), {})()
+        handler.engine.model_bridge.speaker = type(
+            "Speaker", (), {"is_todd": is_todd}
+        )()
+        return handler
+
+    def test_caretaker_status_is_hidden_from_guests(self):
+        handler = self.make_handler(False)
+        handler.do_GET()
+        self.assertEqual(handler.responses[0][0], 403)
+        self.assertIn("Todd", handler.responses[0][1]["error"])
+
+    def test_caretaker_status_reports_local_persistence(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            with patch("core.paths.dt_path", side_effect=lambda relative: str(root / relative)):
+                handler = self.make_handler(True)
+                handler.do_GET()
+        status, payload = handler.responses[0]
+        self.assertEqual(status, 200)
+        self.assertEqual(payload["status"], "ok")
+        self.assertIn("work_items", payload)
+        self.assertIn("quiet_topics", payload)
+        self.assertIn("focus", payload)
 
 
 if __name__ == "__main__":

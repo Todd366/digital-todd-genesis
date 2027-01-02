@@ -18,6 +18,15 @@ ALLOW = {
     # already anchored to the file location (os.path.join(_BASE_DIR, "data", ...))
     ("core/identity/identity_loader.py", "data"),
     ("core/identity/identity_journal.py", "data"),
+    ("core/identity/portable_export.py", "data"),
+    ("core/identity/portable_export.py", "data/identity/journal.jsonl"),
+    ("core/identity/portable_export.py", "data/todd_profile/ideas.jsonl"),
+    ("core/identity/portable_export.py", "data/todd_profile/self_created_skills.jsonl"),
+    ("core/identity/portable_export.py", "data/corrections/corrections.jsonl"),
+    ("core/identity/portable_export.py", "data/conversation_preferences.json"),
+    ("core/identity/portable_export.py", "data/self/self_model.json"),
+    # Event payload field, not a cwd-relative path.
+    ("core/life/store.py", "data"),
     ("core/intelligence/bridge_diag.py", "logs"),
     ("core/intelligence/model_bridge.py", "logs"),
     # wrapped in dt_path( on the previous lines (multi-line literal)

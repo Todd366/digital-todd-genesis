@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+import json
 
 from core.learning.adaptive_learning import (
     AdaptiveLearningEngine
@@ -19,6 +20,50 @@ from core.cognitive_os.workspace.cognitive_workspace import (
 
 
 class TestAdaptiveLearning(unittest.TestCase):
+    def test_manual_correction_preserves_original_and_is_queryable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            engine = SelfCorrectionEngine(f"{tmp}/corrections.jsonl")
+            record = engine.record_manual_correction(
+                "Digital Todd has a foundation model.",
+                "Digital Todd is a local foundation-model-independent substrate.",
+                reason="The statement confused the bridge with the canonical substrate.",
+            )
+            records = engine.load_corrections()
+            self.assertEqual(len(records), 1)
+            self.assertEqual(records[0]["original_belief"], record["original_belief"])
+            self.assertEqual(records[0]["record_type"], "CORRECTION")
+            self.assertEqual(records[0]["source"], "todd")
+
+    def test_supersession_keeps_original_record_visible(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            engine = SelfCorrectionEngine(f"{tmp}/corrections.jsonl")
+            original = engine.record_manual_correction(
+                "The system supports one memory store.",
+                "The system separates thread, ledger, journal, and graph stores.",
+            )
+            record = engine.supersede_belief(
+                "The system supports one memory store.",
+                "The system separates thread, ledger, journal, and graph stores.",
+                reason="Store architecture was revised.",
+            )
+            records = engine.load_corrections()
+            self.assertEqual(len(records), 2)
+            self.assertEqual(records[0], original)
+            self.assertEqual(records[1], record)
+            self.assertEqual(records[0]["record_type"], "CORRECTION")
+            self.assertEqual(records[1]["record_type"], "BELIEF_SUPERSESSION")
+
+    def test_corrupt_correction_history_blocks_mutation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = f"{tmp}/corrections.jsonl"
+            original = b'{"record_type": broken'
+            with open(path, "wb") as fh:
+                fh.write(original)
+            engine = SelfCorrectionEngine(path)
+            with self.assertRaisesRegex(RuntimeError, "writes are blocked"):
+                engine.record_manual_correction("old", "new")
+            with open(path, "rb") as fh:
+                self.assertEqual(fh.read(), original)
 
     def test_learning_cycle_persists(self):
 

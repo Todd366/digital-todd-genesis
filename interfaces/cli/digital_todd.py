@@ -78,65 +78,36 @@ def main():
     print()
 
 
-    while True:
+    try:
+        while True:
+            try:
+                message = _sanitize_input(
+                    input("TODD: ").strip()
+                )
+            except (KeyboardInterrupt, EOFError):
+                print()
+                print("Digital Todd session ended.")
+                break
 
-        try:
+            if not message:
+                continue
 
-            message = _sanitize_input(
-                input(
-                    "TODD: "
-                ).strip()
-            )
+            if message.lower() in {"exit", "quit", "goodbye"}:
+                print()
+                print(
+                    "DIGITAL TODD: "
+                    "Memory preserved. "
+                    "Session ending."
+                )
+                break
 
-        except (
-            KeyboardInterrupt,
-            EOFError
-        ):
-
+            response = engine.answer(message)
             print()
-            print(
-                "Digital Todd session ended."
-            )
-
-            break
-
-
-        if not message:
-
-            continue
-
-
-        if message.lower() in {
-            "exit",
-            "quit",
-            "goodbye",
-        }:
-
+            print("DIGITAL TODD:")
+            print(response)
             print()
-            print(
-                "DIGITAL TODD: "
-                "Memory preserved. "
-                "Session ending."
-            )
-
-            break
-
-
-        response = engine.answer(
-            message
-        )
-
-        print()
-
-        print(
-            "DIGITAL TODD:"
-        )
-
-        print(
-            response
-        )
-
-        print()
+    finally:
+        engine.close()
 
 
 if __name__ == "__main__":

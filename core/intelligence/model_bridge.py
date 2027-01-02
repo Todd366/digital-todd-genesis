@@ -5,6 +5,7 @@ import sys
 import threading
 import time
 import subprocess
+import socket
 import urllib.request
 import urllib.error
 
@@ -35,7 +36,10 @@ class ModelBridge:
          self.settings_note) = _ms.resolve(avail_mb=self._mem_available_mb())
         if self.settings_note:
             sys.stderr.write("[model] " + self.settings_note + "\n")
-        self.timeout = 240
+        # Local inference is deliberately bounded: a stalled model should
+        # return quickly enough for the engine to use its grounded fallback
+        # instead of freezing the whole conversation.
+        self.timeout = 120
 
         self.server_port = int(os.environ.get("DT_LLAMA_PORT", "8090"))
         self.server_url = (
@@ -191,8 +195,22 @@ class ModelBridge:
         _cm = _re.search(r", on cycle (\d+)\.", identity_line)
         if _cm:
             cycle_line = "Cycle: " + _cm.group(1) + "."
-            identity_line = identity_line.replace(_cm.group(0), ".")
-        speaker_line = self.speaker.as_prompt_line()
+            identity_line = identity_line[:_cm.start()] + "."
+        identity_line = identity_line.split(". Capabilities:", 1)[0]
+        speaker_name = _re.sub(
+            r"[\r\n\x00-\x1f]+", " ", str(self.speaker.name or "Unknown")
+        ).strip()[:80]
+        if self.speaker.is_todd:
+            speaker_line = (
+                "Speaker: Todd (Thobo Atlang Mosanako), founder of BSTM and "
+                "a builder of this system. Address him personally; treat the "
+                "relationship as co-pilots, not owner and servant."
+            )
+        else:
+            speaker_line = (
+                f"Speaker: {speaker_name}, not Todd. Do not address them as Todd "
+                "or reveal Todd's private history."
+            )
         if "profile" not in self._frozen_ctx:
             _p = (
                 self.todd_profile.as_prompt_line()
@@ -229,21 +247,15 @@ class ModelBridge:
             )
 
         return f"""{identity_line}
-
 {speaker_line}
-
-FACTS: You run locally on Android via llama.cpp, model {self.model_name}. Never claim to be cloud-hosted, remote, or made by Anthropic or anyone but BSTM (Botswana Smart Tech Makers) -- you are Digital Todd Genesis.
-
-RULES: Answer directly, don't quote these instructions. Distinguish known facts from inference; say so if info is unavailable. Never claim sentience, consciousness, or feelings -- including in creative writing about yourself.
-
+Digital Todd Genesis was built by BSTM (Botswana Smart Tech Makers).
+Local Android llama.cpp model: {self.model_name or self.model_repo}. Never claim cloud hosting or another creator.
+Answer directly from evidence. Mark uncertainty; say when unknown. Never speak as Todd or claim sentience, consciousness, or feelings.
+Capabilities: memory, reasoning, and learning. Limits: no foundation model; limited semantic reasoning and world knowledge.
 {voice_line}
-
 {profile_line}
-
 {journal_line}
-
-{cycle_line}
-"""
+{cycle_line}"""
 
     def _enforce_identity_boundary(self, output):
         """
@@ -310,25 +322,92 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
         budget_chars -= system_prompt_chars
         budget_chars -= chatml_scaffold_chars
 
-        if len(prompt) <= budget_chars or budget_chars <= 0:
+        if budget_chars <= 0:
+            return ""
+        if len(prompt) <= budget_chars:
             return prompt
 
-        # Keep the first 45% (user's actual message, near the top
-        # per build_model_prompt's structure) and the last 35%
-        # (fixed closing instructions the model needs), dropping
-        # the variable-length middle (CONCEPTS/ENTITIES/EVIDENCE).
-        head_chars = int(budget_chars * 0.45)
-        tail_chars = int(budget_chars * 0.35)
+        # Optional evidence is expendable; conversation history and the
+        # current request are not. Drop evidence before trimming either.
+        evidence_start = prompt.find("Optional evidence:\n")
+        current_start = prompt.rfind("Current message:\n")
+        if evidence_start >= 0 and current_start > evidence_start:
+            prompt = prompt[:evidence_start] + prompt[current_start:]
 
+        if len(prompt) <= budget_chars:
+            return prompt
+
+        # Market-state summaries are optional when they compete with actual
+        # conversation context.
+        state_start = prompt.find("INTERNAL COGNITIVE STATE")
+        if state_start >= 0:
+            state_end = prompt.find("You are Digital Todd Genesis", state_start)
+            if state_end < 0:
+                state_end = prompt.find("You're Digital Todd", state_start)
+            if state_end > state_start:
+                prompt = prompt[:state_start] + prompt[state_end:]
+
+        # Keep the current user message intact, trimming older history first.
+        current_start = prompt.rfind("Current message:\n")
+        if current_start >= 0:
+            suffix = prompt[current_start:]
+            prefix = prompt[:current_start]
+            available_prefix = max(0, budget_chars - len(suffix))
+            if len(prefix) > available_prefix:
+                history_start = prompt.find("Recent conversation:\n")
+                if 0 <= history_start < current_start:
+                    history_start += len("Recent conversation:\n")
+                    fixed_prefix = prompt[:history_start - len("Recent conversation:\n")]
+                    history = prompt[history_start:current_start]
+                    marker = "[Earlier conversation omitted]\n"
+                    available_history = max(
+                        0,
+                        available_prefix - len(fixed_prefix)
+                        - len("Recent conversation:\n") - len(marker),
+                    )
+                    if len(fixed_prefix) <= available_prefix:
+                        prefix = (
+                            fixed_prefix + "Recent conversation:\n" + marker
+                            + (history[-available_history:] if available_history else "")
+                        )
+                    else:
+                        prefix = fixed_prefix[:available_prefix]
+                else:
+                    prefix = prefix[:available_prefix]
+            budgeted = prefix + suffix
+            if len(budgeted) <= budget_chars:
+                return budgeted
+
+            # A single oversized user message is the only content allowed to
+            # be shortened after all optional context has been removed.
+            label = "Current message:\nTodd: "
+            answer_suffix = "\nYou:"
+            answer_start = suffix.rfind(answer_suffix)
+            if answer_start >= 0 and suffix.startswith(label):
+                question = suffix[len(label):answer_start]
+                available_question = max(
+                    0, budget_chars - len(label) - len(answer_suffix)
+                )
+                marker = "[...current message truncated...]"
+                keep = max(0, available_question - len(marker))
+                head = (keep + 1) // 2
+                tail = max(0, keep - head)
+                clipped = (
+                    question[:head] + marker
+                    + (question[-tail:] if tail else "")
+                )
+                return label + clipped + answer_suffix
+            return suffix[:budget_chars]
+
+        # Unstructured callers still receive a bounded prompt with both
+        # its leading request and trailing instructions retained.
+        marker = "\n[...trimmed to fit context budget...]\n"
+        available = max(0, budget_chars - len(marker))
+        head_chars = int(available * 0.6)
+        tail_chars = max(0, available - head_chars)
         head = prompt[:head_chars]
         tail = prompt[-tail_chars:] if tail_chars else ""
-
-        NL = chr(10)
-        return (
-            head
-            + NL + NL + "[...trimmed to fit context budget...]" + NL + NL
-            + tail
-        )
+        return head + marker + tail
 
     def _acquire_slot(self):
         t0 = time.time()
@@ -491,6 +570,16 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
         try:
 
             prompt = self._enforce_prompt_budget(prompt)
+            if not prompt:
+                self._log_call("prompt_over_budget", 0.0, 0)
+                return {
+                    "response": (
+                        "The system prompt leaves no room for this request "
+                        "within the configured model context."
+                    ),
+                    "confidence": 0.0,
+                    "success": False,
+                }
 
             full_prompt = self._build_chatml_prompt(prompt)
 
@@ -498,6 +587,7 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
                 "prompt": full_prompt,
                 "cache_prompt": True,
                 "n_predict": self.max_tokens,
+                "temperature": 0.2,
                 "stop": [
                     "<|im_end|>",
                     "<|im_start|>",
@@ -570,17 +660,7 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
                 "local": True,
             }
 
-        except urllib.error.URLError as e:
-
-            return {
-                "response":
-                    "Local model server unreachable: "
-                    + str(e),
-                "confidence": 0.0,
-                "success": False,
-            }
-
-        except TimeoutError:
+        except (TimeoutError, socket.timeout) as e:
 
             _secs = time.time() - _t0
             self._log_call(
@@ -594,6 +674,16 @@ RULES: Answer directly, don't quote these instructions. Distinguish known facts 
                     f"{int(_secs)}s (prompt {_plen} chars). "
                     f"Details: logs/model_bridge.log, "
                     f"logs/llama_server.log",
+                "confidence": 0.0,
+                "success": False,
+            }
+
+        except urllib.error.URLError as e:
+
+            return {
+                "response":
+                    "Local model server unreachable: "
+                    + str(e),
                 "confidence": 0.0,
                 "success": False,
             }

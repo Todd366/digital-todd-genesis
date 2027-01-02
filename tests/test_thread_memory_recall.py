@@ -1,6 +1,7 @@
 import os
 import sys
 import tempfile
+import time
 import types
 import unittest
 from unittest.mock import patch
@@ -16,6 +17,33 @@ LONG = ("The engine waits when timeframe agreement is below the threshold, "
 
 
 class ThreadMemoryTests(unittest.TestCase):
+    def test_normalizes_named_session_ids(self):
+        self.assertEqual(
+            ThreadMemory.normalize_name("  Research / Gold!  "),
+            "research-gold",
+        )
+        self.assertEqual(ThreadMemory.normalize_name("***"), "")
+
+    def test_loads_existing_named_session_verbatim(self):
+        with tempfile.TemporaryDirectory() as d:
+            original = ThreadMemory(session_id="market-plan", directory=d)
+            original.add("why is the wait rule", "Agreement matters.")
+            reopened = ThreadMemory(
+                session_id="market-plan",
+                directory=d,
+            ).load()
+            self.assertEqual(len(reopened.turns), 1)
+            self.assertEqual(reopened.turns[0]["assistant"], "Agreement matters.")
+
+    def test_lists_named_sessions_newest_first(self):
+        with tempfile.TemporaryDirectory() as d:
+            ThreadMemory(session_id="first-thread", directory=d).add("a", "b")
+            time.sleep(0.01)
+            ThreadMemory(session_id="second-thread", directory=d).add("c", "d")
+            sessions = ThreadMemory.list_sessions(directory=d)
+            self.assertEqual(sessions[0]["id"], "second-thread")
+            self.assertEqual(sessions[1]["turn_count"], 1)
+
     def test_keeps_everything_verbatim_and_persists(self):
         with tempfile.TemporaryDirectory() as d:
             t = ThreadMemory(session_id="s1", directory=d)
@@ -145,6 +173,16 @@ class EngineWiringTests(unittest.TestCase):
         t = e._thread().turns[-1]
         self.assertEqual(t["assistant"], LONG)
         self.assertEqual(t["route"], "")
+
+    def test_new_and_open_thread_switch_engine_state(self):
+        e = self._engine()
+        with patch.dict(os.environ, {"DT_NO_THREAD_LOG": "1"}):
+            thread = e.new_thread("Market Plan")
+            self.assertEqual(thread.session_id, "market-plan")
+            thread.add("wait rule", "Agreement is required.")
+            reopened = e.open_thread("market-plan")
+        self.assertEqual(reopened.session_id, "market-plan")
+        self.assertEqual(e.history, [])
 
 
 if __name__ == "__main__":

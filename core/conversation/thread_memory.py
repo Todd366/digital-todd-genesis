@@ -11,6 +11,7 @@ import glob
 import json
 import os
 import time
+import re
 
 from core.paths import dt_path
 
@@ -128,4 +129,133 @@ class ThreadMemory:
                 "error": str(exc),
             })
         return [], None
+
+    @staticmethod
+    def normalize_name(name):
+        text = re.sub(r"[^a-z0-9_-]+", "-", str(name or "").lower()).strip("-")
+        text = re.sub(r"-+", "-", text)[:48]
+        return text
+
+    def load(self):
+        """Load an existing session into memory, preserving valid JSONL rows."""
+        self.turns = []
+        self.read_errors = []
+        if not os.path.isfile(self.path):
+            return self
+        try:
+            with open(self.path, "rb") as fh:
+                for line_number, raw in enumerate(fh, start=1):
+                    try:
+                        row = json.loads(raw.decode("utf-8").strip())
+                        if not isinstance(row, dict):
+                            raise ValueError("record must be a JSON object")
+                        self.turns.append(row)
+                    except (UnicodeDecodeError, json.JSONDecodeError, ValueError) as exc:
+                        self.read_errors.append({
+                            "file": os.path.basename(self.path),
+                            "line": line_number,
+                            "error": str(exc),
+                        })
+        except OSError as exc:
+            self.read_errors.append({
+                "file": os.path.basename(self.path),
+                "line": None,
+                "error": str(exc),
+            })
+        return self
+
+    @classmethod
+    def list_sessions(cls, directory=None, limit=20):
+        directory = directory or dt_path("data/conversations")
+        sessions = []
+        try:
+            paths = glob.glob(os.path.join(directory, "*.jsonl"))
+        except OSError:
+            paths = []
+        for path in sorted(paths, key=os.path.getmtime, reverse=True)[:limit]:
+            session_id = os.path.basename(path)[:-6]
+            last_turn = None
+            try:
+                with open(path, "rb") as fh:
+                    lines = fh.readlines()[-20:]
+                for raw in reversed(lines):
+                    try:
+                        row = json.loads(raw.decode("utf-8").strip())
+                        if isinstance(row, dict):
+                            last_turn = row
+                            break
+                    except (UnicodeDecodeError, json.JSONDecodeError):
+                        continue
+            except OSError:
+                continue
+            sessions.append({
+                "id": session_id,
+                "updated_at": last_turn.get("ts") if last_turn else None,
+                "turn_count": cls._count_rows(path),
+            })
+        return sessions
+
+    @staticmethod
+    def _count_rows(path):
+        count = 0
+        try:
+            with open(path, "rb") as fh:
+                for raw in fh:
+                    try:
+                        row = json.loads(raw.decode("utf-8").strip())
+                        if isinstance(row, dict):
+                            count += 1
+                    except (UnicodeDecodeError, json.JSONDecodeError):
+                        continue
+        except OSError:
+            return 0
+        return count
+
+    def search_other_sessions(self, terms, limit=5, max_sessions=20):
+        """Search other persisted threads for Todd-authorized cross-thread recall."""
+        terms = [
+            str(term).lower() for term in (terms or [])
+            if str(term).strip()
+        ]
+        if not terms:
+            return []
+        hits = []
+        try:
+            paths = sorted(
+                glob.glob(os.path.join(self.directory, "*.jsonl")),
+                key=os.path.getmtime,
+                reverse=True,
+            )
+        except OSError:
+            return hits
+        for path in paths[:max_sessions]:
+            session_id = os.path.basename(path)[:-6]
+            if session_id == self.session_id:
+                continue
+            try:
+                with open(path, "rb") as fh:
+                    for raw in fh:
+                        try:
+                            row = json.loads(raw.decode("utf-8").strip())
+                        except (UnicodeDecodeError, json.JSONDecodeError):
+                            continue
+                        if not isinstance(row, dict):
+                            continue
+                        hay = (
+                            str(row.get("user", ""))
+                            + " "
+                            + str(row.get("assistant", ""))
+                        ).lower()
+                        if all(term in hay for term in terms):
+                            hits.append({
+                                "session_id": session_id,
+                                "user": str(row.get("user", "")),
+                                "assistant": str(row.get("assistant", "")),
+                                "ts": row.get("ts"),
+                            })
+                            if len(hits) >= limit:
+                                return hits
+            except OSError:
+                continue
+        return hits
 

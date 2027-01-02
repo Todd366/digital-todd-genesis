@@ -41,7 +41,10 @@ STOPWORDS = frozenset(
     again still also even ever never always
     summarise summarize summarising summarizing sentence sentences
     difference differences decide decides deciding explains explained
-    describes described one""".split()
+    describes described one brief briefly quickly quick short simple
+    list lists listing compare compares compared comparing contrast
+    contrasts contrasted contrasting first second third fourth
+    final finally solely solely""".split()
 )
 
 # neutral words in a model answer (do not count for or against grounding)
@@ -112,6 +115,30 @@ def key_terms(message: str) -> List[str]:
             seen.add(t)
             out.append(t)
     return out
+
+
+def expand_followup(message: str, previous_user: str = "",
+                    previous_assistant: str = "") -> str:
+    """Add only enough prior context to make a bare follow-up searchable."""
+    text = " ".join(str(message or "").lower().split())
+    if not text:
+        return text
+    followup = re.match(
+        r"^(?:and\b|but\b|so\b|why\b|how\b|what about\b|"
+        r"what does that\b|what does this\b|which one\b|"
+        r"the second\b|the first\b|that\b|this\b|it\b)",
+        text,
+    )
+    if not followup:
+        return text
+    prior_terms = key_terms(previous_user)
+    if not prior_terms:
+        prior_terms = key_terms(previous_assistant)
+    if not prior_terms:
+        return text
+    own_terms = key_terms(text)
+    additions = [term for term in prior_terms if term not in own_terms][:5]
+    return " ".join([text] + additions).strip()
 
 
 @dataclass
@@ -248,7 +275,17 @@ def build_pack(message: str, evidence: Iterable, extra: Iterable = (),
             )
         )
 
-    found.sort(key=lambda i: i.score, reverse=True)
+    def rank(item: Item) -> float:
+        text_norm = " ".join(tokens(item.text))
+        phrase_bonus = 0.0
+        if len(terms) > 1:
+            phrase = " ".join(terms)
+            if phrase in text_norm:
+                phrase_bonus = 0.35
+        density = len(item.matched) / max(1, len(tokens(item.text)))
+        return item.score + phrase_bonus + min(density, 0.25)
+
+    found.sort(key=rank, reverse=True)
     pack.items = found[:max_items]
     covered = {t for i in pack.items for t in i.matched}
     pack.unmatched = [t for t in terms if t not in covered]

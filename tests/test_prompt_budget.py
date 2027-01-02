@@ -35,6 +35,43 @@ def make_engine():
 
 class TestPromptBudgetBackstop(unittest.TestCase):
 
+    def test_static_system_prompt_is_compact(self):
+        eng = make_engine()
+        eng.model_bridge.set_speaker("Guest", False)
+        prompt = eng.model_bridge._runtime_system_prompt()
+        self.assertLessEqual(len(prompt), 900)
+        self.assertIn("not Todd", prompt)
+        self.assertIn("Never speak as Todd", prompt)
+
+    def test_evidence_is_dropped_before_history_and_current_request(self):
+        eng = make_engine()
+        bridge = eng.model_bridge
+        prompt = (
+            "Recent conversation:\nTodd: Explain the continuity architecture.\n"
+            "You: It preserves identity and state history.\n\n"
+            "Optional evidence:\n" + "irrelevant evidence " * 120
+            + "\n\nCurrent message:\nTodd: Why does it preserve state?\nYou:"
+        )
+        result = bridge._enforce_prompt_budget(prompt)
+        self.assertIn("Todd: Explain the continuity architecture.", result)
+        self.assertIn("Why does it preserve state?", result)
+        self.assertNotIn("Optional evidence:", result)
+
+    def test_oversized_history_and_message_stay_inside_character_budget(self):
+        eng = make_engine()
+        bridge = eng.model_bridge
+        prompt = (
+            "Recent conversation:\n" + ("Todd: old detail\nYou: old response\n" * 100)
+            + "\nCurrent message:\nTodd: " + ("current question " * 500) + "\nYou:"
+        )
+        result = bridge._enforce_prompt_budget(prompt)
+        budget = int(
+            max(bridge.context_size - bridge.max_tokens, 100) * 3.2
+        ) - len(bridge._runtime_system_prompt()) - 100
+        self.assertLessEqual(len(result), budget)
+        self.assertIn("Current message:", result)
+        self.assertIn("current message truncated", result)
+
     def test_adversarial_oversized_prompt_is_truncated_safely(self):
         eng = make_engine()
         bridge = eng.model_bridge

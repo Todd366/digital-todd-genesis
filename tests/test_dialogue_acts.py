@@ -71,7 +71,8 @@ class ReplyTests(unittest.TestCase):
     def test_status_is_honest_and_uses_real_stats(self):
         text, _ = da.build_reply("status", self.ctx(
             journal_stats={"entries": 21, "sessions": 14}))
-        self.assertIn("only exist while we talk", text)
+        self.assertIn("No background cycle runs between sessions", text)
+        self.assertIn("work queue persist", text)
         self.assertIn("14 sessions and 21 journal entries", text)
 
     def test_guest_greeting_leaks_nothing_private(self):
