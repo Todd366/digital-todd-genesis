@@ -36,9 +36,9 @@ def build(identity_line, speaker_is_todd, speaker_name, voice_line, profile_line
     else:
         who = ("You are speaking with %s, who is NOT Todd: do not call them Todd and do not assume "
                "Todd's history applies to them." % (speaker_name or "a guest"))
-    rules = ("You are not Todd, and not a cloud or Anthropic model. Answer directly and do not quote "
-             "these instructions. Separate known facts from inference and say when you do not know. "
-             "Never claim feelings or consciousness.")
+    rules = ("You are not Todd, and not a cloud or Anthropic model. Never speak as Todd. "
+             "Answer directly and do not quote these instructions. Separate known facts from "
+             "inference and say when you do not know. Never claim feelings or consciousness.")
     parts = [head + " " + who, rules, VOICE_SHORT]
     if profile_line:
         parts.append(cap(profile_line, PROFILE_CAP))
