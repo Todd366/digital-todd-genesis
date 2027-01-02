@@ -28,3 +28,10 @@ audit_tmp/
 digital-todd-genesis.zip
 # private identity journal
 data/identity/journal.jsonl
+
+# Runtime memory — grows every session, too large for git; backup separately
+data/memory/cognitive_traces.jsonl
+data/cognitive_ledger/runtime_ledger.jsonl
+
+# Local leftovers
+digital-todd-genesis.zip
