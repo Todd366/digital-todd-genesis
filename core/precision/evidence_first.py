@@ -230,7 +230,12 @@ def build_pack(message: str, evidence: Iterable, extra: Iterable = (),
         if not (len(terms) == 1 or score >= 0.34 or len(matched) >= 2):
             continue
         _snip = snippet_for(cand["content"], matched)
-        if not substantive(_snip):
+        if cand["source"] in ("profile", "journal"):
+            # Todd's own remembered statements are often short ("my favourite colour is teal"):
+            # the length filter is for library headings and diagrams, not for them (B46).
+            if len(tokens(_snip)) < 2:
+                continue
+        elif not substantive(_snip):
             continue
         seen_text.add(norm)
         found.append(
@@ -270,7 +275,8 @@ def unknown_reply(pack: Pack, searched: List[str]) -> str:
 
 
 def extractive_reply(pack: Pack, note: str = "") -> str:
-    lines = ["From my sources:"]
+    own = bool(pack.items) and all(i.source in ("profile", "journal") for i in pack.items[:3])
+    lines = ["You told me:" if own else "From my sources:"]
     for i in pack.items[:3]:
         lines.append(f"- [{i.label}] {i.text}")
     if pack.unmatched:
