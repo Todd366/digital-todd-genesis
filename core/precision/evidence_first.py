@@ -98,6 +98,10 @@ def tokens(text: str) -> List[str]:
 
 def stem(word: str) -> str:
     w = word
+    for suffix in ("ences", "ence"):
+        base = w[:-len(suffix)]
+        if len(base) >= 3 and base.endswith("fer"):
+            return base
     for suf in ("ing", "ed", "es", "s"):
         if len(w) > len(suf) + 3 and w.endswith(suf):
             return w[: -len(suf)]

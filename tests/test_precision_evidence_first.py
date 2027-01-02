@@ -26,6 +26,22 @@ class TermTests(unittest.TestCase):
     def test_bstmx_kept_whole(self):
         self.assertEqual(pf.key_terms("what is BSTM-X"), ["bstm-x"])
 
+    def test_preference_and_prefer_share_a_stem_for_recall(self):
+        pack = pf.build_pack(
+            "what do you remember about my preferences?",
+            [],
+            [{
+                "source": "profile",
+                "label": "profile:idea",
+                "content": "I prefer short answers",
+            }],
+        )
+        self.assertEqual(pf.stem("preferences"), "prefer")
+        self.assertEqual(pf.stem("prefer"), "prefer")
+        self.assertEqual(len(pack.items), 1)
+        self.assertIn("preferences", pack.items[0].matched)
+        self.assertIn("short answers", pack.items[0].text)
+
     def test_chitchat_has_no_terms(self):
         self.assertEqual(pf.key_terms("how are you today"), [])
 
