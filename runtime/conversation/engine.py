@@ -2017,6 +2017,10 @@ class ConversationEngine:
             or "what am i to you" in text
             or "do you know who i am" in text
             or "do you know me" in text
+            or "who are you speaking with" in text
+            or "who are you talking to" in text
+            or "who are you talking with" in text
+            or "who is this" in text
         ):
 
             return self._answer_who_am_i()
@@ -2201,10 +2205,20 @@ class ConversationEngine:
 
             if memories:
 
+                from core.precision import evidence_first as _ef2
+
+                _qt = set(_ef2.key_terms(message)) - {
+                    "remember", "remembered", "know", "recall", "told",
+                    "tell", "said", "say", "discussed", "memory",
+                }
                 topics = []
                 for entry in memories[:5]:
                     subj = getattr(entry, 'subject', None)
-                    if subj and subj not in topics:
+                    if (
+                        subj
+                        and subj not in topics
+                        and (not _qt or (_qt & set(_ef2.tokens(subj))))
+                    ):
                         topics.append(subj)
 
                 if topics:
