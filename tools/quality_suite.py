@@ -18,6 +18,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from test_data import copy_committed_data
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -198,7 +199,7 @@ def main(argv):
                 continue
             src, dst = os.path.join(REPO, name), os.path.join(tmp, name)
             if name == "data":
-                shutil.copytree(src, dst, symlinks=True)
+                copy_committed_data(REPO, tmp)
             else:
                 os.symlink(src, dst)
         os.makedirs(os.path.join(tmp, "logs"))

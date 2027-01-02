@@ -665,7 +665,7 @@
     }
   },
   "total_ingested": 51,
-  "total_duplicates": 22914,
+  "total_duplicates": 22935,
   "total_failed": 0,
-  "last_scan": "2027-01-02T12:47:24.567445+00:00"
+  "last_scan": "2027-01-02T14:56:34.521453+00:00"
 }
